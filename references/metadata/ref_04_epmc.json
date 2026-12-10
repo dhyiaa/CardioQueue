@@ -1,0 +1,468 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/gim.2015.30\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "25741868",
+        "source": "MED",
+        "pmid": "25741868",
+        "pmcid": "PMC4544753",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC4544753"
+          ]
+        },
+        "doi": "10.1038/gim.2015.30",
+        "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.",
+        "authorString": "Richards S, Aziz N, Bale S, Bick D, Das S, Gastier-Foster J, Grody WW, Hegde M, Lyon E, Spector E, Voelkerding K, Rehm HL, ACMG Laboratory Quality Assurance Committee.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Richards S",
+              "lastName": "Richards",
+              "firstName": "Sue",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular and Medical Genetics, Knight Diagnostic Laboratories, Oregon Health & Science University, Portland, Oregon, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aziz N",
+              "lastName": "Aziz",
+              "firstName": "Nazneen",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] College of American Pathologists, Chicago, Illinois, USA [2] Current affiliation: Phoenix Children's Hospital, Phoenix, Arizona, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bale S",
+              "lastName": "Bale",
+              "firstName": "Sherri",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx, Gaithersburg, Maryland, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bick D",
+              "lastName": "Bick",
+              "firstName": "David",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, Section of Genetics, Medical College of Wisconsin, Milwaukee, Wisconsin, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Das S",
+              "lastName": "Das",
+              "firstName": "Soma",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Human Genetics, Clinical Molecular Genetics Laboratory, The University of Chicago, Chicago, Illinois, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gastier-Foster J",
+              "lastName": "Gastier-Foster",
+              "firstName": "Julie",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] Cytogenetics/Molecular Genetics Laboratory, Nationwide Children's Hospital, Columbus, Ohio, USA [2] Department of Pathology, Ohio State University College of Medicine, Columbus, Ohio, USA [3] Department of Pediatrics, Ohio State University College of Medicine, Columbus, Ohio, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Grody WW",
+              "lastName": "Grody",
+              "firstName": "Wayne W",
+              "initials": "WW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] Department of Pathology and Laboratory Medicine, University of California Los Angeles School of Medicine, Los Angeles, California, USA [2] Department of Pediatrics, University of California Los Angeles School of Medicine, Los Angeles, California, USA [3] Department of Human Genetics, University of California Los Angeles School of Medicine, Los Angeles, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hegde M",
+              "lastName": "Hegde",
+              "firstName": "Madhuri",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Human Genetics, Emory Genetics Laboratory, Emory University, Atlanta, Georgia, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lyon E",
+              "lastName": "Lyon",
+              "firstName": "Elaine",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, ARUP Institute for Clinical and Experimental Pathology, University of Utah, Salt Lake City, Utah, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Spector E",
+              "lastName": "Spector",
+              "firstName": "Elaine",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, Molecular Genetics Laboratory, Children's Hospital Colorado, University of Colorado Anschutz Medical School, Denver, Colorado, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Voelkerding K",
+              "lastName": "Voelkerding",
+              "firstName": "Karl",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, ARUP Institute for Clinical and Experimental Pathology, University of Utah, Salt Lake City, Utah, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rehm HL",
+              "lastName": "Rehm",
+              "firstName": "Heidi L",
+              "initials": "HL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6025-0015"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Partners Laboratory for Molecular Medicine and Department of Pathology, Brigham & Women's Hospital and Harvard Medical School, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "ACMG Laboratory Quality Assurance Committee"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6025-0015"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "recommended_reviews",
+            "related_data",
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "issue": "5",
+          "volume": "17",
+          "journalIssueId": 2281133,
+          "dateOfPublication": "2015 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2015,
+          "journal": {
+            "medlineAbbreviation": "Genet Med",
+            "title": "Genetics in medicine : official journal of the American College of Medical Genetics",
+            "essn": "1530-0366",
+            "issn": "1098-3600",
+            "nlmid": "9815831",
+            "isoabbreviation": "Genet Med"
+          },
+          "printPublicationDate": "2015-05-01"
+        },
+        "pubYear": "2015",
+        "pageInfo": "405-424",
+        "abstractText": "The American College of Medical Genetics and Genomics (ACMG) previously developed guidance for the interpretation of sequence variants.(1) In the past decade, sequencing technology has evolved rapidly with the advent of high-throughput next-generation sequencing. By adopting and leveraging next-generation sequencing, clinical laboratories are now performing an ever-increasing catalogue of genetic testing spanning genotyping, single genes, gene panels, exomes, genomes, transcriptomes, and epigenetic assays for genetic disorders. By virtue of increased complexity, this shift in genetic testing has been accompanied by new challenges in sequence interpretation. In this context the ACMG convened a workgroup in 2013 comprising representatives from the ACMG, the Association for Molecular Pathology (AMP), and the College of American Pathologists to revisit and revise the standards and guidelines for the interpretation of sequence variants. The group consisted of clinical laboratory directors and clinicians. This report represents expert opinion of the workgroup with input from ACMG, AMP, and College of American Pathologists stakeholders. These recommendations primarily apply to the breadth of genetic tests used in clinical laboratories, including genotyping, single genes, panels, exomes, and genomes. This report recommends the use of specific standard terminology-\"pathogenic,\" \"likely pathogenic,\" \"uncertain significance,\" \"likely benign,\" and \"benign\"-to describe variants identified in genes that cause Mendelian disorders. Moreover, this recommendation describes a process for classifying variants into these five categories based on criteria using typical types of variant evidence (e.g., population data, computational data, functional data, segregation data). Because of the increased complexity of analysis and interpretation of clinical genetic testing described in this report, the ACMG strongly recommends that clinical molecular genetic testing should be performed in a Clinical Laboratory Improvement Amendments-approved laboratory, with results interpreted by a board-certified clinical molecular geneticist or molecular genetic pathologist or the equivalent.",
+        "affiliation": "Department of Molecular and Medical Genetics, Knight Diagnostic Laboratories, Oregon Health & Science University, Portland, Oregon, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Consensus Statement",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NICHD NIH HHS",
+              "acronym": "HD",
+              "grantId": "U19 HD077671",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG006500",
+              "orderIn": 0
+            },
+            {
+              "agency": "NICHD NIH HHS",
+              "acronym": "HD",
+              "grantId": "HD077671",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "HG006500",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "HG006834",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG006834",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Odds Ratio"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Case-Control Studies"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sequence Analysis, DNA",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ST",
+                    "qualifierName": "standards"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Frequency"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mutation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ST",
+                    "qualifierName": "standards"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/gim.2015.30"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4544753"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4544753?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "25854183",
+              "reference": "Nat Rev Genet. 2015 May;16(5):256-7. doi: 10.1038/nrg3940.",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "MED",
+              "id": "26540153",
+              "reference": "Genet Med. 2015 Dec;17(12):1012. doi: 10.1038/gim.2015.150.",
+              "type": "Comment in",
+              "orderIn": 2
+            },
+            {
+              "source": "MED",
+              "id": "26562226",
+              "reference": "Genet Med. 2015 Dec;17(12):1013-4. doi: 10.1038/gim.2015.151.",
+              "type": "Comment in",
+              "orderIn": 3
+            },
+            {
+              "source": "MED",
+              "id": "29543229",
+              "reference": "Genet Med. 2018 Dec;20(12):1687-1688. doi: 10.1038/gim.2018.42.",
+              "type": "Comment in",
+              "orderIn": 4
+            },
+            {
+              "source": "MED",
+              "id": "29543230",
+              "reference": "Genet Med. 2018 Dec;20(12):1689-1690. doi: 10.1038/gim.2018.43.",
+              "type": "Comment in",
+              "orderIn": 5
+            },
+            {
+              "source": "MED",
+              "id": "30670879",
+              "reference": "Genet Med. 2019 Aug;21(8):1699-1701. doi: 10.1038/s41436-018-0432-7.",
+              "type": "Comment in",
+              "orderIn": 6
+            },
+            {
+              "source": "MED",
+              "id": "32418987",
+              "reference": "Genet Med. 2020 Aug;22(8):1418-1419. doi: 10.1038/s41436-020-0804-7.",
+              "type": "Comment in",
+              "orderIn": 7
+            },
+            {
+              "source": "MED",
+              "id": "33154565",
+              "reference": "Genet Med. 2021 Mar;23(3):586. doi: 10.1038/s41436-020-01032-6.",
+              "type": "Comment in",
+              "orderIn": 8
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 28189,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "Y",
+        "dbCrossReferenceList": {
+          "dbName": [
+            "OMIM"
+          ]
+        },
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS697486",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "refseq"
+          ]
+        },
+        "dateOfCompletion": "2016-02-03",
+        "dateOfCreation": "2015-03-06",
+        "dateOfRevision": "2026-11-08",
+        "electronicPublicationDate": "2015-03-05",
+        "firstPublicationDate": "2015-03-05",
+        "firstIndexDate": "2015-03-06",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

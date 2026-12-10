@@ -1,0 +1,776 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        19
+      ]
+    ],
+    "date-time": "2026-09-19T03:03:25Z",
+    "timestamp": 1789787005394,
+    "version": "4.0.1"
+  },
+  "reference-count": 39,
+  "publisher": "Wiley",
+  "issue": "12",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            19
+          ]
+        ],
+        "date-time": "2018-10-19T00:00:00Z",
+        "timestamp": 1539907200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            19
+          ]
+        ],
+        "date-time": "2018-10-19T00:00:00Z",
+        "timestamp": 1539907200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Department of Electrical, Computer and Biomedical Engineering of University of Pavia"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1002/humu.23665",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        9
+      ]
+    ],
+    "date-time": "2018-10-09T06:32:31Z",
+    "timestamp": 1539066751000
+  },
+  "page": "1835-1846",
+  "source": "Crossref",
+  "is-referenced-by-count": 45,
+  "title": "CardioVAI: An automatic implementation of ACMG-AMP variant interpretation guidelines in the diagnosis of cardiovascular diseases",
+  "prefix": "10.1155",
+  "volume": "39",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-7007-0862",
+      "authenticated-orcid": false,
+      "given": "Giovanna",
+      "family": "Nicora",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Electrical; Computer and Biomedical Engineering; University of Pavia; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ivan",
+      "family": "Limongelli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "enGenome srl; via Ferrata 5 Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick",
+      "family": "Gambelli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Molecular Cardiology; IRCCS Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mirella",
+      "family": "Memmi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Molecular Cardiology; IRCCS Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alberto",
+      "family": "Malovini",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Informatics and Systems Engineering for Clinical Research; Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Mazzanti",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Molecular Cardiology; IRCCS Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlo",
+      "family": "Napolitano",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Molecular Cardiology; IRCCS Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Silvia",
+      "family": "Priori",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory of Molecular Cardiology; IRCCS Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Riccardo",
+      "family": "Bellazzi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical; Computer and Biomedical Engineering; University of Pavia; Pavia Italy"
+        },
+        {
+          "name": "Laboratory of Informatics and Systems Engineering for Clinical Research; Istituti Clinici Scientifici Maugeri; Pavia Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "311",
+  "published-online": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        19
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "issue": "3",
+      "key": "10.1002/humu.23665-BIB0001|humu23665-cit-0001",
+      "first-page": "146",
+      "article-title": "A Novel Variant in the PAH Gene Causing Phenylketonuria in an Iranian Pedigree",
+      "volume": "9",
+      "author": "Alavinejad",
+      "year": "2017",
+      "journal-title": "Avicenna Journal of Medical Biotechnology"
+    },
+    {
+      "issue": "6",
+      "key": "10.1002/humu.23665-BIB0002|humu23665-cit-0002",
+      "doi-asserted-by": "crossref",
+      "first-page": "1067",
+      "DOI": "10.1016/j.ajhg.2016.03.024",
+      "article-title": "Performance of ACMG-AMP Variant-Interpretation Guidelines among Nine Laboratories in the Clinical Sequencing Exploratory Research Consortium",
+      "volume": "98",
+      "author": "Amendola",
+      "year": "2016",
+      "journal-title": "The American Journal of Human Genetics"
+    },
+    {
+      "issue": "4",
+      "key": "10.1002/humu.23665-BIB1003|humu23665-cit-1003",
+      "doi-asserted-by": "crossref",
+      "first-page": "442",
+      "DOI": "10.1161/CIRCULATIONAHA.106.668392",
+      "article-title": "Loss-of-Function Mutations in the Cardiac Calcium Channel Underlie a New Clinical Entity Characterized by ST-Segment Elevation, Short QT Intervals, and Sudden Cardiac Death",
+      "volume": "115",
+      "author": "Antzelevitch",
+      "year": "2007",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0003|humu23665-cit-0003",
+      "doi-asserted-by": "crossref",
+      "first-page": "142",
+      "DOI": "10.1161/CIR.0b013e31825b07f8",
+      "article-title": "Genetics and Cardiovascular Disease: A Policy Statement From the American Heart Association",
+      "volume": "126",
+      "author": "Ashley",
+      "year": "2012",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "4",
+      "key": "10.1002/humu.23665-BIB0004|humu23665-cit-0004",
+      "doi-asserted-by": "crossref",
+      "first-page": "791",
+      "DOI": "10.1016/j.ajhg.2016.08.012",
+      "article-title": "Guidelines for Large-Scale Sequence-Based Complex Trait Association Studies: Lessons Learned from the NHLBI Exome Sequencing Project",
+      "volume": "99",
+      "author": "Auer",
+      "year": "2016",
+      "journal-title": "The American Journal of Human Genetics"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0005|humu23665-cit-0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "61",
+      "DOI": "10.1016/j.pediatrneurol.2017.09.003",
+      "article-title": "Diagnostic yield from 339 epilepsy patients screened on a clinical gene panel",
+      "volume": "77",
+      "author": "Butler",
+      "year": "2017",
+      "journal-title": "Pediatric Neurology"
+    },
+    {
+      "issue": "12",
+      "key": "10.1002/humu.23665-BIB0006|humu23665-cit-0006",
+      "first-page": "1463",
+      "article-title": "Hypertrophic cardiomyopathy in a Portuguese population: Mutations in the myosin-binding protein C gene",
+      "volume": "24",
+      "author": "Cardim",
+      "year": "2005",
+      "journal-title": "Portuguese Journal of Cardiology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0007|humu23665-cit-0007",
+      "doi-asserted-by": "crossref",
+      "first-page": "83",
+      "DOI": "10.3758/s13428-012-0225-x",
+      "article-title": "Assessing bimodality to detect the presence of a dual cognitive process",
+      "volume": "45",
+      "author": "Freeman",
+      "year": "2013",
+      "journal-title": "Behavior Research Methods"
+    },
+    {
+      "issue": "5",
+      "key": "10.1002/humu.23665-BIB0008|humu23665-cit-0008",
+      "doi-asserted-by": "crossref",
+      "first-page": "1140",
+      "DOI": "10.1016/j.ajhg.2016.09.015",
+      "article-title": "Reassessment of Genomic Sequence Variation to Harmonize Interpretation for Personalized Medicine",
+      "volume": "99",
+      "author": "Garber",
+      "year": "2016",
+      "journal-title": "The American Journal of Human Genetics"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0009|humu23665-cit-0009",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/gim.2018.3",
+      "article-title": "ClinGen's RASopathy Expert Panel consensus methods for variant interpretation",
+      "author": "Gelb",
+      "year": "2018",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0010|humu23665-cit-0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "225",
+      "DOI": "10.1186/s13059-017-1353-5",
+      "article-title": "Evaluation of in silico algorithms for use with ACMG/AMP clinical variant interpretation guidelines",
+      "volume": "18",
+      "author": "Ghosh",
+      "year": "2017",
+      "journal-title": "Genome Biology"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0011|humu23665-cit-0011",
+      "doi-asserted-by": "crossref",
+      "first-page": "70",
+      "DOI": "10.1214/aos/1176346577",
+      "article-title": "The dip test of unimodality",
+      "volume": "13",
+      "author": "Hartigan",
+      "year": "1985",
+      "journal-title": "The Annals of Statistics"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0012|humu23665-cit-0012",
+      "doi-asserted-by": "crossref",
+      "first-page": "33",
+      "DOI": "10.1016/j.gde.2017.01.001",
+      "article-title": "The current state of clinical interpretation of sequence variants",
+      "volume": "42",
+      "author": "Hoskinson",
+      "year": "2017",
+      "journal-title": "Current Opinion in Genetics & Development"
+    },
+    {
+      "issue": "22",
+      "key": "10.1002/humu.23665-BIB0013|humu23665-cit-0013",
+      "doi-asserted-by": "crossref",
+      "first-page": "13534",
+      "DOI": "10.1093/nar/gku1206",
+      "article-title": "In silico prediction of splice-altering single nucleotide variants in the human genome",
+      "volume": "42",
+      "author": "Jian",
+      "year": "2014",
+      "journal-title": "Nucleic Acids Research"
+    },
+    {
+      "issue": "23",
+      "key": "10.1002/humu.23665-BIB0014|humu23665-cit-0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "2317",
+      "DOI": "10.1016/j.jacc.2010.12.036",
+      "article-title": "Distinguishing arrhythmogenic right ventricular cardiomyopathy/dysplasia-associated mutations from background genetic noise",
+      "volume": "57",
+      "author": "Kapplinger",
+      "year": "2011",
+      "journal-title": "Journal of the American College of Cardiology"
+    },
+    {
+      "issue": "6",
+      "key": "10.1002/humu.23665-BIB0015|humu23665-cit-0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "1242",
+      "DOI": "10.1016/j.cell.2012.03.001",
+      "article-title": "Genetics of human cardiovascular disease",
+      "volume": "148",
+      "author": "Kathiresan",
+      "year": "2012",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0016|humu23665-cit-0016",
+      "doi-asserted-by": "crossref",
+      "first-page": "351",
+      "DOI": "10.1038/gim.2017.218",
+      "article-title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: Recommendations by ClinGen's Inherited Cardiomyopathy Expert Panel",
+      "volume": "20",
+      "author": "Kelly",
+      "year": "2018",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "Database issue",
+      "key": "10.1002/humu.23665-BIB0017|humu23665-cit-0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "D1071",
+      "DOI": "10.1093/nar/gku1011",
+      "article-title": "Disease Ontology 2015 update: An expanded and updated database of human diseases for linking biomedical knowledge through disease data",
+      "volume": "43",
+      "author": "Kibbe",
+      "year": "2015",
+      "journal-title": "Nucleic Acids Research"
+    },
+    {
+      "issue": "11",
+      "key": "10.1002/humu.23665-BIB0018|humu23665-cit-0018",
+      "doi-asserted-by": "crossref",
+      "first-page": "1165",
+      "DOI": "10.1038/gim.2016.13",
+      "article-title": "An openly available online tool for implementing the ACMG/AMP standards and guidelines for the interpretation of sequence variants",
+      "volume": "18",
+      "author": "Kleinberger",
+      "year": "2016",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "D1",
+      "key": "10.1002/humu.23665-BIB0019|humu23665-cit-0019",
+      "doi-asserted-by": "crossref",
+      "first-page": "D862",
+      "DOI": "10.1093/nar/gkv1222",
+      "article-title": "ClinVar: Public archive of interpretations of clinically relevant variants",
+      "volume": "44",
+      "author": "Landrum",
+      "year": "2016",
+      "journal-title": "Nucleic Acids Research"
+    },
+    {
+      "issue": "7616",
+      "key": "10.1002/humu.23665-BIB0020|humu23665-cit-0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "article-title": "Analysis of protein-coding genetic variation in 60,706 humans.",
+      "volume": "536",
+      "author": "Lek",
+      "year": "2016",
+      "journal-title": "Nature"
+    },
+    {
+      "issue": "2",
+      "key": "10.1002/humu.23665-BIB0021|humu23665-cit-0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "267",
+      "DOI": "10.1016/j.ajhg.2017.01.004",
+      "article-title": "InterVar: Clinical interpretation of genetic variants by the 2015 ACMG-AMP guidelines",
+      "volume": "100",
+      "author": "Li",
+      "year": "2017",
+      "journal-title": "The American Journal of Human Genetics"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0022|humu23665-cit-0022",
+      "doi-asserted-by": "crossref",
+      "first-page": "123",
+      "DOI": "10.1186/s12859-015-0554-8",
+      "article-title": "PaPI: Pseudo amino acid composition to score human protein-coding variants",
+      "volume": "16",
+      "author": "Limongelli",
+      "year": "2015",
+      "journal-title": "BMC Bioinformatics"
+    },
+    {
+      "issue": "3",
+      "key": "10.1002/humu.23665-BIB0023|humu23665-cit-0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "235",
+      "DOI": "10.1002/humu.22932",
+      "article-title": "dbNSFP v3.0: A one-stop database of functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+      "volume": "37",
+      "author": "Liu",
+      "year": "2016",
+      "journal-title": "Human Mutation"
+    },
+    {
+      "issue": "7497",
+      "key": "10.1002/humu.23665-BIB0024|humu23665-cit-0024",
+      "doi-asserted-by": "crossref",
+      "first-page": "469",
+      "DOI": "10.1038/nature13127",
+      "article-title": "Guidelines for investigating causality of sequence variants in human disease",
+      "volume": "508",
+      "author": "MacArthur",
+      "year": "2014",
+      "journal-title": "Nature"
+    },
+    {
+      "issue": "5",
+      "key": "10.1002/humu.23665-BIB0025|humu23665-cit-0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "801",
+      "DOI": "10.1016/j.ajhg.2016.02.024",
+      "article-title": "Evaluation of ACMG-guideline-based variant classification of cancer susceptibility and non-cancer-associated genes in families affected by breast cancer",
+      "volume": "98",
+      "author": "Maxwell",
+      "year": "2016",
+      "journal-title": "The American Journal of Human Genetics"
+    },
+    {
+      "issue": "15",
+      "key": "10.1002/humu.23665-BIB0026|humu23665-cit-0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "1663",
+      "DOI": "10.1016/j.jacc.2018.01.078",
+      "article-title": "Interplay between genetic substrate, QTc duration, and arrhythmia risk in patients with Long QT syndrome",
+      "volume": "71",
+      "author": "Mazzanti",
+      "year": "2018",
+      "journal-title": "Journal of the American College of Cardiology"
+    },
+    {
+      "issue": "3",
+      "key": "10.1002/humu.23665-BIB0027|humu23665-cit-0027",
+      "doi-asserted-by": "crossref",
+      "first-page": "165",
+      "DOI": "10.1038/gim.2012.116",
+      "article-title": "Informatics and clinical genome sequencing: Opening the black box",
+      "volume": "15",
+      "author": "Moorthie",
+      "year": "2013",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "40",
+      "key": "10.1002/humu.23665-BIB0028|humu23665-cit-0028",
+      "doi-asserted-by": "crossref",
+      "first-page": "12528",
+      "DOI": "10.1073/pnas.1516430112",
+      "article-title": "SCN5A variant that blocks fibroblast growth factor homologous factor regulation causes human arrhythmia",
+      "volume": "112",
+      "author": "Musa",
+      "year": "2015",
+      "journal-title": "Proceedings of the National Academy of Sciences of the United States of America"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0029|humu23665-cit-0029",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1111/cge.12847",
+      "article-title": "Integration of 60,000 exomes and ACMG guidelines question the role of Catecholaminergic Polymorphic Ventricular Tachycardia-associated variants",
+      "volume": "91",
+      "author": "Paludan-Müller",
+      "year": "2017",
+      "journal-title": "Clinical Genetics"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0030|humu23665-cit-0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1186/s13073-016-0391-z",
+      "article-title": "ClinGen pathogenicity calculator: A configurable system for assessing pathogenicity of genetic variants",
+      "volume": "9",
+      "author": "Patel",
+      "year": "2017",
+      "journal-title": "Genome Medicine"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0031|humu23665-cit-0031",
+      "doi-asserted-by": "crossref",
+      "first-page": "90",
+      "DOI": "10.1007/s00395-008-0748-6",
+      "article-title": "Identification of mutational hot spots in LMNA encoding lamin A/C in patients with familial dilated cardiomyopathy",
+      "volume": "104",
+      "author": "Perrot",
+      "year": "2009",
+      "journal-title": "Basic Research in Cardiology"
+    },
+    {
+      "issue": "11",
+      "key": "10.1002/humu.23665-BIB0032|humu23665-cit-0032",
+      "doi-asserted-by": "crossref",
+      "first-page": "1282",
+      "DOI": "10.1002/humu.20880",
+      "article-title": "Sequence variant classification and reporting: Recommendations for improving the interpretation of cancer susceptibility genetic test results",
+      "volume": "29",
+      "author": "Plon",
+      "year": "2008",
+      "journal-title": "Human Mutation"
+    },
+    {
+      "issue": "5",
+      "key": "10.1002/humu.23665-BIB0033|humu23665-cit-0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "761",
+      "DOI": "10.1093/bioinformatics/btu703",
+      "article-title": "DANN: A deep learning approach for annotating the pathogenicity of genetic variants",
+      "volume": "31",
+      "author": "Quang",
+      "year": "2015",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "issue": "5",
+      "key": "10.1002/humu.23665-BIB0034|humu23665-cit-0034",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: A joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "4",
+      "key": "10.1002/humu.23665-BIB0035|humu23665-cit-0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "388",
+      "DOI": "10.1111/cge.12988",
+      "article-title": "Clinical application of ACMG-AMP guidelines in HNF1A and GCK variants in a cohort of MODY families",
+      "volume": "92",
+      "author": "Santana",
+      "year": "2017",
+      "journal-title": "Clinical Genetics"
+    },
+    {
+      "issue": "1",
+      "key": "10.1002/humu.23665-BIB0036|humu23665-cit-0036",
+      "doi-asserted-by": "crossref",
+      "first-page": "308",
+      "DOI": "10.1093/nar/29.1.308",
+      "article-title": "dbSNP: The NCBI database of genetic variation",
+      "volume": "29",
+      "author": "Sherry",
+      "year": "2001",
+      "journal-title": "Nucleic Acids Research"
+    },
+    {
+      "key": "10.1002/humu.23665-BIB0037|humu23665-cit-0037",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/gim.2017.258",
+      "article-title": "CardioClassifier: Disease- and gene-specific computational decision support for clinical genome interpretation",
+      "author": "Whiffin",
+      "year": "2018",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "2",
+      "key": "10.1002/humu.23665-BIB0038|humu23665-cit-0038",
+      "doi-asserted-by": "crossref",
+      "first-page": "187",
+      "DOI": "10.1016/j.gene.2015.11.034",
+      "article-title": "Novel and reported APC germline mutations in Chinese patients with familial adenomatous polyposis",
+      "volume": "577",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "Gene"
+    }
+  ],
+  "container-title": "Human Mutation",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fhumu.23665",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://onlinelibrary.wiley.com/wol1/doi/10.1002/humu.23665/fullpdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2022,
+        12,
+        29
+      ]
+    ],
+    "date-time": "2022-12-29T11:55:59Z",
+    "timestamp": 1672314959000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/humu.23665"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        19
+      ]
+    ]
+  },
+  "references-count": 39,
+  "journal-issue": {
+    "issue": "12",
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          12
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1002/humu.23665",
+  "relation": {},
+  "ISSN": [
+    "1059-7794"
+  ],
+  "subject": [],
+  "container-title-short": "Human Mutation",
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        19
+      ]
+    ]
+  }
+}

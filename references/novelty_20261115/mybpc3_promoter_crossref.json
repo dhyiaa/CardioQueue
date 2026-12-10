@@ -1,0 +1,972 @@
+{
+  "institution": [
+    {
+      "name": "bioRxiv"
+    }
+  ],
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        23
+      ]
+    ],
+    "date-time": "2026-10-23T21:19:25Z",
+    "timestamp": 1792790365671,
+    "version": "4.5.0"
+  },
+  "posted": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        22
+      ]
+    ]
+  },
+  "group-title": "Molecular Biology",
+  "reference-count": 35,
+  "publisher": "openRxiv",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            22
+          ]
+        ],
+        "date-time": "2026-09-22T00:00:00Z",
+        "timestamp": 1790035200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "award": [
+        "R01-HL171074"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R01-HL171074"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "award": [
+        "T32 HL007853"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "T32 HL007853"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "award": [
+        "K12 HD028820"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "K12 HD028820"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "award": [
+        "K08HL179262"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "K08HL179262"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "award": [
+        "R35GM153286"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R35GM153286"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "award": [
+        "T32GM156550"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "T32GM156550"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01cwqze88",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "American Heart Association",
+      "award": [
+        "25PRE1372132"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "25PRE1372132"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/013kjyp64",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "id": [
+        {
+          "id": "https://ror.org/03x94j517",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "British Heart Foundation",
+      "award": [
+        "RE/24/130023"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "RE/24/130023"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/02wdwnk04",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "British Heart Foundation",
+      "award": [
+        "BBC/F/21/220106"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "BBC/F/21/220106"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/02wdwnk04",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "NIHR Imperial Biomedical Research Centre",
+      "award": [
+        "21JTA"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21JTA"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01kmhx639",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "award": [
+        "226083/Z/22/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "226083/Z/22/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/029chgv08",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Applebaum Foundation",
+      "id": [
+        {
+          "id": "https://ror.org/05k7yfh21",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "BASE Research Initiative at Lucile Packard Children’s Hospital",
+      "id": [
+        {
+          "id": "https://ror.org/05a25vm86",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "award": [
+        "DGE-1656518"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "DGE-1656518"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/021nxhr62",
+          "id-type": "ROR",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        22
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Autosomal dominant loss-of-function variants in the gene\n                  <jats:italic>MYBPC3</jats:italic>\n                  are, collectively, the most common genetic cause of hypertrophic cardiomyopathy (HCM) and are a prototype of haploinsufficient human disease. Typical for haploinsufficiency-associated genes, hundreds of unique loss-of-function pathogenic variants have been reported for\n                  <jats:italic>MYBPC3</jats:italic>\n                  – therapeutic gene editing to correct each of these variants poses major regulatory and logistical hurdles. Upregulating wild-type allele expression could offer a generalizable therapeutic strategy, but the capacity to modulate native\n                  <jats:italic>MYBPC3</jats:italic>\n                  transcription is unknown. Here, we present a variant-agnostic approach to rescue haploinsufficiency by mapping and rationally redesigning the\n                  <jats:italic>MYBPC3</jats:italic>\n                  promoter. Using massively parallel reporter assays (MPRAs) in human induced pluripotent stem cell-derived cardiomyocytes, we performed saturation mutagenesis of the\n                  <jats:italic>MYBPC3</jats:italic>\n                  promoter at single base-pair resolution. This defined a new class of clinically relevant noncoding loss-of-function variants while revealing essential cis-regulatory grammar anchored by key transcription factor binding sites (TFBSs). Furthermore, by systematically screening thousands of variant combinations, modular promoter elements, and heterologous TFBS insertions, we identified synergistic sequence edits that drive robust increases in\n                  <jats:italic>MYBPC3</jats:italic>\n                  expression. Together, our findings improve the clinical interpretation of noncoding variants and establish a scalable blueprint for promoter editing to treat\n                  <jats:italic>MYBPC3</jats:italic>\n                  -associated HCM and other haploinsufficient diseases.\n                </jats:p>",
+  "DOI": "10.64898/2026.09.20.752987",
+  "type": "posted-content",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        26
+      ]
+    ],
+    "date-time": "2026-09-26T02:35:11Z",
+    "timestamp": 1790390111000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": "Mapping and rewiring the\n                  <i>MYBPC3</i>\n                  promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+  "prefix": "10.64898",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-8782-9342",
+      "authenticated-orcid": false,
+      "given": "Aaron",
+      "family": "Renberg",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        },
+        {
+          "name": "Cellular and Molecular Biology Program, University of Michigan Medical School, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-5932-8628",
+      "authenticated-orcid": false,
+      "given": "Savannah",
+      "family": "Coppersmith",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-7743-8943",
+      "authenticated-orcid": false,
+      "given": "Owen",
+      "family": "Merritt",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0373-1290",
+      "authenticated-orcid": false,
+      "given": "Yao-Chang",
+      "family": "Tsan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Esraa",
+      "family": "Ismail",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0007-7062-060X",
+      "authenticated-orcid": false,
+      "given": "Jennasea",
+      "family": "Licata",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1466-8899",
+      "authenticated-orcid": false,
+      "given": "Maya",
+      "family": "Sheth",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, Stanford University School of Medicine, Stanford, CA, USA"
+        },
+        {
+          "name": "Basic Sciences and Engineering Initiative, Betty Irene Moore Children’s Heart Center, Lucile Packard Children’s Hospital, Stanford, CA, USA"
+        },
+        {
+          "name": "Department of Bioengineering, Stanford University, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0881-5074",
+      "authenticated-orcid": false,
+      "given": "Revant",
+      "family": "Gupta",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, Stanford University School of Medicine, Stanford, CA, USA"
+        },
+        {
+          "name": "Basic Sciences and Engineering Initiative, Betty Irene Moore Children’s Heart Center, Lucile Packard Children’s Hospital, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3084-2287",
+      "authenticated-orcid": false,
+      "given": "Anshul",
+      "family": "Kundaje",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, Stanford University, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sabrina",
+      "family": "Friedline",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hayden C.",
+      "family": "Helms",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elizabeth D.",
+      "family": "Hughes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, Stanford University, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zachary T.",
+      "family": "Freeman",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Basic Sciences and Engineering Initiative, Betty Irene Moore Children’s Heart Center, Lucile Packard Children’s Hospital, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "George",
+      "family": "Powell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Heart and Lung Institute and MRC Laboratory of Medical Sciences, Imperial College, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Heart and Lung Institute and MRC Laboratory of Medical Sciences, Imperial College, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1049-8351",
+      "authenticated-orcid": false,
+      "given": "Joshua",
+      "family": "Meisner",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Pediatrics, Division of Pediatric Cardiology, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eric M.",
+      "family": "Smith",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1699-7231",
+      "authenticated-orcid": false,
+      "given": "Adelaide",
+      "family": "Tovar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Human Genetics, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5754-1719",
+      "authenticated-orcid": false,
+      "given": "Jesse M.",
+      "family": "Engreitz",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, Stanford University School of Medicine, Stanford, CA, USA"
+        },
+        {
+          "name": "Basic Sciences and Engineering Initiative, Betty Irene Moore Children’s Heart Center, Lucile Packard Children’s Hospital, Stanford, CA, USA"
+        },
+        {
+          "name": "Gene Regulation Observatory, Broad Institute of MIT and Harvard, Cambridge, MA, USA"
+        },
+        {
+          "name": "Novo Nordisk Foundation Center for Genomic Mechanisms of Disease, Broad Institute of MIT and Harvard, Cambridge, MA, USA"
+        },
+        {
+          "name": "Stanford Cardiovascular Institute, Stanford University, Stanford, CA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6145-882X",
+      "authenticated-orcid": false,
+      "given": "Jacob",
+      "family": "Kitzman",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Human Genetics, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0234-6430",
+      "authenticated-orcid": false,
+      "given": "Adam S.",
+      "family": "Helms",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Internal Medicine, Division of Cardiovascular Medicine, University of Michigan, Ann Arbor, Michigan, USA"
+        },
+        {
+          "name": "Cellular and Molecular Biology Program, University of Michigan Medical School, Ann Arbor, Michigan, USA"
+        },
+        {
+          "name": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, Michigan, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "54368",
+  "reference": [
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1172/jci.insight.133782"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCRESAHA.117.311059"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00424-018-2226-9"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/scitranslmed.aat1199"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cardfail.2024.08.019"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa2401424"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa2601103"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0140-6736(20)31792-X"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa2505927"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.120.002929"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng1295-434"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkv1160"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.229102"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41596-020-0333-5"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-11526-w"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "motifmatcher v. 1.32.0 (2025).",
+      "DOI": "10.12968/S0262-1762(25)71238-9"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkaf1209"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/2024.12.25.630221"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/2024.11.20.24317557"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1605085113"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.yjmcc.2018.02.003"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.22",
+      "doi-asserted-by": "crossref",
+      "first-page": "3309",
+      "DOI": "10.1016/S0021-9258(18)49989-9",
+      "article-title": "Characterization of a promoter element required for transcription in myocardial cells",
+      "volume": "266",
+      "year": "1991",
+      "journal-title": "J Bio Chem"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/2023.10.08.561391"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41591-022-02176-5"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.280540.125"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-021-26496-1"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/hmg/ddu609"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nmeth.2999"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1200250109"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.abi8654"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.31",
+      "unstructured": "R: A Language and Environment for Statistical Computing (Vienna, Austria, 2024)."
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12864-019-5556-x"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btw024"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0022-2836(86)90165-8"
+    },
+    {
+      "key": "2026092707464420000_2026.09.20.752987v1.35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/18.20.6097"
+    }
+  ],
+  "container-title": [],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.09.20.752987",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        27
+      ]
+    ],
+    "date-time": "2026-09-27T14:46:56Z",
+    "timestamp": 1790520416000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.09.20.752987"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        22
+      ]
+    ]
+  },
+  "references-count": 35,
+  "URL": "http://dx.doi.org/10.64898/2026.09.20.752987",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        22
+      ]
+    ]
+  },
+  "subtype": "preprint"
+}

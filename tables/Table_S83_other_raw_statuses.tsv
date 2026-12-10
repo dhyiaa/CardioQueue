@@ -1,0 +1,4 @@
+scope	ClinicalSignificance	allele_status_memberships
+excluded_panel	-	1
+excluded_panel	Conflicting classifications of pathogenicity	4057
+included_panel	Conflicting classifications of pathogenicity	314

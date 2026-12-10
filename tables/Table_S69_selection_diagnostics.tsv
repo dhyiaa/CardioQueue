@@ -1,0 +1,16 @@
+analysis	field	value
+negative_control	observed_auc	0.9905966687750368
+negative_control	permutations	5000
+negative_control	null_mean	0.4996608686485347
+negative_control	null95	[0.44476254480286737, 0.5547873181530676]
+negative_control	one_sided_p	0.0001999600079984003
+negative_control	scope	fixed-score evaluation-label shuffle; does not test training leakage or circularity
+adversarial_validation	n	7383
+adversarial_validation	resolved	449
+adversarial_validation	still_vus	6934
+adversarial_validation	excluded_other	316
+adversarial_validation	oof_auc	0.7642965844683858
+adversarial_validation	folds	5
+adversarial_validation	group	gene
+adversarial_validation	inputs	"[""gene"", ""consequence"", ""logaf"", ""af_missing""]"
+adversarial_validation	scope	resolution ascertainment separability; not pathogenicity performance

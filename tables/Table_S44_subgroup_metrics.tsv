@@ -1,0 +1,295 @@
+cohort	partition	group	method	target	n	genes	plp	blb	still_vus	other	interval_eligible	budget	budget_fraction	resolved_auroc	found	target_total	recovery	tie_min	tie_max	cq_global5000_contribution
+historical_2020	broad	coding	CardioQueue	P	6852	52	157	150	6232	313	True	1371	0.2	0.989171974522293	110.0	157	0.7006369426751592	110.0	110.0	156.0
+historical_2020	broad	coding	CardioQueue	B	6852	52	157	150	6232	313	True	1371	0.2	0.989171974522293	124.0	150	0.8266666666666667	124.0	124.0	147.0
+historical_2020	broad	coding	logistic_consequence_frequency	P	6852	52	157	150	6232	313	True	1371	0.2	0.959384288747346	84.49462365591398	157	0.5381823162797069	21.0	91.0	156.0
+historical_2020	broad	coding	logistic_consequence_frequency	B	6852	52	157	150	6232	313	True	1371	0.2	0.959384288747346	118.0	150	0.7866666666666666	118.0	118.0	147.0
+historical_2020	broad	coding	logistic_gene_consequence_frequency	P	6852	52	157	150	6232	313	True	1371	0.2	0.9719532908704883	98.02222222222223	157	0.624345364472753	98.0	99.0	156.0
+historical_2020	broad	coding	logistic_gene_consequence_frequency	B	6852	52	157	150	6232	313	True	1371	0.2	0.9719532908704883	123.0	150	0.82	123.0	123.0	147.0
+historical_2020	broad	noncoding	CardioQueue	P	654	48	6	108	538	2	False	131	0.2	0.9984567901234568	6.0	6	1.0	6.0	6.0	4.0
+historical_2020	broad	noncoding	CardioQueue	B	654	48	6	108	538	2	False	131	0.2	0.9984567901234568	47.0	108	0.4351851851851852	47.0	47.0	108.0
+historical_2020	broad	noncoding	logistic_consequence_frequency	P	654	48	6	108	538	2	False	131	0.2	0.9506172839506173	4.0	6	0.6666666666666666	4.0	4.0	4.0
+historical_2020	broad	noncoding	logistic_consequence_frequency	B	654	48	6	108	538	2	False	131	0.2	0.9506172839506173	65.0	108	0.6018518518518519	65.0	65.0	108.0
+historical_2020	broad	noncoding	logistic_gene_consequence_frequency	P	654	48	6	108	538	2	False	131	0.2	0.9729938271604939	4.0	6	0.6666666666666666	4.0	4.0	4.0
+historical_2020	broad	noncoding	logistic_gene_consequence_frequency	B	654	48	6	108	538	2	False	131	0.2	0.9729938271604939	50.0	108	0.46296296296296297	50.0	50.0	108.0
+historical_2020	broad	splicing	CardioQueue	P	193	46	7	21	164	1	False	39	0.2	0.9931972789115646	5.0	7	0.7142857142857143	5.0	5.0	6.0
+historical_2020	broad	splicing	CardioQueue	B	193	46	7	21	164	1	False	39	0.2	0.9931972789115646	16.0	21	0.7619047619047619	16.0	16.0	20.0
+historical_2020	broad	splicing	logistic_consequence_frequency	P	193	46	7	21	164	1	False	39	0.2	0.8707482993197279	5.0	7	0.7142857142857143	5.0	5.0	6.0
+historical_2020	broad	splicing	logistic_consequence_frequency	B	193	46	7	21	164	1	False	39	0.2	0.8707482993197279	14.0	21	0.6666666666666666	14.0	14.0	20.0
+historical_2020	broad	splicing	logistic_gene_consequence_frequency	P	193	46	7	21	164	1	False	39	0.2	0.9727891156462585	6.0	7	0.8571428571428571	6.0	6.0	6.0
+historical_2020	broad	splicing	logistic_gene_consequence_frequency	B	193	46	7	21	164	1	False	39	0.2	0.9727891156462585	14.0	21	0.6666666666666666	14.0	14.0	20.0
+historical_2020	consequence_family	canonical_splice	CardioQueue	P	81	32	6	1	73	1	False	17	0.2	1.0	2.0	6	0.3333333333333333	2.0	2.0	6.0
+historical_2020	consequence_family	canonical_splice	CardioQueue	B	81	32	6	1	73	1	False	17	0.2	1.0	0.0	1	0.0	0.0	0.0	0.0
+historical_2020	consequence_family	canonical_splice	logistic_consequence_frequency	P	81	32	6	1	73	1	False	17	0.2	1.0	4.1	6	0.6833333333333332	2.0	5.0	6.0
+historical_2020	consequence_family	canonical_splice	logistic_consequence_frequency	B	81	32	6	1	73	1	False	17	0.2	1.0	0.0	1	0.0	0.0	0.0	0.0
+historical_2020	consequence_family	canonical_splice	logistic_gene_consequence_frequency	P	81	32	6	1	73	1	False	17	0.2	1.0	3.0	6	0.5	3.0	3.0	6.0
+historical_2020	consequence_family	canonical_splice	logistic_gene_consequence_frequency	B	81	32	6	1	73	1	False	17	0.2	1.0	0.0	1	0.0	0.0	0.0	0.0
+historical_2020	consequence_family	frameshift_start_stop	CardioQueue	P	264	45	23	4	234	3	False	53	0.2	0.9239130434782609	7.0	23	0.30434782608695654	7.0	7.0	23.0
+historical_2020	consequence_family	frameshift_start_stop	CardioQueue	B	264	45	23	4	234	3	False	53	0.2	0.9239130434782609	3.0	4	0.75	3.0	3.0	3.0
+historical_2020	consequence_family	frameshift_start_stop	logistic_consequence_frequency	P	264	45	23	4	234	3	False	53	0.2	0.8097826086956522	7.571428571428571	23	0.32919254658385094	0.0	10.0	23.0
+historical_2020	consequence_family	frameshift_start_stop	logistic_consequence_frequency	B	264	45	23	4	234	3	False	53	0.2	0.8097826086956522	1.0	4	0.25	1.0	1.0	3.0
+historical_2020	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	P	264	45	23	4	234	3	False	53	0.2	0.7608695652173914	4.5	23	0.1956521739130435	4.0	5.0	23.0
+historical_2020	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	B	264	45	23	4	234	3	False	53	0.2	0.7608695652173914	2.0	4	0.5	2.0	2.0	3.0
+historical_2020	consequence_family	inframe_other_protein	CardioQueue	P	163	38	9	0	152	2	False	33	0.2		6.0	9	0.6666666666666666	6.0	6.0	9.0
+historical_2020	consequence_family	inframe_other_protein	CardioQueue	B	163	38	9	0	152	2	False	33	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	inframe_other_protein	logistic_consequence_frequency	P	163	38	9	0	152	2	False	33	0.2		2.719298245614035	9	0.30214424951267055	0.0	5.0	9.0
+historical_2020	consequence_family	inframe_other_protein	logistic_consequence_frequency	B	163	38	9	0	152	2	False	33	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	P	163	38	9	0	152	2	False	33	0.2		6.0	9	0.6666666666666666	6.0	6.0	9.0
+historical_2020	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	B	163	38	9	0	152	2	False	33	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	missense	CardioQueue	P	6304	52	125	59	5812	308	True	1261	0.2	0.9761355932203389	86.0	125	0.688	86.0	86.0	124.0
+historical_2020	consequence_family	missense	CardioQueue	B	6304	52	125	59	5812	308	True	1261	0.2	0.9761355932203389	34.0	59	0.576271186440678	34.0	34.0	57.0
+historical_2020	consequence_family	missense	logistic_consequence_frequency	P	6304	52	125	59	5812	308	True	1261	0.2	0.9163389830508475	67.79569892473118	125	0.5423655913978495	29.0	70.0	124.0
+historical_2020	consequence_family	missense	logistic_consequence_frequency	B	6304	52	125	59	5812	308	True	1261	0.2	0.9163389830508475	31.0	59	0.5254237288135594	31.0	31.0	57.0
+historical_2020	consequence_family	missense	logistic_gene_consequence_frequency	P	6304	52	125	59	5812	308	True	1261	0.2	0.9494915254237288	76.22	125	0.60976	76.0	77.0	124.0
+historical_2020	consequence_family	missense	logistic_gene_consequence_frequency	B	6304	52	125	59	5812	308	True	1261	0.2	0.9494915254237288	37.0	59	0.6271186440677966	37.0	37.0	57.0
+historical_2020	consequence_family	noncoding	CardioQueue	P	654	48	6	108	538	2	False	131	0.2	0.9984567901234568	6.0	6	1.0	6.0	6.0	4.0
+historical_2020	consequence_family	noncoding	CardioQueue	B	654	48	6	108	538	2	False	131	0.2	0.9984567901234568	47.0	108	0.4351851851851852	47.0	47.0	108.0
+historical_2020	consequence_family	noncoding	logistic_consequence_frequency	P	654	48	6	108	538	2	False	131	0.2	0.9506172839506173	4.0	6	0.6666666666666666	4.0	4.0	4.0
+historical_2020	consequence_family	noncoding	logistic_consequence_frequency	B	654	48	6	108	538	2	False	131	0.2	0.9506172839506173	65.0	108	0.6018518518518519	65.0	65.0	108.0
+historical_2020	consequence_family	noncoding	logistic_gene_consequence_frequency	P	654	48	6	108	538	2	False	131	0.2	0.9729938271604939	4.0	6	0.6666666666666666	4.0	4.0	4.0
+historical_2020	consequence_family	noncoding	logistic_gene_consequence_frequency	B	654	48	6	108	538	2	False	131	0.2	0.9729938271604939	50.0	108	0.46296296296296297	50.0	50.0	108.0
+historical_2020	consequence_family	splice_region	CardioQueue	P	112	41	1	20	91	0	False	23	0.2	1.0	1.0	1	1.0	1.0	1.0	0.0
+historical_2020	consequence_family	splice_region	CardioQueue	B	112	41	1	20	91	0	False	23	0.2	1.0	11.0	20	0.55	11.0	11.0	20.0
+historical_2020	consequence_family	splice_region	logistic_consequence_frequency	P	112	41	1	20	91	0	False	23	0.2	0.1	0.0	1	0.0	0.0	0.0	0.0
+historical_2020	consequence_family	splice_region	logistic_consequence_frequency	B	112	41	1	20	91	0	False	23	0.2	0.1	9.0	20	0.45	9.0	9.0	20.0
+historical_2020	consequence_family	splice_region	logistic_gene_consequence_frequency	P	112	41	1	20	91	0	False	23	0.2	0.85	0.0	1	0.0	0.0	0.0	0.0
+historical_2020	consequence_family	splice_region	logistic_gene_consequence_frequency	B	112	41	1	20	91	0	False	23	0.2	0.85	11.0	20	0.55	11.0	11.0	20.0
+historical_2020	consequence_family	synonymous_other_coding	CardioQueue	P	121	37	0	87	34	0	False	25	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	synonymous_other_coding	CardioQueue	B	121	37	0	87	34	0	False	25	0.2		23.0	87	0.26436781609195403	23.0	23.0	87.0
+historical_2020	consequence_family	synonymous_other_coding	logistic_consequence_frequency	P	121	37	0	87	34	0	False	25	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	synonymous_other_coding	logistic_consequence_frequency	B	121	37	0	87	34	0	False	25	0.2		22.0	87	0.25287356321839083	22.0	22.0	87.0
+historical_2020	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	P	121	37	0	87	34	0	False	25	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	B	121	37	0	87	34	0	False	25	0.2		24.0	87	0.27586206896551724	24.0	24.0	87.0
+historical_2020	sequence_change	SNV	CardioQueue	P	7278	52	140	249	6576	313	True	1456	0.2	0.9902467010900746	96.0	140	0.6857142857142857	96.0	96.0	137.0
+historical_2020	sequence_change	SNV	CardioQueue	B	7278	52	140	249	6576	313	True	1456	0.2	0.9902467010900746	219.0	249	0.8795180722891566	219.0	219.0	246.0
+historical_2020	sequence_change	SNV	logistic_consequence_frequency	P	7278	52	140	249	6576	313	True	1456	0.2	0.9666523235800344	81.43076923076923	140	0.5816483516483516	77.0	85.0	137.0
+historical_2020	sequence_change	SNV	logistic_consequence_frequency	B	7278	52	140	249	6576	313	True	1456	0.2	0.9666523235800344	213.0	249	0.8554216867469879	213.0	213.0	246.0
+historical_2020	sequence_change	SNV	logistic_gene_consequence_frequency	P	7278	52	140	249	6576	313	True	1456	0.2	0.9798623063683305	85.75	140	0.6125	84.0	86.0	137.0
+historical_2020	sequence_change	SNV	logistic_gene_consequence_frequency	B	7278	52	140	249	6576	313	True	1456	0.2	0.9798623063683305	214.0	249	0.8594377510040161	214.0	214.0	246.0
+historical_2020	sequence_change	complex_length_change	CardioQueue	P	15	13	4	0	11	0	False	3	0.2		1.0	4	0.25	1.0	1.0	3.0
+historical_2020	sequence_change	complex_length_change	CardioQueue	B	15	13	4	0	11	0	False	3	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	sequence_change	complex_length_change	logistic_consequence_frequency	P	15	13	4	0	11	0	False	3	0.2		0.5	4	0.125	0.0	1.0	3.0
+historical_2020	sequence_change	complex_length_change	logistic_consequence_frequency	B	15	13	4	0	11	0	False	3	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	sequence_change	complex_length_change	logistic_gene_consequence_frequency	P	15	13	4	0	11	0	False	3	0.2		0.0	4	0.0	0.0	0.0	3.0
+historical_2020	sequence_change	complex_length_change	logistic_gene_consequence_frequency	B	15	13	4	0	11	0	False	3	0.2		0.0	0		0.0	0.0	0.0
+historical_2020	sequence_change	deletion	CardioQueue	P	230	44	19	12	196	3	True	46	0.2	1.0	13.0	19	0.6842105263157895	13.0	13.0	19.0
+historical_2020	sequence_change	deletion	CardioQueue	B	230	44	19	12	196	3	True	46	0.2	1.0	12.0	12	1.0	12.0	12.0	12.0
+historical_2020	sequence_change	deletion	logistic_consequence_frequency	P	230	44	19	12	196	3	True	46	0.2	0.9912280701754386	8.0	19	0.42105263157894735	8.0	8.0	19.0
+historical_2020	sequence_change	deletion	logistic_consequence_frequency	B	230	44	19	12	196	3	True	46	0.2	0.9912280701754386	11.0	12	0.9166666666666666	11.0	11.0	12.0
+historical_2020	sequence_change	deletion	logistic_gene_consequence_frequency	P	230	44	19	12	196	3	True	46	0.2	0.9868421052631579	8.0	19	0.42105263157894735	8.0	8.0	19.0
+historical_2020	sequence_change	deletion	logistic_gene_consequence_frequency	B	230	44	19	12	196	3	True	46	0.2	0.9868421052631579	11.0	12	0.9166666666666666	11.0	11.0	12.0
+historical_2020	sequence_change	insertion	CardioQueue	P	115	37	6	16	93	0	False	23	0.2	0.9895833333333334	3.0	6	0.5	3.0	3.0	6.0
+historical_2020	sequence_change	insertion	CardioQueue	B	115	37	6	16	93	0	False	23	0.2	0.9895833333333334	12.0	16	0.75	12.0	12.0	15.0
+historical_2020	sequence_change	insertion	logistic_consequence_frequency	P	115	37	6	16	93	0	False	23	0.2	0.9791666666666666	2.6666666666666665	6	0.4444444444444444	2.0	3.0	6.0
+historical_2020	sequence_change	insertion	logistic_consequence_frequency	B	115	37	6	16	93	0	False	23	0.2	0.9791666666666666	12.0	16	0.75	12.0	12.0	15.0
+historical_2020	sequence_change	insertion	logistic_gene_consequence_frequency	P	115	37	6	16	93	0	False	23	0.2	1.0	3.0	6	0.5	3.0	3.0	6.0
+historical_2020	sequence_change	insertion	logistic_gene_consequence_frequency	B	115	37	6	16	93	0	False	23	0.2	1.0	12.0	16	0.75	12.0	12.0	15.0
+historical_2020	sequence_change	multi_base_substitution	CardioQueue	P	61	24	1	2	58	0	False	13	0.2	1.0	1.0	1	1.0	1.0	1.0	1.0
+historical_2020	sequence_change	multi_base_substitution	CardioQueue	B	61	24	1	2	58	0	False	13	0.2	1.0	1.0	2	0.5	1.0	1.0	2.0
+historical_2020	sequence_change	multi_base_substitution	logistic_consequence_frequency	P	61	24	1	2	58	0	False	13	0.2	0.5	0.1509433962264151	1	0.1509433962264151	0.0	1.0	1.0
+historical_2020	sequence_change	multi_base_substitution	logistic_consequence_frequency	B	61	24	1	2	58	0	False	13	0.2	0.5	0.37735849056603776	2	0.18867924528301888	0.0	2.0	2.0
+historical_2020	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	P	61	24	1	2	58	0	False	13	0.2	1.0	1.0	1	1.0	1.0	1.0	1.0
+historical_2020	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	B	61	24	1	2	58	0	False	13	0.2	1.0	0.5	2	0.25	0.0	1.0	2.0
+historical_2024_original	broad	coding	CardioQueue	P	23012	53	127	199	22539	147	True	4603	0.2	0.9973093815534365	80.0	127	0.6299212598425197	80.0	80.0	83.0
+historical_2024_original	broad	coding	CardioQueue	B	23012	53	127	199	22539	147	True	4603	0.2	0.9973093815534365	175.0	199	0.8793969849246231	175.0	175.0	167.0
+historical_2024_original	broad	coding	logistic_consequence_frequency	P	23012	53	127	199	22539	147	True	4603	0.2	0.9594230997507222	72.73550236008091	127	0.5727204910242591	40.0	89.0	83.0
+historical_2024_original	broad	coding	logistic_consequence_frequency	B	23012	53	127	199	22539	147	True	4603	0.2	0.9594230997507222	136.0	199	0.6834170854271356	136.0	136.0	167.0
+historical_2024_original	broad	coding	logistic_gene_consequence_frequency	P	23012	53	127	199	22539	147	True	4603	0.2	0.9574644877932972	78.63953488372093	127	0.6192089360922908	78.0	79.0	83.0
+historical_2024_original	broad	coding	logistic_gene_consequence_frequency	B	23012	53	127	199	22539	147	True	4603	0.2	0.9574644877932972	150.0	199	0.7537688442211056	150.0	150.0	167.0
+historical_2024_original	broad	noncoding	CardioQueue	P	1613	51	5	62	1546	0	False	323	0.2	1.0	5.0	5	1.0	5.0	5.0	3.0
+historical_2024_original	broad	noncoding	CardioQueue	B	1613	51	5	62	1546	0	False	323	0.2	1.0	13.0	62	0.20967741935483872	13.0	13.0	61.0
+historical_2024_original	broad	noncoding	logistic_consequence_frequency	P	1613	51	5	62	1546	0	False	323	0.2	0.8354838709677419	1.5054545454545454	5	0.3010909090909091	0.0	3.0	3.0
+historical_2024_original	broad	noncoding	logistic_consequence_frequency	B	1613	51	5	62	1546	0	False	323	0.2	0.8354838709677419	5.0	62	0.08064516129032258	5.0	5.0	61.0
+historical_2024_original	broad	noncoding	logistic_gene_consequence_frequency	P	1613	51	5	62	1546	0	False	323	0.2	0.9741935483870968	5.0	5	1.0	5.0	5.0	3.0
+historical_2024_original	broad	noncoding	logistic_gene_consequence_frequency	B	1613	51	5	62	1546	0	False	323	0.2	0.9741935483870968	11.0	62	0.1774193548387097	11.0	11.0	61.0
+historical_2024_original	broad	other_unknown	CardioQueue	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	other_unknown	CardioQueue	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	other_unknown	logistic_consequence_frequency	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	other_unknown	logistic_consequence_frequency	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	other_unknown	logistic_gene_consequence_frequency	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	other_unknown	logistic_gene_consequence_frequency	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	broad	splicing	CardioQueue	P	855	51	14	48	793	0	True	171	0.2	1.0	7.0	14	0.5	7.0	7.0	9.0
+historical_2024_original	broad	splicing	CardioQueue	B	855	51	14	48	793	0	True	171	0.2	1.0	31.0	48	0.6458333333333334	31.0	31.0	46.0
+historical_2024_original	broad	splicing	logistic_consequence_frequency	P	855	51	14	48	793	0	True	171	0.2	0.984375	4.0	14	0.2857142857142857	4.0	4.0	9.0
+historical_2024_original	broad	splicing	logistic_consequence_frequency	B	855	51	14	48	793	0	True	171	0.2	0.984375	19.0	48	0.3958333333333333	19.0	19.0	46.0
+historical_2024_original	broad	splicing	logistic_gene_consequence_frequency	P	855	51	14	48	793	0	True	171	0.2	0.9940476190476191	5.0	14	0.35714285714285715	5.0	5.0	9.0
+historical_2024_original	broad	splicing	logistic_gene_consequence_frequency	B	855	51	14	48	793	0	True	171	0.2	0.9940476190476191	20.0	48	0.4166666666666667	20.0	20.0	46.0
+historical_2024_original	consequence_family	canonical_splice	CardioQueue	P	401	48	13	0	388	0	False	81	0.2		2.0	13	0.15384615384615385	2.0	2.0	9.0
+historical_2024_original	consequence_family	canonical_splice	CardioQueue	B	401	48	13	0	388	0	False	81	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	canonical_splice	logistic_consequence_frequency	P	401	48	13	0	388	0	False	81	0.2		2.4691358024691357	13	0.18993352326685659	2.0	4.0	9.0
+historical_2024_original	consequence_family	canonical_splice	logistic_consequence_frequency	B	401	48	13	0	388	0	False	81	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	canonical_splice	logistic_gene_consequence_frequency	P	401	48	13	0	388	0	False	81	0.2		0.5714285714285714	13	0.04395604395604395	0.0	1.0	9.0
+historical_2024_original	consequence_family	canonical_splice	logistic_gene_consequence_frequency	B	401	48	13	0	388	0	False	81	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	frameshift_start_stop	CardioQueue	P	1035	53	49	5	980	1	False	207	0.2	1.0	9.0	49	0.1836734693877551	9.0	9.0	26.0
+historical_2024_original	consequence_family	frameshift_start_stop	CardioQueue	B	1035	53	49	5	980	1	False	207	0.2	1.0	5.0	5	1.0	5.0	5.0	5.0
+historical_2024_original	consequence_family	frameshift_start_stop	logistic_consequence_frequency	P	1035	53	49	5	980	1	False	207	0.2	0.7836734693877551	11.979472140762464	49	0.24447902328086663	8.0	31.0	26.0
+historical_2024_original	consequence_family	frameshift_start_stop	logistic_consequence_frequency	B	1035	53	49	5	980	1	False	207	0.2	0.7836734693877551	0.0	5	0.0	0.0	0.0	5.0
+historical_2024_original	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	P	1035	53	49	5	980	1	False	207	0.2	0.6448979591836734	3.0	49	0.061224489795918366	3.0	3.0	26.0
+historical_2024_original	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	B	1035	53	49	5	980	1	False	207	0.2	0.6448979591836734	2.0	5	0.4	2.0	2.0	5.0
+historical_2024_original	consequence_family	inframe_other_protein	CardioQueue	P	561	47	11	2	547	1	False	113	0.2	1.0	9.0	11	0.8181818181818182	9.0	9.0	6.0
+historical_2024_original	consequence_family	inframe_other_protein	CardioQueue	B	561	47	11	2	547	1	False	113	0.2	1.0	2.0	2	1.0	2.0	2.0	2.0
+historical_2024_original	consequence_family	inframe_other_protein	logistic_consequence_frequency	P	561	47	11	2	547	1	False	113	0.2	0.9772727272727273	4.710280373831775	11	0.4282073067119796	0.0	9.0	6.0
+historical_2024_original	consequence_family	inframe_other_protein	logistic_consequence_frequency	B	561	47	11	2	547	1	False	113	0.2	0.9772727272727273	2.0	2	1.0	2.0	2.0	2.0
+historical_2024_original	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	P	561	47	11	2	547	1	False	113	0.2	0.9545454545454546	9.0	11	0.8181818181818182	9.0	9.0	6.0
+historical_2024_original	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	B	561	47	11	2	547	1	False	113	0.2	0.9545454545454546	1.0	2	0.5	1.0	1.0	2.0
+historical_2024_original	consequence_family	missense	CardioQueue	P	21195	53	67	90	20893	145	True	4239	0.2	0.9988391376451078	52.0	67	0.7761194029850746	52.0	52.0	51.0
+historical_2024_original	consequence_family	missense	CardioQueue	B	21195	53	67	90	20893	145	True	4239	0.2	0.9988391376451078	64.0	90	0.7111111111111111	64.0	64.0	58.0
+historical_2024_original	consequence_family	missense	logistic_consequence_frequency	P	21195	53	67	90	20893	145	True	4239	0.2	0.9067993366500829	35.01534052596089	67	0.5226170227755357	0.0	49.0	51.0
+historical_2024_original	consequence_family	missense	logistic_consequence_frequency	B	21195	53	67	90	20893	145	True	4239	0.2	0.9067993366500829	34.0	90	0.37777777777777777	34.0	34.0	58.0
+historical_2024_original	consequence_family	missense	logistic_gene_consequence_frequency	P	21195	53	67	90	20893	145	True	4239	0.2	0.9079601990049752	38.70540540540541	67	0.5776926179911255	38.0	39.0	51.0
+historical_2024_original	consequence_family	missense	logistic_gene_consequence_frequency	B	21195	53	67	90	20893	145	True	4239	0.2	0.9079601990049752	48.0	90	0.5333333333333333	48.0	48.0	58.0
+historical_2024_original	consequence_family	noncoding	CardioQueue	P	1613	51	5	62	1546	0	False	323	0.2	1.0	5.0	5	1.0	5.0	5.0	3.0
+historical_2024_original	consequence_family	noncoding	CardioQueue	B	1613	51	5	62	1546	0	False	323	0.2	1.0	13.0	62	0.20967741935483872	13.0	13.0	61.0
+historical_2024_original	consequence_family	noncoding	logistic_consequence_frequency	P	1613	51	5	62	1546	0	False	323	0.2	0.8354838709677419	1.5054545454545454	5	0.3010909090909091	0.0	3.0	3.0
+historical_2024_original	consequence_family	noncoding	logistic_consequence_frequency	B	1613	51	5	62	1546	0	False	323	0.2	0.8354838709677419	5.0	62	0.08064516129032258	5.0	5.0	61.0
+historical_2024_original	consequence_family	noncoding	logistic_gene_consequence_frequency	P	1613	51	5	62	1546	0	False	323	0.2	0.9741935483870968	5.0	5	1.0	5.0	5.0	3.0
+historical_2024_original	consequence_family	noncoding	logistic_gene_consequence_frequency	B	1613	51	5	62	1546	0	False	323	0.2	0.9741935483870968	11.0	62	0.1774193548387097	11.0	11.0	61.0
+historical_2024_original	consequence_family	other_unknown	CardioQueue	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	other_unknown	CardioQueue	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	other_unknown	logistic_consequence_frequency	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	other_unknown	logistic_consequence_frequency	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	other_unknown	logistic_gene_consequence_frequency	P	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	other_unknown	logistic_gene_consequence_frequency	B	1	1	0	0	1	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	splice_region	CardioQueue	P	454	48	1	48	405	0	False	91	0.2	1.0	1.0	1	1.0	1.0	1.0	0.0
+historical_2024_original	consequence_family	splice_region	CardioQueue	B	454	48	1	48	405	0	False	91	0.2	1.0	16.0	48	0.3333333333333333	16.0	16.0	46.0
+historical_2024_original	consequence_family	splice_region	logistic_consequence_frequency	P	454	48	1	48	405	0	False	91	0.2	0.78125	0.4232558139534884	1	0.4232558139534884	0.0	1.0	0.0
+historical_2024_original	consequence_family	splice_region	logistic_consequence_frequency	B	454	48	1	48	405	0	False	91	0.2	0.78125	10.0	48	0.20833333333333334	10.0	10.0	46.0
+historical_2024_original	consequence_family	splice_region	logistic_gene_consequence_frequency	P	454	48	1	48	405	0	False	91	0.2	0.9166666666666666	1.0	1	1.0	1.0	1.0	0.0
+historical_2024_original	consequence_family	splice_region	logistic_gene_consequence_frequency	B	454	48	1	48	405	0	False	91	0.2	0.9166666666666666	12.0	48	0.25	12.0	12.0	46.0
+historical_2024_original	consequence_family	synonymous_other_coding	CardioQueue	P	221	42	0	102	119	0	False	45	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	synonymous_other_coding	CardioQueue	B	221	42	0	102	119	0	False	45	0.2		33.0	102	0.3235294117647059	33.0	33.0	102.0
+historical_2024_original	consequence_family	synonymous_other_coding	logistic_consequence_frequency	P	221	42	0	102	119	0	False	45	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	synonymous_other_coding	logistic_consequence_frequency	B	221	42	0	102	119	0	False	45	0.2		21.0	102	0.20588235294117646	21.0	21.0	102.0
+historical_2024_original	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	P	221	42	0	102	119	0	False	45	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	B	221	42	0	102	119	0	False	45	0.2		20.0	102	0.19607843137254902	20.0	20.0	102.0
+historical_2024_original	sequence_change	SNV	CardioQueue	P	23986	53	104	300	23436	146	True	4798	0.2	0.9996474358974359	79.0	104	0.7596153846153846	79.0	79.0	77.0
+historical_2024_original	sequence_change	SNV	CardioQueue	B	23986	53	104	300	23436	146	True	4798	0.2	0.9996474358974359	265.0	300	0.8833333333333333	265.0	265.0	265.0
+historical_2024_original	sequence_change	SNV	logistic_consequence_frequency	P	23986	53	104	300	23436	146	True	4798	0.2	0.951474358974359	55.57653405259609	104	0.5343897505057316	19.0	68.0	77.0
+historical_2024_original	sequence_change	SNV	logistic_consequence_frequency	B	23986	53	104	300	23436	146	True	4798	0.2	0.951474358974359	234.0	300	0.78	234.0	234.0	265.0
+historical_2024_original	sequence_change	SNV	logistic_gene_consequence_frequency	P	23986	53	104	300	23436	146	True	4798	0.2	0.9556410256410256	56.0	104	0.5384615384615384	56.0	56.0	77.0
+historical_2024_original	sequence_change	SNV	logistic_gene_consequence_frequency	B	23986	53	104	300	23436	146	True	4798	0.2	0.9556410256410256	237.0	300	0.79	237.0	237.0	265.0
+historical_2024_original	sequence_change	complex_length_change	CardioQueue	P	55	25	2	0	53	0	False	11	0.2		1.0	2	0.5	1.0	1.0	1.0
+historical_2024_original	sequence_change	complex_length_change	CardioQueue	B	55	25	2	0	53	0	False	11	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	complex_length_change	logistic_consequence_frequency	P	55	25	2	0	53	0	False	11	0.2		0.0	2	0.0	0.0	0.0	1.0
+historical_2024_original	sequence_change	complex_length_change	logistic_consequence_frequency	B	55	25	2	0	53	0	False	11	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	complex_length_change	logistic_gene_consequence_frequency	P	55	25	2	0	53	0	False	11	0.2		0.0	2	0.0	0.0	0.0	1.0
+historical_2024_original	sequence_change	complex_length_change	logistic_gene_consequence_frequency	B	55	25	2	0	53	0	False	11	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	deletion	CardioQueue	P	833	51	33	5	794	1	False	167	0.2	1.0	3.0	33	0.09090909090909091	3.0	3.0	15.0
+historical_2024_original	sequence_change	deletion	CardioQueue	B	833	51	33	5	794	1	False	167	0.2	1.0	5.0	5	1.0	5.0	5.0	5.0
+historical_2024_original	sequence_change	deletion	logistic_consequence_frequency	P	833	51	33	5	794	1	False	167	0.2	0.9757575757575757	13.47982062780269	33	0.40847941296371787	0.0	18.0	15.0
+historical_2024_original	sequence_change	deletion	logistic_consequence_frequency	B	833	51	33	5	794	1	False	167	0.2	0.9757575757575757	3.0	5	0.6	3.0	3.0	5.0
+historical_2024_original	sequence_change	deletion	logistic_gene_consequence_frequency	P	833	51	33	5	794	1	False	167	0.2	0.9575757575757575	5.0	33	0.15151515151515152	5.0	5.0	15.0
+historical_2024_original	sequence_change	deletion	logistic_gene_consequence_frequency	B	833	51	33	5	794	1	False	167	0.2	0.9575757575757575	3.0	5	0.6	3.0	3.0	5.0
+historical_2024_original	sequence_change	insertion	CardioQueue	P	388	48	7	4	377	0	False	78	0.2	1.0	2.0	7	0.2857142857142857	2.0	2.0	2.0
+historical_2024_original	sequence_change	insertion	CardioQueue	B	388	48	7	4	377	0	False	78	0.2	1.0	4.0	4	1.0	4.0	4.0	4.0
+historical_2024_original	sequence_change	insertion	logistic_consequence_frequency	P	388	48	7	4	377	0	False	78	0.2	1.0	3.9	7	0.5571428571428572	0.0	5.0	2.0
+historical_2024_original	sequence_change	insertion	logistic_consequence_frequency	B	388	48	7	4	377	0	False	78	0.2	1.0	2.0	4	0.5	2.0	2.0	4.0
+historical_2024_original	sequence_change	insertion	logistic_gene_consequence_frequency	P	388	48	7	4	377	0	False	78	0.2	0.9642857142857143	3.0	7	0.42857142857142855	3.0	3.0	2.0
+historical_2024_original	sequence_change	insertion	logistic_gene_consequence_frequency	B	388	48	7	4	377	0	False	78	0.2	0.9642857142857143	3.0	4	0.75	3.0	3.0	4.0
+historical_2024_original	sequence_change	multi_base_substitution	CardioQueue	P	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	multi_base_substitution	CardioQueue	B	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	multi_base_substitution	logistic_consequence_frequency	P	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	multi_base_substitution	logistic_consequence_frequency	B	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	P	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	B	215	40	0	0	215	0	False	43	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	CardioQueue	P	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	CardioQueue	B	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	logistic_consequence_frequency	P	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	logistic_consequence_frequency	B	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	logistic_gene_consequence_frequency	P	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+historical_2024_original	sequence_change	other_unknown	logistic_gene_consequence_frequency	B	4	4	0	0	4	0	False	1	0.2		0.0	0		0.0	0.0	0.0
+benchmark	broad	coding	CardioQueue	P	706	39	395	311	0	0	True	142	0.2	0.9894623305791852	142.0	395	0.3594936708860759	142.0	142.0	
+benchmark	broad	coding	CardioQueue	B	706	39	395	311	0	0	True	142	0.2	0.9894623305791852	142.0	311	0.4565916398713826	142.0	142.0	
+benchmark	broad	coding	logistic_consequence_frequency	P	706	39	395	311	0	0	True	142	0.2	0.9659774512597176	139.88	395	0.354126582278481	139.0	141.0	
+benchmark	broad	coding	logistic_consequence_frequency	B	706	39	395	311	0	0	True	142	0.2	0.9659774512597176	140.0	311	0.45016077170418006	140.0	140.0	
+benchmark	broad	coding	logistic_gene_consequence_frequency	P	706	39	395	311	0	0	True	142	0.2	0.8742724571614636	138.0	395	0.3493670886075949	138.0	138.0	
+benchmark	broad	coding	logistic_gene_consequence_frequency	B	706	39	395	311	0	0	True	142	0.2	0.8742724571614636	128.0	311	0.4115755627009646	128.0	128.0	
+benchmark	broad	noncoding	CardioQueue	P	20	10	6	14	0	0	False	4	0.2	0.9583333333333334	4.0	6	0.6666666666666666	4.0	4.0	
+benchmark	broad	noncoding	CardioQueue	B	20	10	6	14	0	0	False	4	0.2	0.9583333333333334	4.0	14	0.2857142857142857	4.0	4.0	
+benchmark	broad	noncoding	logistic_consequence_frequency	P	20	10	6	14	0	0	False	4	0.2	0.5952380952380952	1.6666666666666665	6	0.27777777777777773	1.0	3.0	
+benchmark	broad	noncoding	logistic_consequence_frequency	B	20	10	6	14	0	0	False	4	0.2	0.5952380952380952	3.0	14	0.21428571428571427	3.0	3.0	
+benchmark	broad	noncoding	logistic_gene_consequence_frequency	P	20	10	6	14	0	0	False	4	0.2	0.7976190476190477	2.2857142857142856	6	0.38095238095238093	1.0	4.0	
+benchmark	broad	noncoding	logistic_gene_consequence_frequency	B	20	10	6	14	0	0	False	4	0.2	0.7976190476190477	4.0	14	0.2857142857142857	4.0	4.0	
+benchmark	broad	splicing	CardioQueue	P	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	10.0	35	0.2857142857142857	10.0	10.0	
+benchmark	broad	splicing	CardioQueue	B	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	9.0	14	0.6428571428571429	9.0	9.0	
+benchmark	broad	splicing	logistic_consequence_frequency	P	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	10.0	35	0.2857142857142857	10.0	10.0	
+benchmark	broad	splicing	logistic_consequence_frequency	B	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	9.272727272727273	14	0.6623376623376623	9.0	10.0	
+benchmark	broad	splicing	logistic_gene_consequence_frequency	P	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	10.0	35	0.2857142857142857	10.0	10.0	
+benchmark	broad	splicing	logistic_gene_consequence_frequency	B	49	18	35	14	0	0	True	10	0.2	0.9775510204081632	9.666666666666666	14	0.6904761904761905	9.0	10.0	
+benchmark	consequence_family	canonical_splice	CardioQueue	P	36	13	34	2	0	0	False	8	0.2	0.9117647058823529	8.0	34	0.23529411764705882	8.0	8.0	
+benchmark	consequence_family	canonical_splice	CardioQueue	B	36	13	34	2	0	0	False	8	0.2	0.9117647058823529	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	canonical_splice	logistic_consequence_frequency	P	36	13	34	2	0	0	False	8	0.2	0.9411764705882353	8.0	34	0.23529411764705882	8.0	8.0	
+benchmark	consequence_family	canonical_splice	logistic_consequence_frequency	B	36	13	34	2	0	0	False	8	0.2	0.9411764705882353	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	canonical_splice	logistic_gene_consequence_frequency	P	36	13	34	2	0	0	False	8	0.2	0.8970588235294118	8.0	34	0.23529411764705882	8.0	8.0	
+benchmark	consequence_family	canonical_splice	logistic_gene_consequence_frequency	B	36	13	34	2	0	0	False	8	0.2	0.8970588235294118	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	frameshift_start_stop	CardioQueue	P	123	17	121	2	0	0	False	25	0.2	0.9917355371900827	25.0	121	0.2066115702479339	25.0	25.0	
+benchmark	consequence_family	frameshift_start_stop	CardioQueue	B	123	17	121	2	0	0	False	25	0.2	0.9917355371900827	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	frameshift_start_stop	logistic_consequence_frequency	P	123	17	121	2	0	0	False	25	0.2	0.8760330578512396	25.0	121	0.2066115702479339	25.0	25.0	
+benchmark	consequence_family	frameshift_start_stop	logistic_consequence_frequency	B	123	17	121	2	0	0	False	25	0.2	0.8760330578512396	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	P	123	17	121	2	0	0	False	25	0.2	0.9132231404958677	25.0	121	0.2066115702479339	25.0	25.0	
+benchmark	consequence_family	frameshift_start_stop	logistic_gene_consequence_frequency	B	123	17	121	2	0	0	False	25	0.2	0.9132231404958677	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	inframe_other_protein	CardioQueue	P	8	6	6	2	0	0	False	2	0.2	1.0	2.0	6	0.3333333333333333	2.0	2.0	
+benchmark	consequence_family	inframe_other_protein	CardioQueue	B	8	6	6	2	0	0	False	2	0.2	1.0	2.0	2	1.0	2.0	2.0	
+benchmark	consequence_family	inframe_other_protein	logistic_consequence_frequency	P	8	6	6	2	0	0	False	2	0.2	0.625	1.5	6	0.25	1.0	2.0	
+benchmark	consequence_family	inframe_other_protein	logistic_consequence_frequency	B	8	6	6	2	0	0	False	2	0.2	0.625	1.0	2	0.5	1.0	1.0	
+benchmark	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	P	8	6	6	2	0	0	False	2	0.2	0.75	2.0	6	0.3333333333333333	2.0	2.0	
+benchmark	consequence_family	inframe_other_protein	logistic_gene_consequence_frequency	B	8	6	6	2	0	0	False	2	0.2	0.75	1.0	2	0.5	1.0	1.0	
+benchmark	consequence_family	missense	CardioQueue	P	546	38	265	281	0	0	True	110	0.2	0.9872288994829785	110.0	265	0.41509433962264153	110.0	110.0	
+benchmark	consequence_family	missense	CardioQueue	B	546	38	265	281	0	0	True	110	0.2	0.9872288994829785	110.0	281	0.3914590747330961	110.0	110.0	
+benchmark	consequence_family	missense	logistic_consequence_frequency	P	546	38	265	281	0	0	True	110	0.2	0.964654535687907	104.0	265	0.39245283018867927	104.0	104.0	
+benchmark	consequence_family	missense	logistic_consequence_frequency	B	546	38	265	281	0	0	True	110	0.2	0.964654535687907	110.0	281	0.3914590747330961	110.0	110.0	
+benchmark	consequence_family	missense	logistic_gene_consequence_frequency	P	546	38	265	281	0	0	True	110	0.2	0.8162828174310078	106.0	265	0.4	106.0	106.0	
+benchmark	consequence_family	missense	logistic_gene_consequence_frequency	B	546	38	265	281	0	0	True	110	0.2	0.8162828174310078	98.0	281	0.3487544483985765	98.0	98.0	
+benchmark	consequence_family	noncoding	CardioQueue	P	20	10	6	14	0	0	False	4	0.2	0.9583333333333334	4.0	6	0.6666666666666666	4.0	4.0	
+benchmark	consequence_family	noncoding	CardioQueue	B	20	10	6	14	0	0	False	4	0.2	0.9583333333333334	4.0	14	0.2857142857142857	4.0	4.0	
+benchmark	consequence_family	noncoding	logistic_consequence_frequency	P	20	10	6	14	0	0	False	4	0.2	0.5952380952380952	1.6666666666666665	6	0.27777777777777773	1.0	3.0	
+benchmark	consequence_family	noncoding	logistic_consequence_frequency	B	20	10	6	14	0	0	False	4	0.2	0.5952380952380952	3.0	14	0.21428571428571427	3.0	3.0	
+benchmark	consequence_family	noncoding	logistic_gene_consequence_frequency	P	20	10	6	14	0	0	False	4	0.2	0.7976190476190477	2.2857142857142856	6	0.38095238095238093	1.0	4.0	
+benchmark	consequence_family	noncoding	logistic_gene_consequence_frequency	B	20	10	6	14	0	0	False	4	0.2	0.7976190476190477	4.0	14	0.2857142857142857	4.0	4.0	
+benchmark	consequence_family	splice_region	CardioQueue	P	13	8	1	12	0	0	False	3	0.2	0.75	0.0	1	0.0	0.0	0.0	
+benchmark	consequence_family	splice_region	CardioQueue	B	13	8	1	12	0	0	False	3	0.2	0.75	3.0	12	0.25	3.0	3.0	
+benchmark	consequence_family	splice_region	logistic_consequence_frequency	P	13	8	1	12	0	0	False	3	0.2	0.5833333333333334	0.2727272727272727	1	0.2727272727272727	0.0	1.0	
+benchmark	consequence_family	splice_region	logistic_consequence_frequency	B	13	8	1	12	0	0	False	3	0.2	0.5833333333333334	2.909090909090909	12	0.24242424242424243	2.0	3.0	
+benchmark	consequence_family	splice_region	logistic_gene_consequence_frequency	P	13	8	1	12	0	0	False	3	0.2	0.8333333333333334	0.6666666666666666	1	0.6666666666666666	0.0	1.0	
+benchmark	consequence_family	splice_region	logistic_gene_consequence_frequency	B	13	8	1	12	0	0	False	3	0.2	0.8333333333333334	3.0	12	0.25	3.0	3.0	
+benchmark	consequence_family	synonymous_other_coding	CardioQueue	P	29	11	3	26	0	0	False	6	0.2	0.9551282051282052	2.5	3	0.8333333333333334	2.0	3.0	
+benchmark	consequence_family	synonymous_other_coding	CardioQueue	B	29	11	3	26	0	0	False	6	0.2	0.9551282051282052	6.0	26	0.23076923076923078	6.0	6.0	
+benchmark	consequence_family	synonymous_other_coding	logistic_consequence_frequency	P	29	11	3	26	0	0	False	6	0.2	0.7051282051282052	1.3125	3	0.4375	1.0	2.0	
+benchmark	consequence_family	synonymous_other_coding	logistic_consequence_frequency	B	29	11	3	26	0	0	False	6	0.2	0.7051282051282052	6.0	26	0.23076923076923078	6.0	6.0	
+benchmark	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	P	29	11	3	26	0	0	False	6	0.2	0.75	1.5	3	0.5	1.0	2.0	
+benchmark	consequence_family	synonymous_other_coding	logistic_gene_consequence_frequency	B	29	11	3	26	0	0	False	6	0.2	0.75	6.0	26	0.23076923076923078	6.0	6.0	
+benchmark	sequence_change	SNV	CardioQueue	P	667	40	342	325	0	0	True	134	0.2	0.9844669365721997	134.0	342	0.391812865497076	134.0	134.0	
+benchmark	sequence_change	SNV	CardioQueue	B	667	40	342	325	0	0	True	134	0.2	0.9844669365721997	134.0	325	0.4123076923076923	134.0	134.0	
+benchmark	sequence_change	SNV	logistic_consequence_frequency	P	667	40	342	325	0	0	True	134	0.2	0.9578587494376968	130.0	342	0.38011695906432746	130.0	130.0	
+benchmark	sequence_change	SNV	logistic_consequence_frequency	B	667	40	342	325	0	0	True	134	0.2	0.9578587494376968	127.0	325	0.39076923076923076	127.0	127.0	
+benchmark	sequence_change	SNV	logistic_gene_consequence_frequency	P	667	40	342	325	0	0	True	134	0.2	0.8528654970760234	129.0	342	0.37719298245614036	129.0	129.0	
+benchmark	sequence_change	SNV	logistic_gene_consequence_frequency	B	667	40	342	325	0	0	True	134	0.2	0.8528654970760234	119.5	325	0.3676923076923077	119.0	120.0	
+benchmark	sequence_change	complex_length_change	CardioQueue	P	5	2	4	1	0	0	False	1	0.2	1.0	1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	complex_length_change	CardioQueue	B	5	2	4	1	0	0	False	1	0.2	1.0	1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	complex_length_change	logistic_consequence_frequency	P	5	2	4	1	0	0	False	1	0.2	1.0	1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	complex_length_change	logistic_consequence_frequency	B	5	2	4	1	0	0	False	1	0.2	1.0	1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	complex_length_change	logistic_gene_consequence_frequency	P	5	2	4	1	0	0	False	1	0.2	1.0	1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	complex_length_change	logistic_gene_consequence_frequency	B	5	2	4	1	0	0	False	1	0.2	1.0	1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	deletion	CardioQueue	P	61	15	54	7	0	0	False	13	0.2	1.0	13.0	54	0.24074074074074073	13.0	13.0	
+benchmark	sequence_change	deletion	CardioQueue	B	61	15	54	7	0	0	False	13	0.2	1.0	7.0	7	1.0	7.0	7.0	
+benchmark	sequence_change	deletion	logistic_consequence_frequency	P	61	15	54	7	0	0	False	13	0.2	0.9775132275132276	13.0	54	0.24074074074074073	13.0	13.0	
+benchmark	sequence_change	deletion	logistic_consequence_frequency	B	61	15	54	7	0	0	False	13	0.2	0.9775132275132276	6.0	7	0.8571428571428571	6.0	6.0	
+benchmark	sequence_change	deletion	logistic_gene_consequence_frequency	P	61	15	54	7	0	0	False	13	0.2	0.9920634920634921	13.0	54	0.24074074074074073	13.0	13.0	
+benchmark	sequence_change	deletion	logistic_gene_consequence_frequency	B	61	15	54	7	0	0	False	13	0.2	0.9920634920634921	7.0	7	1.0	7.0	7.0	
+benchmark	sequence_change	insertion	CardioQueue	P	37	8	35	2	0	0	False	8	0.2	1.0	8.0	35	0.22857142857142856	8.0	8.0	
+benchmark	sequence_change	insertion	CardioQueue	B	37	8	35	2	0	0	False	8	0.2	1.0	2.0	2	1.0	2.0	2.0	
+benchmark	sequence_change	insertion	logistic_consequence_frequency	P	37	8	35	2	0	0	False	8	0.2	1.0	8.0	35	0.22857142857142856	8.0	8.0	
+benchmark	sequence_change	insertion	logistic_consequence_frequency	B	37	8	35	2	0	0	False	8	0.2	1.0	2.0	2	1.0	2.0	2.0	
+benchmark	sequence_change	insertion	logistic_gene_consequence_frequency	P	37	8	35	2	0	0	False	8	0.2	1.0	8.0	35	0.22857142857142856	8.0	8.0	
+benchmark	sequence_change	insertion	logistic_gene_consequence_frequency	B	37	8	35	2	0	0	False	8	0.2	1.0	2.0	2	1.0	2.0	2.0	
+benchmark	sequence_change	multi_base_substitution	CardioQueue	P	4	4	0	4	0	0	False	1	0.2		0.0	0		0.0	0.0	
+benchmark	sequence_change	multi_base_substitution	CardioQueue	B	4	4	0	4	0	0	False	1	0.2		1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	multi_base_substitution	logistic_consequence_frequency	P	4	4	0	4	0	0	False	1	0.2		0.0	0		0.0	0.0	
+benchmark	sequence_change	multi_base_substitution	logistic_consequence_frequency	B	4	4	0	4	0	0	False	1	0.2		1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	P	4	4	0	4	0	0	False	1	0.2		0.0	0		0.0	0.0	
+benchmark	sequence_change	multi_base_substitution	logistic_gene_consequence_frequency	B	4	4	0	4	0	0	False	1	0.2		1.0	4	0.25	1.0	1.0	
+benchmark	sequence_change	other_unknown	CardioQueue	P	1	1	1	0	0	0	False	1	0.2		1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	other_unknown	CardioQueue	B	1	1	1	0	0	0	False	1	0.2		0.0	0		0.0	0.0	
+benchmark	sequence_change	other_unknown	logistic_consequence_frequency	P	1	1	1	0	0	0	False	1	0.2		1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	other_unknown	logistic_consequence_frequency	B	1	1	1	0	0	0	False	1	0.2		0.0	0		0.0	0.0	
+benchmark	sequence_change	other_unknown	logistic_gene_consequence_frequency	P	1	1	1	0	0	0	False	1	0.2		1.0	1	1.0	1.0	1.0	
+benchmark	sequence_change	other_unknown	logistic_gene_consequence_frequency	B	1	1	1	0	0	0	False	1	0.2		0.0	0		0.0	0.0	

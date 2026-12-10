@@ -1,0 +1,828 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ],
+    "date-time": "2026-11-02T05:43:40Z",
+    "timestamp": 1793598220644,
+    "version": "4.5.0"
+  },
+  "reference-count": 24,
+  "publisher": "Elsevier BV",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2021-11-24T00:00:00Z",
+        "timestamp": 1637712000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 327,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Science and Technology Development Fund"
+    },
+    {
+      "name": "Al-Alfi Foundation"
+    },
+    {
+      "name": "Magdi Yacoub Heart Foundation"
+    },
+    {
+      "DOI": "10.13039/http://dx.doi.org/10.13039/100012338",
+      "name": "Alan Turing Institute",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "EP/N510129/1"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "EP/N510129/1"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/http://dx.doi.org/10.13039/100012338",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Rosetrees and Stoneygate Imperial College Research Fellowship"
+    },
+    {
+      "DOI": "10.13039/501100000925",
+      "name": "National Health and Medical Research Council",
+      "doi-asserted-by": "crossref",
+      "id": [
+        {
+          "id": "10.13039/501100000925",
+          "id-type": "DOI",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100000925",
+      "name": "National Health and Medical Research Council",
+      "doi-asserted-by": "crossref",
+      "id": [
+        {
+          "id": "10.13039/501100000925",
+          "id-type": "DOI",
+          "asserted-by": "crossref"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "gimjournal.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1038/s41436-020-00972-3",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        10,
+        12
+      ]
+    ],
+    "date-time": "2020-10-12T20:02:24Z",
+    "timestamp": 1602532944000
+  },
+  "page": "69-79",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 69,
+  "title": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions",
+  "prefix": "10.1016",
+  "volume": "23",
+  "author": [
+    {
+      "given": "Xiaolei",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicola",
+      "family": "Whiffin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rachel",
+      "family": "Buchan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "William",
+      "family": "Midwinter",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alicja",
+      "family": "Wilk",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Risha",
+      "family": "Govind",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicholas",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mian",
+      "family": "Ahmad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Francesco",
+      "family": "Mazzarotto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Angharad",
+      "family": "Roberts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pantazis I.",
+      "family": "Theotokis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Erica",
+      "family": "Mazaika",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mona",
+      "family": "Allouba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Antonio",
+      "family": "de Marvao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chee Jian",
+      "family": "Pua",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sharlene M.",
+      "family": "Day",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Euan",
+      "family": "Ashley",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven D.",
+      "family": "Colan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michelle",
+      "family": "Michels",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alexandre C.",
+      "family": "Pereira",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel",
+      "family": "Jacoby",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carolyn Y.",
+      "family": "Ho",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Iacopo",
+      "family": "Olivotto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gunnar T.",
+      "family": "Gunnarsson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John L.",
+      "family": "Jefferies",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chris",
+      "family": "Semsarian",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Declan P.",
+      "family": "O’Regan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yasmine",
+      "family": "Aguib",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Magdi H.",
+      "family": "Yacoub",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stuart A.",
+      "family": "Cook",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Paul J.R.",
+      "family": "Barton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leonardo",
+      "family": "Bottolo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6110-5880",
+      "authenticated-orcid": false,
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0010",
+      "author": "Richards"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0015",
+      "author": "Kumar"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0020",
+      "first-page": "7.20.1",
+      "article-title": "Predicting functional effect of human missense mutations using PolyPhen-2",
+      "volume": "76",
+      "author": "Adzhubei",
+      "year": "2013",
+      "journal-title": "Curr Protoc Hum Genet"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0025",
+      "author": "Schwarz"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0030",
+      "author": "Kircher"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0035",
+      "author": "Choi"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0040",
+      "author": "Anderson"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0045",
+      "author": "Ruklisa"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0050",
+      "author": "Ackerman"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0055",
+      "author": "Bowman"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0060",
+      "author": "Hastie"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0065",
+      "author": "Landrum"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0070",
+      "first-page": "2079",
+      "article-title": "On over-fitting in model selection and subsequent selection bias in performance evaluation",
+      "volume": "11",
+      "author": "Cawley",
+      "year": "2010",
+      "journal-title": "J Mach Learn Res"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0075",
+      "author": "Jagadeesh"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0080",
+      "author": "Ioannidis"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0085",
+      "author": "Ionita-Laza"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0090",
+      "author": "Sundaram"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0095",
+      "author": "Saito"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0100",
+      "author": "DeLong"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0105",
+      "author": "Stenson"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0110",
+      "author": "Ho"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0115",
+      "author": "Weile"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0120",
+      "author": "Lopes"
+    },
+    {
+      "key": "10.1038/s41436-020-00972-3_bb0125",
+      "author": "Ingles"
+    }
+  ],
+  "container-title": "Genetics in Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41436-020-00972-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41436-020-00972-3",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021025259?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021025259?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41436-020-00972-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        22
+      ]
+    ],
+    "date-time": "2025-10-22T01:54:28Z",
+    "timestamp": 1761098068000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1098360021025259"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "references-count": 24,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S1098360021025259"
+  ],
+  "URL": "http://dx.doi.org/10.1038/s41436-020-00972-3",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2020.03.27.010736",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1098-3600"
+  ],
+  "subject": [],
+  "container-title-short": "Genetics in Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Genetics in Medicine",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1038/s41436-020-00972-3",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2021, The Author(s), under exclusive licence to the American College of Medical Genetics and Genomics",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

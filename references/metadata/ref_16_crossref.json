@@ -1,0 +1,536 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T11:25:14Z",
+    "timestamp": 1794741914153,
+    "version": "4.9.1"
+  },
+  "reference-count": 12,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "D1",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        4
+      ]
+    ]
+  },
+  "DOI": "10.1093/nar/gkx1153",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2017,
+        11,
+        17
+      ]
+    ],
+    "date-time": "2017-11-17T15:17:16Z",
+    "timestamp": 1510931836000
+  },
+  "page": "D1062-D1067",
+  "source": "Crossref",
+  "is-referenced-by-count": 4319,
+  "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+  "prefix": "10.1093",
+  "volume": "46",
+  "author": [
+    {
+      "given": "Melissa J",
+      "family": "Landrum",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jennifer M",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark",
+      "family": "Benson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Garth R",
+      "family": "Brown",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chen",
+      "family": "Chao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shanmuga",
+      "family": "Chitipiralla",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Baoshan",
+      "family": "Gu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jennifer",
+      "family": "Hart",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Douglas",
+      "family": "Hoffman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wonhee",
+      "family": "Jang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Karen",
+      "family": "Karapetyan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kenneth",
+      "family": "Katz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chunlei",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zenith",
+      "family": "Maddipatla",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Adriana",
+      "family": "Malheiro",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kurt",
+      "family": "McDaniel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michael",
+      "family": "Ovetsky",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "George",
+      "family": "Riley",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "George",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J Bradley",
+      "family": "Holmes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Brandi L",
+      "family": "Kattman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Donna R",
+      "family": "Maglott",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "286",
+  "published-online": {
+    "date-parts": [
+      [
+        2017,
+        11,
+        20
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "key\n\t\t\t\t20180103190551_B1",
+      "doi-asserted-by": "crossref",
+      "first-page": "D980",
+      "DOI": "10.1093/nar/gkt1113",
+      "article-title": "ClinVar: public archive of relationships among sequence variation and human phenotype",
+      "volume": "42",
+      "year": "2014",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B2",
+      "doi-asserted-by": "crossref",
+      "first-page": "D862",
+      "DOI": "10.1093/nar/gkv1222",
+      "article-title": "ClinVar: public archive of interpretations of clinically relevant variants",
+      "volume": "44",
+      "year": "2016",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B3",
+      "doi-asserted-by": "crossref",
+      "first-page": "7",
+      "DOI": "10.1002/(SICI)1098-1004(200001)15:1<7::AID-HUMU4>3.0.CO;2-N",
+      "article-title": "Mutation nomenclature extensions and suggestions to describe complex mutations: a discussion",
+      "volume": "15",
+      "year": "2000",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B4",
+      "doi-asserted-by": "crossref",
+      "first-page": "2156",
+      "DOI": "10.1093/bioinformatics/btr330",
+      "article-title": "The variant call format and VCFtools",
+      "volume": "27",
+      "year": "2011",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B5",
+      "doi-asserted-by": "crossref",
+      "first-page": "D7",
+      "DOI": "10.1093/nar/gkv1290",
+      "article-title": "Database resources of the National Center for Biotechnology Information",
+      "volume": "44",
+      "author": "NCBI Resource Coordinators",
+      "year": "2016",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B6",
+      "doi-asserted-by": "crossref",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "article-title": "Analysis of protein-coding genetic variation in 60,706 humans",
+      "volume": "536",
+      "year": "2016",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B7",
+      "doi-asserted-by": "crossref",
+      "first-page": "68",
+      "DOI": "10.1038/nature15393",
+      "article-title": "A global reference for human genetic variation",
+      "volume": "526",
+      "author": "1000 Genomes Project Consortium",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B8",
+      "doi-asserted-by": "crossref",
+      "first-page": "D789",
+      "DOI": "10.1093/nar/gku1205",
+      "article-title": "OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders",
+      "volume": "43",
+      "year": "2015",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B9",
+      "doi-asserted-by": "crossref",
+      "first-page": "87",
+      "DOI": "10.1016/j.jbi.2010.03.002",
+      "article-title": "Evolution of the sequence ontology terms and relationships",
+      "volume": "44",
+      "year": "2011",
+      "journal-title": "J. Biomed. Inform."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B10",
+      "doi-asserted-by": "crossref",
+      "first-page": "D7",
+      "DOI": "10.1093/nar/gkt1146",
+      "article-title": "Database resources of the National Center for Biotechnology Information",
+      "volume": "42",
+      "author": "NCBI Resource Coordinators",
+      "year": "2014",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B11",
+      "doi-asserted-by": "crossref",
+      "first-page": "D619",
+      "DOI": "10.1093/nar/gkw1033",
+      "article-title": "Genenames.org: the HGNC and VGNC resources in 2017",
+      "volume": "45",
+      "year": "2017",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "key\n\t\t\t\t20180103190551_B12",
+      "doi-asserted-by": "crossref",
+      "first-page": "D865",
+      "DOI": "10.1093/nar/gkw1039",
+      "article-title": "The human phenotype ontology in 2017",
+      "volume": "45",
+      "year": "2017",
+      "journal-title": "Nucleic Acids Res."
+    }
+  ],
+  "container-title": "Nucleic Acids Research",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://academic.oup.com/nar/article-pdf/46/D1/D1062/23162472/gkx1153.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        3
+      ]
+    ],
+    "date-time": "2018-01-03T19:10:24Z",
+    "timestamp": 1515006624000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://academic.oup.com/nar/article/46/D1/D1062/4641904"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        11,
+        20
+      ]
+    ]
+  },
+  "references-count": 12,
+  "journal-issue": {
+    "issue": "D1",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          11,
+          20
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1093/nar/gkx1153",
+  "relation": {},
+  "ISSN": [
+    "0305-1048",
+    "1362-4962"
+  ],
+  "subject": [],
+  "published-other": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        4
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        11,
+        20
+      ]
+    ]
+  }
+}

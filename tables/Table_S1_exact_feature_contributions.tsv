@@ -1,0 +1,227 @@
+feature	category	catboost_importance	mean_abs_shap_log_odds	shap_share_pct
+genome_build	Gene context and annotation availability	0.0	0.0	0.0
+primary_gene	Gene context and annotation availability	1.855196334390698	0.2652943222161864	2.3272028331595327
+modeling_scope	Gene context and annotation availability	0.3117194753655025	0.04865662905499737	0.42682347681948835
+primary_model_inclusion	Gene context and annotation availability	0.0	0.0	0.0
+gnomad_browser_status	Population frequency	0.0611401281994766	0.01143900982872326	0.10034476373094536
+gnomad_browser_missing_reason	Population frequency	0.1461499567240635	0.014877710995040313	0.13050958229845622
+vep_status	Variant consequence and transcript context	0.0	0.0	0.0
+vep_missing_reason	Variant consequence and transcript context	0.0	0.0	0.0
+clingen_gene_validity_status	Gene context and annotation availability	0.0	0.0	0.0
+clingen_variant_evidence_status	Gene context and annotation availability	0.0	0.0	0.0
+dssp_status	Gene context and annotation availability	0.0	0.0	0.0
+dssp_missing_reason	Gene context and annotation availability	0.0	0.0	0.0
+freesasa_status	Gene context and annotation availability	0.0	0.0	0.0
+freesasa_missing_reason	Gene context and annotation availability	0.0	0.0	0.0
+gene_panel_decisions	Gene context and annotation availability	0.2386293320467753	0.03601118581767075	0.3158956926037241
+dbnsfp_status	Additional dbNSFP sequence/transcript context	0.0	0.0	0.0
+dbnsfp_missing_reason	Additional dbNSFP sequence/transcript context	0.6305851971621316	0.05128257662089717	0.44985869507836423
+dbnsfp_aaref	Additional dbNSFP sequence/transcript context	0.2511814455663366	0.06402450974213075	0.5616329034818898
+dbnsfp_aaalt	Additional dbNSFP sequence/transcript context	0.1981333889674832	0.07595784516219098	0.6663139677678286
+dbnsfp_aapos	Additional dbNSFP sequence/transcript context	0.5590844611597596	0.09600793439131218	0.842196452056689
+dbnsfp_genename	Additional dbNSFP sequence/transcript context	0.279838851187389	0.06547186916497905	0.5743293642327832
+dbnsfp_Ensembl_transcriptid	Additional dbNSFP sequence/transcript context	0.1387950373115076	0.05807187598604911	0.5094154793538846
+dbnsfp_Uniprot_acc	Additional dbNSFP sequence/transcript context	0.1712241048708078	0.04518337286591433	0.39635553624691866
+dbnsfp_HGVSc_VEP	Additional dbNSFP sequence/transcript context	0.017769957205192	0.00915109008710936	0.08027477783661235
+dbnsfp_HGVSp_VEP	Additional dbNSFP sequence/transcript context	0.0	0.0	0.0
+dbnsfp_Interpro_domain	Additional dbNSFP sequence/transcript context	0.3678922069984792	0.10944242178413799	0.9600458536626262
+dbnsfp_GERP++_RS	Evolutionary conservation	0.3358423008170215	0.044660702909269	0.3917705945348183
+dbnsfp_phyloP100way_vertebrate	Evolutionary conservation	1.40692089023169	0.34287857628191315	3.0077839114202125
+dbnsfp_phastCons100way_vertebrate	Evolutionary conservation	0.2596673927576103	0.1686362168313256	1.479302980571748
+dbnsfp_gnomAD4.1_joint_AF	Population frequency	0.0110610567677048	0.003918186644798822	0.034370939356904634
+dbnsfp_gnomAD4.1_joint_nhomalt	Population frequency	0.1785750919891485	0.07810935481803434	0.6851873432883517
+dbnsfp_gnomAD4.1_joint_POPMAX_AF	Population frequency	0.1127674542891411	0.02238469429788785	0.1963620010947835
+dbnsfp_gnomAD4.1_joint_POPMAX_nhomalt	Population frequency	0.5281090422979093	0.16048132637593082	1.407767020007785
+dbnsfp_dbNSFP_POPMAX_AF	Population frequency	0.0651378293627098	0.01498550762306764	0.1314551909946944
+dbnsfp_dbNSFP_POPMAX_POP	Population frequency	0.3755554756823302	0.12522136821646968	1.0984612126301327
+protein_feature_status	Protein sequence and functional context	0.0	0.0	0.0
+protein_feature_missing_reason	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_accession	Protein sequence and functional context	0.0232734239541358	0.04996274106187463	0.43828089338776116
+uniprot_length	Protein sequence and functional context	3.665238114646799e-10	5.6551929285227255e-06	4.9608227177199887e-05
+protein_position	Protein sequence and functional context	2.0949509393646232e-08	7.999245659949434e-05	0.000701706203414466
+protein_ref_aa	Protein sequence and functional context	2.3051038037103313e-05	0.002504258213645109	0.021967740436634003
+protein_alt_aa	Protein sequence and functional context	0.0601211146487309	0.00760162161131013	0.06668260067786824
+protein_variant_type	Protein sequence and functional context	0.0	0.0	0.0
+protein_position_normalized	Protein sequence and functional context	3.1615435759305786e-07	0.00036811194469369123	0.003229134922506666
+uniprot_domain_hit	Protein sequence and functional context	0.0070411040446858	0.029214830041358903	0.25627700839794476
+uniprot_domain_names	Protein sequence and functional context	0.9080184954260268	0.20699134022149554	1.8157600561477925
+uniprot_region_hit	Protein sequence and functional context	0.355577300123508	0.09439857093096904	0.8280788668283028
+uniprot_region_names	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_motif_hit	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_motif_names	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_binding_site_hit	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_binding_site_names	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_active_site_hit	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_active_site_names	Protein sequence and functional context	0.0	0.0	0.0
+uniprot_any_functional_feature_hit	Protein sequence and functional context	0.6356609560814694	0.07762185202643185	0.6809108933880558
+dbnsfp_ref_aa	Additional dbNSFP sequence/transcript context	0.1204502365174691	0.04731163619986481	0.41502499143579763
+dbnsfp_alt_aa	Additional dbNSFP sequence/transcript context	0.2236792660144763	0.033134589266636316	0.29066174267407185
+dbnsfp_protein_position_raw	Additional dbNSFP sequence/transcript context	0.2278181906847901	0.04619799421739413	0.4052559516950253
+dbnsfp_gene_name_raw	Additional dbNSFP sequence/transcript context	0.370419769048904	0.10733219721643919	0.9415346373217442
+dbnsfp_ensembl_transcript_raw	Additional dbNSFP sequence/transcript context	0.1429684691604176	0.050016163179696455	0.43874952046922217
+dbnsfp_uniprot_accession_raw	Additional dbNSFP sequence/transcript context	0.1187148119905914	0.021867197673519398	0.19182244065368456
+dbnsfp_hgvsc_vep_raw	Additional dbNSFP sequence/transcript context	0.0006450898279771	0.006911921563635169	0.06063244516918202
+dbnsfp_hgvsp_vep_raw	Additional dbNSFP sequence/transcript context	0.0	0.0	0.0
+dbnsfp_interpro_domain_raw	Additional dbNSFP sequence/transcript context	0.5223536021702051	0.12667845377626594	1.111242992558881
+gerp_rs	Evolutionary conservation	0.9934335469593502	0.3353147208373307	2.9414326013989704
+phylop100way_vertebrate	Evolutionary conservation	1.7316639704911048	0.4009365269180847	3.5170772354508424
+phastcons100way_vertebrate	Evolutionary conservation	0.2595786689424951	0.13115718677646648	1.15053113125692
+gnomad41_joint_af_dbnsfp	Population frequency	0.3359152145492591	0.18482964973247304	1.6213542789610873
+gnomad41_joint_nhomalt_dbnsfp	Population frequency	3.738396457097261e-10	1.5395292801263123e-07	1.3504988996795847e-06
+gnomad41_joint_popmax_af_dbnsfp	Population frequency	2.2882364926820697	0.3643282764637168	3.195943999493406
+gnomad41_joint_popmax_nhomalt_dbnsfp	Population frequency	0.079330024865338	0.0006601472729090978	0.0057909139968878596
+dbnsfp_popmax_af	Population frequency	1.166022524542627	0.27138416687473643	2.3806238925493006
+dbnsfp_popmax_pop	Population frequency	0.4191015808050432	0.0904803029545095	0.793707214017489
+gerp_rs_is_missing	Evolutionary conservation	0.0	0.0	0.0
+phylop100way_vertebrate_is_missing	Evolutionary conservation	0.0	0.0	0.0
+phastcons100way_vertebrate_is_missing	Evolutionary conservation	0.0	0.0	0.0
+gnomad41_joint_af_dbnsfp_is_missing	Population frequency	0.0	0.0	0.0
+gnomad41_joint_nhomalt_dbnsfp_is_missing	Population frequency	0.0892999639196884	0.014141752026619896	0.12405363638114605
+gnomad41_joint_popmax_af_dbnsfp_is_missing	Population frequency	0.0	0.0	0.0
+gnomad41_joint_popmax_nhomalt_dbnsfp_is_missing	Population frequency	0.0	0.0	0.0
+dbnsfp_popmax_af_is_missing	Population frequency	0.0	0.0	0.0
+dbnsfp_popmax_pop_is_missing	Population frequency	0.0	0.0	0.0
+gnomad_browser_has_joint	Population frequency	0.0	0.0	0.0
+gnomad_browser_has_exome	Population frequency	0.4013375032119398	0.010343017954373588	0.09073055346892579
+gnomad_browser_has_genome	Population frequency	0.3365416193648833	0.06667120100939766	0.5848500886980246
+gnomad_browser_any_flags	Population frequency	0.1726857405199792	0.012994564773469565	0.11399033233681598
+gnomad_browser_any_filters	Population frequency	0.0345246593948919	0.015971513574151375	0.14010458772397816
+gnomad_browser_max_af	Population frequency	0.3103538694080043	0.004948588092681774	0.04340978025170078
+gnomad_browser_max_af_source	Population frequency	0.1898246692377597	0.0277936850610711	0.24381050479233377
+gnomad_browser_max_popmax_af	Population frequency	0.0680891555948882	0.0020950344059737663	0.018377965892446734
+gnomad_browser_max_popmax_source	Population frequency	0.0599506577389983	0.02873265556664917	0.25204729931767544
+gnomad_browser_max_homozygote_count	Population frequency	0.0132597684430053	0.0021903043882822533	0.019213688914678236
+gnomad_browser_max_hemizygote_count	Population frequency	0.0223938741081898	1.2862416479705191e-05	0.00011283110706174568
+gnomad_browser_canonical_gene_symbol	Population frequency	0.0457483281174838	0.004925607080053624	0.04320818725396778
+gnomad_browser_canonical_transcript_id	Population frequency	0.0189143635138262	0.006025956251321624	0.05286062039859011
+gnomad_browser_canonical_major_consequence	Population frequency	0.4114484550434468	0.002777123849242352	0.024361360001987204
+gnomad_browser_canonical_hgvsc	Population frequency	0.0	0.0	0.0
+gnomad_browser_canonical_hgvsp	Population frequency	5.3075931889627974e-05	1.0461084554260676e-06	9.176625194699137e-06
+gnomad_browser_canonical_lof	Population frequency	0.054477838765156	0.00446990508738006	0.03921069888117796
+gnomad_browser_mane_gene_symbol	Population frequency	0.0946012287062897	0.01651897631073933	0.14490701553695842
+gnomad_browser_mane_transcript_id	Population frequency	0.0003593089864363	3.2212047386941155e-05	0.00028256906259633777
+gnomad_browser_mane_major_consequence	Population frequency	0.7770187053256831	0.0315774843415565	0.27700257740094747
+gnomad_browser_mane_hgvsc	Population frequency	0.0	0.0	0.0
+gnomad_browser_mane_hgvsp	Population frequency	0.1158729718157372	0.002005335544953637	0.017591113607959764
+gnomad_browser_mane_lof	Population frequency	0.3717322524211883	0.013980663817568892	0.12264054569243316
+gnomad_browser_consequence_terms	Population frequency	0.4048551280156752	0.0433595509902757	0.38035668862474514
+gnomad_browser_joint_status	Population frequency	0.0819474457195449	0.039585064947084095	0.34724631317434784
+gnomad_browser_joint_ac	Population frequency	0.0929065247530778	0.0057440579861863985	0.05038776520966203
+gnomad_browser_joint_ac_raw	Population frequency	0.6577286520299311	0.024304226814484416	0.21320043726502744
+gnomad_browser_joint_an	Population frequency	0.0536003565817702	0.002521799750427363	0.022121617510808125
+gnomad_browser_joint_af	Population frequency	0.0391146397029477	0.005169825343917149	0.04535050764297843
+gnomad_browser_joint_homozygote_count	Population frequency	0.0	0.0	0.0
+gnomad_browser_joint_hemizygote_count	Population frequency	0.0016101147919895	0.00010423589192461914	0.0009143733683309266
+gnomad_browser_joint_popmax_af	Population frequency	0.0	0.0	0.0
+gnomad_browser_joint_popmax_pop	Population frequency	0.0363170356481332	0.007422210900438398	0.06510878216885535
+gnomad_browser_joint_popmax_ac	Population frequency	0.0044745024200978	0.00045619401724905753	0.004001804488477894
+gnomad_browser_joint_popmax_an	Population frequency	0.0205548036264364	0.0013832420787193971	0.01213401348981021
+gnomad_browser_joint_popmax_homozygote_count	Population frequency	0.0	0.0	0.0
+gnomad_browser_joint_popmax_hemizygote_count	Population frequency	0.0	0.0	0.0
+gnomad_browser_joint_grpmax_af	Population frequency	2.396382166076507	0.03775169832751333	0.3311637375819144
+gnomad_browser_joint_grpmax_pop	Population frequency	0.1952462031299348	0.014754827716970299	0.12943163117427262
+gnomad_browser_joint_faf95_max	Population frequency	0.1130910252761827	0.00529231283426417	0.0464249868560311
+gnomad_browser_joint_faf95_max_pop	Population frequency	0.070581005754149	0.0038232129957816896	0.03353781581614503
+gnomad_browser_joint_faf99_max	Population frequency	0.0177431785796854	0.0006990178995636187	0.006131893146842574
+gnomad_browser_joint_faf99_max_pop	Population frequency	0.2583289080852146	0.1140176590464751	1.0001805426764807
+gnomad_browser_joint_flags	Population frequency	0.1248051770690845	0.007336250888786217	0.06435472764939089
+gnomad_browser_joint_filters	Population frequency	0.0	0.0	0.0
+gnomad_browser_joint_subsets	Population frequency	0.0	0.0	0.0
+gnomad_browser_exome_status	Population frequency	0.2275993823901789	0.03426594718668694	0.3005861893597938
+gnomad_browser_exome_ac	Population frequency	0.2208637834363165	0.010174459216279094	0.08925193014381881
+gnomad_browser_exome_ac_raw	Population frequency	0.321644626078029	0.009925710835010726	0.08706987086416387
+gnomad_browser_exome_an	Population frequency	0.0037890266854145	0.004108068292180123	0.036036610540740484
+gnomad_browser_exome_af	Population frequency	0.0241670302223715	0.0009672125322056657	0.00848453795171006
+gnomad_browser_exome_homozygote_count	Population frequency	0.0363611924263669	0.000532441633439148	0.004670660372527465
+gnomad_browser_exome_hemizygote_count	Population frequency	0.0	0.0	0.0
+gnomad_browser_exome_popmax_af	Population frequency	0.1060559558338666	0.009845866976791698	0.0863694681887297
+gnomad_browser_exome_popmax_pop	Population frequency	0.2094533315105891	0.008226868889219741	0.07216736651990086
+gnomad_browser_exome_popmax_ac	Population frequency	0.2740147401998939	0.0048506846162814764	0.042550955811917736
+gnomad_browser_exome_popmax_an	Population frequency	6.974332610762647e-06	0.0007988912006197259	0.007007997193220792
+gnomad_browser_exome_popmax_homozygote_count	Population frequency	0.0004426118061473	0.00016224757222256137	0.0014232608017969983
+gnomad_browser_exome_popmax_hemizygote_count	Population frequency	0.0002205682968678	3.5771334682702545e-05	0.00031379168134493935
+gnomad_browser_exome_grpmax_af	Population frequency	0.0	0.0	0.0
+gnomad_browser_exome_grpmax_pop	Population frequency	0.0	0.0	0.0
+gnomad_browser_exome_faf95_max	Population frequency	0.0	0.0	0.0
+gnomad_browser_exome_faf95_max_pop	Population frequency	0.3596920870160203	0.027836209355490207	0.2441835344811094
+gnomad_browser_exome_faf99_max	Population frequency	0.0441991475892876	0.003518320915174196	0.030863255320954866
+gnomad_browser_exome_faf99_max_pop	Population frequency	0.0037424839201766	0.005312828742031543	0.0466049555725955
+gnomad_browser_exome_flags	Population frequency	0.1678342537831191	0.02852086480925463	0.2501894380316584
+gnomad_browser_exome_filters	Population frequency	0.0687211631136402	0.007258238548256103	0.06367039133044342
+gnomad_browser_exome_subsets	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_status	Population frequency	0.180598330469779	0.018926511628367584	0.16602628776755823
+gnomad_browser_genome_ac	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_ac_raw	Population frequency	0.1233791561683373	0.0048388041332980995	0.042446738377382186
+gnomad_browser_genome_an	Population frequency	0.0184801860989042	0.0008738380943765447	0.007665442938875479
+gnomad_browser_genome_af	Population frequency	0.0337661879023748	0.005575430507541253	0.04890853888181118
+gnomad_browser_genome_homozygote_count	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_hemizygote_count	Population frequency	0.0015204501225033	8.607098537032431e-05	0.0007550279980866859
+gnomad_browser_genome_popmax_af	Population frequency	0.008633203213574	0.0022479445108139306	0.019719316985941943
+gnomad_browser_genome_popmax_pop	Population frequency	0.1455340116392424	0.010433326505590056	0.0915227540501287
+gnomad_browser_genome_popmax_ac	Population frequency	0.0052375121455047	0.007220264360029073	0.06333727587704573
+gnomad_browser_genome_popmax_an	Population frequency	1.0487185177985463	0.005774151207156411	0.05065174759916541
+gnomad_browser_genome_popmax_homozygote_count	Population frequency	0.0079972126367389	2.861614863006512e-05	0.00025102528244737017
+gnomad_browser_genome_popmax_hemizygote_count	Population frequency	0.0012772863202513	5.627166917281589e-05	0.0004936237867121722
+gnomad_browser_genome_grpmax_af	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_grpmax_pop	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_faf95_max	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_faf95_max_pop	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_faf99_max	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_faf99_max_pop	Population frequency	0.0	0.0	0.0
+gnomad_browser_genome_flags	Population frequency	0.1037431391931546	0.035897386074859365	0.3148974236559715
+gnomad_browser_genome_filters	Population frequency	0.4691354003516975	0.012041573647833296	0.10563054676345815
+gnomad_browser_genome_subsets	Population frequency	0.5252487609898574	0.09786634136001818	0.8584986854652565
+gnomad_final_status	Population frequency	0.4875366100380243	0.04518468533680056	0.39636704944456025
+gnomad_final_source	Population frequency	0.127995424751544	0.008205588077100402	0.07198068794403709
+gnomad_final_missing_reason	Population frequency	0.5788802649877897	0.040028542190515486	0.35113656415572503
+gnomad_final_af	Population frequency	3.279728362581118	0.17685668058204096	1.5514141602258702
+gnomad_final_popmax_af	Population frequency	1.4818424132966834	0.1155935640604233	1.0140046252373658
+gnomad_final_popmax_pop	Population frequency	0.6264578779407283	0.07382499226215902	0.6476042521953177
+gnomad_final_homozygote_count	Population frequency	0.1433697127144999	0.018595754384206818	0.1631248340565673
+gnomad_final_hemizygote_count	Population frequency	0.0	0.0	0.0
+gnomad_final_af_is_missing	Population frequency	0.0	0.0	0.0
+gnomad_confirmed_absent_flag	Population frequency	0.0	0.0	0.0
+gnomad_observed_flag	Population frequency	0.0	0.0	0.0
+gnomad_not_joined_flag	Population frequency	0.0	0.0	0.0
+vep_annotation_status	Variant consequence and transcript context	0.0	0.0	0.0
+vep_transcript_count	Variant consequence and transcript context	0.6488261731898287	0.025386314026184974	0.2226926736753609
+vep_symbol	Variant consequence and transcript context	5.157724207902424	0.24432845090414596	2.143286966775937
+vep_gene_id	Variant consequence and transcript context	3.3598537570930125	0.16518324080252503	1.4490129407023367
+vep_feature	Variant consequence and transcript context	3.31615591599375	0.1731017415071731	1.5184752538053516
+vep_feature_type	Variant consequence and transcript context	0.0	0.0	0.0
+vep_consequence	Variant consequence and transcript context	8.355819107618808	1.5423563055643008	13.529788101253649
+vep_worst_consequence	Variant consequence and transcript context	2.2321893727031856	0.14161013173474093	1.242225981408797
+vep_impact	Variant consequence and transcript context	5.211497835489853	0.9575918677200929	8.400143994611131
+vep_canonical	Variant consequence and transcript context	0.0	0.0	0.0
+vep_mane_select	Variant consequence and transcript context	6.7647167536369155	0.3744358223223413	3.284608955312976
+vep_mane_plus_clinical	Variant consequence and transcript context	0.0	0.0	0.0
+vep_hgvsc	Variant consequence and transcript context	3.722131487693416e-15	5.479654122089473e-09	4.806837361287062e-08
+vep_hgvsp	Variant consequence and transcript context	0.0001622139783318	6.533735498636373e-06	5.731493850498191e-05
+vep_protein_position	Variant consequence and transcript context	0.0180238971990889	0.0005640686078880129	0.0049480970848054025
+vep_amino_acids	Variant consequence and transcript context	2.219342966668962	0.20931126786379065	1.8361108202982392
+vep_codons	Variant consequence and transcript context	0.2112620637997373	0.020208759661379447	0.17727436586553869
+vep_all_consequences	Variant consequence and transcript context	3.4850020853402106	0.3541262682031521	3.1064504048715214
+vep_all_impacts	Variant consequence and transcript context	1.529813268607387	0.4442773565907991	3.897269697781918
+vep_any_high_impact	Variant consequence and transcript context	0.9872026001176823	0.046555623693897624	0.4083931327850227
+vep_any_moderate_impact	Variant consequence and transcript context	0.0	0.0	0.0
+vep_any_missense	Variant consequence and transcript context	0.103825866160571	0.027255371824687576	0.23908833781049327
+vep_any_splice_region	Variant consequence and transcript context	0.0	0.0	0.0
+vep_any_frameshift	Variant consequence and transcript context	0.1211508924285173	0.011426151491220749	0.10023196840530253
+vep_any_stop_gained	Variant consequence and transcript context	0.0	0.0	0.0
+vep_annotation_missing_reason	Variant consequence and transcript context	0.0	0.0	0.0
+ag_splice_sites_raw	AlphaGenome regulatory/splicing	4.197127206505015	0.08081472108659932	0.7089192346923756
+ag_splice_usage_raw	AlphaGenome regulatory/splicing	1.090227837244136	0.02400263196269996	0.210554800571125
+ag_splice_junctions_raw	AlphaGenome regulatory/splicing	1.5439617640074328	0.015995391304309423	0.14031404686659768
+ag_merged_splicing_raw	AlphaGenome regulatory/splicing	2.8285540040744466	0.06223996820646992	0.5459786290783218
+ag_expression_signed	AlphaGenome regulatory/splicing	4.5487173024134595	0.27675742334524867	2.4277589295037623
+ag_expression_abs	AlphaGenome regulatory/splicing	0.4653379789142831	0.019526533326603167	0.17128977092251677
+ag_tss_signed	AlphaGenome regulatory/splicing	0.6247171827405875	0.05246947491809888	0.46027035054405935
+ag_tss_abs	AlphaGenome regulatory/splicing	0.2527025271406958	0.035185234112820464	0.30865031648137276
+ag_accessibility_signed	AlphaGenome regulatory/splicing	1.2496227842667904	0.05071765528739377	0.44490311775255154
+ag_accessibility_abs	AlphaGenome regulatory/splicing	0.359775524169702	0.026403060797787935	0.23161173363757168
+ag_available_splice_sites	AlphaGenome regulatory/splicing	0.0	0.0	0.0
+ag_available_splice_site_usage	AlphaGenome regulatory/splicing	0.0	0.0	0.0
+ag_available_splice_junctions	AlphaGenome regulatory/splicing	0.0	0.0	0.0
+ag_available_rna_seq	AlphaGenome regulatory/splicing	0.0	0.0	0.0
+ag_available_cage	AlphaGenome regulatory/splicing	0.0	0.0	0.0
+ag_available_atac	AlphaGenome regulatory/splicing	0.0	0.0	0.0

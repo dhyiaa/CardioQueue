@@ -1,0 +1,716 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T01:03:51Z",
+    "timestamp": 1794704631476,
+    "version": "4.9.1"
+  },
+  "reference-count": 31,
+  "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+  "issue": "2",
+  "content-domain": {
+    "domain": [
+      "www.ahajournals.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2019,
+        2
+      ]
+    ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Background:</jats:title>\n                    <jats:p>Genetic testing for families with hypertrophic cardiomyopathy (HCM) provides a significant opportunity to improve care. Recent trends to increase gene panel sizes often mean variants in genes with questionable association are reported to patients. Classification of HCM genes and variants is critical, as misclassification can lead to genetic misdiagnosis. We show the validity of previously reported HCM genes using an established method for evaluating gene-disease associations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods:</jats:title>\n                    <jats:p>A systematic approach was used to assess the validity of reported gene-disease associations, including associations with isolated HCM and syndromes including left ventricular hypertrophy. Genes were categorized as having definitive, strong, moderate, limited, or no evidence of disease causation. We also reviewed current variant classifications for HCM in ClinVar, a publicly available variant resource.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results:</jats:title>\n                    <jats:p>\n                      Fifty-seven genes were selected for curation based on their frequent inclusion in HCM testing and prior association reports. Of 33 HCM genes, only 8 (24%) were categorized as definitive (\n                      <jats:italic>MYBPC3</jats:italic>\n                      ,\n                      <jats:italic>MYH7</jats:italic>\n                      ,\n                      <jats:italic>TNNT2</jats:italic>\n                      ,\n                      <jats:italic>TNNI3</jats:italic>\n                      ,\n                      <jats:italic>TPM1</jats:italic>\n                      ,\n                      <jats:italic>ACTC1</jats:italic>\n                      ,\n                      <jats:italic>MYL2</jats:italic>\n                      , and\n                      <jats:italic>MYL3</jats:italic>\n                      ); 3 had moderate evidence (\n                      <jats:italic>CSRP3, TNNC1</jats:italic>\n                      , and\n                      <jats:italic>JPH2</jats:italic>\n                      ; 33%); and 22 (66%) had limited (n=16) or no evidence (n=6). There were 12 of 24 syndromic genes definitively associated with isolated left ventricular hypertrophy. Of 4191 HCM variants in ClinVar, 31% were in genes with limited or no evidence of disease association.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions:</jats:title>\n                    <jats:p>The majority of genes previously reported as causative of HCM and commonly included in diagnostic tests have limited or no evidence of disease association. Systematically curated HCM genes are essential to guide appropriate reporting of variants and ensure the best possible outcomes for HCM families.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1161/circgen.119.002460",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2019,
+        2,
+        19
+      ]
+    ],
+    "date-time": "2019-02-19T14:00:27Z",
+    "timestamp": 1550584827000
+  },
+  "update-policy": "https://doi.org/10.1161/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 411,
+  "title": "Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes",
+  "prefix": "10.1161",
+  "volume": "12",
+  "author": [
+    {
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.)."
+        },
+        {
+          "name": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia (J.I., C.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jennifer",
+      "family": "Goldstein",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Courtney",
+      "family": "Thaxton",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Colleen",
+      "family": "Caleshu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Stanford Center for Inherited Cardiovascular Disease, Stanford University, CA (C.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Edward W.",
+      "family": "Corty",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stephanie B.",
+      "family": "Crowley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kristen",
+      "family": "Dougherty",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Eastern Virginia Medical School, Norfolk, VA (K.D.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven M.",
+      "family": "Harrison",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory for Molecular Medicine, Partners Healthcare, Harvard Medical School, Cambridge, MA (S.M.H.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jennifer",
+      "family": "McGlaughon",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laura V.",
+      "family": "Milko",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ana",
+      "family": "Morales",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics, Davis Heart and Lung Research Institute (A.M., R.E.H.)"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bryce A.",
+      "family": "Seifert",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Natasha",
+      "family": "Strande",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kate",
+      "family": "Thomson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Oxford Medical Genetics Laboratory, United Kingdom (K.T.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J.",
+      "family": "Peter van Tintelen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical Genetics, Amsterdam University Medical Centers, University of Amsterdam, Cardiovascular Sciences, The Netherlands (J.P.v.T.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kathleen",
+      "family": "Wallace",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Heart and Lung Institute &amp; MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+        },
+        {
+          "name": "Cardiovascular Research Centre at Royal Brompton &amp; Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Quinn",
+      "family": "Wells",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN (Q.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicola",
+      "family": "Whiffin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Heart and Lung Institute &amp; MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+        },
+        {
+          "name": "Cardiovascular Research Centre at Royal Brompton &amp; Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leora",
+      "family": "Witkowski",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Pathology, Harvard Medical School/Massachusetts General Hospital, Boston (L.W., B.F.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Semsarian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.)."
+        },
+        {
+          "name": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia (J.I., C.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Heart and Lung Institute &amp; MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+        },
+        {
+          "name": "Cardiovascular Research Centre at Royal Brompton &amp; Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ray E.",
+      "family": "Hershberger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics, Davis Heart and Lung Research Institute (A.M., R.E.H.)"
+        },
+        {
+          "name": "Division of Cardiovascular Medicine, The Ohio State University, Columbus (R.E.H.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Birgit",
+      "family": "Funke",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Pathology, Harvard Medical School/Massachusetts General Hospital, Boston (L.W., B.F.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "276",
+  "reference": [
+    {
+      "key": "e_1_3_4_2_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2011.06.011"
+    },
+    {
+      "key": "e_1_3_4_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/eurheartj/ehu284"
+    },
+    {
+      "key": "e_1_3_4_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2015.01.019"
+    },
+    {
+      "key": "e_1_3_4_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/01.CIR.92.4.785"
+    },
+    {
+      "key": "e_1_3_4_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJM198911163212005"
+    },
+    {
+      "key": "e_1_3_4_7_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2014.05.003"
+    },
+    {
+      "key": "e_1_3_4_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jamacardio.2017.2352"
+    },
+    {
+      "key": "e_1_3_4_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41436-018-0039-z"
+    },
+    {
+      "key": "e_1_3_4_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMsa1507092"
+    },
+    {
+      "key": "e_1_3_4_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "e_1_3_4_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.218"
+    },
+    {
+      "key": "e_1_3_4_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2016.90"
+    },
+    {
+      "key": "e_1_3_4_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2013.138"
+    },
+    {
+      "key": "e_1_3_4_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.116.001700"
+    },
+    {
+      "key": "e_1_3_4_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2017.04.015"
+    },
+    {
+      "key": "e_1_3_4_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMsr1406261"
+    },
+    {
+      "key": "e_1_3_4_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkv1222"
+    },
+    {
+      "key": "e_1_3_4_19_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/eurjhf/hfs119"
+    },
+    {
+      "key": "e_1_3_4_20_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2009.11.016"
+    },
+    {
+      "key": "e_1_3_4_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.113.000486"
+    },
+    {
+      "key": "e_1_3_4_22_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCEP.115.002745"
+    },
+    {
+      "key": "e_1_3_4_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1399-0004.2010.01512.x"
+    },
+    {
+      "key": "e_1_3_4_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/ana.21839"
+    },
+    {
+      "key": "e_1_3_4_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.116.001584"
+    },
+    {
+      "key": "e_1_3_4_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ncomms6326"
+    },
+    {
+      "key": "e_1_3_4_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.23624"
+    },
+    {
+      "key": "e_1_3_4_28_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2015.10.093"
+    },
+    {
+      "key": "e_1_3_4_29_2",
+      "article-title": "The promise and peril of precision medicine: phenotyping still matters most [published online October 8, 2016].",
+      "author": "Ackerman JP",
+      "unstructured": "Ackerman, JP, et al. The promise and peril of precision medicine: phenotyping still matters most [published online October 8, 2016]. Mayo Clin Proc. 10.1016/j.mayocp.2016.08.008",
+      "journal-title": "Mayo Clin Proc"
+    },
+    {
+      "key": "e_1_3_4_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature13127"
+    },
+    {
+      "key": "e_1_3_4_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.26"
+    },
+    {
+      "key": "e_1_3_4_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.258"
+    }
+  ],
+  "container-title": "Circulation: Genomic and Precision Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.ahajournals.org/doi/full/10.1161/CIRCGEN.119.002460",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        2,
+        6
+      ]
+    ],
+    "date-time": "2025-02-06T03:25:58Z",
+    "timestamp": 1738812358000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.ahajournals.org/doi/10.1161/CIRCGEN.119.002460"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        2
+      ]
+    ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+    "issue": "2",
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          2
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1161/CIRCGEN.119.002460"
+  ],
+  "URL": "http://dx.doi.org/10.1161/CIRCGEN.119.002460",
+  "relation": {},
+  "ISSN": [
+    "2574-8300"
+  ],
+  "subject": [],
+  "container-title-short": "Circ: Genomic and Precision Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        2
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2019-01-17",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2019-01-18",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2019-01-25",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ],
+  "article-number": "e002460"
+}

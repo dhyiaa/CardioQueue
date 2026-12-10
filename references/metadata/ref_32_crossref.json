@@ -1,0 +1,1043 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T05:05:09Z",
+    "timestamp": 1794719109770,
+    "version": "4.9.1"
+  },
+  "reference-count": 45,
+  "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            7,
+            6
+          ]
+        ],
+        "date-time": "2021-07-06T00:00:00Z",
+        "timestamp": 1625529600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "www.ahajournals.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        6
+      ]
+    ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Background:</jats:title>\n                    <jats:p>Each of the cardiomyopathies, classically categorized as hypertrophic cardiomyopathy, dilated cardiomyopathy (DCM), and arrhythmogenic right ventricular cardiomyopathy, has a signature genetic theme. Hypertrophic cardiomyopathy and arrhythmogenic right ventricular cardiomyopathy are largely understood as genetic diseases of sarcomere or desmosome proteins, respectively. In contrast, &gt;250 genes spanning &gt;10 gene ontologies have been implicated in DCM, representing a complex and diverse genetic architecture. To clarify this, a systematic curation of evidence to establish the relationship of genes with DCM was conducted.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods:</jats:title>\n                    <jats:p>An international panel with clinical and scientific expertise in DCM genetics evaluated evidence supporting monogenic relationships of genes with idiopathic DCM. The panel used the Clinical Genome Resource semiquantitative gene-disease clinical validity classification framework with modifications for DCM genetics to classify genes into categories on the basis of the strength of currently available evidence. Representation of DCM genes on clinically available genetic testing panels was evaluated.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results:</jats:title>\n                    <jats:p>\n                      Fifty-one genes with human genetic evidence were curated. Twelve genes (23%) from 8 gene ontologies were classified as having definitive (\n                      <jats:italic>BAG3</jats:italic>\n                      ,\n                      <jats:italic>DES</jats:italic>\n                      ,\n                      <jats:italic>FLNC</jats:italic>\n                      ,\n                      <jats:italic>LMNA</jats:italic>\n                      ,\n                      <jats:italic>MYH7</jats:italic>\n                      ,\n                      <jats:italic>PLN</jats:italic>\n                      ,\n                      <jats:italic>RBM20</jats:italic>\n                      ,\n                      <jats:italic>SCN5A</jats:italic>\n                      ,\n                      <jats:italic>TNNC1</jats:italic>\n                      ,\n                      <jats:italic>TNNT2</jats:italic>\n                      ,\n                      <jats:italic>TTN</jats:italic>\n                      ) or strong (\n                      <jats:italic>DSP</jats:italic>\n                      ) evidence. Seven genes (14%;\n                      <jats:italic>ACTC1</jats:italic>\n                      ,\n                      <jats:italic>ACTN2</jats:italic>\n                      ,\n                      <jats:italic>JPH2</jats:italic>\n                      ,\n                      <jats:italic>NEXN</jats:italic>\n                      ,\n                      <jats:italic>TNNI3</jats:italic>\n                      ,\n                      <jats:italic>TPM1</jats:italic>\n                      ,\n                      <jats:italic>VCL</jats:italic>\n                      ) including 2 additional ontologies were classified as moderate evidence; these genes are likely to emerge as strong or definitive with additional evidence. Of these 19 genes, 6 were similarly classified for hypertrophic cardiomyopathy and 3 for arrhythmogenic right ventricular cardiomyopathy. Of the remaining 32 genes (63%), 25 (49%) had limited evidence, 4 (8%) were disputed, 2 (4%) had no disease relationship, and 1 (2%) was supported by animal model data only. Of the 16 evaluated clinical genetic testing panels, most definitive genes were included, but panels also included numerous genes with minimal human evidence.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions:</jats:title>\n                    <jats:p>In the curation of 51 genes, 19 had high evidence (12 definitive/strong, 7 moderate). It is notable that these 19 genes explain only a minority of cases, leaving the remainder of DCM genetic architecture incompletely addressed. Clinical genetic testing panels include most high-evidence genes; however, genes lacking robust evidence are also commonly included. We recommend that high-evidence DCM genes be used for clinical practice and that caution be exercised in the interpretation of variants in variable-evidence DCM genes.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1161/circulationaha.120.053033",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        5
+      ]
+    ],
+    "date-time": "2021-05-05T05:01:03Z",
+    "timestamp": 1620190863000
+  },
+  "page": "7-19",
+  "update-policy": "https://doi.org/10.1161/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 522,
+  "title": "Evidence-Based Assessment of Genes in Dilated Cardiomyopathy",
+  "prefix": "10.1161",
+  "volume": "144",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-2073-3258",
+      "authenticated-orcid": true,
+      "given": "Elizabeth",
+      "family": "Jordan",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics (E.J., L.P., T.A., R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laiken",
+      "family": "Peterson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics (E.J., L.P., T.A., R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0376-0227",
+      "authenticated-orcid": true,
+      "given": "Tomohiko",
+      "family": "Ai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics (E.J., L.P., T.A., R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0050-5717",
+      "authenticated-orcid": true,
+      "given": "Babken",
+      "family": "Asatryan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department for Cardiology, Inselspital, Bern University Hospital, University of Bern, Switzerland (B.A.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lucas",
+      "family": "Bronicki",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, Children’s Hospital of Eastern Ontario, Ottawa, Canada (L.B., O.J.)."
+        },
+        {
+          "name": "Department of Laboratory and Pathology Medicine, University of Ottawa, Ontario, Canada (L.B., O.J.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emily",
+      "family": "Brown",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Cardiology, Department of Medicine, Johns Hopkins University, Baltimore, MD (E.B., C.A.J., B.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9047-9032",
+      "authenticated-orcid": true,
+      "given": "Rudy",
+      "family": "Celeghin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiac-Thoracic-Vascular Sciences and Public Health, University of Padua, Italy (R.C., K.P.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Edwards",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Clinical Genetics and Genomics Laboratory, Royal Brompton and Harefield NHS Foundation Trust, London, United Kingdom (M.E.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Judy",
+      "family": "Fan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Medicine, University of California, Los Angeles (J.F., J. Wang)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4846-7676",
+      "authenticated-orcid": true,
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardio Genomics Program at Centenary Institute, University of Sydney, Australia (J.I.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8040-4600",
+      "authenticated-orcid": true,
+      "given": "Cynthia A.",
+      "family": "James",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Cardiology, Department of Medicine, Johns Hopkins University, Baltimore, MD (E.B., C.A.J., B.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olga",
+      "family": "Jarinova",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, Children’s Hospital of Eastern Ontario, Ottawa, Canada (L.B., O.J.)."
+        },
+        {
+          "name": "Department of Laboratory and Pathology Medicine, University of Ottawa, Ontario, Canada (L.B., O.J.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8979-2096",
+      "authenticated-orcid": true,
+      "given": "Renee",
+      "family": "Johnson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Victor Chang Cardiac Research Institute, Sydney, Australia (R.J.)."
+        },
+        {
+          "name": "Department of Medicine, University of New South Wales, Sydney, Australia (R.J.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3407-0248",
+      "authenticated-orcid": true,
+      "given": "Daniel P.",
+      "family": "Judge",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Cardiology, Department of Medicine, Medical University of South Carolina, Charleston (D.P.J.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1753-452X",
+      "authenticated-orcid": true,
+      "given": "Najim",
+      "family": "Lahrouchi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Experimental Cardiology, Heart Centre, Amsterdam Cardiovascular Sciences, Amsterdam Universitair Medische Centra, University of Amsterdam, the Netherlands (N.L., R.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4687-0186",
+      "authenticated-orcid": true,
+      "given": "Ronald H.",
+      "family": "Lekanne Deprez",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical Genetics, Amsterdam University Medical Center location Academic Medical Center, the Netherlands (R.H.L.D.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9077-4741",
+      "authenticated-orcid": true,
+      "given": "R. Thomas",
+      "family": "Lumbers",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Health Informatics, University College London, London, UK (R.T.L.)."
+        },
+        {
+          "name": "Health Data Research UK London, University College London, UK (R.T.L.)."
+        },
+        {
+          "name": "University College London British Heart Foundation Research Accelerator, London, United Kingdom (R.T.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Francesco",
+      "family": "Mazzarotto",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiovascular Research Center, Royal Brompton and Harefield Hospitals, National Health Service Foundation Trust, London, United Kingdom (F.M., J. Ware)."
+        },
+        {
+          "name": "National Heart and Lung Institute, Imperial College London, United Kingdom (F.M., J. Ware)."
+        },
+        {
+          "name": "Department of Clinical and Experimental Medicine, University of Florence, Italy (F.M.)."
+        },
+        {
+          "name": "Cardiomyopathy Unit, Careggi University Hospital, Florence, Italy (F.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5586-3418",
+      "authenticated-orcid": true,
+      "given": "Argelia",
+      "family": "Medeiros Domingo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Swiss DNAlysis Cardiogenetics, Dübendorf, Switzerland (A.M.D.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rebecca L.",
+      "family": "Miller",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiovascular Genomics Center, Inova Heart and Vascular Institute, Falls Church, VA (R.L.M., P. Shah)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5882-1341",
+      "authenticated-orcid": true,
+      "given": "Ana",
+      "family": "Morales",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Invitae Corp, San Francisco, CA (A.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7870-8584",
+      "authenticated-orcid": true,
+      "given": "Brittney",
+      "family": "Murray",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Cardiology, Department of Medicine, Johns Hopkins University, Baltimore, MD (E.B., C.A.J., B.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stacey",
+      "family": "Peters",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiology and Genomic Medicine, Royal Melbourne Hospital, Australia (S.P.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3646-0669",
+      "authenticated-orcid": true,
+      "given": "Kalliopi",
+      "family": "Pilichou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiac-Thoracic-Vascular Sciences and Public Health, University of Padua, Italy (R.C., K.P.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8595-7212",
+      "authenticated-orcid": true,
+      "given": "Alexandros",
+      "family": "Protonotarios",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Heart Muscle Disease, Institute of Cardiovascular Science, University College London, London, United Kingdom (A.P., P. Syrris)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6441-274X",
+      "authenticated-orcid": true,
+      "given": "Christopher",
+      "family": "Semsarian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute, University of Sydney, Australia (C.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8175-168X",
+      "authenticated-orcid": true,
+      "given": "Palak",
+      "family": "Shah",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiovascular Genomics Center, Inova Heart and Vascular Institute, Falls Church, VA (R.L.M., P. Shah)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2363-8758",
+      "authenticated-orcid": true,
+      "given": "Petros",
+      "family": "Syrris",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Heart Muscle Disease, Institute of Cardiovascular Science, University College London, London, United Kingdom (A.P., P. Syrris)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6733-369X",
+      "authenticated-orcid": true,
+      "given": "Courtney",
+      "family": "Thaxton",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, University of North Carolina, Chapel Hill (C.T.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3854-6749",
+      "authenticated-orcid": true,
+      "given": "J. Peter",
+      "family": "van Tintelen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Genetics, University Medical Center Utrecht, University of Utrecht, The Netherlands (J.P.v.T.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5092-8825",
+      "authenticated-orcid": true,
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Experimental Cardiology, Heart Centre, Amsterdam Cardiovascular Sciences, Amsterdam Universitair Medische Centra, University of Amsterdam, the Netherlands (N.L., R.W.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7348-0509",
+      "authenticated-orcid": true,
+      "given": "Jessica",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Medicine, University of California, Los Angeles (J.F., J. Wang)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6110-5880",
+      "authenticated-orcid": true,
+      "given": "James",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiovascular Research Center, Royal Brompton and Harefield Hospitals, National Health Service Foundation Trust, London, United Kingdom (F.M., J. Ware)."
+        },
+        {
+          "name": "National Heart and Lung Institute, Imperial College London, United Kingdom (F.M., J. Ware)."
+        },
+        {
+          "name": "Medical Research Council London Institute for Medical Sciences, Imperial College London, United Kingdom (J. Ware)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5683-6526",
+      "authenticated-orcid": true,
+      "given": "Ray E.",
+      "family": "Hershberger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics (E.J., L.P., T.A., R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        },
+        {
+          "name": "Division of Cardiovascular Medicine (R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "276",
+  "reference": [
+    {
+      "key": "e_1_3_6_2_2",
+      "volume-title": "In: Braunwald’s Heart Disease: A Textbook of Cardiovascular Medicine",
+      "author": "Falk RH",
+      "year": "2018",
+      "unstructured": "Falk, RH, Hershberger, RE. The dilated, restrictive, and infiltrative cardiomyopathies. Zipes, DP, Libby, P, Bonow, RO, Mann, DL, Tomaselli, G, eds. In: Braunwald’s Heart Disease: A Textbook of Cardiovascular Medicine11th EditionElsevier2018.",
+      "edition": "11"
+    },
+    {
+      "key": "e_1_3_6_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJM198911163212005"
+    },
+    {
+      "key": "e_1_3_6_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/01.cir.74.1.21"
+    },
+    {
+      "key": "e_1_3_6_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/s0735-1097(00)00997-9"
+    },
+    {
+      "key": "e_1_3_6_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0092-8674(90)90274-i"
+    },
+    {
+      "key": "e_1_3_6_7_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJM199912023412302"
+    },
+    {
+      "key": "e_1_3_6_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0140-6736(00)02379-5"
+    },
+    {
+      "key": "e_1_3_6_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/heartjnl-2013-303939"
+    },
+    {
+      "key": "e_1_3_6_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCRESAHA.117.309345"
+    },
+    {
+      "key": "e_1_3_6_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nrcardio.2013.105"
+    },
+    {
+      "key": "e_1_3_6_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1097/GIM.0b013e3181f2481f"
+    },
+    {
+      "key": "e_1_3_6_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMsr1406261"
+    },
+    {
+      "key": "e_1_3_6_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2017.04.015"
+    },
+    {
+      "key": "e_1_3_6_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.119.002460"
+    },
+    {
+      "key": "e_1_3_6_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.120.003273"
+    },
+    {
+      "key": "e_1_3_6_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2018.04.089"
+    },
+    {
+      "key": "e_1_3_6_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.119.043132"
+    },
+    {
+      "key": "e_1_3_6_19_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.118.035070"
+    },
+    {
+      "key": "e_1_3_6_20_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.109.931220"
+    },
+    {
+      "key": "e_1_3_6_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa1505517"
+    },
+    {
+      "key": "e_1_3_6_22_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-020-2308-7"
+    },
+    {
+      "key": "e_1_3_6_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "e_1_3_6_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.218"
+    },
+    {
+      "key": "e_1_3_6_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.119.002480"
+    },
+    {
+      "key": "e_1_3_6_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gks1173"
+    },
+    {
+      "key": "e_1_3_6_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.119.037661"
+    },
+    {
+      "key": "e_1_3_6_28_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2011.10.016"
+    },
+    {
+      "key": "e_1_3_6_29_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa1110186"
+    },
+    {
+      "key": "e_1_3_6_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/scitranslmed.3010134"
+    },
+    {
+      "key": "e_1_3_6_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.aaa5458"
+    },
+    {
+      "key": "e_1_3_6_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.3719"
+    },
+    {
+      "key": "e_1_3_6_33_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2016.90"
+    },
+    {
+      "key": "e_1_3_6_34_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.23604"
+    },
+    {
+      "key": "e_1_3_6_35_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0051621"
+    },
+    {
+      "key": "e_1_3_6_36_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.105.561654"
+    },
+    {
+      "key": "e_1_3_6_37_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2016.09.927"
+    },
+    {
+      "key": "e_1_3_6_38_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.110.937805"
+    },
+    {
+      "key": "e_1_3_6_39_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/eurheartj/ehq025"
+    },
+    {
+      "key": "e_1_3_6_40_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/cts.12909"
+    },
+    {
+      "key": "e_1_3_6_41_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ahj.2008.01.026"
+    },
+    {
+      "key": "e_1_3_6_42_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.117.002038"
+    },
+    {
+      "key": "e_1_3_6_43_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.15252/emmm.201707838"
+    },
+    {
+      "key": "e_1_3_6_44_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-020-00762-2"
+    },
+    {
+      "key": "e_1_3_6_45_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.117.001826"
+    },
+    {
+      "key": "e_1_3_6_46_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/HCG.0000000000000067"
+    }
+  ],
+  "container-title": "Circulation",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.ahajournals.org/doi/full/10.1161/CIRCULATIONAHA.120.053033",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        13
+      ]
+    ],
+    "date-time": "2024-05-13T04:09:50Z",
+    "timestamp": 1715573390000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.120.053033"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        6
+      ]
+    ]
+  },
+  "references-count": 45,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          6
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1161/CIRCULATIONAHA.120.053033"
+  ],
+  "URL": "http://dx.doi.org/10.1161/CIRCULATIONAHA.120.053033",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2020.12.10.20247197",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0009-7322",
+    "1524-4539"
+  ],
+  "subject": [],
+  "container-title-short": "Circulation",
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        6
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2020-12-20",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2020-03-13",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2021-05-05",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

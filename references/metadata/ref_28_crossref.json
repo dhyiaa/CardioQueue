@@ -1,0 +1,711 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        11
+      ]
+    ],
+    "date-time": "2026-11-11T01:27:40Z",
+    "timestamp": 1794360460724,
+    "version": "4.9.0"
+  },
+  "reference-count": 45,
+  "publisher": "Wiley",
+  "issue": "5",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            3,
+            26
+          ]
+        ],
+        "date-time": "2015-03-26T00:00:00Z",
+        "timestamp": 1427328000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            3,
+            26
+          ]
+        ],
+        "date-time": "2015-03-26T00:00:00Z",
+        "timestamp": 1427328000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000025",
+      "name": "National Institute of Mental Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "K24MH094614"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "K24MH094614"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000025",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100005306",
+      "name": "Alfried Krupp von Bohlen und Halbach-Stiftung",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "Karsten Borgwardt"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Karsten Borgwardt"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100005306",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2015,
+        5
+      ]
+    ]
+  },
+  "DOI": "10.1002/humu.22768",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2015,
+        2,
+        14
+      ]
+    ],
+    "date-time": "2015-02-14T01:09:55Z",
+    "timestamp": 1423876195000
+  },
+  "page": "513-523",
+  "source": "Crossref",
+  "is-referenced-by-count": 397,
+  "title": "The Evaluation of Tools Used to Predict the Impact of Missense Variants Is Hindered by Two Types of Circularity",
+  "prefix": "10.1155",
+  "volume": "36",
+  "author": [
+    {
+      "given": "Dominik G.",
+      "family": "Grimm",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        },
+        {
+          "name": "Zentrum für Bioinformatik Eberhard Karls Universität Tübingen  Tübingen Germany"
+        },
+        {
+          "name": "Department for Biosystems Science and Engineering  ETH Zürich Basel Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chloé‐Agathe",
+      "family": "Azencott",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        },
+        {
+          "name": "MINES ParisTech PLS Research University CBIO – Centre for Computational Biology  Fontainebleau France"
+        },
+        {
+          "name": "Institut Curie  Paris France"
+        },
+        {
+          "name": "INSERM  Paris France"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fabian",
+      "family": "Aicheler",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        },
+        {
+          "name": "Zentrum für Bioinformatik Eberhard Karls Universität Tübingen  Tübingen Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Udo",
+      "family": "Gieraths",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel G.",
+      "family": "MacArthur",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Analytic and Translational Genetics Unit Massachusetts General Hospital  Boston Massachusetts"
+        },
+        {
+          "name": "Harvard Medical School Department of Medicine  Boston Massachusetts"
+        },
+        {
+          "name": "Broad Institute of MIT and Harvard  Cambridge Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kaitlin E.",
+      "family": "Samocha",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Analytic and Translational Genetics Unit Massachusetts General Hospital  Boston Massachusetts"
+        },
+        {
+          "name": "Harvard Medical School Department of Medicine  Boston Massachusetts"
+        },
+        {
+          "name": "Broad Institute of MIT and Harvard  Cambridge Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David N.",
+      "family": "Cooper",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Medical Genetics School of Medicine Cardiff University  Cardiff UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Peter D.",
+      "family": "Stenson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Medical Genetics School of Medicine Cardiff University  Cardiff UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark J.",
+      "family": "Daly",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Analytic and Translational Genetics Unit Massachusetts General Hospital  Boston Massachusetts"
+        },
+        {
+          "name": "Harvard Medical School Department of Medicine  Boston Massachusetts"
+        },
+        {
+          "name": "Broad Institute of MIT and Harvard  Cambridge Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jordan W.",
+      "family": "Smoller",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Broad Institute of MIT and Harvard  Cambridge Massachusetts"
+        },
+        {
+          "name": "Psychiatric and Neurodevelopmental Genetics Unit Massachusetts General Hospital  Boston Massachusetts"
+        },
+        {
+          "name": "Harvard Medical School Department of Psychiatry  Boston Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laramie E.",
+      "family": "Duncan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Analytic and Translational Genetics Unit Massachusetts General Hospital  Boston Massachusetts"
+        },
+        {
+          "name": "Harvard Medical School Department of Medicine  Boston Massachusetts"
+        },
+        {
+          "name": "Broad Institute of MIT and Harvard  Cambridge Massachusetts"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Karsten M.",
+      "family": "Borgwardt",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        },
+        {
+          "name": "Zentrum für Bioinformatik Eberhard Karls Universität Tübingen  Tübingen Germany"
+        },
+        {
+          "name": "Department for Biosystems Science and Engineering  ETH Zürich Basel Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "311",
+  "published-online": {
+    "date-parts": [
+      [
+        2015,
+        3,
+        26
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_2_5_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nmeth0410-248"
+    },
+    {
+      "key": "e_1_2_5_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pcbi.1003440"
+    },
+    {
+      "key": "e_1_2_5_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1471-2105-10-421"
+    },
+    {
+      "key": "e_1_2_5_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1471-2164-14-S3-S2"
+    },
+    {
+      "key": "e_1_2_5_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.092619.109"
+    },
+    {
+      "key": "e_1_2_5_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nrg3046"
+    },
+    {
+      "key": "e_1_2_5_8_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "DavisJ GoadrichM.2006.The relationship between precision‐recall and ROC curves. InProceedings of the 23rd international conference on Machine learning(ICML '06) p233–240.",
+      "DOI": "10.1145/1143844.1143874"
+    },
+    {
+      "key": "e_1_2_5_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pcbi.1001025"
+    },
+    {
+      "key": "e_1_2_5_10_1",
+      "first-page": "1871",
+      "article-title": "LIBLINEAR: a library for large linear classification",
+      "volume": "9",
+      "author": "Fan R‐E",
+      "year": "2008",
+      "journal-title": "J Mach Learn Res"
+    },
+    {
+      "key": "e_1_2_5_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkt1196"
+    },
+    {
+      "key": "e_1_2_5_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2011.03.004"
+    },
+    {
+      "key": "e_1_2_5_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1006/jmbi.2001.5080"
+    },
+    {
+      "key": "e_1_2_5_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-0-387-84858-7_7"
+    },
+    {
+      "key": "e_1_2_5_15_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.0903103106"
+    },
+    {
+      "key": "e_1_2_5_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkn828"
+    },
+    {
+      "key": "e_1_2_5_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.2303"
+    },
+    {
+      "key": "e_1_2_5_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cell.2013.09.041"
+    },
+    {
+      "key": "e_1_2_5_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.2892"
+    },
+    {
+      "key": "e_1_2_5_20_1",
+      "unstructured": "LeeS LeeH AbbeelP NgAY.2006.Efficient L1 regularized logistic regression. InProceedings of the 21st national conference on Artificial intelligence — Volume 1(AAAI'06) Anthony Cohn (Ed.) Vol. 1. AAAI Press401–408."
+    },
+    {
+      "key": "e_1_2_5_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/bjc.2012.146"
+    },
+    {
+      "key": "e_1_2_5_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pgen.1003143"
+    },
+    {
+      "key": "e_1_2_5_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.22376"
+    },
+    {
+      "key": "e_1_2_5_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1215040"
+    },
+    {
+      "key": "e_1_2_5_25_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "MagraneM ConsortiumU.2011.UniProt knowledgebase: a hub of integrated protein data. Database:bar009–bar009.",
+      "DOI": "10.1093/database/bar009"
+    },
+    {
+      "key": "e_1_2_5_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btq330"
+    },
+    {
+      "key": "e_1_2_5_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btq028"
+    },
+    {
+      "key": "e_1_2_5_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.22204"
+    },
+    {
+      "key": "e_1_2_5_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkg509"
+    },
+    {
+      "key": "e_1_2_5_30_1",
+      "first-page": "2825",
+      "article-title": "Scikit‐learn: machine learning in python",
+      "volume": "12",
+      "author": "Pedregosa F",
+      "year": "2011",
+      "journal-title": "J Mach Learn Res"
+    },
+    {
+      "key": "e_1_2_5_31_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature12975"
+    },
+    {
+      "key": "e_1_2_5_32_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkr407"
+    },
+    {
+      "key": "e_1_2_5_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.2405"
+    },
+    {
+      "key": "e_1_2_5_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nmeth.2890"
+    },
+    {
+      "key": "e_1_2_5_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/29.1.308"
+    },
+    {
+      "key": "e_1_2_5_36_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.22225"
+    },
+    {
+      "key": "e_1_2_5_37_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/(SICI)1097-0134(199707)28:3<405::AID-PROT10>3.0.CO;2-L"
+    },
+    {
+      "key": "e_1_2_5_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00439-013-1358-4"
+    },
+    {
+      "key": "e_1_2_5_39_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1219240"
+    },
+    {
+      "key": "e_1_2_5_40_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2014.06.006"
+    },
+    {
+      "key": "e_1_2_5_41_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.21445"
+    },
+    {
+      "key": "e_1_2_5_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1471-2164-13-S4-S2"
+    },
+    {
+      "key": "e_1_2_5_43_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.22253"
+    },
+    {
+      "key": "e_1_2_5_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkq603"
+    },
+    {
+      "key": "e_1_2_5_45_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.3096"
+    },
+    {
+      "key": "e_1_2_5_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00439-014-1512-7"
+    }
+  ],
+  "container-title": "Human Mutation",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fhumu.22768",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/humu.22768",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/humu.22768",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/humu.22768",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2022,
+        12,
+        29
+      ]
+    ],
+    "date-time": "2022-12-29T11:53:17Z",
+    "timestamp": 1672314797000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/humu.22768"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2015,
+        3,
+        26
+      ]
+    ]
+  },
+  "references-count": 45,
+  "journal-issue": {
+    "issue": "5",
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          5
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1002/humu.22768"
+  ],
+  "URL": "http://dx.doi.org/10.1002/humu.22768",
+  "relation": {},
+  "ISSN": [
+    "1059-7794",
+    "1098-1004"
+  ],
+  "subject": [],
+  "container-title-short": "Human Mutation",
+  "published": {
+    "date-parts": [
+      [
+        2015,
+        3,
+        26
+      ]
+    ]
+  }
+}

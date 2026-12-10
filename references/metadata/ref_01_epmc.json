@@ -1,0 +1,1583 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/eurheartj/ehad194\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "37622657",
+        "source": "MED",
+        "pmid": "37622657",
+        "doi": "10.1093/eurheartj/ehad194",
+        "title": "2023 ESC Guidelines for the management of cardiomyopathies.",
+        "authorString": "Arbelo E, Protonotarios A, Gimeno JR, Arbustini E, Barriales-Villa R, Basso C, Bezzina CR, Biagini E, Blom NA, de Boer RA, De Winter T, Elliott PM, Flather M, Garcia-Pavia P, Haugaa KH, Ingles J, Jurcut RO, Klaassen S, Limongelli G, Loeys B, Mogensen J, Olivotto I, Pantazis A, Sharma S, Van Tintelen JP, Ware JS, Kaski JP, ESC Scientific Document Group.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Arbelo E",
+              "lastName": "Arbelo",
+              "firstName": "Elena",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0424-6393"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Chairperson) (Spain)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Protonotarios A",
+              "lastName": "Protonotarios",
+              "firstName": "Alexandros",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8595-7212"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Task Force Co-ordinator) (United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gimeno JR",
+              "lastName": "Gimeno",
+              "firstName": "Juan R",
+              "initials": "JR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5818-1754"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Task Force Co-ordinator) (Spain)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Arbustini E",
+              "lastName": "Arbustini",
+              "firstName": "Eloisa",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2948-7994"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Italy)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Barriales-Villa R",
+              "lastName": "Barriales-Villa",
+              "firstName": "Roberto",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6721-3487"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Spain)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Basso C",
+              "lastName": "Basso",
+              "firstName": "Cristina",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0195-9753"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Italy)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bezzina CR",
+              "lastName": "Bezzina",
+              "firstName": "Connie R",
+              "initials": "CR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0633-3514"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Netherlands)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Biagini E",
+              "lastName": "Biagini",
+              "firstName": "Elena",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0295-0440"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Italy)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Blom NA",
+              "lastName": "Blom",
+              "firstName": "Nico A",
+              "initials": "NA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Netherlands)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "de Boer RA",
+              "lastName": "de Boer",
+              "firstName": "Rudolf A",
+              "initials": "RA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4775-9140"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Netherlands)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "De Winter T",
+              "lastName": "De Winter",
+              "firstName": "Tim",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Belgium)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Elliott PM",
+              "lastName": "Elliott",
+              "firstName": "Perry M",
+              "initials": "PM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3383-3984"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Flather M",
+              "lastName": "Flather",
+              "firstName": "Marcus",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5644-3116"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Garcia-Pavia P",
+              "lastName": "Garcia-Pavia",
+              "firstName": "Pablo",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5470-2257"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Spain)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Haugaa KH",
+              "lastName": "Haugaa",
+              "firstName": "Kristina H",
+              "initials": "KH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4900-0453"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Sweden)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ingles J",
+              "lastName": "Ingles",
+              "firstName": "Jodie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4846-7676"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Australia)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jurcut RO",
+              "lastName": "Jurcut",
+              "firstName": "Ruxandra Oana",
+              "initials": "RO",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3438-2612"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Romania)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Klaassen S",
+              "lastName": "Klaassen",
+              "firstName": "Sabine",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5925-9912"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Germany)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Limongelli G",
+              "lastName": "Limongelli",
+              "firstName": "Giuseppe",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8291-9517"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Italy)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Loeys B",
+              "lastName": "Loeys",
+              "firstName": "Bart",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3703-9518"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Belgium)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mogensen J",
+              "lastName": "Mogensen",
+              "firstName": "Jens",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8813-573X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Denmark)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Olivotto I",
+              "lastName": "Olivotto",
+              "firstName": "Iacopo",
+              "initials": "I",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1751-9266"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Italy)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pantazis A",
+              "lastName": "Pantazis",
+              "firstName": "Antonis",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5952-6187"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sharma S",
+              "lastName": "Sharma",
+              "firstName": "Sanjay",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3630-6138"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Van Tintelen JP",
+              "lastName": "Van Tintelen",
+              "firstName": "J Peter",
+              "initials": "JP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3854-6749"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Netherlands)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaski JP",
+              "lastName": "Kaski",
+              "firstName": "Juan Pablo",
+              "initials": "JP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0014-9927"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "(Chairperson) (United Kingdom)."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "ESC Scientific Document Group"
+            }
+          ]
+        },
+        "investigatorList": {
+          "investigator": [
+            {
+              "fullName": "Charron P",
+              "lastName": "Charron",
+              "firstName": "Philippe",
+              "initials": "P"
+            },
+            {
+              "fullName": "Imazio M",
+              "lastName": "Imazio",
+              "firstName": "Massimo",
+              "initials": "M"
+            },
+            {
+              "fullName": "Abdelhamid M",
+              "lastName": "Abdelhamid",
+              "firstName": "Magdy",
+              "initials": "M"
+            },
+            {
+              "fullName": "Aboyans V",
+              "lastName": "Aboyans",
+              "firstName": "Victor",
+              "initials": "V"
+            },
+            {
+              "fullName": "Arad M",
+              "lastName": "Arad",
+              "firstName": "Michael",
+              "initials": "M"
+            },
+            {
+              "fullName": "Asselbergs FW",
+              "lastName": "Asselbergs",
+              "firstName": "Folkert W",
+              "initials": "FW"
+            },
+            {
+              "fullName": "Asteggiano R",
+              "lastName": "Asteggiano",
+              "firstName": "Riccardo",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2273-7228"
+              }
+            },
+            {
+              "fullName": "Bilinska Z",
+              "lastName": "Bilinska",
+              "firstName": "Zofia",
+              "initials": "Z"
+            },
+            {
+              "fullName": "Bonnet D",
+              "lastName": "Bonnet",
+              "firstName": "Damien",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8722-5805"
+              }
+            },
+            {
+              "fullName": "Bundgaard H",
+              "lastName": "Bundgaard",
+              "firstName": "Henning",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0563-7049"
+              }
+            },
+            {
+              "fullName": "Cardim NM",
+              "lastName": "Cardim",
+              "firstName": "Nuno Miguel",
+              "initials": "NM"
+            },
+            {
+              "fullName": "Čelutkienė J",
+              "lastName": "Čelutkienė",
+              "firstName": "Jelena",
+              "initials": "J"
+            },
+            {
+              "fullName": "Cikes M",
+              "lastName": "Cikes",
+              "firstName": "Maja",
+              "initials": "M"
+            },
+            {
+              "fullName": "De Ferrari GM",
+              "lastName": "De Ferrari",
+              "firstName": "Gaetano Maria",
+              "initials": "GM"
+            },
+            {
+              "fullName": "Dusi V",
+              "lastName": "Dusi",
+              "firstName": "Veronica",
+              "initials": "V"
+            },
+            {
+              "fullName": "Falk V",
+              "lastName": "Falk",
+              "firstName": "Volkmar",
+              "initials": "V"
+            },
+            {
+              "fullName": "Fauchier L",
+              "lastName": "Fauchier",
+              "firstName": "Laurent",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9267-1658"
+              }
+            },
+            {
+              "fullName": "Gandjbakhch E",
+              "lastName": "Gandjbakhch",
+              "firstName": "Estelle",
+              "initials": "E"
+            },
+            {
+              "fullName": "Heliö T",
+              "lastName": "Heliö",
+              "firstName": "Tiina",
+              "initials": "T"
+            },
+            {
+              "fullName": "Koskinas K",
+              "lastName": "Koskinas",
+              "firstName": "Konstantinos",
+              "initials": "K"
+            },
+            {
+              "fullName": "Kotecha D",
+              "lastName": "Kotecha",
+              "firstName": "Dipak",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2570-9812"
+              }
+            },
+            {
+              "fullName": "Landmesser U",
+              "lastName": "Landmesser",
+              "firstName": "Ulf",
+              "initials": "U"
+            },
+            {
+              "fullName": "Lazaros G",
+              "lastName": "Lazaros",
+              "firstName": "George",
+              "initials": "G"
+            },
+            {
+              "fullName": "Lewis BS",
+              "lastName": "Lewis",
+              "firstName": "Basil S",
+              "initials": "BS"
+            },
+            {
+              "fullName": "Linhart A",
+              "lastName": "Linhart",
+              "firstName": "Ales",
+              "initials": "A"
+            },
+            {
+              "fullName": "Løchen ML",
+              "lastName": "Løchen",
+              "firstName": "Maja-Lisa",
+              "initials": "ML"
+            },
+            {
+              "fullName": "Meder B",
+              "lastName": "Meder",
+              "firstName": "Benjamin",
+              "initials": "B"
+            },
+            {
+              "fullName": "Mindham R",
+              "lastName": "Mindham",
+              "firstName": "Richard",
+              "initials": "R"
+            },
+            {
+              "fullName": "Moon J",
+              "lastName": "Moon",
+              "firstName": "James",
+              "initials": "J"
+            },
+            {
+              "fullName": "Nielsen JC",
+              "lastName": "Nielsen",
+              "firstName": "Jens Cosedis",
+              "initials": "JC"
+            },
+            {
+              "fullName": "Petersen S",
+              "lastName": "Petersen",
+              "firstName": "Steffen",
+              "initials": "S"
+            },
+            {
+              "fullName": "Prescott E",
+              "lastName": "Prescott",
+              "firstName": "Eva",
+              "initials": "E"
+            },
+            {
+              "fullName": "Sheppard MN",
+              "lastName": "Sheppard",
+              "firstName": "Mary N",
+              "initials": "MN"
+            },
+            {
+              "fullName": "Sinagra G",
+              "lastName": "Sinagra",
+              "firstName": "Gianfranco",
+              "initials": "G"
+            },
+            {
+              "fullName": "Sitges M",
+              "lastName": "Sitges",
+              "firstName": "Marta",
+              "initials": "M"
+            },
+            {
+              "fullName": "Tfelt-Hansen J",
+              "lastName": "Tfelt-Hansen",
+              "firstName": "Jacob",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3895-9316"
+              }
+            },
+            {
+              "fullName": "Touyz R",
+              "lastName": "Touyz",
+              "firstName": "Rhian",
+              "initials": "R"
+            },
+            {
+              "fullName": "Veltrop R",
+              "lastName": "Veltrop",
+              "firstName": "Rogier",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1386-820X"
+              }
+            },
+            {
+              "fullName": "Veselka J",
+              "lastName": "Veselka",
+              "firstName": "Josef",
+              "initials": "J"
+            },
+            {
+              "fullName": "Wahbi K",
+              "lastName": "Wahbi",
+              "firstName": "Karim",
+              "initials": "K"
+            },
+            {
+              "fullName": "Wilde A",
+              "lastName": "Wilde",
+              "firstName": "Arthur",
+              "initials": "A"
+            },
+            {
+              "fullName": "Zeppenfeld K",
+              "lastName": "Zeppenfeld",
+              "firstName": "Katja",
+              "initials": "K"
+            },
+            {
+              "fullName": "Kichou B",
+              "lastName": "Kichou",
+              "firstName": "Brahim",
+              "initials": "B"
+            },
+            {
+              "fullName": "Sisakian H",
+              "lastName": "Sisakian",
+              "firstName": "Hamayak",
+              "initials": "H"
+            },
+            {
+              "fullName": "Scherr D",
+              "lastName": "Scherr",
+              "firstName": "Daniel",
+              "initials": "D"
+            },
+            {
+              "fullName": "Gerber B",
+              "lastName": "Gerber",
+              "firstName": "Bernhard",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1708-8558"
+              }
+            },
+            {
+              "fullName": "Džubur A",
+              "lastName": "Džubur",
+              "firstName": "Alen",
+              "initials": "A"
+            },
+            {
+              "fullName": "Gospodinova M",
+              "lastName": "Gospodinova",
+              "firstName": "Mariana",
+              "initials": "M"
+            },
+            {
+              "fullName": "Planinc I",
+              "lastName": "Planinc",
+              "firstName": "Ivo",
+              "initials": "I"
+            },
+            {
+              "fullName": "Moustra HH",
+              "lastName": "Moustra",
+              "firstName": "Hera Heracleous",
+              "initials": "HH"
+            },
+            {
+              "fullName": "Zemánek D",
+              "lastName": "Zemánek",
+              "firstName": "David",
+              "initials": "D"
+            },
+            {
+              "fullName": "Jensen MSK",
+              "lastName": "Jensen",
+              "firstName": "Morten Steen Kvistholm",
+              "initials": "MSK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1144-4603"
+              }
+            },
+            {
+              "fullName": "Samir A",
+              "lastName": "Samir",
+              "firstName": "Ahmad",
+              "initials": "A"
+            },
+            {
+              "fullName": "Palm K",
+              "lastName": "Palm",
+              "firstName": "Kairit",
+              "initials": "K"
+            },
+            {
+              "fullName": "Heliö T",
+              "lastName": "Heliö",
+              "firstName": "Tiina",
+              "initials": "T"
+            },
+            {
+              "fullName": "Wahbi K",
+              "lastName": "Wahbi",
+              "firstName": "Karim",
+              "initials": "K"
+            },
+            {
+              "fullName": "Schulze-Bahr E",
+              "lastName": "Schulze-Bahr",
+              "firstName": "Eric",
+              "initials": "E"
+            },
+            {
+              "fullName": "Haralambos V",
+              "lastName": "Haralambos",
+              "firstName": "Vlachopoulos",
+              "initials": "V"
+            },
+            {
+              "fullName": "Sepp R",
+              "lastName": "Sepp",
+              "firstName": "Róbert",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4964-1661"
+              }
+            },
+            {
+              "fullName": "Aðalsteinsdóttir B",
+              "lastName": "Aðalsteinsdóttir",
+              "firstName": "Berglind",
+              "initials": "B"
+            },
+            {
+              "fullName": "Ward D",
+              "lastName": "Ward",
+              "firstName": "Deirdre",
+              "initials": "D"
+            },
+            {
+              "fullName": "Blich M",
+              "lastName": "Blich",
+              "firstName": "Miry",
+              "initials": "M"
+            },
+            {
+              "fullName": "Sinagra G",
+              "lastName": "Sinagra",
+              "firstName": "Gianfranco",
+              "initials": "G"
+            },
+            {
+              "fullName": "Poniku A",
+              "lastName": "Poniku",
+              "firstName": "Afrim",
+              "initials": "A"
+            },
+            {
+              "fullName": "Lunegova O",
+              "lastName": "Lunegova",
+              "firstName": "Olga",
+              "initials": "O"
+            },
+            {
+              "fullName": "Rudzitis A",
+              "lastName": "Rudzitis",
+              "firstName": "Ainars",
+              "initials": "A"
+            },
+            {
+              "fullName": "Kassab R",
+              "lastName": "Kassab",
+              "firstName": "Roland",
+              "initials": "R"
+            },
+            {
+              "fullName": "Barysienė J",
+              "lastName": "Barysienė",
+              "firstName": "Jūratė",
+              "initials": "J"
+            },
+            {
+              "fullName": "Huijnen S",
+              "lastName": "Huijnen",
+              "firstName": "Steve",
+              "initials": "S"
+            },
+            {
+              "fullName": "Felice T",
+              "lastName": "Felice",
+              "firstName": "Tiziana",
+              "initials": "T"
+            },
+            {
+              "fullName": "Vataman E",
+              "lastName": "Vataman",
+              "firstName": "Eleonora",
+              "initials": "E"
+            },
+            {
+              "fullName": "Pavlovic N",
+              "lastName": "Pavlovic",
+              "firstName": "Nikola",
+              "initials": "N"
+            },
+            {
+              "fullName": "Doghmi N",
+              "lastName": "Doghmi",
+              "firstName": "Nawal",
+              "initials": "N"
+            },
+            {
+              "fullName": "Asselbergs FW",
+              "lastName": "Asselbergs",
+              "firstName": "Folkert W",
+              "initials": "FW"
+            },
+            {
+              "fullName": "Kostovska ES",
+              "lastName": "Kostovska",
+              "firstName": "Elizabeta Srbinovska",
+              "initials": "ES"
+            },
+            {
+              "fullName": "Almaas VM",
+              "lastName": "Almaas",
+              "firstName": "Vibeke Marie",
+              "initials": "VM"
+            },
+            {
+              "fullName": "Biernacka EK",
+              "lastName": "Biernacka",
+              "firstName": "Elżbieta Katarzyna",
+              "initials": "EK"
+            },
+            {
+              "fullName": "Brito D",
+              "lastName": "Brito",
+              "firstName": "Dulce",
+              "initials": "D"
+            },
+            {
+              "fullName": "Rosca M",
+              "lastName": "Rosca",
+              "firstName": "Monica",
+              "initials": "M"
+            },
+            {
+              "fullName": "Zavatta M",
+              "lastName": "Zavatta",
+              "firstName": "Marco",
+              "initials": "M"
+            },
+            {
+              "fullName": "Ristic A",
+              "lastName": "Ristic",
+              "firstName": "Arsen",
+              "initials": "A"
+            },
+            {
+              "fullName": "Goncalvesová E",
+              "lastName": "Goncalvesová",
+              "firstName": "Eva",
+              "initials": "E"
+            },
+            {
+              "fullName": "Šinkovec M",
+              "lastName": "Šinkovec",
+              "firstName": "Matjaž",
+              "initials": "M"
+            },
+            {
+              "fullName": "Cañadas-Godoy V",
+              "lastName": "Cañadas-Godoy",
+              "firstName": "Victoria",
+              "initials": "V"
+            },
+            {
+              "fullName": "Platonov PG",
+              "lastName": "Platonov",
+              "firstName": "Pyotr G",
+              "initials": "PG"
+            },
+            {
+              "fullName": "Saguner AM",
+              "lastName": "Saguner",
+              "firstName": "Ardan M",
+              "initials": "AM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1896-0803"
+              }
+            },
+            {
+              "fullName": "Saadi ARA",
+              "lastName": "Saadi",
+              "firstName": "Ahmad Rasheed Al",
+              "initials": "ARA"
+            },
+            {
+              "fullName": "Kammoun I",
+              "lastName": "Kammoun",
+              "firstName": "Ikram",
+              "initials": "I"
+            },
+            {
+              "fullName": "Celik A",
+              "lastName": "Celik",
+              "firstName": "Ahmet",
+              "initials": "A"
+            },
+            {
+              "fullName": "Nesukay E",
+              "lastName": "Nesukay",
+              "firstName": "Elena",
+              "initials": "E"
+            },
+            {
+              "fullName": "Abdullaev T",
+              "lastName": "Abdullaev",
+              "firstName": "Timur",
+              "initials": "T"
+            },
+            {
+              "fullName": "Prescott E",
+              "lastName": "Prescott",
+              "firstName": "Eva",
+              "initials": "E"
+            },
+            {
+              "fullName": "James S",
+              "lastName": "James",
+              "firstName": "Stefan",
+              "initials": "S"
+            },
+            {
+              "fullName": "Arbelo E",
+              "lastName": "Arbelo",
+              "firstName": "Elena",
+              "initials": "E"
+            },
+            {
+              "fullName": "Baigent C",
+              "lastName": "Baigent",
+              "firstName": "Colin",
+              "initials": "C"
+            },
+            {
+              "fullName": "Borger MA",
+              "lastName": "Borger",
+              "firstName": "Michael A",
+              "initials": "MA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1046-1364"
+              }
+            },
+            {
+              "fullName": "Buccheri S",
+              "lastName": "Buccheri",
+              "firstName": "Sergio",
+              "initials": "S"
+            },
+            {
+              "fullName": "Ibanez B",
+              "lastName": "Ibanez",
+              "firstName": "Borja",
+              "initials": "B"
+            },
+            {
+              "fullName": "Køber L",
+              "lastName": "Køber",
+              "firstName": "Lars",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6635-1466"
+              }
+            },
+            {
+              "fullName": "Koskinas KC",
+              "lastName": "Koskinas",
+              "firstName": "Konstantinos C",
+              "initials": "KC"
+            },
+            {
+              "fullName": "McEvoy JW",
+              "lastName": "McEvoy",
+              "firstName": "John William",
+              "initials": "JW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6530-5479"
+              }
+            },
+            {
+              "fullName": "Mihaylova B",
+              "lastName": "Mihaylova",
+              "firstName": "Borislava",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0951-1304"
+              }
+            },
+            {
+              "fullName": "Mindham R",
+              "lastName": "Mindham",
+              "firstName": "Richard",
+              "initials": "R"
+            },
+            {
+              "fullName": "Neubeck L",
+              "lastName": "Neubeck",
+              "firstName": "Lis",
+              "initials": "L"
+            },
+            {
+              "fullName": "Nielsen JC",
+              "lastName": "Nielsen",
+              "firstName": "Jens Cosedis",
+              "initials": "JC"
+            },
+            {
+              "fullName": "Pasquet A",
+              "lastName": "Pasquet",
+              "firstName": "Agnes",
+              "initials": "A"
+            },
+            {
+              "fullName": "Rakisheva A",
+              "lastName": "Rakisheva",
+              "firstName": "Amina",
+              "initials": "A"
+            },
+            {
+              "fullName": "Rocca B",
+              "lastName": "Rocca",
+              "firstName": "Bianca",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8304-6423"
+              }
+            },
+            {
+              "fullName": "Rossello X",
+              "lastName": "Rossello",
+              "firstName": "Xavier",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6783-8463"
+              }
+            },
+            {
+              "fullName": "Vaartjes I",
+              "lastName": "Vaartjes",
+              "firstName": "Ilonca",
+              "initials": "I"
+            },
+            {
+              "fullName": "Vrints C",
+              "lastName": "Vrints",
+              "firstName": "Christiaan",
+              "initials": "C"
+            },
+            {
+              "fullName": "Witkowski A",
+              "lastName": "Witkowski",
+              "firstName": "Adam",
+              "initials": "A"
+            },
+            {
+              "fullName": "Zeppenfeld K",
+              "lastName": "Zeppenfeld",
+              "firstName": "Katja",
+              "initials": "K"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5644-3116"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5818-1754"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5925-9912"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5952-6187"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6530-5479"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6783-8463"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8304-6423"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8595-7212"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0014-9927"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0195-9753"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0563-7049"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0633-3514"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0951-1304"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1386-820X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1692-8669"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2273-7228"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2570-9812"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3438-2612"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3630-6138"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4775-9140"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4846-7676"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4900-0453"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5470-2257"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6635-1466"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6721-3487"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8291-9517"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8722-5805"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8813-573X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9267-1658"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0295-0440"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0424-6393"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1046-1364"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1116-5284"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1144-4603"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1708-8558"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1751-9266"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1896-0803"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2948-7994"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3383-3984"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3703-9518"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3854-6749"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3895-9316"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4964-1661"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "37",
+          "volume": "44",
+          "journalIssueId": 3640727,
+          "dateOfPublication": "2023 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "Eur Heart J",
+            "title": "European heart journal",
+            "essn": "1522-9645",
+            "issn": "0195-668X",
+            "isoabbreviation": "Eur Heart J",
+            "nlmid": "8006263"
+          },
+          "printPublicationDate": "2023-10-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "3503-3626",
+        "affiliation": "(Chairperson) (Spain).",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/T024062/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Arrhythmogenic Right Ventricular Dysplasia"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Death, Sudden, Cardiac"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Defibrillators, Implantable"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Genetics",
+            "Pregnancy",
+            "Screening",
+            "Management",
+            "Diagnosis",
+            "Arrhythmia",
+            "Sports",
+            "Dilated cardiomyopathy",
+            "hypertrophic cardiomyopathy",
+            "Risk stratification",
+            "Guidelines",
+            "Genetic Counselling",
+            "Genetic Testing",
+            "Implantable Cardioverter Defibrillator",
+            "Sudden Cardiac Death",
+            "Cardiomyopathies",
+            "Restrictive Cardiomyopathy",
+            "Arrhythmogenic Right Ventricular Cardiomyopathy",
+            "Multimodality Imaging",
+            "Non-dilated Left Ventricular Cardiomyopathy"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://academic.oup.com/eurheartj/article-pdf/44/37/3503/51823773/ehad194.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/eurheartj/ehad194"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "42605809",
+              "reference": "Eur Heart J. 2026 Aug 17:ehag645. doi: 10.1093/eurheartj/ehag645.",
+              "type": "Erratum in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 2247,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "N",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2023-10-23",
+        "dateOfCreation": "2023-08-25",
+        "dateOfRevision": "2026-08-17",
+        "firstPublicationDate": "2023-10-01",
+        "firstIndexDate": "2023-08-26",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3006 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:40:01Z",
+    "timestamp": 1794739201244,
+    "version": "4.9.1"
+  },
+  "reference-count": 52,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "7809",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            27
+          ]
+        ],
+        "date-time": "2020-05-27T00:00:00Z",
+        "timestamp": 1590537600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            27
+          ]
+        ],
+        "date-time": "2020-05-27T00:00:00Z",
+        "timestamp": 1590537600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        28
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Genetic variants that inactivate protein-coding genes are a powerful source of information about the phenotypic consequences of gene disruption: genes that are crucial for the function of an organism will be depleted of such variants in natural populations, whereas non-essential genes will tolerate their accumulation. However, predicted loss-of-function variants are enriched for annotation errors, and tend to be found at extremely low frequencies, so their analysis requires careful variant annotation and very large sample sizes\n                    <jats:sup>1</jats:sup>\n                    . Here we describe the aggregation of 125,748 exomes and 15,708 genomes from human sequencing studies into the Genome Aggregation Database (gnomAD). We identify 443,769 high-confidence predicted loss-of-function variants in this cohort after filtering for artefacts caused by sequencing and annotation errors. Using an improved model of human mutation rates, we classify human protein-coding genes along a spectrum that represents tolerance to inactivation, validate this classification using data from model organisms and engineered human cells, and show that it can be used to improve the power of gene discovery for both common and rare diseases.\n                  </jats:p>",
+  "DOI": "10.1038/s41586-020-2308-7",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        27
+      ]
+    ],
+    "date-time": "2020-05-27T12:02:53Z",
+    "timestamp": 1590580973000
+  },
+  "page": "434-443",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 9650,
+  "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+  "prefix": "10.1038",
+  "volume": "581",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2878-4671",
+      "authenticated-orcid": false,
+      "given": "Konrad J.",
+      "family": "Karczewski",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3039-8895",
+      "authenticated-orcid": false,
+      "given": "Laurent C.",
+      "family": "Francioli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Grace",
+      "family": "Tiao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Beryl B.",
+      "family": "Cummings",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9713-6200",
+      "authenticated-orcid": false,
+      "given": "Jessica",
+      "family": "Alföldi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9110-5830",
+      "authenticated-orcid": false,
+      "given": "Qingbo",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1268-9995",
+      "authenticated-orcid": false,
+      "given": "Ryan L.",
+      "family": "Collins",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kristen M.",
+      "family": "Laricchia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Ganna",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel P.",
+      "family": "Birnbaum",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laura D.",
+      "family": "Gauthier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Harrison",
+      "family": "Brand",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Solomonson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicholas A.",
+      "family": "Watts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel",
+      "family": "Rhodes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Moriel",
+      "family": "Singer-Berk",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eleina M.",
+      "family": "England",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eleanor G.",
+      "family": "Seaby",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jack A.",
+      "family": "Kosmicki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8422-6530",
+      "authenticated-orcid": false,
+      "given": "Raymond K.",
+      "family": "Walters",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Katherine",
+      "family": "Tashman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7002-2868",
+      "authenticated-orcid": false,
+      "given": "Yossi",
+      "family": "Farjoun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eric",
+      "family": "Banks",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Timothy",
+      "family": "Poterba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Arcturus",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cotton",
+      "family": "Seed",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicola",
+      "family": "Whiffin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jessica X.",
+      "family": "Chong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1704-3352",
+      "authenticated-orcid": false,
+      "given": "Kaitlin E.",
+      "family": "Samocha",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emma",
+      "family": "Pierce-Hoffman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zachary",
+      "family": "Zappala",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6418-9592",
+      "authenticated-orcid": false,
+      "given": "Anne H.",
+      "family": "O’Donnell-Luria",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eric Vallabh",
+      "family": "Minikel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ben",
+      "family": "Weisburd",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Monkol",
+      "family": "Lek",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6110-5880",
+      "authenticated-orcid": false,
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Vittal",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1043-4756",
+      "authenticated-orcid": false,
+      "given": "Irina M.",
+      "family": "Armean",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Louis",
+      "family": "Bergelson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kristian",
+      "family": "Cibulskis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kristen M.",
+      "family": "Connolly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Miguel",
+      "family": "Covarrubias",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stacey",
+      "family": "Donnelly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven",
+      "family": "Ferriera",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stacey",
+      "family": "Gabriel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jeff",
+      "family": "Gentry",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Namrata",
+      "family": "Gupta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Thibault",
+      "family": "Jeandet",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Diane",
+      "family": "Kaplan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Llanwarne",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ruchi",
+      "family": "Munshi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sam",
+      "family": "Novod",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nikelle",
+      "family": "Petrillo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Roazen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Valentin",
+      "family": "Ruano-Rubio",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Saltzman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Molly",
+      "family": "Schleicher",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jose",
+      "family": "Soto",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kathleen",
+      "family": "Tibbetts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Charlotte",
+      "family": "Tolonen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gordon",
+      "family": "Wade",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2889-0992",
+      "authenticated-orcid": false,
+      "given": "Michael E.",
+      "family": "Talkowski",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "name": "Genome Aggregation Database Consortium",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos A.",
+      "family": "Aguilar Salinas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tariq",
+      "family": "Ahmad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christine M.",
+      "family": "Albert",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Diego",
+      "family": "Ardissino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gil",
+      "family": "Atzmon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John",
+      "family": "Barnard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laurent",
+      "family": "Beaugerie",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emelia J.",
+      "family": "Benjamin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michael",
+      "family": "Boehnke",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lori L.",
+      "family": "Bonnycastle",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Erwin P.",
+      "family": "Bottinger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Donald W.",
+      "family": "Bowden",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew J.",
+      "family": "Bown",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John C.",
+      "family": "Chambers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Juliana C.",
+      "family": "Chan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel",
+      "family": "Chasman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Judy",
+      "family": "Cho",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mina K.",
+      "family": "Chung",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bruce",
+      "family": "Cohen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Adolfo",
+      "family": "Correa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dana",
+      "family": "Dabelea",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark J.",
+      "family": "Daly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dawood",
+      "family": "Darbar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ravindranath",
+      "family": "Duggirala",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Josée",
+      "family": "Dupuis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick T.",
+      "family": "Ellinor",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roberto",
+      "family": "Elosua",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jeanette",
+      "family": "Erdmann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tõnu",
+      "family": "Esko",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Martti",
+      "family": "Färkkilä",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jose",
+      "family": "Florez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andre",
+      "family": "Franke",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gad",
+      "family": "Getz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Benjamin",
+      "family": "Glaser",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stephen J.",
+      "family": "Glatt",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Goldstein",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Clicerio",
+      "family": "Gonzalez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leif",
+      "family": "Groop",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Haiman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Craig",
+      "family": "Hanis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Harms",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mikko",
+      "family": "Hiltunen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matti M.",
+      "family": "Holi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christina M.",
+      "family": "Hultman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mikko",
+      "family": "Kallela",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jaakko",
+      "family": "Kaprio",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sekar",
+      "family": "Kathiresan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bong-Jo",
+      "family": "Kim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Young Jin",
+      "family": "Kim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "George",
+      "family": "Kirov",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jaspal",
+      "family": "Kooner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Seppo",
+      "family": "Koskinen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Harlan M.",
+      "family": "Krumholz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Subra",
+      "family": "Kugathasan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Soo Heon",
+      "family": "Kwak",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Markku",
+      "family": "Laakso",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Terho",
+      "family": "Lehtimäki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ruth J. F.",
+      "family": "Loos",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven A.",
+      "family": "Lubitz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ronald C. W.",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel G.",
+      "family": "MacArthur",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jaume",
+      "family": "Marrugat",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kari M.",
+      "family": "Mattila",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven",
+      "family": "McCarroll",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark I.",
+      "family": "McCarthy",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dermot",
+      "family": "McGovern",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ruth",
+      "family": "McPherson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James B.",
+      "family": "Meigs",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olle",
+      "family": "Melander",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andres",
+      "family": "Metspalu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Benjamin M.",
+      "family": "Neale",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Peter M.",
+      "family": "Nilsson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michael C.",
+      "family": "O’Donovan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dost",
+      "family": "Ongur",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lorena",
+      "family": "Orozco",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michael J.",
+      "family": "Owen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Colin N. A.",
+      "family": "Palmer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Aarno",
+      "family": "Palotie",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kyong Soo",
+      "family": "Park",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos",
+      "family": "Pato",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ann E.",
+      "family": "Pulver",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nazneen",
+      "family": "Rahman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anne M.",
+      "family": "Remes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John D.",
+      "family": "Rioux",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Samuli",
+      "family": "Ripatti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dan M.",
+      "family": "Roden",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Danish",
+      "family": "Saleheen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Veikko",
+      "family": "Salomaa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nilesh J.",
+      "family": "Samani",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jeremiah",
+      "family": "Scharf",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Heribert",
+      "family": "Schunkert",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Moore B.",
+      "family": "Shoemaker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pamela",
+      "family": "Sklar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hilkka",
+      "family": "Soininen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Harry",
+      "family": "Sokol",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tim",
+      "family": "Spector",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick F.",
+      "family": "Sullivan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jaana",
+      "family": "Suvisaari",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "E. Shyong",
+      "family": "Tai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yik Ying",
+      "family": "Teo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tuomi",
+      "family": "Tiinamaija",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ming",
+      "family": "Tsuang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dan",
+      "family": "Turner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Teresa",
+      "family": "Tusie-Luna",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Erkki",
+      "family": "Vartiainen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Marquis P.",
+      "family": "Vawter",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hugh",
+      "family": "Watkins",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rinse K.",
+      "family": "Weersma",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Maija",
+      "family": "Wessman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James G.",
+      "family": "Wilson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ramnik J.",
+      "family": "Xavier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1513-6077",
+      "authenticated-orcid": false,
+      "given": "Benjamin M.",
+      "family": "Neale",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark J.",
+      "family": "Daly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5771-2290",
+      "authenticated-orcid": false,
+      "given": "Daniel G.",
+      "family": "MacArthur",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        27
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2308_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "823",
+      "DOI": "10.1126/science.1215040",
+      "volume": "335",
+      "author": "DG MacArthur",
+      "year": "2012",
+      "unstructured": "MacArthur, D. G. et al. A systematic survey of loss-of-function variants in human protein-coding genes. Science 335, 823–828 (2012).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "2308_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "662",
+      "DOI": "10.1038/nrg3745",
+      "volume": "15",
+      "author": "K Schneeberger",
+      "year": "2014",
+      "unstructured": "Schneeberger, K. Using next-generation sequencing to isolate mutant genes from forward genetic screens. Nat. Rev. Genet. 15, 662–676 (2014).",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "2308_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "38",
+      "DOI": "10.1038/nrd987",
+      "volume": "2",
+      "author": "BP Zambrowicz",
+      "year": "2003",
+      "unstructured": "Zambrowicz, B. P. & Sands, A. T. Knockouts model the 100 best-selling drugs—will they model the next 100? Nat. Rev. Drug Discov. 2, 38–51 (2003).",
+      "journal-title": "Nat. Rev. Drug Discov."
+    },
+    {
+      "key": "2308_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "volume": "536",
+      "author": "M Lek",
+      "year": "2016",
+      "unstructured": "Lek, M. et al. Analysis of protein-coding genetic variation in 60,706 humans. Nature 536, 285–291 (2016).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "199",
+      "DOI": "10.1016/j.ajhg.2015.06.009",
+      "volume": "97",
+      "author": "JX Chong",
+      "year": "2015",
+      "unstructured": "Chong, J. X. et al. The genetic basis of mendelian phenotypes: discoveries, challenges, and opportunities. Am. J. Hum. Genet. 97, 199–215 (2015).",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "2308_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "1264",
+      "DOI": "10.1056/NEJMoa054013",
+      "volume": "354",
+      "author": "JC Cohen",
+      "year": "2006",
+      "unstructured": "Cohen, J. C., Boerwinkle, E., Mosley, T. H., Jr & Hobbs, H. H. Sequence variations in PCSK9, low LDL, and protection against coronary heart disease. N. Engl. J. Med. 354, 1264–1272 (2006).",
+      "journal-title": "N. Engl. J. Med."
+    },
+    {
+      "key": "2308_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "944",
+      "DOI": "10.1038/ng.3050",
+      "volume": "46",
+      "author": "KE Samocha",
+      "year": "2014",
+      "unstructured": "Samocha, K. E. et al. A framework for the interpretation of de novo mutation in human disease. Nat. Genet. 46, 944–950 (2014).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1003709",
+      "DOI": "10.1371/journal.pgen.1003709",
+      "volume": "9",
+      "author": "S Petrovski",
+      "year": "2013",
+      "unstructured": "Petrovski, S., Wang, Q., Heinzen, E. L., Allen, A. S. & Goldstein, D. B. Genic intolerance to functional variation and the interpretation of personal genomes. PLoS Genet. 9, e1003709 (2013).",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "2308_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "806",
+      "DOI": "10.1038/ng.3831",
+      "volume": "49",
+      "author": "CA Cassa",
+      "year": "2017",
+      "unstructured": "Cassa, C. A. et al. Estimating the selective effects of heterozygous protein-truncating variants from human exome data. Nat. Genet. 49, 806–810 (2017).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1005492",
+      "DOI": "10.1371/journal.pgen.1005492",
+      "volume": "11",
+      "author": "S Petrovski",
+      "year": "2015",
+      "unstructured": "Petrovski, S. et al. The intolerance of regulatory sequence to genetic variation predicts gene dosage sensitivity. PLoS Genet. 11, e1005492 (2015).",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "2308_CR11",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Collins, R. L. et al. A structural variation reference for medical and population genetics. Nature https://doi.org/10.1038/s41586-020-2287-8 (2020).",
+      "DOI": "10.1038/s41586-020-2287-8"
+    },
+    {
+      "key": "2308_CR12",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Minikel, E. V. et al. Evaluating drug targets through human loss-of-function genetic variation. Nature https://doi.org/10.1038/s41586-020-2267-z (2020).",
+      "DOI": "10.1038/s41586-020-2267-z"
+    },
+    {
+      "key": "2308_CR13",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Whiffin, N. et al. The effect of LRRK2 loss-of-function variants in humans. Nature Med. https://doi.org/10.1038/s41591-020-0893-5 (2020).",
+      "DOI": "10.1038/s41591-020-0893-5"
+    },
+    {
+      "key": "2308_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "204",
+      "DOI": "10.1038/nature24277",
+      "volume": "550",
+      "author": "GTEx Consortium",
+      "year": "2017",
+      "unstructured": "GTEx Consortium. Genetic effects on gene expression across human tissues. Nature 550, 204–213 (2017).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR15",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Cummings, B. B. et al. Transcript expression-aware annotation improves rare variant interpretation. Nature https://doi.org/10.1038/s41586-020-2329-2 (2020).",
+      "DOI": "10.1038/s41586-020-2329-2"
+    },
+    {
+      "key": "2308_CR16",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Wang, Q. et al. Landscape of multi-nucleotide variants in 125,748 human exomes and 15,708 genomes. Nat. Commun. https://doi.org/10.1038/s41467-019-12438-5 (2020).",
+      "DOI": "10.1038/s41467-019-12438-5"
+    },
+    {
+      "key": "2308_CR17",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Whiffin, N. et al. Characterising the loss-of-function impact of 5′ untranslated region variants in whole genome sequence data from 15,708 individuals. Nat. Commun. https://doi.org/10.1038/s41467-019-10717-9 (2019).",
+      "DOI": "10.1038/s41467-019-10717-9"
+    },
+    {
+      "key": "2308_CR18",
+      "doi-asserted-by": "crossref",
+      "first-page": "11.10.1",
+      "DOI": "10.1002/0471250953.bi1110s43",
+      "volume": "43",
+      "author": "GA Van der Auwera",
+      "year": "2013",
+      "unstructured": "Van der Auwera, G. A. et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr. Protoc. Bioinformatics 43, 11.10.1–11.19.33 (2013).",
+      "journal-title": "Curr. Protoc. Bioinformatics"
+    },
+    {
+      "key": "2308_CR19",
+      "unstructured": "Hail Team. Hail 0.2.19; https://github.com/hail-is/hail/releases/tag/0.2.19 (released 2 August 2019)."
+    },
+    {
+      "key": "2308_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "519",
+      "DOI": "10.1038/nature24018",
+      "volume": "549",
+      "author": "H Jónsson",
+      "year": "2017",
+      "unstructured": "Jónsson, H. et al. Parental influence on human germline de novo mutations in 1,548 trios from Iceland. Nature 549, 519–522 (2017).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "325",
+      "DOI": "10.1007/s00335-015-9573-z",
+      "volume": "26",
+      "author": "H Motenko",
+      "year": "2015",
+      "unstructured": "Motenko, H., Neuhauser, S. B., O’Keefe, M. & Richardson, J. E. MouseMine: a new data warehouse for MGI. Mamm. Genome 26, 325–330 (2015).",
+      "journal-title": "Mamm. Genome"
+    },
+    {
+      "key": "2308_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "D726",
+      "DOI": "10.1093/nar/gku967",
+      "volume": "43",
+      "author": "JT Eppig",
+      "year": "2015",
+      "unstructured": "Eppig, J. T., Blake, J. A., Bult, C. J., Kadin, J. A. & Richardson, J. E. The Mouse Genome Database (MGD): facilitating mouse as a model for human biology and disease. Nucleic Acids Res. 43, D726–D736 (2015).",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "2308_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "2719",
+      "DOI": "10.1534/g3.117.041277",
+      "volume": "7",
+      "author": "T Hart",
+      "year": "2017",
+      "unstructured": "Hart, T. et al. Evaluation and design of genome-wide CRISPR/SpCas9 knockout screens. G3 (Bethesda) 7, 2719–2727 (2017).",
+      "journal-title": "G3 (Bethesda)"
+    },
+    {
+      "key": "2308_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "140",
+      "DOI": "10.1016/j.cels.2017.06.016",
+      "volume": "5",
+      "author": "A Feiglin",
+      "year": "2017",
+      "unstructured": "Feiglin, A., Allen, B. K., Kohane, I. S. & Kong, S. W. Comprehensive analysis of tissue-wide gene expression and phenotype data reveals tissues affected in rare genetic disorders. Cell Syst. 5, 140–148.e2 (2017).",
+      "journal-title": "Cell Syst."
+    },
+    {
+      "key": "2308_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "451",
+      "DOI": "10.1534/genetics.115.184630",
+      "volume": "203",
+      "author": "S Gravel",
+      "year": "2016",
+      "unstructured": "Gravel, S. When is selection effective? Genetics 203, 451–462 (2016).",
+      "journal-title": "Genetics"
+    },
+    {
+      "key": "2308_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "333",
+      "DOI": "10.1038/nrg3931",
+      "volume": "16",
+      "author": "BM Henn",
+      "year": "2015",
+      "unstructured": "Henn, B. M., Botigué, L. R., Bustamante, C. D., Clark, A. G. & Gravel, S. Estimating the mutation load in human genomes. Nat. Rev. Genet. 16, 333–343 (2015).",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "2308_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "448",
+      "DOI": "10.1016/j.ajhg.2019.07.011",
+      "volume": "105",
+      "author": "MJ Bamshad",
+      "year": "2019",
+      "unstructured": "Bamshad, M. J., Nickerson, D. A. & Chong, J. X. mendelian gene discovery: fast and furious with no end in sight. Am. J. Hum. Genet. 105, 448–455 (2019).",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "2308_CR28",
+      "first-page": "421",
+      "volume": "511",
+      "author": "JTR Walters",
+      "year": "2017",
+      "unstructured": "Walters, J. T. R. et al. The contribution of rare variants to risk of schizophrenia in individuals with and without intellectual disability. Nat. Genet. 511, 421 (2017).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "1204",
+      "DOI": "10.1016/j.ajhg.2018.05.002",
+      "volume": "102",
+      "author": "A Ganna",
+      "year": "2018",
+      "unstructured": "Ganna, A. et al. Quantifying the impact of rare and uTheltra-rare coding variation across the phenotypic spectrum. Am. J. Hum. Genet. 102, 1204–1211 (2018).",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "2308_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "1563",
+      "DOI": "10.1038/nn.4404",
+      "volume": "19",
+      "author": "A Ganna",
+      "year": "2016",
+      "unstructured": "Ganna, A. et al. Ultra-rare disruptive and damaging mutations influence educational attainment in the general population. Nat. Neurosci. 19, 1563–1565 (2016).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "2308_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "1433",
+      "DOI": "10.1038/nn.4402",
+      "volume": "19",
+      "author": "G Genovese",
+      "year": "2016",
+      "unstructured": "Genovese, G. et al. Increased burden of ultra-rare protein-altering variants among 4,877 individuals with schizophrenia. Nat. Neurosci. 19, 1433–1441 (2016).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "2308_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "599",
+      "DOI": "10.1038/nrg.2017.52",
+      "volume": "18",
+      "author": "K Eilbeck",
+      "year": "2017",
+      "unstructured": "Eilbeck, K., Quinlan, A. & Yandell, M. Settling the score: variant prioritization and Mendelian disease. Nat. Rev. Genet. 18, 599–612 (2017).",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "2308_CR33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-03910-9",
+      "volume": "9",
+      "author": "C DeBoever",
+      "year": "2018",
+      "unstructured": "DeBoever, C. et al. Medical relevance of protein-truncating variants across 337,205 individuals in the UK Biobank study. Nat. Commun. 9, 1612 (2018).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "2308_CR34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-03911-8",
+      "volume": "9",
+      "author": "CA Emdin",
+      "year": "2018",
+      "unstructured": "Emdin, C. A. et al. Analysis of predicted loss-of-function variants in UK Biobank identifies variants protective for disease. Nat. Commun. 9, 1613 (2018).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "2308_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "1961",
+      "DOI": "10.1038/s41593-019-0527-8",
+      "volume": "22",
+      "author": "FK Satterstrom",
+      "year": "2019",
+      "unstructured": "Satterstrom, F. K. et al. Autism spectrum disorder and attention deficit hyperactivity disorder have a similar burden of rare protein-truncating variants. Nat. Neurosci. 22, 1961–1965 (2019).",
+      "journal-title": "Nat. Neurosci."
+    },
+    {
+      "key": "2308_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "97",
+      "DOI": "10.1002/humu.23673",
+      "volume": "40",
+      "author": "KC de Andrade",
+      "year": "2019",
+      "unstructured": "de Andrade, K. C. et al. Variable population prevalence estimates of germline TP53 variants: a gnomAD-based analysis. Hum. Mutat. 40, 97–105 (2019).",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "2308_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "1442",
+      "DOI": "10.1002/humu.23289",
+      "volume": "38",
+      "author": "TW Laver",
+      "year": "2017",
+      "unstructured": "Laver, T. W. et al. Analysis of large-scale sequencing cohorts does not support the role of variants in UCP2 as a cause of hyperinsulinaemic hypoglycaemia. Hum. Mutat. 38, 1442–1444 (2017).",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "2308_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "1161",
+      "DOI": "10.1038/s41588-018-0167-z",
+      "volume": "50",
+      "author": "L Sundaram",
+      "year": "2018",
+      "unstructured": "Sundaram, L. et al. Predicting the clinical impact of human mutation with deep neural networks. Nat. Genet. 50, 1161–1170 (2018).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "757",
+      "DOI": "10.1534/genetics.118.301833",
+      "volume": "211",
+      "author": "EC Glassberg",
+      "year": "2019",
+      "unstructured": "Glassberg, E. C., Lan, X. & Pritchard, J. K. Evidence for weak selective constraint on human gene expression. Genetics 211, 757–772 (2019).",
+      "journal-title": "Genetics"
+    },
+    {
+      "key": "2308_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "193",
+      "DOI": "10.1038/s41586-019-1064-z",
+      "volume": "568",
+      "author": "MA El-Brolosy",
+      "year": "2019",
+      "unstructured": "El-Brolosy, M. A. et al. Genetic compensation triggered by mutant mRNA degradation. Nature 568, 193–197 (2019).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-12028-5",
+      "volume": "10",
+      "author": "R Tuladhar",
+      "year": "2019",
+      "unstructured": "Tuladhar, R. et al. CRISPR-Cas9-based mutagenesis frequently provokes on-target mRNA misregulation. Nat. Commun. 10, 4056 (2019).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "2308_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "217",
+      "DOI": "10.1038/s41586-018-0461-z",
+      "volume": "562",
+      "author": "GM Findlay",
+      "year": "2018",
+      "unstructured": "Findlay, G. M. et al. Accurate classification of BRCA1 variants with saturation genome editing. Nature 562, 217–222 (2018).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "611",
+      "DOI": "10.1038/nature25983",
+      "volume": "555",
+      "author": "PJ Short",
+      "year": "2018",
+      "unstructured": "Short, P. J. et al. De novo mutations in regulatory elements in neurodevelopmental disorders. Nature 555, 611–616 (2018).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "584",
+      "DOI": "10.1038/s41588-019-0379-x",
+      "volume": "51",
+      "author": "AR Martin",
+      "year": "2019",
+      "unstructured": "Martin, A. R., Kanai, M., Kamatani, Y., Neale, B. M. & Daly, M. J. Hidden ‘risk’ in polygenic scores: clinical use today could exacerbate health disparities. Nat. Genet. 51, 584–591 (2019).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "772",
+      "DOI": "10.1038/s41588-019-0383-1",
+      "volume": "51",
+      "author": "Z Fuller",
+      "year": "2019",
+      "unstructured": "Fuller, Z., Berg, J. J., Mostafavi, H., Sella, G. & Przeworski, M. Measuring intolerance to mutation in human genetics. Nat. Genet. 51, 772–776 (2019).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "861",
+      "DOI": "10.21105/joss.00861",
+      "volume": "3",
+      "author": "L McInnes",
+      "year": "2018",
+      "unstructured": "McInnes, L., Healy, J., Saul, N. & Großberger, L. UMAP: Uniform Manifold Approximation and Projection. J. Open Source Softw. 3, 861 (2018).",
+      "journal-title": "J. Open Source Softw."
+    },
+    {
+      "key": "2308_CR47",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Diaz-Papkovich, A., Anderson-Trocme, L. & Gravel, S. UMAP reveals cryptic population structure and phenotype heterogeneity in large genomic cohorts. PLoS Genet. (2018). https://doi.org/10.1371/journal.pgen.1008432",
+      "DOI": "10.1371/journal.pgen.1008432"
+    },
+    {
+      "key": "2308_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "1228",
+      "DOI": "10.1038/ng.3404",
+      "volume": "47",
+      "author": "HK Finucane",
+      "year": "2015",
+      "unstructured": "Finucane, H. K. Partitioning heritability by functional annotation using genome-wide association summary statistics. Nat. Genet. 47, 1228–1235 (2015).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "2308_CR49",
+      "doi-asserted-by": "publisher",
+      "first-page": "246",
+      "DOI": "10.1038/nbt.2835",
+      "volume": "32",
+      "author": "JM Zook",
+      "year": "2014",
+      "unstructured": "Zook, J. M. et al. Integrating human sequence data sets provides a resource of benchmark SNP and indel genotype calls. Nat. Biotechnol. 32, 246–251 (2014).",
+      "journal-title": "Nat. Biotechnol."
+    },
+    {
+      "key": "2308_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "595",
+      "DOI": "10.1038/s41592-018-0054-7",
+      "volume": "15",
+      "author": "H Li",
+      "year": "2018",
+      "unstructured": "Li, H. et al. A synthetic-diploid benchmark for accurate variant-calling evaluation. Nat. Methods 15, 595–597 (2018).",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "2308_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "179",
+      "DOI": "10.1038/nature12929",
+      "volume": "506",
+      "author": "M Fromer",
+      "year": "2014",
+      "unstructured": "Fromer, M. et al. De novo mutations in schizophrenia implicate synaptic networks. Nature 506, 179–184 (2014).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2308_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "242",
+      "DOI": "10.1038/nature11011",
+      "volume": "485",
+      "author": "BM Neale",
+      "year": "2012",
+      "unstructured": "Neale, B. M. et al. Patterns and rates of exonic de novo mutations in autism spectrum disorders. Naturey 485, 242–245 (2012).",
+      "journal-title": "Naturey"
+    }
+  ],
+  "updated-by": [
+    {
+      "DOI": "10.1038/s41586-021-03758-y",
+      "type": "addendum",
+      "label": "Addendum",
+      "source": "publisher",
+      "updated": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            9
+          ]
+        ],
+        "date-time": "2021-08-09T00:00:00Z",
+        "timestamp": 1628467200000
+      }
+    },
+    {
+      "DOI": "10.1038/s41586-020-03174-8",
+      "type": "correction",
+      "label": "Correction",
+      "source": "publisher",
+      "updated": {
+        "date-parts": [
+          [
+            2021,
+            2,
+            3
+          ]
+        ],
+        "date-time": "2021-02-03T00:00:00Z",
+        "timestamp": 1612310400000
+      }
+    }
+  ],
+  "container-title": "Nature",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41586-020-2308-7.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41586-020-2308-7",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41586-020-2308-7.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        30
+      ]
+    ],
+    "date-time": "2025-03-30T15:28:23Z",
+    "timestamp": 1743348503000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s41586-020-2308-7"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        27
+      ]
+    ]
+  },
+  "references-count": 52,
+  "journal-issue": {
+    "issue": "7809",
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          28
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "2308"
+  ],
+  "URL": "http://dx.doi.org/10.1038/s41586-020-2308-7",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/531210",
+        "asserted-by": "object"
+      }
+    ],
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.3410/f.738024093.793575805",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "subject": [],
+  "container-title-short": "Nature",
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        27
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "27 January 2019",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "26 March 2020",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "27 May 2020",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "3 February 2021",
+      "order": 4,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "Correction",
+      "order": 5,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "A Correction to this paper has been published:",
+      "order": 6,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "https://doi.org/10.1038/s41586-020-03174-8",
+      "URL": "https://doi.org/10.1038/s41586-020-03174-8",
+      "order": 7,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "K.J.K. owns stock in Personalis. R.K.W. has received unrestricted research grants from Takeda Pharmaceutical Company. A.H.O’D.-L. has received honoraria from ARUP and Chan Zuckerberg Initiative. E.V.M. has received research support in the form of charitable contributions from Charles River Laboratories and Ionis Pharmaceuticals, and has consulted for Deerfield Management. J.S.W. is a consultant for MyoKardia. B.M.N. is a member of the scientific advisory board at Deep Genomics and consultant for Camp4 Therapeutics, Takeda Pharmaceutical, and Biogen. M.J.D. is a founder of Maze Therapeutics. D.G.M. is a founder with equity in Goldfinch Bio, and has received research support from AbbVie, Astellas, Biogen, BioMarin, Eisai, Merck, Pfizer, and Sanofi-Genzyme. The views expressed in this article are those of the author(s) and not necessarily those of the NHS, the NIHR, or the Department of Health. M.I.M. has served on advisory panels for Pfizer, NovoNordisk, Zoe Global; has received honoraria from Merck, Pfizer, NovoNordisk and Eli Lilly; has stock options in Zoe Global and has received research funding from Abbvie, Astra Zeneca, Boehringer Ingelheim, Eli Lilly, Janssen, Merck, NovoNordisk, Pfizer, Roche, Sanofi Aventis, Servier & Takeda. As of June 2019, M.I.M. is an employee of Genentech, and holds stock in Roche. N.R. is a non-executive director of AstraZeneca.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ]
+}

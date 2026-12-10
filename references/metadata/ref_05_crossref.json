@@ -1,0 +1,1395 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:42:45Z",
+    "timestamp": 1794739365973,
+    "version": "4.9.1"
+  },
+  "reference-count": 41,
+  "publisher": "Elsevier BV",
+  "issue": "12",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2022-12-01T00:00:00Z",
+        "timestamp": 1669852800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2022-12-01T00:00:00Z",
+        "timestamp": 1669852800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            22
+          ]
+        ],
+        "date-time": "2022-11-22T00:00:00Z",
+        "timestamp": 1669075200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000051",
+      "name": "National Human Genome Research Institute",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000051",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000054",
+      "name": "National Cancer Institute",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24 HG009650"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24 HG009650"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000054",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100004319",
+      "name": "Pfizer",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100004319",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100004325",
+      "name": "AstraZeneca",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100004325",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "K99 LM012992"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "K99 LM012992"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "R01 CA121245"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R01 CA121245"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "R01 CA264971"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R01 CA264971"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "R13 HG006650"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R13 HG006650"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01 HG011755"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01 HG011755"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01 HG012022"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01 HG012022"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24 CA258119"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24 CA258119"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24 HG006834"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24 HG006834"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24 HG007346"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24 HG007346"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24 HG011450"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24 HG011450"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U41 HG009649"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U41 HG009649"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "UM1 HG008900"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "UM1 HG008900"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "ZI AHG200359"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "ZI AHG200359"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "cell.com",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ajhg.2022.10.013",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        11,
+        21
+      ]
+    ],
+    "date-time": "2022-11-21T10:31:57Z",
+    "timestamp": 1669026717000
+  },
+  "page": "2163-2177",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 649,
+  "title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria",
+  "prefix": "10.1016",
+  "volume": "109",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-1943-0284",
+      "authenticated-orcid": false,
+      "given": "Vikas",
+      "family": "Pejaver",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alicia B.",
+      "family": "Byrne",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bing-Jian",
+      "family": "Feng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kymberleigh A.",
+      "family": "Pagel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sean D.",
+      "family": "Mooney",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rachel",
+      "family": "Karchin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anne",
+      "family": "O’Donnell-Luria",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven M.",
+      "family": "Harrison",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sean V.",
+      "family": "Tavtigian",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Marc S.",
+      "family": "Greenblatt",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leslie G.",
+      "family": "Biesecker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Predrag",
+      "family": "Radivojac",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven E.",
+      "family": "Brenner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leslie G.",
+      "family": "Biesecker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven M.",
+      "family": "Harrison",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ahmad A.",
+      "family": "Tayoun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jonathan S.",
+      "family": "Berg",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven E.",
+      "family": "Brenner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Garry R.",
+      "family": "Cutting",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sian",
+      "family": "Ellard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Marc S.",
+      "family": "Greenblatt",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Peter",
+      "family": "Kang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Izabela",
+      "family": "Karbassi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rachel",
+      "family": "Karchin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jessica",
+      "family": "Mester",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anne",
+      "family": "O’Donnell-Luria",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tina",
+      "family": "Pesaran",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sharon E.",
+      "family": "Plon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Heidi L.",
+      "family": "Rehm",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Natasha T.",
+      "family": "Strande",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sean V.",
+      "family": "Tavtigian",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Scott",
+      "family": "Topper",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "535",
+      "DOI": "10.1016/j.ajhg.2021.03.003",
+      "article-title": "Opportunities and challenges for the computational interpretation of rare variation in clinically important genes",
+      "volume": "108",
+      "author": "McInnes",
+      "year": "2021",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "225",
+      "DOI": "10.1186/s13059-017-1353-5",
+      "article-title": "Evaluation of in silico algorithms for use with ACMG/AMP clinical variant interpretation guidelines",
+      "volume": "18",
+      "author": "Ghosh",
+      "year": "2017",
+      "journal-title": "Genome Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "4047",
+      "DOI": "10.1016/j.jmb.2013.08.008",
+      "article-title": "Towards precision medicine: advances in computational approaches for the analysis of human variants",
+      "volume": "425",
+      "author": "Peterson",
+      "year": "2013",
+      "journal-title": "J. Mol. Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "1202",
+      "DOI": "10.1002/humu.23858",
+      "article-title": "VIPdb, a genetic variant impact predictor database",
+      "volume": "40",
+      "author": "Hu",
+      "year": "2019",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1206",
+      "DOI": "10.1002/mgg3.1206",
+      "article-title": "Problems in variation interpretation guidelines and in their implementation in computational tools",
+      "volume": "8",
+      "author": "Vihinen",
+      "year": "2020",
+      "journal-title": "Mol. Genet. Genomic Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1096",
+      "DOI": "10.1038/gim.2017.14",
+      "article-title": "Clinical laboratories collaborate to resolve differences in variant interpretations submitted to ClinVar",
+      "volume": "19",
+      "author": "Harrison",
+      "year": "2017",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "513",
+      "DOI": "10.1002/humu.22768",
+      "article-title": "The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity",
+      "volume": "36",
+      "author": "Grimm",
+      "year": "2015",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "1054",
+      "DOI": "10.1038/gim.2017.210",
+      "article-title": "Modeling the ACMG/AMP variant classification guidelines as a Bayesian classification framework",
+      "volume": "20",
+      "author": "Tavtigian",
+      "year": "2018",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1186/s13073-019-0690-2",
+      "article-title": "Recommendations for application of the functional evidence PS3/BS3 criterion using the ACMG/AMP sequence variant interpretation framework",
+      "volume": "12",
+      "author": "Brnich",
+      "year": "2019",
+      "journal-title": "Genome Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "1288",
+      "DOI": "10.1038/s41436-021-01125-w",
+      "article-title": "Variant curation expert panel recommendations for RYR1 pathogenicity classifications in malignant hyperthermia susceptibility",
+      "volume": "23",
+      "author": "Johnston",
+      "year": "2021",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib12",
+      "article-title": "CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods",
+      "year": "2022",
+      "journal-title": "arXiv"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "243",
+      "DOI": "10.1002/humu.23158",
+      "article-title": "PERCH: a unified framework for disease gene prioritization",
+      "volume": "38",
+      "author": "Feng",
+      "year": "2017",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "310",
+      "DOI": "10.1038/ng.2892",
+      "article-title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+      "volume": "46",
+      "author": "Kircher",
+      "year": "2014",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "2050",
+      "DOI": "10.1101/gr.176214.114",
+      "article-title": "A formal perturbation equation between genotype and phenotype determines the evolutionary action of protein-coding variations on fitness",
+      "volume": "24",
+      "author": "Katsonis",
+      "year": "2014",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "57",
+      "DOI": "10.1002/humu.22225",
+      "article-title": "Predicting the functional, molecular, and phenotypic consequences of amino acid substitutions using hidden Markov models",
+      "volume": "34",
+      "author": "Shihab",
+      "year": "2013",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1001025",
+      "DOI": "10.1371/journal.pcbi.1001025",
+      "article-title": "Identifying a high fraction of the human genome to be under selective constraint using GERP++",
+      "volume": "6",
+      "author": "Davydov",
+      "year": "2010",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib18",
+      "first-page": "148353",
+      "article-title": "Regional missense constraint improves variant deleteriousness prediction",
+      "author": "Samocha",
+      "year": "2017",
+      "journal-title": "bioRxiv"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "5918",
+      "DOI": "10.1038/s41467-020-19669-x",
+      "article-title": "Inferring the molecular and phenotypic impact of amino acid variants with MutPred2",
+      "volume": "11",
+      "author": "Pejaver",
+      "year": "2020",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "110",
+      "DOI": "10.1101/gr.097857.109",
+      "article-title": "Detection of nonneutral substitution rates on mammalian phylogenies",
+      "volume": "20",
+      "author": "Pollard",
+      "year": "2010",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1038/nmeth0410-248",
+      "article-title": "A method and server for predicting damaging missense mutations",
+      "volume": "7",
+      "author": "Adzhubei",
+      "year": "2010",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "1161",
+      "DOI": "10.1038/s41588-018-0167-z",
+      "article-title": "Predicting the clinical impact of human mutation with deep neural networks",
+      "volume": "50",
+      "author": "Sundaram",
+      "year": "2018",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "877",
+      "DOI": "10.1016/j.ajhg.2016.08.016",
+      "article-title": "REVEL: an ensemble method for predicting the pathogenicity of rare missense variants",
+      "volume": "99",
+      "author": "Ioannidis",
+      "year": "2016",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "863",
+      "DOI": "10.1101/gr.176601",
+      "article-title": "Predicting deleterious amino acid substitutions",
+      "volume": "11",
+      "author": "Ng",
+      "year": "2001",
+      "journal-title": "Genome Res."
+    },
+    {
+      "issue": "Suppl 3",
+      "key": "10.1016/j.ajhg.2022.10.013_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "S3",
+      "DOI": "10.1186/1471-2164-14-S3-S3",
+      "article-title": "Identifying mendelian disease genes with the variant effect scoring tool",
+      "volume": "14",
+      "author": "Carter",
+      "year": "2013",
+      "journal-title": "BMC Genom."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "103",
+      "DOI": "10.1186/s13073-020-00803-9",
+      "article-title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+      "volume": "12",
+      "author": "Liu",
+      "year": "2020",
+      "journal-title": "Genome Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "article-title": "ClinVar: improving access to variant interpretations and supporting evidence",
+      "volume": "46",
+      "author": "Landrum",
+      "year": "2018",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "434",
+      "DOI": "10.1038/s41586-020-2308-7",
+      "article-title": "The mutational constraint spectrum quantified from variation in 141, 456 humans",
+      "volume": "581",
+      "author": "Karczewski",
+      "year": "2020",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "2744",
+      "DOI": "10.1093/bioinformatics/btp528",
+      "article-title": "Automated inference of molecular mechanisms of disease from amino acid substitutions",
+      "volume": "25",
+      "author": "Li",
+      "year": "2009",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "361",
+      "DOI": "10.1038/nmeth.2890",
+      "article-title": "MutationTaster2: mutation prediction for the deep-sequencing age",
+      "volume": "11",
+      "author": "Schwarz",
+      "year": "2014",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "6729",
+      "DOI": "10.1609/aaai.v34i04.6151",
+      "article-title": "Fast nonparametric estimation of class proportions in the positive-unlabeled classification setting",
+      "volume": "34",
+      "author": "Zeiberg",
+      "year": "2020",
+      "journal-title": "Proc. AAAI Conf. Artificial Intelligence"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib32",
+      "first-page": "2693",
+      "article-title": "Estimating the class prior and posterior from noisy positives and unlabeled data",
+      "author": "Jain",
+      "year": "2016",
+      "journal-title": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "41",
+      "DOI": "10.1162/neco.1996.8.1.41",
+      "article-title": "A short proof of the posterior probability property of classifier neural networks",
+      "volume": "8",
+      "author": "Rojas",
+      "year": "1996",
+      "journal-title": "Neural Comput."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "1734",
+      "DOI": "10.1002/humu.24088",
+      "article-title": "Fitting a naturally scaled point system to the ACMG/AMP variant classification guidelines",
+      "volume": "41",
+      "author": "Tavtigian",
+      "year": "2020",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "1129",
+      "DOI": "10.1016/S0895-4356(03)00177-X",
+      "article-title": "The diagnostic odds ratio: a single indicator of test performance",
+      "volume": "56",
+      "author": "Glas",
+      "year": "2003",
+      "journal-title": "J. Clin. Epidemiol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "1151",
+      "DOI": "10.1198/016214501753382129",
+      "article-title": "Empirical Bayes analysis of a microarray experiment",
+      "volume": "96",
+      "author": "Efron",
+      "year": "2001",
+      "journal-title": "J. Am. Stat. Assoc."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "70",
+      "DOI": "10.1002/gepi.1124",
+      "article-title": "Empirical Bayes methods and false discovery rates for microarrays",
+      "volume": "23",
+      "author": "Efron",
+      "year": "2002",
+      "journal-title": "Genet. Epidemiol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "12752",
+      "DOI": "10.1038/s41598-019-49224-8",
+      "article-title": "REVEL and BayesDel outperform other in silico meta-predictors for clinical variant classification",
+      "volume": "9",
+      "author": "Tian",
+      "year": "2019",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib39",
+      "doi-asserted-by": "crossref",
+      "first-page": "5709",
+      "DOI": "10.1093/bioinformatics/btaa943",
+      "article-title": "Calibrating variant-scoring methods for clinical decision making",
+      "volume": "36",
+      "author": "Benevenuta",
+      "year": "2021",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "547",
+      "DOI": "10.1136/jmedgenet-2020-107003",
+      "article-title": "Assessing performance of pathogenicity predictors using clinically relevant variant datasets",
+      "volume": "58",
+      "author": "Gunning",
+      "year": "2021",
+      "journal-title": "J. Med. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2022.10.013_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "2096",
+      "DOI": "10.1038/s41436-021-01265-z",
+      "article-title": "Clinical likelihood ratios and balanced accuracy for 44 in silico tools against multiple large-scale functional assays of cancer susceptibility genes",
+      "volume": "23",
+      "author": "Cubuk",
+      "year": "2021",
+      "journal-title": "Genet. Med."
+    }
+  ],
+  "container-title": "The American Journal of Human Genetics",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S000292972200461X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S000292972200461X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        2
+      ]
+    ],
+    "date-time": "2025-11-02T10:22:39Z",
+    "timestamp": 1762078959000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S000292972200461X"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        12
+      ]
+    ]
+  },
+  "references-count": 41,
+  "journal-issue": {
+    "issue": "12",
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S000292972200461X"
+  ],
+  "URL": "http://dx.doi.org/10.1016/j.ajhg.2022.10.013",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2022.03.17.484479",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0002-9297"
+  ],
+  "subject": [],
+  "container-title-short": "The American Journal of Human Genetics",
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "The American Journal of Human Genetics",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ajhg.2022.10.013",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2022 The Authors.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

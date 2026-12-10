@@ -1,0 +1,637 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        9
+      ]
+    ],
+    "date-time": "2026-11-09T16:52:35Z",
+    "timestamp": 1794243155483,
+    "version": "4.9.0"
+  },
+  "reference-count": 34,
+  "publisher": "American Medical Association (AMA)",
+  "issue": "11",
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "abstract": "<jats:sec id=\"ab-zoi241272-4\"><jats:title>Importance</jats:title><jats:p>Because accurate and consistent classification of DNA sequence variants is fundamental to germline genetic testing, understanding patterns of initial variant classification (VC) and subsequent reclassification from large-scale, empirical data can help improve VC methods, promote equity among race, ethnicity, and ancestry (REA) groups, and provide insights to inform clinical practice.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-5\"><jats:title>Objectives</jats:title><jats:p>To measure the degree to which initial VCs met certainty thresholds set by professional guidelines and quantify the rates of, the factors associated with, and the impact of reclassification among more than 2 million variants.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-6\"><jats:title>Design, Setting, and Participants</jats:title><jats:p>This cohort study used clinical multigene panel and exome sequencing data from diagnostic testing for hereditary disorders, carrier screening, or preventive genetic screening from individuals for whom genetic testing was performed between January 1, 2015, and June 30, 2023.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-7\"><jats:title>Exposure</jats:title><jats:p>DNA variants were classified into 1 of 5 categories: benign, likely benign, variant of uncertain significance (VUS), likely pathogenic, or pathogenic.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-8\"><jats:title>Main Outcomes and Measures</jats:title><jats:p>The main outcomes were accuracy of classifications, rates and directions of reclassifications, evidence contributing to reclassifications, and their impact across different clinical areas and REA groups. One-way analysis of variance followed by post hoc pairwise Tukey honest significant difference tests were used to analyze differences among means, and pairwise Pearson χ<jats:sup>2</jats:sup> tests with Bonferroni corrections were used to compare categorical variables among groups.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-9\"><jats:title>Results</jats:title><jats:p>The cohort comprised 3 272 035 individuals (median [range] age, 44 [0-89] years; 2 240 506 female [68.47%] and 1 030 729 male [31.50%]; 216 752 Black [6.62%]; 336 414 Hispanic [10.28%]; 1 804 273 White [55.14%]). Among 2 051 736 variants observed over 8 years in this cohort, 94 453 (4.60%) were reclassified. Some variants were reclassified more than once, resulting in 105 172 total reclassification events. The majority (64 752 events [61.65%]) were changes from VUS to either likely benign, benign, likely pathogenic, or pathogenic categories. An additional 37.66% of reclassifications (39 608 events) were gains in classification certainty to terminal categories (ie, likely benign to benign and likely pathogenic to pathogenic). Only a small fraction (663 events [0.63%]) moved toward less certainty, or very rarely (61 events [0.06%]) were classification reversals. When normalized by the number of individuals tested, VUS reclassification rates were higher among specific underrepresented REA populations (Ashkenazi Jewish, Asian, Black, Hispanic, Pacific Islander, and Sephardic Jewish). Approximately one-half of VUS reclassifications (37 074 of 64 840 events [57.18%]) resulted from improved use of data from computational modeling.</jats:p></jats:sec><jats:sec id=\"ab-zoi241272-10\"><jats:title>Conclusions and Relevance</jats:title><jats:p>In this cohort study of individuals undergoing genetic testing, the empirically estimated accuracy of pathogenic, likely pathogenic, benign, and likely benign classifications exceeded the certainty thresholds set by current VC guidelines, suggesting the need to reevaluate definitions of these classifications. The relative contribution of various strategies to resolve VUS, including emerging machine learning–based computational methods, RNA analysis, and cascade family testing, provides useful insights that can be applied toward further improving VC methods, reducing the rate of VUS, and generating more definitive results for patients.</jats:p></jats:sec>",
+  "DOI": "10.1001/jamanetworkopen.2024.44526",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        11,
+        6
+      ]
+    ],
+    "date-time": "2024-11-06T16:01:00Z",
+    "timestamp": 1730908860000
+  },
+  "page": "e2444526",
+  "source": "Crossref",
+  "is-referenced-by-count": 65,
+  "title": "Clinical Variant Reclassification in Hereditary Disease Genetic Testing",
+  "prefix": "10.1001",
+  "volume": "7",
+  "author": [
+    {
+      "given": "Yuya",
+      "family": "Kobayashi",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elaine",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California"
+        },
+        {
+          "name": "Now with Midi Health, Los Altos Hills, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Flavia M.",
+      "family": "Facio",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hillery",
+      "family": "Metz",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sarah R.",
+      "family": "Poll",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dan",
+      "family": "Swartzlander",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Britt",
+      "family": "Johnson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California"
+        },
+        {
+          "name": "Now with GeneDx, Stamford, Connecticut"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Swaroop",
+      "family": "Aradhya",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California"
+        },
+        {
+          "name": "Now with Illumina, San Diego, California"
+        },
+        {
+          "name": "Department of Pathology, Stanford University, Stanford, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "10",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        11,
+        6
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "issue": "6",
+      "key": "zoi241272r1",
+      "doi-asserted-by": "publisher",
+      "first-page": "505",
+      "DOI": "10.1038/gim.2015.41",
+      "article-title": "Clinical utility of genetic and genomic services: a position statement of the American College of Medical Genetics and Genomics.",
+      "volume": "17",
+      "author": "ACMG Board of Directors",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "zoi241272r2",
+      "doi-asserted-by": "publisher",
+      "first-page": "577",
+      "DOI": "10.1200/PO.20.00399",
+      "article-title": "Impact of variant reclassification in cancer predisposition genes on clinical care.",
+      "volume": "5",
+      "author": "Chiang",
+      "year": "2021",
+      "journal-title": "JCO Precis Oncol"
+    },
+    {
+      "issue": "5",
+      "key": "zoi241272r3",
+      "doi-asserted-by": "publisher",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "9",
+      "key": "zoi241272r4",
+      "doi-asserted-by": "publisher",
+      "first-page": "1054",
+      "DOI": "10.1038/gim.2017.210",
+      "article-title": "Modeling the ACMG/AMP variant classification guidelines as a Bayesian classification framework.",
+      "volume": "20",
+      "author": "Tavtigian",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "5",
+      "key": "zoi241272r6",
+      "doi-asserted-by": "publisher",
+      "first-page": "932",
+      "DOI": "10.1016/j.ajhg.2020.09.011",
+      "article-title": "Variant classification concordance using the ACMG-AMP variant interpretation guidelines across nine genomic implementation research studies.",
+      "volume": "107",
+      "author": "Amendola",
+      "year": "2020",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "10",
+      "key": "zoi241272r7",
+      "doi-asserted-by": "publisher",
+      "first-page": "1105",
+      "DOI": "10.1038/gim.2017.37",
+      "article-title": "Sherloc: a comprehensive refinement of the ACMG-AMP variant classification criteria.",
+      "volume": "19",
+      "author": "Nykamp",
+      "year": "2017",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r8",
+      "doi-asserted-by": "publisher",
+      "first-page": "72",
+      "DOI": "10.1186/s13073-019-0688-9",
+      "article-title": "Is ‘likely pathogenic’ really 90% likely? Reclassification data in ClinVar.",
+      "volume": "11",
+      "author": "Harrison",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "issue": "10",
+      "key": "zoi241272r9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jamanetworkopen.2023.39571",
+      "article-title": "Rates and classification of variants of uncertain significance in hereditary disease genetic testing.",
+      "volume": "6",
+      "author": "Chen",
+      "year": "2023",
+      "journal-title": "JAMA Netw Open"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r10",
+      "doi-asserted-by": "publisher",
+      "first-page": "5",
+      "DOI": "10.1016/j.ajhg.2023.11.005",
+      "article-title": "Will variants of uncertain significance still exist in 2030?",
+      "volume": "111",
+      "author": "Fowler",
+      "year": "2024",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "D1",
+      "key": "zoi241272r11",
+      "doi-asserted-by": "publisher",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "article-title": "ClinVar: improving access to variant interpretations and supporting evidence.",
+      "volume": "46",
+      "author": "Landrum",
+      "year": "2018",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "issue": "3",
+      "key": "zoi241272r12",
+      "doi-asserted-by": "publisher",
+      "first-page": "633",
+      "DOI": "10.1038/s41436-019-0679-7",
+      "article-title": "Is there a duty to reinterpret genetic data? the ethical dimensions.",
+      "volume": "22",
+      "author": "Appelbaum",
+      "year": "2020",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "6",
+      "key": "zoi241272r13",
+      "doi-asserted-by": "publisher",
+      "first-page": "1267",
+      "DOI": "10.1038/s41436-019-0478-1",
+      "article-title": "Points to consider in the reevaluation and reanalysis of genomic test results: a statement of the American College of Medical Genetics and Genomics (ACMG).",
+      "volume": "21",
+      "author": "Deignan",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "9",
+      "key": "zoi241272r14",
+      "doi-asserted-by": "publisher",
+      "first-page": "1878",
+      "DOI": "10.1016/j.gim.2022.06.002",
+      "article-title": "Challenges of variant reinterpretation: opinions of stakeholders and need for guidelines.",
+      "volume": "24",
+      "author": "Berger",
+      "year": "2022",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r15",
+      "doi-asserted-by": "publisher",
+      "first-page": "49",
+      "DOI": "10.1038/s41525-022-00323-y",
+      "article-title": "Mutational and splicing landscape in a cohort of 43,000 patients tested for hereditary cancer.",
+      "volume": "7",
+      "author": "Horton",
+      "year": "2022",
+      "journal-title": "NPJ Genom Med"
+    },
+    {
+      "issue": "3",
+      "key": "zoi241272r16",
+      "doi-asserted-by": "publisher",
+      "first-page": "156",
+      "DOI": "10.1016/j.jmoldx.2022.12.002",
+      "article-title": "A systematic method for detecting abnormal mRNA splicing and assessing its clinical impact in individuals undergoing genetic testing for hereditary cancer syndromes.",
+      "volume": "25",
+      "author": "Kamps-Hughes",
+      "year": "2023",
+      "journal-title": "J Mol Diagn"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r18",
+      "doi-asserted-by": "publisher",
+      "first-page": "13",
+      "DOI": "10.1186/s13073-017-0403-7",
+      "article-title": "Pathogenic variant burden in the ExAC database: an empirical approach to evaluating population data for clinical variant interpretation.",
+      "volume": "9",
+      "author": "Kobayashi",
+      "year": "2017",
+      "journal-title": "Genome Med"
+    },
+    {
+      "issue": "4",
+      "key": "zoi241272r20",
+      "doi-asserted-by": "publisher",
+      "first-page": "247",
+      "DOI": "10.1111/j.1365-2362.2009.02125.x",
+      "article-title": "STrengthening the reporting of genetic association studies (STREGA)–an extension of the STROBE statement.",
+      "volume": "39",
+      "author": "Little",
+      "year": "2009",
+      "journal-title": "Eur J Clin Invest"
+    },
+    {
+      "issue": "9",
+      "key": "zoi241272r21",
+      "doi-asserted-by": "publisher",
+      "first-page": "1673",
+      "DOI": "10.1038/s41436-021-01187-w",
+      "article-title": "One in seven pathogenic variants can be challenging to detect by NGS: an analysis of 450,000 patients with implications for clinical sensitivity and genetic test implementation.",
+      "volume": "23",
+      "author": "Lincoln",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r22",
+      "doi-asserted-by": "publisher",
+      "first-page": "114",
+      "DOI": "10.1038/s41436-018-0033-5",
+      "article-title": "Prevalence and properties of intragenic copy-number variation in Mendelian disease genes.",
+      "volume": "21",
+      "author": "Truty",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r23",
+      "doi-asserted-by": "publisher",
+      "first-page": "81",
+      "DOI": "10.1146/annurev-genom-120120-081921",
+      "article-title": "The need for a human pangenome reference sequence.",
+      "volume": "22",
+      "author": "Miga",
+      "year": "2021",
+      "journal-title": "Annu Rev Genomics Hum Genet"
+    },
+    {
+      "issue": "8",
+      "key": "zoi241272r24",
+      "doi-asserted-by": "publisher",
+      "first-page": "995",
+      "DOI": "10.1007/s00439-024-02691-0",
+      "article-title": "Scalable approaches for generating, validating and incorporating data from high-throughput functional assays to improve clinical variant classification.",
+      "volume": "143",
+      "author": "Padigepati",
+      "year": "2024",
+      "journal-title": "Hum Genet"
+    },
+    {
+      "issue": "3",
+      "key": "zoi241272r25",
+      "doi-asserted-by": "publisher",
+      "first-page": "535",
+      "DOI": "10.1016/j.cell.2018.12.015",
+      "article-title": "Predicting splicing from primary sequence with deep learning.",
+      "volume": "176",
+      "author": "Jaganathan",
+      "year": "2019",
+      "journal-title": "Cell"
+    },
+    {
+      "issue": "5",
+      "key": "zoi241272r26",
+      "doi-asserted-by": "publisher",
+      "first-page": "469",
+      "DOI": "10.1182/blood-2018-03-838235",
+      "article-title": "Identification of a new VHL exon and complex splicing alterations in familial erythrocytosis or von Hippel-Lindau disease.",
+      "volume": "132",
+      "author": "Lenglet",
+      "year": "2018",
+      "journal-title": "Blood"
+    },
+    {
+      "issue": "5",
+      "key": "zoi241272r27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.gim.2023.100801",
+      "article-title": "Practical considerations for reinterpretation of individual genetic variants.",
+      "volume": "25",
+      "author": "Appelbaum",
+      "year": "2023",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r28",
+      "doi-asserted-by": "publisher",
+      "first-page": "340",
+      "DOI": "10.1186/s12913-023-09304-y",
+      "article-title": "Optimizing communication strategies and designing a comprehensive program to facilitate cascade testing for familial hypercholesterolemia.",
+      "volume": "23",
+      "author": "Campbell-Salome",
+      "year": "2023",
+      "journal-title": "BMC Health Serv Res"
+    },
+    {
+      "issue": "5",
+      "key": "zoi241272r29",
+      "doi-asserted-by": "publisher",
+      "first-page": "1219",
+      "DOI": "10.1002/jgc4.1592",
+      "article-title": "Use of a chatbot to increase uptake of cascade genetic testing.",
+      "volume": "31",
+      "author": "Schmidlen",
+      "year": "2022",
+      "journal-title": "J Genet Couns"
+    },
+    {
+      "issue": "3",
+      "key": "zoi241272r30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/ajmg.c.32057",
+      "article-title": "Applications of artificial intelligence in clinical laboratory genomics.",
+      "volume": "193",
+      "author": "Aradhya",
+      "year": "2023",
+      "journal-title": "Am J Med Genet C Semin Med Genet"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r31",
+      "doi-asserted-by": "publisher",
+      "first-page": "2517",
+      "DOI": "10.1038/s41598-022-06547-3",
+      "article-title": "A machine learning approach based on ACMG/AMP guidelines for genomic variant classification and prioritization.",
+      "volume": "12",
+      "author": "Nicora",
+      "year": "2022",
+      "journal-title": "Sci Rep"
+    },
+    {
+      "issue": "1",
+      "key": "zoi241272r32",
+      "doi-asserted-by": "publisher",
+      "first-page": "223",
+      "DOI": "10.1186/s13059-019-1845-6",
+      "article-title": "MaveDB: an open-source platform to distribute and interpret data from multiplexed assays of variant effect.",
+      "volume": "20",
+      "author": "Esposito",
+      "year": "2019",
+      "journal-title": "Genome Biol"
+    },
+    {
+      "issue": "12",
+      "key": "zoi241272r34",
+      "doi-asserted-by": "publisher",
+      "first-page": "2163",
+      "DOI": "10.1016/j.ajhg.2022.10.013",
+      "article-title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria.",
+      "volume": "109",
+      "author": "Pejaver",
+      "year": "2022",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "zoi241272r5",
+      "unstructured": "Clinical Genome Resource. Overview of DRAFT ACMG/AMP v4 sequence variant guidelines. ClinGen. Accessed March 26, 2024. https://clinicalgenome.org/tools/clingen-summer-workshop-series-2023/sept-15-2023/"
+    },
+    {
+      "key": "zoi241272r17",
+      "unstructured": "Manders? T, Kobayashi? Y, Wahl? A, Eaves? B, Colavin? A. Harnessing genotype and phenotype data from 3 million patients referred for clinical genetic testing for scalable, Bayesian variant interpretation. Paper presented at: Annual Meeting of The American Society of Human Genetics, Session 008: Advancing diagnoses for rare genetic diseases; November 2, 2023; Washington DC. Accessed October 3, 2024. https://www.ashg.org/wp-content/uploads/2023/10/ASHG2023-PlatformAbstracts.pdf"
+    },
+    {
+      "key": "zoi241272r19",
+      "unstructured": "Facio? F, Colavin? A, Johnson? B, . Minimizing uncertainty and increasing equity in genetic testing: the role of machine learning tools in the classification of genetic variants. Poster presented at: Annual Meeting of The American Society of Human Genetics, Molecular and Cytogenetic Diagnostics, Poster Session III; November 2023; Washington, DC. Accessed October 3, 2024. https://www.ashg.org/wp-content/uploads/2023/10/ASHG2023-PosterAbstracts.pdf"
+    },
+    {
+      "key": "zoi241272r33",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ranola? JMO, Horton? C, Pesaran? T, Fayer? S, Starita? LM, Shirts? BH. Assigning credit where it’s due: an information content score to capture the clinical value of multiplexed assays of variant effect.? bioRxiv. Preprint posted October 20, 2023. doi:10.1101/2023.10.20.562794",
+      "DOI": "10.1101/2023.10.20.562794"
+    }
+  ],
+  "container-title": "JAMA Network Open",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2825808/kobayashi_2024_oi_241272_1730219461.91463.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        11,
+        6
+      ]
+    ],
+    "date-time": "2024-11-06T16:01:04Z",
+    "timestamp": 1730908864000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825808"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        11,
+        6
+      ]
+    ]
+  },
+  "references-count": 34,
+  "journal-issue": {
+    "issue": "11",
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          4
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1001/jamanetworkopen.2024.44526",
+  "relation": {},
+  "ISSN": [
+    "2574-3805"
+  ],
+  "subject": [],
+  "container-title-short": "JAMA Netw Open",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        11,
+        6
+      ]
+    ]
+  }
+}

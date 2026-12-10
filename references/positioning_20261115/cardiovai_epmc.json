@@ -1,0 +1,363 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1002/humu.23665\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30298955",
+        "source": "MED",
+        "pmid": "30298955",
+        "doi": "10.1002/humu.23665",
+        "title": "CardioVAI: An automatic implementation of ACMG-AMP variant interpretation guidelines in the diagnosis of cardiovascular diseases.",
+        "authorString": "Nicora G, Limongelli I, Gambelli P, Memmi M, Malovini A, Mazzanti A, Napolitano C, Priori S, Bellazzi R.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Nicora G",
+              "lastName": "Nicora",
+              "firstName": "Giovanna",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7007-0862"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Electrical, Computer and Biomedical Engineering, University of Pavia, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Limongelli I",
+              "lastName": "Limongelli",
+              "firstName": "Ivan",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "enGenome srl, via Ferrata 5, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gambelli P",
+              "lastName": "Gambelli",
+              "firstName": "Patrick",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0040-3411"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Cardiology, IRCCS Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Memmi M",
+              "lastName": "Memmi",
+              "firstName": "Mirella",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4006-5661"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Cardiology, IRCCS Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Malovini A",
+              "lastName": "Malovini",
+              "firstName": "Alberto",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2857-5773"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Informatics and Systems Engineering for Clinical Research, Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mazzanti A",
+              "lastName": "Mazzanti",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0208-2172"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Cardiology, IRCCS Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Napolitano C",
+              "lastName": "Napolitano",
+              "firstName": "Carlo",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7643-4628"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Cardiology, IRCCS Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Priori S",
+              "lastName": "Priori",
+              "firstName": "Silvia",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Molecular Cardiology, IRCCS Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bellazzi R",
+              "lastName": "Bellazzi",
+              "firstName": "Riccardo",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6974-9808"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Electrical, Computer and Biomedical Engineering, University of Pavia, Pavia, Italy."
+                  },
+                  {
+                    "affiliation": "Laboratory of Informatics and Systems Engineering for Clinical Research, Istituti Clinici Scientifici Maugeri, Pavia, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7007-0862"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0040-3411"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0208-2172"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6974-9808"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7643-4628"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2857-5773"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4006-5661"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "12",
+          "volume": "39",
+          "journalIssueId": 2751101,
+          "dateOfPublication": "2018 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Hum Mutat",
+            "title": "Human mutation",
+            "essn": "1098-1004",
+            "issn": "1059-7794",
+            "nlmid": "9215429",
+            "isoabbreviation": "Hum Mutat"
+          },
+          "printPublicationDate": "2018-12-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "1835-1846",
+        "abstractText": "Variant interpretation for the diagnosis of genetic diseases is a complex process. The American College of Medical Genetics and Genomics, with the Association for Molecular Pathology, have proposed a set of evidence-based guidelines to support variant pathogenicity assessment and reporting in Mendelian diseases. Cardiovascular disorders are a field of application of these guidelines, but practical implementation is challenging due to the genetic disease heterogeneity and the complexity of information sources that need to be integrated. Decision support systems able to automate variant interpretation in the light of specific disease domains are demanded. We implemented CardioVAI (Cardio Variant Interpreter), an automated system for guidelines based variant classification in cardiovascular-related genes. Different omics-resources were integrated to assess pathogenicity of every genomic variant in 72 cardiovascular diseases related genes. We validated our method on benchmark datasets of high-confident assessed variants, reaching pathogenicity and benignity concordance up to 83 and 97.08%, respectively. We compared CardioVAI to similar methods and analyzed the main differences in terms of guidelines implementation. We finally made available CardioVAI as a web resource (http://cardiovai.engenome.com/) that allows users to further specialize guidelines recommendations.",
+        "affiliation": "Department of Electrical, Computer and Biomedical Engineering, University of Pavia, Pavia, Italy.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Department of Electrical, Computer and Biomedical Engineering of University of Pavia",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiovascular Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Societies, Medical",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "OG",
+                    "qualifierName": "organization & administration"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Practice Guidelines as Topic"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Evidence-Based Practice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Variant",
+            "Decision support system",
+            "Interpretation",
+            "Guidelines",
+            "Acmg"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.1002/humu.23665"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/humu.23665"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 35,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-10-07",
+        "dateOfCreation": "2018-10-10",
+        "dateOfRevision": "2019-10-07",
+        "electronicPublicationDate": "2018-10-19",
+        "firstPublicationDate": "2018-10-19",
+        "firstIndexDate": "2018-10-09",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

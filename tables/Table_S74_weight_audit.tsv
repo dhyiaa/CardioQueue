@@ -1,0 +1,11 @@
+partition	review_stars	n	weight	total_n	metadata_covered	raw_status_counts
+train	0	0	0.5	9559	9559	
+train	1	6909	0.7	9559	9559	"{""criteria provided, single submitter"": 6530, ""no assertion criteria provided"": 379}"
+train	2	2505	1.0	9559	9559	"{""criteria provided, multiple submitters, no conflicts"": 2505}"
+train	3	145	1.2	9559	9559	"{""reviewed by expert panel"": 145}"
+train	4	0	1.2	9559	9559	
+validation	0	0	0.5	1688	1688	
+validation	1	1216	0.7	1688	1688	"{""criteria provided, single submitter"": 1145, ""no assertion criteria provided"": 71}"
+validation	2	442	1.0	1688	1688	"{""criteria provided, multiple submitters, no conflicts"": 442}"
+validation	3	30	1.2	1688	1688	"{""reviewed by expert panel"": 30}"
+validation	4	0	1.2	1688	1688	

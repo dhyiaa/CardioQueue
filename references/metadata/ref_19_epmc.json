@@ -1,0 +1,281 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1186/s13073-020-00803-9\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "33261662",
+        "source": "MED",
+        "pmid": "33261662",
+        "pmcid": "PMC7709417",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7709417"
+          ]
+        },
+        "doi": "10.1186/s13073-020-00803-9",
+        "title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs.",
+        "authorString": "Liu X, Li C, Mou C, Dong Y, Tu Y.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Liu X",
+              "lastName": "Liu",
+              "firstName": "Xiaoming",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8285-5528"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "USF Genomics & College of Public Health, University of South Florida, Tampa, FL, USA. xiaomingliu@usf.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li C",
+              "lastName": "Li",
+              "firstName": "Chang",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "USF Genomics & College of Public Health, University of South Florida, Tampa, FL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mou C",
+              "lastName": "Mou",
+              "firstName": "Chengcheng",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Engineering, College of Engineering, University of South Florida, Tampa, FL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dong Y",
+              "lastName": "Dong",
+              "firstName": "Yibo",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5264-1382"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "USF Genomics & College of Public Health, University of South Florida, Tampa, FL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tu Y",
+              "lastName": "Tu",
+              "firstName": "Yicheng",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Engineering, College of Engineering, University of South Florida, Tampa, FL, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8285-5528"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5264-1382"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "12",
+          "journalIssueId": 3058776,
+          "dateOfPublication": "2020 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Genome Med",
+            "title": "Genome medicine",
+            "essn": "1756-994X",
+            "issn": "1756-994X",
+            "isoabbreviation": "Genome Med",
+            "nlmid": "101475844"
+          },
+          "printPublicationDate": "2020-12-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "103",
+        "abstractText": "Whole exome sequencing has been increasingly used in human disease studies. Prioritization based on appropriate functional annotations has been used as an indispensable step to select candidate variants. Here we present the latest updates to dbNSFP (version 4.1), a database designed to facilitate this step by providing deleteriousness prediction and functional annotation for all potential nonsynonymous and splice-site SNVs (a total of 84,013,093) in the human genome. The current version compiled 36 deleteriousness prediction scores, including 12 transcript-specific scores, and other variant and gene-level functional annotations. The database is available at http://database.liulab.science/dbNSFP with a downloadable version and a web-service.",
+        "affiliation": "USF Genomics & College of Public Health, University of South Florida, Tampa, FL, USA. xiaomingliu@usf.edu.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "1R03HG011075",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R03 HG011075",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Computational Biology"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mutation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genome, Human"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Databases, Nucleic Acid"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Molecular Sequence Annotation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exome Sequencing"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Database",
+            "Functional Annotation",
+            "Whole Exome Sequencing",
+            "Deleteriousness Prediction",
+            "Nonsynonymous Snv"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://genomemedicine.biomedcentral.com/track/pdf/10.1186/s13073-020-00803-9"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13073-020-00803-9"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7709417"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7709417?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 599,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2021-11-05",
+        "dateOfCreation": "2020-12-02",
+        "dateOfRevision": "2022-12-07",
+        "electronicPublicationDate": "2020-12-02",
+        "firstPublicationDate": "2020-12-02",
+        "firstIndexDate": "2020-12-03",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

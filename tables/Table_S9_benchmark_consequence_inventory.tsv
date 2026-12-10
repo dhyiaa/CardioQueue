@@ -1,0 +1,16 @@
+vep_worst_consequence	alleles
+missense_variant	546
+frameshift_variant	78
+stop_gained	42
+synonymous_variant	28
+splice_donor_variant	22
+intron_variant	18
+splice_acceptor_variant	14
+splice_region_variant	13
+inframe_deletion	7
+stop_lost	2
+coding_sequence_variant	1
+intergenic_variant	1
+inframe_insertion	1
+start_lost	1
+non_coding_transcript_exon_variant	1

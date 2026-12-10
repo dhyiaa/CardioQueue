@@ -1,0 +1,925 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T02:25:00Z",
+    "timestamp": 1794709500025,
+    "version": "4.9.1"
+  },
+  "reference-count": 54,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2020-12-01T00:00:00Z",
+        "timestamp": 1606780800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2020-12-02T00:00:00Z",
+        "timestamp": 1606867200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 1,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000051",
+      "name": "National Human Genome Research Institute",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "1R03HG011075"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "1R03HG011075"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000051",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2020,
+        12
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Whole exome sequencing has been increasingly used in human disease studies. Prioritization based on appropriate functional annotations has been used as an indispensable step to select candidate variants. Here we present the latest updates to dbNSFP (version 4.1), a database designed to facilitate this step by providing deleteriousness prediction and functional annotation for all potential nonsynonymous and splice-site SNVs (a total of 84,013,093) in the human genome. The current version compiled 36 deleteriousness prediction scores, including 12 transcript-specific scores, and other variant and gene-level functional annotations. The database is available at\n                    <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"http://database.liulab.science/dbNSFP\">http://database.liulab.science/dbNSFP</jats:ext-link>\n                    with a downloadable version and a web-service.\n                  </jats:p>",
+  "DOI": "10.1186/s13073-020-00803-9",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        12,
+        1
+      ]
+    ],
+    "date-time": "2020-12-01T19:15:28Z",
+    "timestamp": 1606850128000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 728,
+  "title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+  "prefix": "10.1186",
+  "volume": "12",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-8285-5528",
+      "authenticated-orcid": false,
+      "given": "Xiaoming",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chang",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chengcheng",
+      "family": "Mou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yibo",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yicheng",
+      "family": "Tu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2020,
+        12,
+        2
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "803_CR1",
+      "doi-asserted-by": "crossref",
+      "first-page": "745",
+      "DOI": "10.1038/nrg3031",
+      "volume": "12",
+      "author": "MJ Bamshad",
+      "year": "2011",
+      "unstructured": "Bamshad MJ, Ng SB, Bigham AW, Tabor HK, Emond MJ, Nickerson DA, et al. Exome sequencing as a tool for Mendelian disease gene discovery. Nat Rev Genet. 2011;12:745–55.",
+      "journal-title": "Nat Rev Genet."
+    },
+    {
+      "key": "803_CR2",
+      "doi-asserted-by": "crossref",
+      "first-page": "32",
+      "DOI": "10.1016/j.cell.2011.09.008",
+      "volume": "147",
+      "author": "JR Lupski",
+      "year": "2011",
+      "unstructured": "Lupski JR, Belmont JW, Boerwinkle E, Gibbs RA. Clan genomics and the complex architecture of human disease. Cell. 2011;147:32–43.",
+      "journal-title": "Cell."
+    },
+    {
+      "key": "803_CR3",
+      "doi-asserted-by": "crossref",
+      "first-page": "460",
+      "DOI": "10.1038/nrg3455",
+      "volume": "14",
+      "author": "DB Goldstein",
+      "year": "2013",
+      "unstructured": "Goldstein DB, Allen A, Keebler J, Margulies EH, Petrou S, Petrovski S, et al. Sequencing studies in human genetics: design and interpretation. Nat Rev Genet. 2013;14:460–70.",
+      "journal-title": "Nat Rev Genet"
+    },
+    {
+      "key": "803_CR4",
+      "doi-asserted-by": "crossref",
+      "first-page": "747",
+      "DOI": "10.1038/nrc4015",
+      "volume": "15",
+      "author": "AA Friedman",
+      "year": "2015",
+      "unstructured": "Friedman AA, Letai A, Fisher DE, Flaherty KT. Precision medicine for cancer with next-generation functional diagnostics. Nat Rev Cancer. 2015;15:747–56.",
+      "journal-title": "Nat Rev Cancer"
+    },
+    {
+      "key": "803_CR5",
+      "doi-asserted-by": "crossref",
+      "first-page": "1405",
+      "DOI": "10.1038/bjc.2015.341",
+      "volume": "113",
+      "author": "AM Noor",
+      "year": "2015",
+      "unstructured": "Noor AM, Holmberg L, Gillett C, Grigoriadis A. Big data: the challenge for small research groups in the era of cancer genomics. Br J Cancer. 2015;113:1405–12.",
+      "journal-title": "Br J Cancer"
+    },
+    {
+      "key": "803_CR6",
+      "doi-asserted-by": "crossref",
+      "first-page": "1430",
+      "DOI": "10.1093/bioinformatics/btv766",
+      "volume": "32",
+      "author": "AS Hinrichs",
+      "year": "2016",
+      "unstructured": "Hinrichs AS, Raney BJ, Speir ML, Rhead B, Casper J, Karolchik D, et al. UCSC data integrator and variant annotation integrator. Bioinformatics. 2016;32:1430–2.",
+      "journal-title": "Bioinformatics."
+    },
+    {
+      "key": "803_CR7",
+      "doi-asserted-by": "crossref",
+      "first-page": "122",
+      "DOI": "10.1186/s13059-016-0974-4",
+      "volume": "17",
+      "author": "W McLaren",
+      "year": "2016",
+      "unstructured": "McLaren W, Gil L, Hunt SE, Riat HS, Ritchie GRS, Thormann A, et al. The Ensembl Variant Effect Predictor. Genome Biol. 2016;17:122.",
+      "journal-title": "Genome Biol"
+    },
+    {
+      "key": "803_CR8",
+      "doi-asserted-by": "crossref",
+      "first-page": "e164",
+      "DOI": "10.1093/nar/gkq603",
+      "volume": "38",
+      "author": "K Wang",
+      "year": "2010",
+      "unstructured": "Wang K, Li M, Hakonarson H. ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data. Nucleic Acids Res. 2010;38:e164.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR9",
+      "doi-asserted-by": "crossref",
+      "first-page": "80",
+      "DOI": "10.4161/fly.19695",
+      "volume": "6",
+      "author": "P Cingolani",
+      "year": "2012",
+      "unstructured": "Cingolani P, Platts A, Wang LL, Coon M, Nguyen T, Wang L, et al. A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff: SNPs in the genome of Drosophila melanogaster strain w1118; iso-2; iso-3. Fly (Austin). 2012;6:80–92.",
+      "journal-title": "Fly (Austin)"
+    },
+    {
+      "key": "803_CR10",
+      "doi-asserted-by": "crossref",
+      "first-page": "26",
+      "DOI": "10.1186/gm543",
+      "volume": "6",
+      "author": "DJ McCarthy",
+      "year": "2014",
+      "unstructured": "McCarthy DJ, Humburg P, Kanapin A, Rivas MA, Gaulton K. The WGS500 Consortium, et al. choice of transcripts and software has a large effect on variant annotation. Genome Med. 2014;6:26.",
+      "journal-title": "Genome Med"
+    },
+    {
+      "key": "803_CR11",
+      "doi-asserted-by": "crossref",
+      "first-page": "894",
+      "DOI": "10.1002/humu.21517",
+      "volume": "32",
+      "author": "X Liu",
+      "year": "2011",
+      "unstructured": "Liu X, Jian X, Boerwinkle E. dbNSFP: a lightweight database of human nonsynonymous SNPs and their functional predictions. Hum Mutat. 2011;32:894–9.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR12",
+      "doi-asserted-by": "crossref",
+      "first-page": "E2393",
+      "DOI": "10.1002/humu.22376",
+      "volume": "34",
+      "author": "X Liu",
+      "year": "2013",
+      "unstructured": "Liu X, Jian X, Boerwinkle E. dbNSFP v2.0: a database of human nonsynonymous SNVs and their functional predictions and annotations. Hum Mutat. 2013;34:E2393–402.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR13",
+      "doi-asserted-by": "crossref",
+      "first-page": "235",
+      "DOI": "10.1002/humu.22932",
+      "volume": "37",
+      "author": "X Liu",
+      "year": "2016",
+      "unstructured": "Liu X, Wu C, Li C, Boerwinkle E. dbNSFP v3.0: a one-stop database of functional predictions and annotations for human nonsynonymous and splice-site SNVs. Hum Mutat. 2016;37:235–41.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR14",
+      "doi-asserted-by": "crossref",
+      "first-page": "1760",
+      "DOI": "10.1101/gr.135350.111",
+      "volume": "22",
+      "author": "J Harrow",
+      "year": "2012",
+      "unstructured": "Harrow J, Frankish A, Gonzalez JM, Tapanari E, Diekhans M, Kokocinski F, et al. GENCODE: the reference human genome annotation for the ENCODE project. Genome Res. 2012;22:1760–74.",
+      "journal-title": "Genome Res"
+    },
+    {
+      "key": "803_CR15",
+      "doi-asserted-by": "crossref",
+      "first-page": "243",
+      "DOI": "10.1002/humu.23158",
+      "volume": "38",
+      "author": "B-J Feng",
+      "year": "2017",
+      "unstructured": "Feng B-J. PERCH: a unified framework for disease gene prioritization. Hum Mutat. 2017;38:243–51.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR16",
+      "doi-asserted-by": "crossref",
+      "first-page": "D886",
+      "DOI": "10.1093/nar/gky1016",
+      "volume": "47",
+      "author": "P Rentzsch",
+      "year": "2019",
+      "unstructured": "Rentzsch P, Witten D, Cooper GM, Shendure J, Kircher M. CADD: predicting the deleteriousness of variants throughout the human genome. Nucleic Acids Res. 2019;47:D886–94.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR17",
+      "doi-asserted-by": "crossref",
+      "first-page": "474",
+      "DOI": "10.1016/j.ajhg.2018.08.005",
+      "volume": "103",
+      "author": "N Alirezaie",
+      "year": "2018",
+      "unstructured": "Alirezaie N, Kernohan KD, Hartley T, Majewski J, Hocking TD. ClinPred: prediction tool to identify disease-relevant nonsynonymous single-nucleotide variants. Am J Hum Genet. 2018;103:474–83.",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "803_CR18",
+      "doi-asserted-by": "crossref",
+      "first-page": "W201",
+      "DOI": "10.1093/nar/gkx390",
+      "volume": "45",
+      "author": "D Raimondi",
+      "year": "2017",
+      "unstructured": "Raimondi D, Tanyalcin I, Ferté J, Gazzo A, Orlando G, Lenaerts T, et al. DEOGEN2: prediction and interactive visualization of single amino acid variant deleteriousness in human proteins. Nucleic Acids Res. 2017;45:W201–6.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR19",
+      "doi-asserted-by": "crossref",
+      "first-page": "214",
+      "DOI": "10.1038/ng.3477",
+      "volume": "48",
+      "author": "I Ionita-Laza",
+      "year": "2016",
+      "unstructured": "Ionita-Laza I, McCallum K, Xu B, Buxbaum JD. A spectral approach integrating functional genomic annotations for coding and noncoding variants. Nat Genet. 2016;48:214–20.",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "key": "803_CR20",
+      "doi-asserted-by": "crossref",
+      "first-page": "511",
+      "DOI": "10.1093/bioinformatics/btx536",
+      "volume": "34",
+      "author": "MF Rogers",
+      "year": "2018",
+      "unstructured": "Rogers MF, Shihab HA, Mort M, Cooper DN, Gaunt TR, Campbell C. FATHMM-XF: accurate prediction of pathogenic point mutations via extended features. Bioinformatics. 2018;34:511–3.",
+      "journal-title": "Bioinformatics."
+    },
+    {
+      "key": "803_CR21",
+      "doi-asserted-by": "crossref",
+      "first-page": "10576",
+      "DOI": "10.1038/srep10576",
+      "volume": "5",
+      "author": "Q Lu",
+      "year": "2015",
+      "unstructured": "Lu Q, Hu Y, Sun J, Cheng Y, Cheung K-H, Zhao H. A statistical framework to predict functional noncoding regions in the human genome through integrated analysis of annotation data. Sci Rep. 2015;5:10576.",
+      "journal-title": "Sci Rep"
+    },
+    {
+      "key": "803_CR22",
+      "doi-asserted-by": "crossref",
+      "first-page": "618",
+      "DOI": "10.1038/ng.3810",
+      "volume": "49",
+      "author": "Y-F Huang",
+      "year": "2017",
+      "unstructured": "Huang Y-F, Gulko B, Siepel A. Fast, scalable prediction of deleterious noncoding variants from functional and population genomic data. Nat Genet. 2017;49:618–24.",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "key": "803_CR23",
+      "unstructured": "Malhis N, Jacobson M, Jones SJM, Gsponer J. LIST-S2: taxonomy based sorting of deleterious missense mutations across species. Nucleic Acids Res; Available from: https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkaa288/5827198. [cited 2020 Jun 20]."
+    },
+    {
+      "key": "803_CR24",
+      "doi-asserted-by": "crossref",
+      "first-page": "1581",
+      "DOI": "10.1038/ng.3703",
+      "volume": "48",
+      "author": "KA Jagadeesh",
+      "year": "2016",
+      "unstructured": "Jagadeesh KA, Wenger AM, Berger MJ, Guturu H, Stenson PD, Cooper DN, et al. M-CAP eliminates a majority of variants of uncertain significance in clinical exomes at high sensitivity. Nat Genet. 2016;48:1581–6.",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "key": "803_CR25",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Samocha KE, Kosmicki JA, Karczewski KJ, O’Donnell-Luria AH, Pierce-Hoffman E, MacArthur DG, et al. Regional missense constraint improves variant deleteriousness prediction. bioRxiv. 148353. https://doi.org/10.1101/148353.",
+      "DOI": "10.1101/148353"
+    },
+    {
+      "key": "803_CR26",
+      "doi-asserted-by": "crossref",
+      "first-page": "2744",
+      "DOI": "10.1093/bioinformatics/btp528",
+      "volume": "25",
+      "author": "B Li",
+      "year": "2009",
+      "unstructured": "Li B, Krishnan VG, Mort ME, Xin F, Kamati KK, Cooper DN, et al. Automated inference of molecular mechanisms of disease from amino acid substitutions. Bioinformatics. 2009;25:2744–50.",
+      "journal-title": "Bioinformatics."
+    },
+    {
+      "key": "803_CR27",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Qi H, Chen C, Zhang H, Long JJ, Chung WK, Guan Y, et al. MVP: predicting pathogenicity of missense variants by deep learning. bioRxiv. 259390. https://doi.org/10.1101/259390.",
+      "DOI": "10.1101/259390"
+    },
+    {
+      "key": "803_CR28",
+      "doi-asserted-by": "crossref",
+      "first-page": "1161",
+      "DOI": "10.1038/s41588-018-0167-z",
+      "volume": "50",
+      "author": "L Sundaram",
+      "year": "2018",
+      "unstructured": "Sundaram L, Gao H, Padigepati SR, McRae JF, Li Y, Kosmicki JA, et al. Predicting the clinical impact of human mutation with deep neural networks. Nat Genet. 2018;50:1161–70.",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "key": "803_CR29",
+      "doi-asserted-by": "crossref",
+      "first-page": "877",
+      "DOI": "10.1016/j.ajhg.2016.08.016",
+      "volume": "99",
+      "author": "NM Ioannidis",
+      "year": "2016",
+      "unstructured": "Ioannidis NM, Rothstein JH, Pejaver V, Middha S, McDonnell SK, Baheti S, et al. REVEL: an ensemble method for predicting the pathogenicity of rare missense variants. Am J Hum Genet. 2016;99:877–85.",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "803_CR30",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1038/nprot.2015.123",
+      "volume": "11",
+      "author": "R Vaser",
+      "year": "2016",
+      "unstructured": "Vaser R, Adusumalli S, Leng SN, Sikic M, Ng PC. SIFT missense predictions for genomes. Nat Protoc. 2016;11:1–9.",
+      "journal-title": "Nat Protoc"
+    },
+    {
+      "key": "803_CR31",
+      "doi-asserted-by": "crossref",
+      "first-page": "382",
+      "DOI": "10.1038/s41467-017-00443-5",
+      "volume": "8",
+      "author": "S Balasubramanian",
+      "year": "2017",
+      "unstructured": "Balasubramanian S, Fu Y, Pawashe M, McGillivray P, Jin M, Liu J, et al. Using ALoFT to determine the impact of putative loss-of-function variants in protein-coding genes. Nat Commun. 2017;8:382.",
+      "journal-title": "Nat Commun"
+    },
+    {
+      "key": "803_CR32",
+      "first-page": "190",
+      "volume-title": "New methods for detecting lineage-specific selection. RECOMB 2006 LNCS (LNBI), vol 3909",
+      "author": "A Siepel",
+      "year": "2006",
+      "unstructured": "Siepel A, Pollard KS, Haussler D. New methods for detecting lineage-specific selection. RECOMB 2006 LNCS (LNBI), vol 3909. Heidelberg: Springer; 2006. p. 190–205."
+    },
+    {
+      "key": "803_CR33",
+      "doi-asserted-by": "crossref",
+      "first-page": "1034",
+      "DOI": "10.1101/gr.3715005",
+      "volume": "15",
+      "author": "A Siepel",
+      "year": "2005",
+      "unstructured": "Siepel A, Bejerano G, Pedersen JS, Hinrichs AS, Hou M, Rosenbloom K, et al. Evolutionarily conserved elements in vertebrate, insect, worm, and yeast genomes. Genome Res. 2005;15:1034–50.",
+      "journal-title": "Genome Res"
+    },
+    {
+      "key": "803_CR34",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1000471",
+      "DOI": "10.1371/journal.pgen.1000471",
+      "volume": "5",
+      "author": "G McVicker",
+      "year": "2009",
+      "unstructured": "McVicker G, Gordon D, Davis C, Green P. Widespread genomic signatures of natural selection in hominid evolution. PLoS Genet. 2009;5:e1000471.",
+      "journal-title": "PLoS Genet"
+    },
+    {
+      "key": "803_CR35",
+      "doi-asserted-by": "crossref",
+      "first-page": "13534",
+      "DOI": "10.1093/nar/gku1206",
+      "volume": "42",
+      "author": "X Jian",
+      "year": "2014",
+      "unstructured": "Jian X, Boerwinkle E, Liu X. In silico prediction of splice-altering single nucleotide variants in the human genome. Nucl Acids Res. 2014;42:13534–44.",
+      "journal-title": "Nucl Acids Res"
+    },
+    {
+      "key": "803_CR36",
+      "doi-asserted-by": "crossref",
+      "first-page": "1254806",
+      "DOI": "10.1126/science.1254806",
+      "volume": "347",
+      "author": "HY Xiong",
+      "year": "2015",
+      "unstructured": "Xiong HY, Alipanahi B, Lee LJ, Bretschneider H, Merico D, Yuen RKC, et al. RNA splicing. The human splicing code reveals new insights into the genetic determinants of disease. Science. 2015;347:1254806.",
+      "journal-title": "Science"
+    },
+    {
+      "key": "803_CR37",
+      "doi-asserted-by": "crossref",
+      "first-page": "535",
+      "DOI": "10.1016/j.cell.2018.12.015",
+      "volume": "176",
+      "author": "K Jaganathan",
+      "year": "2019",
+      "unstructured": "Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, Darbandi SF, Knowles D, Li YI, et al. Predicting splicing from primary sequence with deep learning. Cell. 2019;176:535–548.e24.",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "803_CR38",
+      "doi-asserted-by": "crossref",
+      "first-page": "1123",
+      "DOI": "10.1002/humu.24020",
+      "volume": "41",
+      "author": "C Li",
+      "year": "2020",
+      "unstructured": "Li C, Mou C, Swartz MD, Yu B, Bai Y, Tu Y, et al. dbMTS: a comprehensive database of putative human microRNA target site SNVs and their functional predictions. Hum Mutat. 2020;41:1123–30.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR39",
+      "doi-asserted-by": "crossref",
+      "first-page": "D590",
+      "DOI": "10.1093/nar/gkj144",
+      "volume": "34",
+      "author": "AS Hinrichs",
+      "year": "2006",
+      "unstructured": "Hinrichs AS, Karolchik D, Baertsch R, Barber GP, Bejerano G, Clawson H, et al. The UCSC genome browser database: update 2006. Nucleic Acids Res. 2006;34:D590–8.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR40",
+      "doi-asserted-by": "crossref",
+      "first-page": "D71",
+      "DOI": "10.1093/nar/gkr981",
+      "volume": "40",
+      "author": "The UniProt Consortium",
+      "year": "2011",
+      "unstructured": "The UniProt Consortium. Reorganizing the protein space at the Universal Protein Resource (UniProt). Nucleic Acids Res. 2011;40:D71–5.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR41",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Jm R, P M, I E, A P, Jj W, G L, et al. APPRIS: annotation of principal and alternative splice isoforms. Nucleic Acids Res 2012;41:D110–D117.",
+      "DOI": "10.1093/nar/gks1058"
+    },
+    {
+      "key": "803_CR42",
+      "doi-asserted-by": "crossref",
+      "first-page": "bar041",
+      "DOI": "10.1093/database/bar041",
+      "volume": "2011",
+      "author": "JM Guberman",
+      "year": "2011",
+      "unstructured": "Guberman JM, Ai J, Arnaiz O, Baran J, Blake A, Baldock R, et al. BioMart Central Portal: an open database network for the biological community. Database (Oxford). 2011;2011:bar041.",
+      "journal-title": "Database (Oxford)"
+    },
+    {
+      "key": "803_CR43",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1136/jmedgenet-2015-103423",
+      "volume": "53",
+      "author": "X Liu",
+      "year": "2016",
+      "unstructured": "Liu X, White S, Peng B, Johnson AD, Brody JA, Li AH, et al. WGSA: an annotation pipeline for human genome sequencing studies. J Med Genet. 2016;53:111–2.",
+      "journal-title": "J Med Genet"
+    },
+    {
+      "key": "803_CR44",
+      "doi-asserted-by": "crossref",
+      "first-page": "57",
+      "DOI": "10.1002/humu.22225",
+      "volume": "34",
+      "author": "HA Shihab",
+      "year": "2013",
+      "unstructured": "Shihab HA, Gough J, Cooper DN, Stenson PD, Barker GLA, Edwards KJ, et al. Predicting the functional, molecular, and phenotypic consequences of amino acid substitutions using hidden Markov models. Hum Mutat. 2013;34:57–65.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "803_CR45",
+      "doi-asserted-by": "crossref",
+      "first-page": "e118",
+      "DOI": "10.1093/nar/gkr407",
+      "volume": "39",
+      "author": "B Reva",
+      "year": "2011",
+      "unstructured": "Reva B, Antipin Y, Sander C. Predicting the functional impact of protein mutations: application to cancer genomics. Nucleic Acids Res. 2011;39:e118.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "803_CR46",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1038/nmeth0410-248",
+      "volume": "7",
+      "author": "IA Adzhubei",
+      "year": "2010",
+      "unstructured": "Adzhubei IA, Schmidt S, Peshkin L, Ramensky VE, Gerasimova A, Bork P, et al. A method and server for predicting damaging missense mutations. Nat Methods. 2010;7:248–9.",
+      "journal-title": "Nat Methods"
+    },
+    {
+      "key": "803_CR47",
+      "doi-asserted-by": "crossref",
+      "first-page": "e46688",
+      "DOI": "10.1371/journal.pone.0046688",
+      "volume": "7",
+      "author": "Y Choi",
+      "year": "2012",
+      "unstructured": "Choi Y, Sims GE, Murphy S, Miller JR, Chan AP. Predicting the functional effect of amino acid substitutions and indels. PLoS One. 2012;7:e46688.",
+      "journal-title": "PLoS One"
+    },
+    {
+      "key": "803_CR48",
+      "doi-asserted-by": "crossref",
+      "first-page": "863",
+      "DOI": "10.1101/gr.176601",
+      "volume": "11",
+      "author": "PC Ng",
+      "year": "2001",
+      "unstructured": "Ng PC, Henikoff S. Predicting deleterious amino acid substitutions. Genome Res. 2001;11:863–74.",
+      "journal-title": "Genome Res"
+    },
+    {
+      "issue": "Suppl 3",
+      "key": "803_CR49",
+      "doi-asserted-by": "crossref",
+      "first-page": "S3",
+      "DOI": "10.1186/1471-2164-14-S3-S3",
+      "volume": "14",
+      "author": "H Carter",
+      "year": "2013",
+      "unstructured": "Carter H, Douville C, Stenson PD, Cooper DN, Karchin R. Identifying Mendelian disease genes with the variant effect scoring tool. BMC Genomics. 2013;14(Suppl 3):S3.",
+      "journal-title": "BMC Genomics"
+    },
+    {
+      "key": "803_CR50",
+      "doi-asserted-by": "crossref",
+      "first-page": "1553",
+      "DOI": "10.1101/gr.092619.109",
+      "volume": "19",
+      "author": "S Chun",
+      "year": "2009",
+      "unstructured": "Chun S, Fay JC. Identification of deleterious mutations within three human genomes. Genome Res. 2009;19:1553–61.",
+      "journal-title": "Genome Res"
+    },
+    {
+      "key": "803_CR51",
+      "doi-asserted-by": "crossref",
+      "first-page": "361",
+      "DOI": "10.1038/nmeth.2890",
+      "volume": "11",
+      "author": "JM Schwarz",
+      "year": "2014",
+      "unstructured": "Schwarz JM, Cooper DN, Schuelke M, Seelow D. MutationTaster2: mutation prediction for the deep-sequencing age. Nat Methods. 2014;11:361–2.",
+      "journal-title": "Nat Methods"
+    },
+    {
+      "key": "803_CR52",
+      "doi-asserted-by": "crossref",
+      "first-page": "2125",
+      "DOI": "10.1093/hmg/ddu733",
+      "volume": "24",
+      "author": "C Dong",
+      "year": "2015",
+      "unstructured": "Dong C, Wei P, Jian X, Gibbs R, Boerwinkle E, Wang K, et al. Comparison and integration of deleteriousness prediction methods for nonsynonymous SNVs in whole exome sequencing studies. Hum Mol Genet. 2015;24:2125–37.",
+      "journal-title": "Hum Mol Genet"
+    },
+    {
+      "key": "803_CR53",
+      "doi-asserted-by": "crossref",
+      "first-page": "1536",
+      "DOI": "10.1093/bioinformatics/btv009",
+      "volume": "31",
+      "author": "HA Shihab",
+      "year": "2015",
+      "unstructured": "Shihab HA, Rogers MF, Gough J, Mort M, Cooper DN, Day INM, et al. An integrative approach to predicting the functional effects of non-coding and coding sequence variation. Bioinformatics. 2015;31:1536–43.",
+      "journal-title": "Bioinformatics."
+    },
+    {
+      "key": "803_CR54",
+      "doi-asserted-by": "crossref",
+      "first-page": "134",
+      "DOI": "10.1136/jmedgenet-2016-104369",
+      "volume": "54",
+      "author": "X Liu",
+      "year": "2017",
+      "unstructured": "Liu X, Li C, Boerwinkle E. The performance of deleteriousness prediction scores for rare non-protein-changing single nucleotide variants in human genes. J Med Genet. 2017;54:134–44.",
+      "journal-title": "J Med Genet"
+    }
+  ],
+  "container-title": "Genome Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://link.springer.com/content/pdf/10.1186/s13073-020-00803-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/article/10.1186/s13073-020-00803-9/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://link.springer.com/content/pdf/10.1186/s13073-020-00803-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2021,
+        1,
+        4
+      ]
+    ],
+    "date-time": "2021-01-04T13:08:14Z",
+    "timestamp": 1609765694000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-020-00803-9"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        12
+      ]
+    ]
+  },
+  "references-count": 54,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "803"
+  ],
+  "URL": "http://dx.doi.org/10.1186/s13073-020-00803-9",
+  "relation": {},
+  "ISSN": [
+    "1756-994X"
+  ],
+  "subject": [],
+  "container-title-short": "Genome Med",
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "17 September 2020",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "9 November 2020",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "2 December 2020",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "23 December 2020",
+      "order": 4,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "Update",
+      "order": 5,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "In the original publication, the Availability of data and materials section was incomplete. The updated version of the article includes the links to the permanent repository.",
+      "order": 6,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "Not applicable.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Ethics approval and consent to participate"
+      }
+    },
+    {
+      "value": "Not applicable.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Consent for publication"
+      }
+    },
+    {
+      "value": "The authors declare that they have no competing interests.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ],
+  "article-number": "103"
+}

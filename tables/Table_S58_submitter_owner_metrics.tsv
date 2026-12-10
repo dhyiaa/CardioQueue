@@ -1,0 +1,157 @@
+org_id	org_name	method	n	genes	plp	blb	top_five_by_membership	inference_eligible	resolved_auroc	ci95_low	ci95_high	valid_replicates
+500031	Labcorp Genetics (formerly Invitae), Labcorp	CardioQueue	317	47	144	173	True	True	0.9894428387925498	0.9735338812612878	0.999148685036991	2000
+500031	Labcorp Genetics (formerly Invitae), Labcorp	logistic_consequence_frequency	317	47	144	173	True	True	0.9644548811817598	0.9353778964701285	0.9847108174652139	2000
+500031	Labcorp Genetics (formerly Invitae), Labcorp	logistic_gene_consequence_frequency	317	47	144	173	True	True	0.9803106936416185	0.9621684954406292	0.9913993441670195	2000
+61756	Ambry Genetics	CardioQueue	104	30	33	71	True	True	0.9914639351259069	0.9698568011679558	1.0	2000
+61756	Ambry Genetics	logistic_consequence_frequency	104	30	33	71	True	True	0.9573196756295348	0.8958263888888889	0.9892051574417646	2000
+61756	Ambry Genetics	logistic_gene_consequence_frequency	104	30	33	71	True	True	0.9603072983354674	0.906575176366843	0.9905899598241359	2000
+26957	GeneDx	CardioQueue	93	33	47	46	True	True	0.9833487511563367	0.9506443781443781	1.0	2000
+26957	GeneDx	logistic_consequence_frequency	93	33	47	46	True	True	0.9699352451433858	0.9218054830949378	0.9961700281934504	2000
+26957	GeneDx	logistic_gene_consequence_frequency	93	33	47	46	True	True	0.9759481961147086	0.9330055586828032	0.9982012087749793	2000
+504895	Illumina Laboratory Services, Illumina	CardioQueue	52	18	0	52	True	False				0
+504895	Illumina Laboratory Services, Illumina	logistic_consequence_frequency	52	18	0	52	True	False				0
+504895	Illumina Laboratory Services, Illumina	logistic_gene_consequence_frequency	52	18	0	52	True	False				0
+505849	Color Diagnostics, LLC DBA Color Health	CardioQueue	51	17	7	44	True	False	1.0			0
+505849	Color Diagnostics, LLC DBA Color Health	logistic_consequence_frequency	51	17	7	44	True	False	0.9253246753246753			0
+505849	Color Diagnostics, LLC DBA Color Health	logistic_gene_consequence_frequency	51	17	7	44	True	False	0.9642857142857143			0
+500026	Women's Health and Genetics/Laboratory Corporation of America, LabCorp	CardioQueue	38	18	18	20	False	False	1.0			0
+500026	Women's Health and Genetics/Laboratory Corporation of America, LabCorp	logistic_consequence_frequency	38	18	18	20	False	False	0.975			0
+500026	Women's Health and Genetics/Laboratory Corporation of America, LabCorp	logistic_gene_consequence_frequency	38	18	18	20	False	False	0.9944444444444445			0
+509529	All of Us Research Program, National Institutes of Health	CardioQueue	34	15	7	27	False	False	1.0			0
+509529	All of Us Research Program, National Institutes of Health	logistic_consequence_frequency	34	15	7	27	False	False	0.9629629629629629			0
+509529	All of Us Research Program, National Institutes of Health	logistic_gene_consequence_frequency	34	15	7	27	False	False	0.9894179894179894			0
+505870	CeGaT Center for Human Genetics Tuebingen	CardioQueue	30	16	2	28	False	False	1.0			0
+505870	CeGaT Center for Human Genetics Tuebingen	logistic_consequence_frequency	30	16	2	28	False	False	1.0			0
+505870	CeGaT Center for Human Genetics Tuebingen	logistic_gene_consequence_frequency	30	16	2	28	False	False	1.0			0
+505816	Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute	CardioQueue	16	11	8	8	False	False	1.0			0
+505816	Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute	logistic_consequence_frequency	16	11	8	8	False	False	0.984375			0
+505816	Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute	logistic_gene_consequence_frequency	16	11	8	8	False	False	0.984375			0
+1050	CHEO Genetics Diagnostic Laboratory, Children's Hospital of Eastern Ontario	CardioQueue	12	6	6	6	False	False	0.9722222222222222			0
+1050	CHEO Genetics Diagnostic Laboratory, Children's Hospital of Eastern Ontario	logistic_consequence_frequency	12	6	6	6	False	False	0.8055555555555556			0
+1050	CHEO Genetics Diagnostic Laboratory, Children's Hospital of Eastern Ontario	logistic_gene_consequence_frequency	12	6	6	6	False	False	0.8055555555555556			0
+506161	ClinGen Cardiomyopathy Variant Curation Expert Panel	CardioQueue	11	3	4	7	False	False	1.0			0
+506161	ClinGen Cardiomyopathy Variant Curation Expert Panel	logistic_consequence_frequency	11	3	4	7	False	False	1.0			0
+506161	ClinGen Cardiomyopathy Variant Curation Expert Panel	logistic_gene_consequence_frequency	11	3	4	7	False	False	1.0			0
+507598	Genome-Nilou Lab	CardioQueue	11	3	11	0	False	False				0
+507598	Genome-Nilou Lab	logistic_consequence_frequency	11	3	11	0	False	False				0
+507598	Genome-Nilou Lab	logistic_gene_consequence_frequency	11	3	11	0	False	False				0
+500105	Fulgent Genetics, Fulgent Genetics	CardioQueue	10	6	8	2	False	False	1.0			0
+500105	Fulgent Genetics, Fulgent Genetics	logistic_consequence_frequency	10	6	8	2	False	False	0.5625			0
+500105	Fulgent Genetics, Fulgent Genetics	logistic_gene_consequence_frequency	10	6	8	2	False	False	0.5625			0
+500068	Mayo Clinic Laboratories, Mayo Clinic	CardioQueue	9	7	7	2	False	False	1.0			0
+500068	Mayo Clinic Laboratories, Mayo Clinic	logistic_consequence_frequency	9	7	7	2	False	False	1.0			0
+500068	Mayo Clinic Laboratories, Mayo Clinic	logistic_gene_consequence_frequency	9	7	7	2	False	False	1.0			0
+500104	Victorian Clinical Genetics Services, Murdoch Childrens Research Institute	CardioQueue	9	8	9	0	False	False				0
+500104	Victorian Clinical Genetics Services, Murdoch Childrens Research Institute	logistic_consequence_frequency	9	8	9	0	False	False				0
+500104	Victorian Clinical Genetics Services, Murdoch Childrens Research Institute	logistic_gene_consequence_frequency	9	8	9	0	False	False				0
+167595	Revvity Omics, Revvity	CardioQueue	8	5	8	0	False	False				0
+167595	Revvity Omics, Revvity	logistic_consequence_frequency	8	5	8	0	False	False				0
+167595	Revvity Omics, Revvity	logistic_gene_consequence_frequency	8	5	8	0	False	False				0
+21766	Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine	CardioQueue	8	6	7	1	False	False	1.0			0
+21766	Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine	logistic_consequence_frequency	8	6	7	1	False	False	0.5714285714285714			0
+21766	Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine	logistic_gene_consequence_frequency	8	6	7	1	False	False	0.8571428571428571			0
+508671	Genomenon, Inc, Genomenon, Inc	CardioQueue	8	1	8	0	False	False				0
+508671	Genomenon, Inc, Genomenon, Inc	logistic_consequence_frequency	8	1	8	0	False	False				0
+508671	Genomenon, Inc, Genomenon, Inc	logistic_gene_consequence_frequency	8	1	8	0	False	False				0
+509169	Breakthrough Genomics, Breakthrough Genomics	CardioQueue	8	6	0	8	False	False				0
+509169	Breakthrough Genomics, Breakthrough Genomics	logistic_consequence_frequency	8	6	0	8	False	False				0
+509169	Breakthrough Genomics, Breakthrough Genomics	logistic_gene_consequence_frequency	8	6	0	8	False	False				0
+500034	Natera, Inc.	CardioQueue	7	2	7	0	False	False				0
+500034	Natera, Inc.	logistic_consequence_frequency	7	2	7	0	False	False				0
+500034	Natera, Inc.	logistic_gene_consequence_frequency	7	2	7	0	False	False				0
+1006	Baylor Genetics	CardioQueue	5	2	5	0	False	False				0
+1006	Baylor Genetics	logistic_consequence_frequency	5	2	5	0	False	False				0
+1006	Baylor Genetics	logistic_gene_consequence_frequency	5	2	5	0	False	False				0
+25969	ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories	CardioQueue	4	3	1	3	False	False	1.0			0
+25969	ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories	logistic_consequence_frequency	4	3	1	3	False	False	1.0			0
+25969	ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories	logistic_gene_consequence_frequency	4	3	1	3	False	False	1.0			0
+500184	Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre	CardioQueue	3	3	2	1	False	False	1.0			0
+500184	Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre	logistic_consequence_frequency	3	3	2	1	False	False	1.0			0
+500184	Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre	logistic_gene_consequence_frequency	3	3	2	1	False	False	1.0			0
+506439	ClinGen RASopathy Variant Curation Expert Panel	CardioQueue	3	2	2	1	False	False	1.0			0
+506439	ClinGen RASopathy Variant Curation Expert Panel	logistic_consequence_frequency	3	2	2	1	False	False	1.0			0
+506439	ClinGen RASopathy Variant Curation Expert Panel	logistic_gene_consequence_frequency	3	2	2	1	False	False	1.0			0
+239772	PreventionGenetics, part of Exact Sciences	CardioQueue	2	2	1	1	False	False	1.0			0
+239772	PreventionGenetics, part of Exact Sciences	logistic_consequence_frequency	2	2	1	1	False	False	1.0			0
+239772	PreventionGenetics, part of Exact Sciences	logistic_gene_consequence_frequency	2	2	1	1	False	False	1.0			0
+505375	Agnes Ginges Centre for Molecular Cardiology, Centenary Institute	CardioQueue	2	2	2	0	False	False				0
+505375	Agnes Ginges Centre for Molecular Cardiology, Centenary Institute	logistic_consequence_frequency	2	2	2	0	False	False				0
+505375	Agnes Ginges Centre for Molecular Cardiology, Centenary Institute	logistic_gene_consequence_frequency	2	2	2	0	False	False				0
+506043	Genetics and Molecular Pathology, SA Pathology	CardioQueue	2	1	2	0	False	False				0
+506043	Genetics and Molecular Pathology, SA Pathology	logistic_consequence_frequency	2	1	2	0	False	False				0
+506043	Genetics and Molecular Pathology, SA Pathology	logistic_gene_consequence_frequency	2	1	2	0	False	False				0
+506081	Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego	CardioQueue	2	2	2	0	False	False				0
+506081	Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego	logistic_consequence_frequency	2	2	2	0	False	False				0
+506081	Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego	logistic_gene_consequence_frequency	2	2	2	0	False	False				0
+506086	Institute of Human Genetics, University of Leipzig Medical Center	CardioQueue	2	2	2	0	False	False				0
+506086	Institute of Human Genetics, University of Leipzig Medical Center	logistic_consequence_frequency	2	2	2	0	False	False				0
+506086	Institute of Human Genetics, University of Leipzig Medical Center	logistic_gene_consequence_frequency	2	2	2	0	False	False				0
+507830	3billion	CardioQueue	2	2	2	0	False	False				0
+507830	3billion	logistic_consequence_frequency	2	2	2	0	False	False				0
+507830	3billion	logistic_gene_consequence_frequency	2	2	2	0	False	False				0
+508231	Molecular Genetics, Royal Melbourne Hospital	CardioQueue	2	2	2	0	False	False				0
+508231	Molecular Genetics, Royal Melbourne Hospital	logistic_consequence_frequency	2	2	2	0	False	False				0
+508231	Molecular Genetics, Royal Melbourne Hospital	logistic_gene_consequence_frequency	2	2	2	0	False	False				0
+508717	Giacomini Lab, University of California, San Francisco	CardioQueue	2	1	2	0	False	False				0
+508717	Giacomini Lab, University of California, San Francisco	logistic_consequence_frequency	2	1	2	0	False	False				0
+508717	Giacomini Lab, University of California, San Francisco	logistic_gene_consequence_frequency	2	1	2	0	False	False				0
+1012	Athena Diagnostics	CardioQueue	1	1	1	0	False	False				0
+1012	Athena Diagnostics	logistic_consequence_frequency	1	1	1	0	False	False				0
+1012	Athena Diagnostics	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+1043	Genome Diagnostics Laboratory, The Hospital for Sick Children	CardioQueue	1	1	0	1	False	False				0
+1043	Genome Diagnostics Laboratory, The Hospital for Sick Children	logistic_consequence_frequency	1	1	0	1	False	False				0
+1043	Genome Diagnostics Laboratory, The Hospital for Sick Children	logistic_gene_consequence_frequency	1	1	0	1	False	False				0
+500035	Mendelics	CardioQueue	1	1	1	0	False	False				0
+500035	Mendelics	logistic_consequence_frequency	1	1	1	0	False	False				0
+500035	Mendelics	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+500199	Human Genome Sequencing Center Clinical Lab, Baylor College of Medicine	CardioQueue	1	1	1	0	False	False				0
+500199	Human Genome Sequencing Center Clinical Lab, Baylor College of Medicine	logistic_consequence_frequency	1	1	1	0	False	False				0
+500199	Human Genome Sequencing Center Clinical Lab, Baylor College of Medicine	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+500240	Institute of Human Genetics Munich, TUM University Hospital	CardioQueue	1	1	1	0	False	False				0
+500240	Institute of Human Genetics Munich, TUM University Hospital	logistic_consequence_frequency	1	1	1	0	False	False				0
+500240	Institute of Human Genetics Munich, TUM University Hospital	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+505336	Center for Human Genetics and Genomic Medicine, Uniklinik Rwth Aachen	CardioQueue	1	1	1	0	False	False				0
+505336	Center for Human Genetics and Genomic Medicine, Uniklinik Rwth Aachen	logistic_consequence_frequency	1	1	1	0	False	False				0
+505336	Center for Human Genetics and Genomic Medicine, Uniklinik Rwth Aachen	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+505565	Foundation for Research in Genetics and Endocrinology, FRIGE's Institute of Human Genetics	CardioQueue	1	1	1	0	False	False				0
+505565	Foundation for Research in Genetics and Endocrinology, FRIGE's Institute of Human Genetics	logistic_consequence_frequency	1	1	1	0	False	False				0
+505565	Foundation for Research in Genetics and Endocrinology, FRIGE's Institute of Human Genetics	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+505794	Petrovsky National Research Centre of Surgery, The Federal Agency for Scientific Organizations	CardioQueue	1	1	1	0	False	False				0
+505794	Petrovsky National Research Centre of Surgery, The Federal Agency for Scientific Organizations	logistic_consequence_frequency	1	1	1	0	False	False				0
+505794	Petrovsky National Research Centre of Surgery, The Federal Agency for Scientific Organizations	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+506213	Juno Genomics, Hangzhou Juno Genomics, Inc	CardioQueue	1	1	1	0	False	False				0
+506213	Juno Genomics, Hangzhou Juno Genomics, Inc	logistic_consequence_frequency	1	1	1	0	False	False				0
+506213	Juno Genomics, Hangzhou Juno Genomics, Inc	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+506385	Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen	CardioQueue	1	1	1	0	False	False				0
+506385	Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen	logistic_consequence_frequency	1	1	1	0	False	False				0
+506385	Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+506627	Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard	CardioQueue	1	1	1	0	False	False				0
+506627	Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard	logistic_consequence_frequency	1	1	1	0	False	False				0
+506627	Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+506664	Laboratory of Medical Genetics, National & Kapodistrian University of Athens	CardioQueue	1	1	1	0	False	False				0
+506664	Laboratory of Medical Genetics, National & Kapodistrian University of Athens	logistic_consequence_frequency	1	1	1	0	False	False				0
+506664	Laboratory of Medical Genetics, National & Kapodistrian University of Athens	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+506920	Department of Genetics of Metabolic Diseases, Institute of Medical & Molecular Genetics, Hospital Universitario Hospital La Paz	CardioQueue	1	1	1	0	False	False				0
+506920	Department of Genetics of Metabolic Diseases, Institute of Medical & Molecular Genetics, Hospital Universitario Hospital La Paz	logistic_consequence_frequency	1	1	1	0	False	False				0
+506920	Department of Genetics of Metabolic Diseases, Institute of Medical & Molecular Genetics, Hospital Universitario Hospital La Paz	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+507302	Division of Medical Genetics, University of Washington	CardioQueue	1	1	1	0	False	False				0
+507302	Division of Medical Genetics, University of Washington	logistic_consequence_frequency	1	1	1	0	False	False				0
+507302	Division of Medical Genetics, University of Washington	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+507594	AiLife Diagnostics, AiLife Diagnostics	CardioQueue	1	1	1	0	False	False				0
+507594	AiLife Diagnostics, AiLife Diagnostics	logistic_consequence_frequency	1	1	1	0	False	False				0
+507594	AiLife Diagnostics, AiLife Diagnostics	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+507625	Roden Lab, Vanderbilt University Medical Center	CardioQueue	1	1	1	0	False	False				0
+507625	Roden Lab, Vanderbilt University Medical Center	logistic_consequence_frequency	1	1	1	0	False	False				0
+507625	Roden Lab, Vanderbilt University Medical Center	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+508108	Neuberg Centre For Genomic Medicine, NCGM	CardioQueue	1	1	1	0	False	False				0
+508108	Neuberg Centre For Genomic Medicine, NCGM	logistic_consequence_frequency	1	1	1	0	False	False				0
+508108	Neuberg Centre For Genomic Medicine, NCGM	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+509116	KardioGenetik, Herz- und Diabeteszentrum NRW	CardioQueue	1	1	1	0	False	False				0
+509116	KardioGenetik, Herz- und Diabeteszentrum NRW	logistic_consequence_frequency	1	1	1	0	False	False				0
+509116	KardioGenetik, Herz- und Diabeteszentrum NRW	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+509237	Laboratory of Genetics, Children's Clinical University Hospital Latvia	CardioQueue	1	1	1	0	False	False				0
+509237	Laboratory of Genetics, Children's Clinical University Hospital Latvia	logistic_consequence_frequency	1	1	1	0	False	False				0
+509237	Laboratory of Genetics, Children's Clinical University Hospital Latvia	logistic_gene_consequence_frequency	1	1	1	0	False	False				0
+510045	ClinGen Potassium Channel Arrhythmia Variant Curation Expert Panel, ClinGen	CardioQueue	1	1	0	1	False	False				0
+510045	ClinGen Potassium Channel Arrhythmia Variant Curation Expert Panel, ClinGen	logistic_consequence_frequency	1	1	0	1	False	False				0
+510045	ClinGen Potassium Channel Arrhythmia Variant Curation Expert Panel, ClinGen	logistic_gene_consequence_frequency	1	1	0	1	False	False				0

@@ -1,0 +1,544 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.cell.2018.12.015\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30661751",
+        "source": "MED",
+        "pmid": "30661751",
+        "doi": "10.1016/j.cell.2018.12.015",
+        "title": "Predicting Splicing from Primary Sequence with Deep Learning.",
+        "authorString": "Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, Darbandi SF, Knowles D, Li YI, Kosmicki JA, Arbelaez J, Cui W, Schwartz GB, Chow ED, Kanterakis E, Gao H, Kia A, Batzoglou S, Sanders SJ, Farh KK.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Jaganathan K",
+              "lastName": "Jaganathan",
+              "firstName": "Kishore",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kyriazopoulou Panagiotopoulou S",
+              "lastName": "Kyriazopoulou Panagiotopoulou",
+              "firstName": "Sofia",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McRae JF",
+              "lastName": "McRae",
+              "firstName": "Jeremy F",
+              "initials": "JF",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Darbandi SF",
+              "lastName": "Darbandi",
+              "firstName": "Siavash Fazel",
+              "initials": "SF",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychiatry, University of California, San Francisco, San Francisco, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Knowles D",
+              "lastName": "Knowles",
+              "firstName": "David",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7408-146X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Stanford University, Stanford, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li YI",
+              "lastName": "Li",
+              "firstName": "Yang I",
+              "initials": "YI",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Stanford University, Stanford, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kosmicki JA",
+              "lastName": "Kosmicki",
+              "firstName": "Jack A",
+              "initials": "JA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA; Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Arbelaez J",
+              "lastName": "Arbelaez",
+              "firstName": "Juan",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychiatry, University of California, San Francisco, San Francisco, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cui W",
+              "lastName": "Cui",
+              "firstName": "Wenwu",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schwartz GB",
+              "lastName": "Schwartz",
+              "firstName": "Grace B",
+              "initials": "GB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychiatry, University of California, San Francisco, San Francisco, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chow ED",
+              "lastName": "Chow",
+              "firstName": "Eric D",
+              "initials": "ED",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kanterakis E",
+              "lastName": "Kanterakis",
+              "firstName": "Efstathios",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gao H",
+              "lastName": "Gao",
+              "firstName": "Hong",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kia A",
+              "lastName": "Kia",
+              "firstName": "Amirali",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Batzoglou S",
+              "lastName": "Batzoglou",
+              "firstName": "Serafim",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sanders SJ",
+              "lastName": "Sanders",
+              "firstName": "Stephan J",
+              "initials": "SJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9112-5148"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychiatry, University of California, San Francisco, San Francisco, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Farh KK",
+              "lastName": "Farh",
+              "firstName": "Kyle Kai-How",
+              "initials": "KK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA. Electronic address: kfarh@illumina.com."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9112-5148"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7408-146X"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "176",
+          "journalIssueId": 2774218,
+          "dateOfPublication": "2019 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Cell",
+            "title": "Cell",
+            "essn": "1097-4172",
+            "issn": "0092-8674",
+            "isoabbreviation": "Cell",
+            "nlmid": "0413066"
+          },
+          "printPublicationDate": "2019-01-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "535-548.e24",
+        "abstractText": "The splicing of pre-mRNAs into mature transcripts is remarkable for its precision, but the mechanisms by which the cellular machinery achieves such specificity are incompletely understood. Here, we describe a deep neural network that accurately predicts splice junctions from an arbitrary pre-mRNA transcript sequence, enabling precise prediction of noncoding genetic variants that cause cryptic splicing. Synonymous and intronic mutations with predicted splice-altering consequence validate at a high rate on RNA-seq and are strongly deleterious in the human population. De novo mutations with predicted splice-altering consequence are significantly enriched in patients with autism and intellectual disability compared to healthy controls and validate against RNA-seq in 21 out of 28 of these patients. We estimate that 9%-11% of pathogenic mutations in patients with rare genetic disorders are caused by this previously underappreciated class of disease variation.",
+        "affiliation": "Illumina Artificial Intelligence Laboratory, Illumina, Inc., San Diego, CA, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Simons Foundation Autism Research Initiative",
+              "grantId": "402281",
+              "orderIn": 0
+            },
+            {
+              "agency": "Simons Foundation Autism Research Initiative",
+              "grantId": "574598",
+              "orderIn": 0
+            },
+            {
+              "agency": "Simons Foundation",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "RNA Precursors",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "RNA Splice Sites",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Autistic Disorder",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "RNA Splicing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Alternative Splicing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Introns",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exons",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Algorithms"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Forecasting",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Intellectual Disability",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Deep Learning"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neural Networks, Computer"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Genetics",
+            "Artificial intelligence",
+            "Splicing",
+            "Deep Learning"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "RNA Precursors",
+              "registryNumber": "0"
+            },
+            {
+              "name": "RNA Splice Sites",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.cell.2018.12.015"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "30682368",
+              "reference": "Cell. 2019 Jan 24;176(3):414-416. doi: 10.1016/j.cell.2019.01.013",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "MED",
+              "id": "30683891",
+              "reference": "Nat Rev Genet. 2019 Mar;20(3):132-133. doi: 10.1038/s41576-019-0097-3",
+              "type": "Comment in",
+              "orderIn": 2
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 2466,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-11-26",
+        "dateOfCreation": "2019-01-22",
+        "dateOfRevision": "2019-12-10",
+        "electronicPublicationDate": "2019-01-17",
+        "firstPublicationDate": "2019-01-17",
+        "firstIndexDate": "2019-01-21",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

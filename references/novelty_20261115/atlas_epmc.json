@@ -1,0 +1,420 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.64898/2026.09.16.26363192\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "PPR1323306",
+        "source": "PPR",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PPR1323306"
+          ]
+        },
+        "doi": "10.64898/2026.09.16.26363192",
+        "title": "AlphaGenome Atlas:  <i>in silico</i>  mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+        "authorString": "Lead authors:, Cheng J, Taylor KR, Nicolaisen L, Pan J, Bycroft C, Perino M, Ward T, Hawkes G, Covill LE, Weilert M, Thomas RW, Latysheva N, Contributing authors:, Hirschmann MJ, Chen XD, Beaumont RN, Chundru VK, Weedon MN, Bourdareau S, Chu H, Hariharan D, Kagohara T, Tenório L, Ushigome Y, Shearer CA, Ikica B, Fang A, Naciri M, Johnston V, Green R, Wong LH, Dutordoir V, Mottram A, Gayoso A, Arvaniti E, Novati G, Supervising authors:, Rehm HL, Chen F, Lareau CA, Wright CF, O’Donnell-Luria A, Zeitlinger J, Kohli P, Avsec Ž.",
+        "authorList": {
+          "author": [
+            {
+              "collectiveName": "Lead authors:"
+            },
+            {
+              "fullName": "Cheng J",
+              "lastName": "Cheng",
+              "firstName": "Jun",
+              "initials": "J"
+            },
+            {
+              "fullName": "Taylor KR",
+              "lastName": "Taylor",
+              "firstName": "Kyle",
+              "initials": "KR"
+            },
+            {
+              "fullName": "Nicolaisen L",
+              "lastName": "Nicolaisen",
+              "firstName": "Lauren",
+              "initials": "L"
+            },
+            {
+              "fullName": "Pan J",
+              "lastName": "Pan",
+              "firstName": "Joshua",
+              "initials": "J"
+            },
+            {
+              "fullName": "Bycroft C",
+              "lastName": "Bycroft",
+              "firstName": "Clare",
+              "initials": "C"
+            },
+            {
+              "fullName": "Perino M",
+              "lastName": "Perino",
+              "firstName": "Matteo",
+              "initials": "M"
+            },
+            {
+              "fullName": "Ward T",
+              "lastName": "Ward",
+              "firstName": "Tom",
+              "initials": "T"
+            },
+            {
+              "fullName": "Hawkes G",
+              "lastName": "Hawkes",
+              "firstName": "Gareth",
+              "initials": "G"
+            },
+            {
+              "fullName": "Covill LE",
+              "lastName": "Covill",
+              "firstName": "Laura",
+              "initials": "LE"
+            },
+            {
+              "fullName": "Weilert M",
+              "lastName": "Weilert",
+              "firstName": "Melanie",
+              "initials": "M"
+            },
+            {
+              "fullName": "Thomas RW",
+              "lastName": "Thomas",
+              "firstName": "Raina",
+              "initials": "RW"
+            },
+            {
+              "fullName": "Latysheva N",
+              "lastName": "Latysheva",
+              "firstName": "Natasha",
+              "initials": "N"
+            },
+            {
+              "collectiveName": "Contributing authors:"
+            },
+            {
+              "fullName": "Hirschmann MJ",
+              "lastName": "Hirschmann",
+              "firstName": "Maile",
+              "initials": "MJ"
+            },
+            {
+              "fullName": "Chen XD",
+              "lastName": "Chen",
+              "firstName": "Xi Dawn",
+              "initials": "XD"
+            },
+            {
+              "fullName": "Beaumont RN",
+              "lastName": "Beaumont",
+              "firstName": "Robin",
+              "initials": "RN"
+            },
+            {
+              "fullName": "Chundru VK",
+              "lastName": "Chundru",
+              "firstName": "Kartik",
+              "initials": "VK"
+            },
+            {
+              "fullName": "Weedon MN",
+              "lastName": "Weedon",
+              "firstName": "Michael",
+              "initials": "MN"
+            },
+            {
+              "fullName": "Bourdareau S",
+              "lastName": "Bourdareau",
+              "firstName": "Simon",
+              "initials": "S"
+            },
+            {
+              "fullName": "Chu H",
+              "lastName": "Chu",
+              "firstName": "Hoyin",
+              "initials": "H"
+            },
+            {
+              "fullName": "Hariharan D",
+              "lastName": "Hariharan",
+              "firstName": "Dhavanthi",
+              "initials": "D"
+            },
+            {
+              "fullName": "Kagohara T",
+              "lastName": "Kagohara",
+              "firstName": "Thais",
+              "initials": "T"
+            },
+            {
+              "fullName": "Tenório L",
+              "lastName": "Tenório",
+              "firstName": "Lucas",
+              "initials": "L"
+            },
+            {
+              "fullName": "Ushigome Y",
+              "lastName": "Ushigome",
+              "firstName": "Yosuke",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Shearer CA",
+              "lastName": "Shearer",
+              "firstName": "Courtney",
+              "initials": "CA"
+            },
+            {
+              "fullName": "Ikica B",
+              "lastName": "Ikica",
+              "firstName": "Barbara",
+              "initials": "B"
+            },
+            {
+              "fullName": "Fang A",
+              "lastName": "Fang",
+              "firstName": "Ada",
+              "initials": "A"
+            },
+            {
+              "fullName": "Naciri M",
+              "lastName": "Naciri",
+              "firstName": "Mouad",
+              "initials": "M"
+            },
+            {
+              "fullName": "Johnston V",
+              "lastName": "Johnston",
+              "firstName": "Victoria",
+              "initials": "V"
+            },
+            {
+              "fullName": "Green R",
+              "lastName": "Green",
+              "firstName": "Richard",
+              "initials": "R"
+            },
+            {
+              "fullName": "Wong LH",
+              "lastName": "Wong",
+              "firstName": "Lai Hong",
+              "initials": "LH"
+            },
+            {
+              "fullName": "Dutordoir V",
+              "lastName": "Dutordoir",
+              "firstName": "Vincent",
+              "initials": "V"
+            },
+            {
+              "fullName": "Mottram A",
+              "lastName": "Mottram",
+              "firstName": "Anne",
+              "initials": "A"
+            },
+            {
+              "fullName": "Gayoso A",
+              "lastName": "Gayoso",
+              "firstName": "Adam",
+              "initials": "A"
+            },
+            {
+              "fullName": "Arvaniti E",
+              "lastName": "Arvaniti",
+              "firstName": "Eirini",
+              "initials": "E"
+            },
+            {
+              "fullName": "Novati G",
+              "lastName": "Novati",
+              "firstName": "Guido",
+              "initials": "G"
+            },
+            {
+              "collectiveName": "Supervising authors:"
+            },
+            {
+              "fullName": "Rehm HL",
+              "lastName": "Rehm",
+              "firstName": "Heidi",
+              "initials": "HL"
+            },
+            {
+              "fullName": "Chen F",
+              "lastName": "Chen",
+              "firstName": "Fei",
+              "initials": "F"
+            },
+            {
+              "fullName": "Lareau CA",
+              "lastName": "Lareau",
+              "firstName": "Caleb",
+              "initials": "CA"
+            },
+            {
+              "fullName": "Wright CF",
+              "lastName": "Wright",
+              "firstName": "Caroline",
+              "initials": "CF"
+            },
+            {
+              "fullName": "O’Donnell-Luria A",
+              "lastName": "O’Donnell-Luria",
+              "firstName": "Anne",
+              "initials": "A"
+            },
+            {
+              "fullName": "Zeitlinger J",
+              "lastName": "Zeitlinger",
+              "firstName": "Julia",
+              "initials": "J"
+            },
+            {
+              "fullName": "Kohli P",
+              "lastName": "Kohli",
+              "firstName": "Pushmeet",
+              "initials": "P"
+            },
+            {
+              "fullName": "Avsec Ž",
+              "lastName": "Avsec",
+              "firstName": "Žiga",
+              "initials": "Ž"
+            }
+          ]
+        },
+        "pubYear": "2026",
+        "abstractText": "A major challenge in genomics is deciphering the functional consequences of non-coding genetic variation. Here we present AlphaGenome Atlas, a comprehensive resource that enables the joint interpretation and prioritization of variant effects across the entire human genome. Using AlphaGenome, we predicted the regulatory effects across thousands of molecular phenotypes for every possible human single nucleotide variant and many observed indels. These predictions were then used to derive a unified and interpretable AlphaGenome Variant Impact (AVI) score and to map cis-regulatory motifs across the genome. AVI achieved state-of-the-art performance across diverse benchmarks with improved prioritization of deleterious non-coding variants. Application of the combined Atlas resource helped solve an epileptic encephalopathy rare disease case, increased the statistical power to detect rare non-coding variants driving population-level phenotypes, and enhanced the mechanistic interpretation of these variants. Thus, AlphaGenome Atlas improves the prioritization and molecular interpretation of non-coding variants with genetic and clinical significance.",
+        "pubTypeList": {
+          "pubType": [
+            "Preprint"
+          ]
+        },
+        "bookOrReportDetails": {
+          "publisher": "medRxiv",
+          "yearOfPublication": 2026
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "National Institute for Health and Care Research",
+              "grantId": "Exeter Biomedical Research Centre",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/Y003748/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "New York Stem Cell Foundation",
+              "grantId": "Robertson Investigator Award",
+              "orderIn": 0
+            },
+            {
+              "agency": "Burroughs Wellcome Fund",
+              "grantId": "CASI Award",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R00HG012579",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "P30CA008748",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "U01HG011755",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "UKRI327",
+              "orderIn": 0
+            },
+            {
+              "agency": "Stowers Institute for Medical Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Merkin Institute for Translational Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Manton Centre for Orphan Disease Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Searle Scholars Program",
+              "grantId": "Searle Scholars Award",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "grantId": "226083/Z/22/Z",
+              "orderIn": 0
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.64898/2026.09.16.26363192"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/article/PPR/PPR1323306"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "Y",
+        "nihAuthMan": "N",
+        "manuscriptId": "EMS218758",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2026-09-21",
+        "firstPublicationDate": "2026-09-20",
+        "firstIndexDate": "2026-09-21",
+        "fullTextReceivedDate": "2026-10-29",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+comparator	target	recovery_target	cq_budget	baseline_budget	difference_cq_minus_baseline	ci95_low	ci95_high
+logistic_consequence_frequency	P	0.25	280.0	531.0	-251.0	-459.025	50.024999999999864
+logistic_consequence_frequency	P	0.5	771.0	1312.0	-541.0	-870.0	-231.97500000000014
+logistic_consequence_frequency	P	0.8	2145.0	3015.0	-870.0	-1725.025	-67.97500000000014
+logistic_consequence_frequency	B	0.25	162.0	90.0	72.0	23.0	136.0
+logistic_consequence_frequency	B	0.5	343.0	227.0	116.0	3.0	193.0
+logistic_consequence_frequency	B	0.8	811.0	949.0	-138.0	-605.05	48.0
+logistic_gene_consequence_frequency	P	0.25	280.0	336.0	-56.0	-333.0	99.02499999999986
+logistic_gene_consequence_frequency	P	0.5	771.0	941.0	-170.0	-612.0	86.0
+logistic_gene_consequence_frequency	P	0.8	2145.0	2947.0	-802.0	-1552.05	-260.97500000000014
+logistic_gene_consequence_frequency	B	0.25	162.0	98.0	64.0	16.0	128.02499999999986
+logistic_gene_consequence_frequency	B	0.5	343.0	284.0	59.0	-7.0	133.0
+logistic_gene_consequence_frequency	B	0.8	811.0	1153.0	-342.0	-652.0	62.07499999999959

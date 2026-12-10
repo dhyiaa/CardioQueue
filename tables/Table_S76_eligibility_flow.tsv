@@ -1,0 +1,7 @@
+step	label	remaining	excluded	excluded_absent_2024_archive	excluded_invalid_2024_coordinate	excluded_modeling_scope_counts
+0	Panel alleles with a mapped VUS assertion	18687	0			
+1	Unambiguous baseline VUS class	18687	0			
+2	Valid 2024 coordinate link	18400	287	126.0	161.0	
+3	Linked key in later modeling matrix	7885	10515			
+4	Unambiguous matrix-conditional bridge	7885	0			
+5	Primary-model inclusion	7699	186			"{""sensitivity_only"": 183, ""exclude_or_quarantine"": 3}"

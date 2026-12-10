@@ -1,0 +1,50 @@
+[
+  {
+    "key": "cardioclassifier",
+    "doi": "10.1038/gim.2017.258",
+    "title": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+    "year": "2018",
+    "pmcid": "PMC6558251",
+    "access": "publisher/abstract"
+  },
+  {
+    "key": "cardiovai",
+    "doi": "10.1002/humu.23665",
+    "title": "CardioVAI: An automatic implementation of ACMG-AMP variant interpretation guidelines in the diagnosis of cardiovascular diseases",
+    "year": "2018",
+    "pmcid": null,
+    "access": "publisher/abstract"
+  },
+  {
+    "key": "pathopredictor",
+    "doi": "10.1101/gr.240994.118",
+    "title": "Genetic variant pathogenicity prediction trained using disease-specific clinical sequencing data sets",
+    "year": "2019",
+    "pmcid": "PMC6633260",
+    "access": "DOI-matched full text"
+  },
+  {
+    "key": "cardiacg2p",
+    "doi": "10.1186/s13073-023-01246-8",
+    "title": "Beyond gene-disease validity: capturing structured data on inheritance, allelic requirement, disease-relevant variant classes, and disease mechanism for inherited cardiac conditions",
+    "year": "2023",
+    "pmcid": "PMC10594882",
+    "access": "DOI-matched full text"
+  },
+  {
+    "key": "diagnostic_field_test",
+    "doi": "10.3389/fgene.2022.824510",
+    "title": "Validation of New Gene Variant Classification Methods: a Field-Test in Diagnostic Cardiogenetics",
+    "year": "2022",
+    "pmcid": "PMC8921548",
+    "access": "DOI-matched full text"
+  },
+  {
+    "key": "emerge_reanalysis",
+    "doi": "10.1016/j.gim.2021.10.010",
+    "title": "Reanalysis of eMERGE phase III sequence variants in 10,500 participants and infrastructure to support the automated return of knowledge updates",
+    "year": "2022",
+    "pmcid": "PMC10128874",
+    "access": "publisher/abstract"
+  }
+]

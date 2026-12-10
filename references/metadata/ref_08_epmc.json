@@ -1,0 +1,1317 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1161/CIRCULATIONAHA.121.055562\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "34930020",
+        "source": "MED",
+        "pmid": "34930020",
+        "pmcid": "PMC8940719",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC8940719"
+          ]
+        },
+        "doi": "10.1161/circulationaha.121.055562",
+        "title": "Arrhythmia Variant Associations and Reclassifications in the eMERGE-III Sequencing Study.",
+        "authorString": "Glazer AM, Davogustto G, Shaffer CM, Vanoye CG, Desai RR, Farber-Eger EH, Dikilitas O, Shang N, Pacheco JA, Yang T, Muhammad A, Mosley JD, Van Driest SL, Wells QS, Shaffer LL, Kalash OR, Wada Y, Bland HT, Yoneda ZT, Mitchell DW, Kroncke BM, Kullo IJ, Jarvik GP, Gordon AS, Larson EB, Manolio TA, Mirshahi T, Luo JZ, Schaid D, Namjou B, Alsaied T, Singh R, Singhal A, Liu C, Weng C, Hripcsak G, Ralston JD, McNally EM, Chung WK, Carrell DS, Leppig KA, Hakonarson H, Sleiman P, Sohn S, Glessner J, eMERGE Network, Denny J, Wei WQ, George AL, Shoemaker MB, Roden DM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Glazer AM",
+              "lastName": "Glazer",
+              "firstName": "Andrew M",
+              "initials": "AM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3938-4713"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Davogustto G",
+              "lastName": "Davogustto",
+              "firstName": "Giovanni",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shaffer CM",
+              "lastName": "Shaffer",
+              "firstName": "Christian M",
+              "initials": "CM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vanoye CG",
+              "lastName": "Vanoye",
+              "firstName": "Carlos G",
+              "initials": "CG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Desai RR",
+              "lastName": "Desai",
+              "firstName": "Reshma R",
+              "initials": "RR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Farber-Eger EH",
+              "lastName": "Farber-Eger",
+              "firstName": "Eric H",
+              "initials": "EH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0281-3796"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dikilitas O",
+              "lastName": "Dikilitas",
+              "firstName": "Ozan",
+              "initials": "O",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9906-8608"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shang N",
+              "lastName": "Shang",
+              "firstName": "Ning",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7040-5204"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pacheco JA",
+              "lastName": "Pacheco",
+              "firstName": "Jennifer A",
+              "initials": "JA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yang T",
+              "lastName": "Yang",
+              "firstName": "Tao",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Muhammad A",
+              "lastName": "Muhammad",
+              "firstName": "Ayesha",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0870-2923"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mosley JD",
+              "lastName": "Mosley",
+              "firstName": "Jonathan D",
+              "initials": "JD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6421-2887"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Van Driest SL",
+              "lastName": "Van Driest",
+              "firstName": "Sara L",
+              "initials": "SL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2580-1405"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wells QS",
+              "lastName": "Wells",
+              "firstName": "Quinn S",
+              "initials": "QS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3899-0313"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shaffer LL",
+              "lastName": "Shaffer",
+              "firstName": "Lauren Lee",
+              "initials": "LL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kalash OR",
+              "lastName": "Kalash",
+              "firstName": "Olivia R",
+              "initials": "OR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wada Y",
+              "lastName": "Wada",
+              "firstName": "Yuko",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8533-8040"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bland HT",
+              "lastName": "Bland",
+              "firstName": "Harris T",
+              "initials": "HT",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7946-6935"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yoneda ZT",
+              "lastName": "Yoneda",
+              "firstName": "Zachary T",
+              "initials": "ZT",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2055-732X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mitchell DW",
+              "lastName": "Mitchell",
+              "firstName": "Devyn W",
+              "initials": "DW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kroncke BM",
+              "lastName": "Kroncke",
+              "firstName": "Brett M",
+              "initials": "BM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6215-0803"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kullo IJ",
+              "lastName": "Kullo",
+              "firstName": "Iftikhar J",
+              "initials": "IJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6524-3471"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jarvik GP",
+              "lastName": "Jarvik",
+              "firstName": "Gail P",
+              "initials": "GP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6710-8708"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Medicine (Medical Genetics) and Genome Sciences, University of Washington School of Medicine, Seattle (G.P.J., J.D.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gordon AS",
+              "lastName": "Gordon",
+              "firstName": "Adam S",
+              "initials": "AS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2058-7289"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Larson EB",
+              "lastName": "Larson",
+              "firstName": "Eric B",
+              "initials": "EB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Manolio TA",
+              "lastName": "Manolio",
+              "firstName": "Teri A",
+              "initials": "TA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5844-4382"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Human Genome Research Institute, NIH, Bethesda, MD (T.A.M.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mirshahi T",
+              "lastName": "Mirshahi",
+              "firstName": "Tooraj",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0754-3820"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Geisinger Health System, Danville, PA (T.M., J.Z.L.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Luo JZ",
+              "lastName": "Luo",
+              "firstName": "Jonathan Z",
+              "initials": "JZ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2567-1516"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Geisinger Health System, Danville, PA (T.M., J.Z.L.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schaid D",
+              "lastName": "Schaid",
+              "firstName": "Daniel",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Namjou B",
+              "lastName": "Namjou",
+              "firstName": "Bahram",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cincinnati Children's Hospital Medical Center, OH (B.N., T.A.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Alsaied T",
+              "lastName": "Alsaied",
+              "firstName": "Tarek",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3777-4822"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cincinnati Children's Hospital Medical Center, OH (B.N., T.A.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singh R",
+              "lastName": "Singh",
+              "firstName": "Rajbir",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Meharry Medical College, Nashville, TN (R.S., A.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singhal A",
+              "lastName": "Singhal",
+              "firstName": "Ashutosh",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9172-1916"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Meharry Medical College, Nashville, TN (R.S., A.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu C",
+              "lastName": "Liu",
+              "firstName": "Cong",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6024-3037"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Weng C",
+              "lastName": "Weng",
+              "firstName": "Chunhua",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hripcsak G",
+              "lastName": "Hripcsak",
+              "firstName": "George",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2664-7614"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ralston JD",
+              "lastName": "Ralston",
+              "firstName": "James D",
+              "initials": "JD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6317-7987"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Medicine (Medical Genetics) and Genome Sciences, University of Washington School of Medicine, Seattle (G.P.J., J.D.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McNally EM",
+              "lastName": "McNally",
+              "firstName": "Elizabeth M",
+              "initials": "EM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1221-719X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chung WK",
+              "lastName": "Chung",
+              "firstName": "Wendy K",
+              "initials": "WK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Carrell DS",
+              "lastName": "Carrell",
+              "firstName": "David S",
+              "initials": "DS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Leppig KA",
+              "lastName": "Leppig",
+              "firstName": "Kathleen A",
+              "initials": "KA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hakonarson H",
+              "lastName": "Hakonarson",
+              "firstName": "Hakon",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2814-7461"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, PA (H.H., P.S., J.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sleiman P",
+              "lastName": "Sleiman",
+              "firstName": "Patrick",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, PA (H.H., P.S., J.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sohn S",
+              "lastName": "Sohn",
+              "firstName": "Sunghwan",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8256-2602"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Glessner J",
+              "lastName": "Glessner",
+              "firstName": "Joseph",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5131-2811"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Children's Hospital of Philadelphia, PA (H.H., P.S., J.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "eMERGE Network"
+            },
+            {
+              "fullName": "Denny J",
+              "lastName": "Denny",
+              "firstName": "Joshua",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3049-7332"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "All of Us Research Program, NIH, Bethesda MD (J.D.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wei WQ",
+              "lastName": "Wei",
+              "firstName": "Wei-Qi",
+              "initials": "WQ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4985-056X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "George AL Jr",
+              "lastName": "George",
+              "firstName": "Alfred L",
+              "initials": "AL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3993-966X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shoemaker MB",
+              "lastName": "Shoemaker",
+              "firstName": "M Benjamin",
+              "initials": "MB",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6824-7155"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roden DM",
+              "lastName": "Roden",
+              "firstName": "Dan M",
+              "initials": "DM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6302-0389"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5131-2811"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5844-4382"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6024-3037"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6215-0803"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6317-7987"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6421-2887"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6824-7155"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7040-5204"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7946-6935"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8256-2602"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8533-8040"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0754-3820"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1221-719X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2055-732X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2058-7289"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3049-7332"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3777-4822"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3938-4713"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3993-966X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6302-0389"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6524-3471"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6710-8708"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9172-1916"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9906-8608"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0281-3796"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0870-2923"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2567-1516"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2580-1405"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2664-7614"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2814-7461"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3899-0313"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4985-056X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-9984-2088"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "12",
+          "volume": "145",
+          "journalIssueId": 3331710,
+          "dateOfPublication": "2022 Mar",
+          "monthOfPublication": 3,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Circulation",
+            "title": "Circulation",
+            "essn": "1524-4539",
+            "issn": "0009-7322",
+            "nlmid": "0147763",
+            "isoabbreviation": "Circulation"
+          },
+          "printPublicationDate": "2022-03-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "877-891",
+        "abstractText": "<h4>Background</h4>Sequencing Mendelian arrhythmia genes in individuals without an indication for arrhythmia genetic testing can identify carriers of pathogenic or likely pathogenic (P/LP) variants. However, the extent to which these variants are associated with clinically meaningful phenotypes before or after return of variant results is unclear. In addition, the majority of discovered variants are currently classified as variants of uncertain significance, limiting clinical actionability.<h4>Methods</h4>The eMERGE-III study (Electronic Medical Records and Genomics Phase III) is a multicenter prospective cohort that included 21 846 participants without previous indication for cardiac genetic testing. Participants were sequenced for 109 Mendelian disease genes, including 10 linked to arrhythmia syndromes. Variant carriers were assessed with electronic health record-derived phenotypes and follow-up clinical examination. Selected variants of uncertain significance (n=50) were characterized in vitro with automated electrophysiology experiments in HEK293 cells.<h4>Results</h4>As previously reported, 3.0% of participants had P/LP variants in the 109 genes. Herein, we report 120 participants (0.6%) with P/LP arrhythmia variants. Compared with noncarriers, arrhythmia P/LP carriers had a significantly higher burden of arrhythmia phenotypes in their electronic health records. Fifty-four participants had variant results returned. Nineteen of these 54 participants had inherited arrhythmia syndrome diagnoses (primarily long-QT syndrome), and 12 of these 19 diagnoses were made only after variant results were returned (0.05%). After in vitro functional evaluation of 50 variants of uncertain significance, we reclassified 11 variants: 3 to likely benign and 8 to P/LP.<h4>Conclusions</h4>Genome sequencing in a large population without indication for arrhythmia genetic testing identified phenotype-positive carriers of variants in congenital arrhythmia syndrome disease genes. As the genomes of large numbers of people are sequenced, the disease risk from rare variants in arrhythmia genes can be assessed by integrating genomic screening, electronic health record phenotypes, and in vitro functional studies.<h4>Registration</h4>URL: https://www.<h4>Clinicaltrials</h4>gov; Unique identifier; NCT03394859.",
+        "affiliation": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., S.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.).",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Multicenter Study",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008673",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008680",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008684",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL128075",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "T32 GM152284",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG011181",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCATS NIH HHS",
+              "acronym": "TR",
+              "grantId": "UL1 TR000445",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R00 HG010904",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008672",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "T32 HG008341",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008664",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008666",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "K99 HG010904",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R00 HL135442",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL122010",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH HHS",
+              "acronym": "OD",
+              "grantId": "S10 OD025281",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG006379",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL149826",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "T32 GM007347",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008657",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008676",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCATS NIH HHS",
+              "acronym": "TR",
+              "grantId": "UL1 TR001422",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "P30 DK114857",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008679",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008685",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008701",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Prospective Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genomics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phenotype"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Arrhythmias, Cardiac",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "HEK293 Cells"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Electrophysiology",
+            "Cardiac",
+            "Long QT syndrome",
+            "Arrhythmias",
+            "Genetic Testing",
+            "Electronic Health Records"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.121.055562"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055562"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8940719"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8940719?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1161/circulationaha.121.055562"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "35312384",
+              "reference": "Circulation. 2022 Mar 22;145(12):892-895. doi: 10.1161/CIRCULATIONAHA.122.058738",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "PPR",
+              "id": "PPR307474",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 46,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS1778916",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "refsnp",
+            "dbgap",
+            "nct"
+          ]
+        },
+        "dateOfCompletion": "2022-04-18",
+        "dateOfCreation": "2021-12-21",
+        "dateOfRevision": "2024-10-25",
+        "electronicPublicationDate": "2021-12-21",
+        "firstPublicationDate": "2021-12-21",
+        "firstIndexDate": "2021-12-23",
+        "fullTextReceivedDate": "2025-02-02",
+        "embargoDate": "2023-03-22",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

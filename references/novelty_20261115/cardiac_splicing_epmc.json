@@ -1,0 +1,662 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1186/s13073-024-01383-8\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39402625",
+        "source": "MED",
+        "pmid": "39402625",
+        "pmcid": "PMC11476204",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11476204"
+          ]
+        },
+        "doi": "10.1186/s13073-024-01383-8",
+        "title": "A validated heart-specific model for splice-disrupting variants in childhood heart disease.",
+        "authorString": "Lesurf R, Breckpot J, Bouwmeester J, Hanafi N, Jain A, Liang Y, Papaz T, Lougheed J, Mondal T, Alsalehi M, Altamirano-Diaz L, Oechslin E, Audain E, Dombrowsky G, Postma AV, Woudstra OI, Bouma BJ, Hitz MP, Bezzina CR, Blue GM, Winlaw DS, Mital S.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Lesurf R",
+              "lastName": "Lesurf",
+              "firstName": "Robert",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7095-1491"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Breckpot J",
+              "lastName": "Breckpot",
+              "firstName": "Jeroen",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0734-5154"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Human Genetics, University Hospitals Leuven, Leuven, Belgium."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bouwmeester J",
+              "lastName": "Bouwmeester",
+              "firstName": "Jade",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hanafi N",
+              "lastName": "Hanafi",
+              "firstName": "Nour",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Centre for Computational Medicine, The Hospital for Sick Children, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jain A",
+              "lastName": "Jain",
+              "firstName": "Anjali",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6865-8632"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Centre for Computational Medicine, The Hospital for Sick Children, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liang Y",
+              "lastName": "Liang",
+              "firstName": "Yijing",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Centre for Computational Medicine, The Hospital for Sick Children, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Papaz T",
+              "lastName": "Papaz",
+              "firstName": "Tanya",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                  },
+                  {
+                    "affiliation": "Ted Rogers Centre for Heart Research, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lougheed J",
+              "lastName": "Lougheed",
+              "firstName": "Jane",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Children's Hospital of Eastern Ontario, Ottawa, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mondal T",
+              "lastName": "Mondal",
+              "firstName": "Tapas",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2077-1710"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Department of Pediatrics, McMaster Children's Hospital, Hamilton, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Alsalehi M",
+              "lastName": "Alsalehi",
+              "firstName": "Mahmoud",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Department of Pediatrics, Kingston Health Sciences Centre, Kingston, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Altamirano-Diaz L",
+              "lastName": "Altamirano-Diaz",
+              "firstName": "Luis",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Department of Pediatrics, London Health Sciences Centre, London, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Oechslin E",
+              "lastName": "Oechslin",
+              "firstName": "Erwin",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Department of Medicine, Toronto Adult Congenital Heart Disease Program at Peter Munk Cardiac Centre, University Health Network, and University of Toronto, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Audain E",
+              "lastName": "Audain",
+              "firstName": "Enrique",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9201-7840"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Medical Genetics, University Medicine Oldenburg, Carl von Ossietzky University, Oldenburg, Germany."
+                  },
+                  {
+                    "affiliation": "Department of Congenital Heart Disease and Pediatric Cardiology, University Hospital of Schleswig-Holstein, Kiel, Germany."
+                  },
+                  {
+                    "affiliation": "German Center for Cardiovascular Research (DZHK), Kiel, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dombrowsky G",
+              "lastName": "Dombrowsky",
+              "firstName": "Gregor",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Medical Genetics, University Medicine Oldenburg, Carl von Ossietzky University, Oldenburg, Germany."
+                  },
+                  {
+                    "affiliation": "Department of Congenital Heart Disease and Pediatric Cardiology, University Hospital of Schleswig-Holstein, Kiel, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Postma AV",
+              "lastName": "Postma",
+              "firstName": "Alex V",
+              "initials": "AV",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4874-2487"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Biology, Amsterdam University Medical Center, Amsterdam, The Netherlands."
+                  },
+                  {
+                    "affiliation": "Department of Human Genetics, Amsterdam University Medical Center, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Woudstra OI",
+              "lastName": "Woudstra",
+              "firstName": "Odilia I",
+              "initials": "OI",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine, Amsterdam University Medical Center, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bouma BJ",
+              "lastName": "Bouma",
+              "firstName": "Berto J",
+              "initials": "BJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Amsterdam University Medical Center, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hitz MP",
+              "lastName": "Hitz",
+              "firstName": "Marc-Phillip",
+              "initials": "MP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9894-6897"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Medical Genetics, University Medicine Oldenburg, Carl von Ossietzky University, Oldenburg, Germany."
+                  },
+                  {
+                    "affiliation": "Department of Congenital Heart Disease and Pediatric Cardiology, University Hospital of Schleswig-Holstein, Kiel, Germany."
+                  },
+                  {
+                    "affiliation": "German Center for Cardiovascular Research (DZHK), Kiel, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bezzina CR",
+              "lastName": "Bezzina",
+              "firstName": "Connie R",
+              "initials": "CR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical and Experimental Cardiology, Amsterdam University Medical Center, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Blue GM",
+              "lastName": "Blue",
+              "firstName": "Gillian M",
+              "initials": "GM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1480-9535"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Heart Centre for Children, The Children's Hospital at Westmead, Sydney, NSW, Australia."
+                  },
+                  {
+                    "affiliation": "Sydney Medical School, The University of Sydney, Sydney, NSW, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Winlaw DS",
+              "lastName": "Winlaw",
+              "firstName": "David S",
+              "initials": "DS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Heart Center, Ann and Robert H. Lurie Children's Hospital of Chicago and Feinberg School of Medicine, Northwestern University, Evanston, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mital S",
+              "lastName": "Mital",
+              "firstName": "Seema",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7643-4484"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada. seema.mital@sickkids.ca."
+                  },
+                  {
+                    "affiliation": "Ted Rogers Centre for Heart Research, Toronto, ON, Canada. seema.mital@sickkids.ca."
+                  },
+                  {
+                    "affiliation": "Division of Cardiology, Department of Pediatrics, The Hospital for Sick Children, University of Toronto, Toronto, ON, Canada. seema.mital@sickkids.ca."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6865-8632"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7095-1491"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9894-6897"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0734-5154"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1480-9535"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7643-4484"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9201-7840"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2077-1710"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4874-2487"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "16",
+          "journalIssueId": 3837967,
+          "dateOfPublication": "2024 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Genome Med",
+            "title": "Genome medicine",
+            "essn": "1756-994X",
+            "issn": "1756-994X",
+            "isoabbreviation": "Genome Med",
+            "nlmid": "101475844"
+          },
+          "printPublicationDate": "2024-10-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "119",
+        "abstractText": "<h4>Background</h4>Congenital heart disease (CHD) is the most common congenital anomaly. Almost 90% of isolated cases have an unexplained genetic etiology after clinical testing. Non-canonical splice variants that disrupt mRNA splicing through the loss or creation of exon boundaries are not routinely captured and/or evaluated by standard clinical genetic tests. Recent computational algorithms such as SpliceAI have shown an ability to predict such variants, but are not specific to cardiac-expressed genes and transcriptional isoforms.<h4>Methods</h4>We used genome sequencing (GS) (n = 1101 CHD probands) and myocardial RNA-Sequencing (RNA-Seq) (n = 154 CHD and n = 43 cardiomyopathy probands) to identify and validate splice disrupting variants, and to develop a heart-specific model for canonical and non-canonical splice variants that can be applied to patients with CHD and cardiomyopathy. Two thousand five hundred seventy GS samples from the Medical Genome Reference Bank were analyzed as healthy controls.<h4>Results</h4>Of 8583 rare DNA splice-disrupting variants initially identified using SpliceAI, 100 were associated with altered splice junctions in the corresponding patient myocardium affecting 95 genes. Using strength of myocardial gene expression and genome-wide DNA variant features that were confirmed to affect splicing in myocardial RNA, we trained a machine learning model for predicting cardiac-specific splice-disrupting variants (AUC 0.86 on internal validation). In a validation set of 48 CHD probands, the cardiac-specific model outperformed a SpliceAI model alone (AUC 0.94 vs 0.67 respectively). Application of this model to an additional 947 CHD probands with only GS data identified 1% patients with canonical and 11% patients with non-canonical splice-disrupting variants in CHD genes. Forty-nine percent of predicted splice-disrupting variants were intronic and > 10 bp from existing splice junctions. The burden of high-confidence splice-disrupting variants in CHD genes was 1.28-fold higher in CHD cases compared with healthy controls.<h4>Conclusions</h4>A new cardiac-specific in silico model was developed using complementary GS and RNA-Seq data that improved genetic yield by identifying a significant burden of non-canonical splice variants associated with CHD that would not be detectable through panel or exome sequencing.",
+        "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Canadian Institutes of Health Research",
+              "grantId": "ENP 161429",
+              "orderIn": 0
+            },
+            {
+              "agency": "Bitove Family Professorship of Adult Congenital Heart Disease",
+              "orderIn": 0
+            },
+            {
+              "agency": "Ted Rogers Centre for Heart Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "grantId": "WT223718/Z/21/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "agency": "CIHR",
+              "grantId": "ENP 161429",
+              "orderIn": 0
+            },
+            {
+              "agency": "Heart and Stroke Foundation of Canada &amp; Robert M Freedom Chair in Cardiovascular Science",
+              "orderIn": 0
+            },
+            {
+              "agency": "CardioVasculair Onderzoek Nederland",
+              "grantId": "2014-18 CONCOR-genes",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Heart Foundation of Australia",
+              "grantId": "NSW CVRN Career Advancement",
+              "orderIn": 0
+            },
+            {
+              "agency": "Frans Van de Werf fund for clinical cardiovascular research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Data Sciences Institute, University of Toronto",
+              "orderIn": 0
+            },
+            {
+              "agency": "FWO Flanders",
+              "orderIn": 0
+            },
+            {
+              "agency": "CardioVasculair Onderzoek Nederland (CVON)",
+              "grantId": "2014-18 CONCOR-genes",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Myocardium",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Heart Defects, Congenital",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "RNA Splicing"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Alternative Splicing"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Child"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "RNA splicing",
+            "Genomics",
+            "Congenital heart disease",
+            "Machine Learning",
+            "Non-canonical"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13073-024-01383-8"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11476204"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11476204?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR765001",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 7,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-10-15",
+        "dateOfCreation": "2024-10-14",
+        "dateOfRevision": "2026-05-05",
+        "electronicPublicationDate": "2024-10-15",
+        "firstPublicationDate": "2024-10-15",
+        "firstIndexDate": "2024-10-15",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

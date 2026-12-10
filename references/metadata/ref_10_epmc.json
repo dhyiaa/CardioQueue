@@ -1,0 +1,320 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1161/CIRCGEN.123.004464\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39469763",
+        "source": "MED",
+        "pmid": "39469763",
+        "doi": "10.1161/circgen.123.004464",
+        "title": "Cardiovascular Disease Pathogenicity Predictor (CVD-PP): A Tissue-Specific In Silico Tool for Discriminating Pathogenicity of Variants of Unknown Significance in Cardiovascular Disease Genes.",
+        "authorString": "Ramaker ME, Abdulrahim JW, Corey KM, Ramaker RC, Kwee LC, Kraus WE, Shah SH.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ramaker ME",
+              "lastName": "Ramaker",
+              "firstName": "Megan E",
+              "initials": "ME",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2183-2319"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  },
+                  {
+                    "affiliation": "Duke Center for Precision Health, Duke Clinical and Translational Science Institute (M.E.R., L.C.K., S.H.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Abdulrahim JW",
+              "lastName": "Abdulrahim",
+              "firstName": "Jawan W",
+              "initials": "JW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7232-2311"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Corey KM",
+              "lastName": "Corey",
+              "firstName": "Kristin M",
+              "initials": "KM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7158-1215"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ramaker RC",
+              "lastName": "Ramaker",
+              "firstName": "Ryne C",
+              "initials": "RC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Oncology, Department of Medicine, Duke Cancer Institute, Duke University, Durham, NC (R.C.R.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kwee LC",
+              "lastName": "Kwee",
+              "firstName": "Lydia Coulter",
+              "initials": "LC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6997-8571"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  },
+                  {
+                    "affiliation": "Duke Center for Precision Health, Duke Clinical and Translational Science Institute (M.E.R., L.C.K., S.H.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kraus WE",
+              "lastName": "Kraus",
+              "firstName": "William E",
+              "initials": "WE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1930-9684"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  },
+                  {
+                    "affiliation": "Division of Cardiology, Department of Medicine (W.E.K., S.H.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shah SH",
+              "lastName": "Shah",
+              "firstName": "Svati H",
+              "initials": "SH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3495-2830"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+                  },
+                  {
+                    "affiliation": "Division of Cardiology, Department of Medicine (W.E.K., S.H.S.)."
+                  },
+                  {
+                    "affiliation": "Duke Center for Precision Health, Duke Clinical and Translational Science Institute (M.E.R., L.C.K., S.H.S.)."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3495-2830"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6997-8571"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7158-1215"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7232-2311"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1930-9684"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2183-2319"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "17",
+          "journalIssueId": 3872446,
+          "dateOfPublication": "2024 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Circ Genom Precis Med",
+            "title": "Circulation. Genomic and precision medicine",
+            "essn": "2574-8300",
+            "issn": "2574-8300",
+            "nlmid": "101714113",
+            "isoabbreviation": "Circ Genom Precis Med"
+          },
+          "printPublicationDate": "2024-12-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "e004464",
+        "abstractText": "<h4>Background</h4>Interpretation of variants of uncertain significance (VUSs) remains a challenge in the care of patients with inherited cardiovascular diseases (CVDs); 56% of variants within CVD risk genes are VUS, and machine learning algorithms trained upon large data resources can stratify VUS into higher versus lower probability of contributing to a CVD phenotype.<h4>Methods</h4>We used ClinVar pathogenic/likely pathogenic and benign/likely benign variants from 47 CVD genes to build a predictive model of variant pathogenicity utilizing measures of evolutionary constraint, deleteriousness, splicogenicity, local pathogenicity, cardiac-specific expression, and population allele frequency. Performance was validated using variants for which the ClinVar pathogenicity assignment changed. Functional validation was assessed using prior studies in >900 identified VUS. The model utility was demonstrated using the Catheterization Genetics (CATHGEN) cohort.<h4>Results</h4>We identified a top-ranked model that accurately prioritized variants for which ClinVar clinical significance had changed (n=663; precision-recall area under the curve, 0.97) and performed well compared with conventional in silico methods. This model (CVD pathogenicity predictor [CVD-PP]) also had high accuracy in prioritizing VUS with functional effects in vivo (precision-recall area under the curve, 0.58). In CATHGEN, there was a greater burden of higher CVD-PP scored VUS in individuals with dilated cardiomyopathy compared with controls (<i>P</i>=8.2×10<sup>-</sup><sup>15</sup>). Of individuals in CATHGEN who harbored highly ranked CVD pathogenicity predictor VUS meeting clinical pathogenicity criteria, 27.6% had clinical evidence of disease. Variant prioritization using this model increased genetic diagnosis in CATHGEN participants with a known clinical diagnosis of hypertrophic cardiomyopathy (7.8%-27.2%).<h4>Conclusions</h4>We present a cardiac-specific model for prioritizing variants underlying CVD syndromes with high performance in discriminating the pathogenicity of VUS in CVD genes. Variant review and phenotyping of individuals carrying VUS of pathogenic interest support the clinical utility of this model. This model could also have utility in filtering variants as part of large-scale genomic sequencing studies.",
+        "affiliation": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.).",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiovascular Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Frequency"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Computer Simulation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Machine Learning"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Human genetics",
+            "Cardiovascular diseases",
+            "Machine Learning",
+            "Arrhythmias, Cardiac",
+            "Pathology, Molecular"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1161/CIRCGEN.123.004464"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 6,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-12-17",
+        "dateOfCreation": "2024-10-29",
+        "dateOfRevision": "2024-12-17",
+        "electronicPublicationDate": "2024-10-29",
+        "firstPublicationDate": "2024-10-29",
+        "firstIndexDate": "2024-10-29",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

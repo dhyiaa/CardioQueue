@@ -1,0 +1,1073 @@
+[
+  {
+    "number": 1,
+    "status": "retrieved",
+    "doi": "10.1093/eurheartj/ehad194",
+    "url": "https://api.crossref.org/works/10.1093%2Feurheartj%2Fehad194/transform/application/vnd.citationstyles.csl+json",
+    "title": "2023 ESC Guidelines for the management of cardiomyopathies",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-0424-6393",
+      "authenticated-orcid": false,
+      "given": "Elena",
+      "family": "Arbelo",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "(Chairperson) ( )",
+          "place": [
+            "Spain"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          25
+        ]
+      ]
+    },
+    "container": "European Heart Journal"
+  },
+  {
+    "number": 2,
+    "status": "retrieved",
+    "doi": "10.1093/europace/euac030",
+    "url": "https://api.crossref.org/works/10.1093%2Feuropace%2Feuac030/transform/application/vnd.citationstyles.csl+json",
+    "title": "European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the state of genetic testing for cardiac diseases",
+    "first_author": {
+      "given": "Arthur A M",
+      "family": "Wilde",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Heart Centre, Department of Cardiology, Amsterdam Universitair Medische Centra , Amsterdam, location AMC ,",
+          "place": [
+            "The Netherlands"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          4
+        ]
+      ]
+    },
+    "container": "Europace"
+  },
+  {
+    "number": 3,
+    "status": "retrieved",
+    "doi": "10.1093/eurheartj/ehab895",
+    "url": "https://api.crossref.org/works/10.1093%2Feurheartj%2Fehab895/transform/application/vnd.citationstyles.csl+json",
+    "title": "Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-2948-7994",
+      "authenticated-orcid": false,
+      "given": "Eloisa",
+      "family": "Arbustini",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Transplant Research Area and Centre for Inherited Cardiovascular Diseases, Department of Medical Sciences and Infectious Diseases, Fondazione IRCCS Policlinico San Matteo , Pavia,",
+          "place": [
+            "Italy"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          28
+        ]
+      ]
+    },
+    "container": "European Heart Journal"
+  },
+  {
+    "number": 4,
+    "status": "retrieved",
+    "doi": "10.1038/gim.2015.30",
+    "url": "https://api.crossref.org/works/10.1038%2Fgim.2015.30/transform/application/vnd.citationstyles.csl+json",
+    "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+    "first_author": {
+      "given": "Sue",
+      "family": "Richards",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          5
+        ]
+      ]
+    },
+    "container": "Genetics in Medicine"
+  },
+  {
+    "number": 5,
+    "status": "retrieved",
+    "doi": "10.1016/j.ajhg.2022.10.013",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ajhg.2022.10.013/transform/application/vnd.citationstyles.csl+json",
+    "title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0002-1943-0284",
+      "authenticated-orcid": false,
+      "given": "Vikas",
+      "family": "Pejaver",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    },
+    "container": "The American Journal of Human Genetics"
+  },
+  {
+    "number": 6,
+    "status": "retrieved",
+    "doi": "10.1371/journal.pone.0297914",
+    "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0297914/transform/application/vnd.citationstyles.csl+json",
+    "title": "The importance of variant reinterpretation in inherited cardiovascular diseases: Establishing the optimal timeframe",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0002-3179-8372",
+      "authenticated-orcid": true,
+      "given": "Anna",
+      "family": "Fernandez-Falgueras",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          1
+        ]
+      ]
+    },
+    "container": "PLOS ONE"
+  },
+  {
+    "number": 7,
+    "status": "retrieved",
+    "doi": "10.1016/j.ejmg.2024.104981",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ejmg.2024.104981/transform/application/vnd.citationstyles.csl+json",
+    "title": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0001-5158-4112",
+      "authenticated-orcid": false,
+      "given": "Anne",
+      "family": "Grosen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "container": "European Journal of Medical Genetics"
+  },
+  {
+    "number": 8,
+    "status": "retrieved",
+    "doi": "10.1161/CIRCULATIONAHA.121.055562",
+    "url": "https://api.crossref.org/works/10.1161%2FCIRCULATIONAHA.121.055562/transform/application/vnd.citationstyles.csl+json",
+    "title": "Arrhythmia Variant Associations and Reclassifications in the eMERGE-III Sequencing Study",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0002-3938-4713",
+      "authenticated-orcid": true,
+      "given": "Andrew M.",
+      "family": "Glazer",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          22
+        ]
+      ]
+    },
+    "container": "Circulation"
+  },
+  {
+    "number": 9,
+    "status": "retrieved",
+    "doi": "10.1001/jamanetworkopen.2024.44526",
+    "url": "https://api.crossref.org/works/10.1001%2Fjamanetworkopen.2024.44526/transform/application/vnd.citationstyles.csl+json",
+    "title": "Clinical Variant Reclassification in Hereditary Disease Genetic Testing",
+    "first_author": {
+      "given": "Yuya",
+      "family": "Kobayashi",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          6
+        ]
+      ]
+    },
+    "container": "JAMA Network Open"
+  },
+  {
+    "number": 10,
+    "status": "retrieved",
+    "doi": "10.1161/CIRCGEN.123.004464",
+    "url": "https://api.crossref.org/works/10.1161%2FCIRCGEN.123.004464/transform/application/vnd.citationstyles.csl+json",
+    "title": "Cardiovascular Disease Pathogenicity Predictor (CVD-PP): A Tissue-Specific In Silico Tool for Discriminating Pathogenicity of Variants of Unknown Significance in Cardiovascular Disease Genes",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-2183-2319",
+      "authenticated-orcid": true,
+      "given": "Megan E.",
+      "family": "Ramaker",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Duke Molecular Physiology Institute, Duke University, Durham, NC (M.E.R., J.W.A., K.M.C., L.C.K., W.E.K., S.H.S.)."
+        },
+        {
+          "name": "Duke Center for Precision Health, Duke Clinical and Translational Science Institute (M.E.R., L.C.K., S.H.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "container": "Circulation: Genomic and Precision Medicine"
+  },
+  {
+    "number": 11,
+    "status": "retrieved",
+    "doi": "10.1038/s41436-020-00972-3",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41436-020-00972-3/transform/application/vnd.citationstyles.csl+json",
+    "title": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions",
+    "first_author": {
+      "given": "Xiaolei",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    },
+    "container": "Genetics in Medicine"
+  },
+  {
+    "number": 12,
+    "status": "retrieved",
+    "doi": "10.1093/bioadv/vbag135",
+    "url": "https://api.crossref.org/works/10.1093%2Fbioadv%2Fvbag135/transform/application/vnd.citationstyles.csl+json",
+    "title": "CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants",
+    "first_author": {
+      "ORCID": "https://orcid.org/0009-0003-0328-2883",
+      "authenticated-orcid": false,
+      "given": "Nabras",
+      "family": "Al-Mahrami",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Oman College of Health Sciences Medical Laboratory Sciences Program, , Muscat, PO 112 ,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container": "Bioinformatics Advances"
+  },
+  {
+    "number": 13,
+    "status": "retrieved",
+    "doi": "10.1002/humu.24339",
+    "url": "https://api.crossref.org/works/10.1002%2Fhumu.24339/transform/application/vnd.citationstyles.csl+json",
+    "title": "Machine learning models for accurate prioritization of variants of uncertain significance",
+    "first_author": {
+      "given": "Daniel",
+      "family": "Mahecha",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "SIGEN, Alianza Universidad de los Andes—Fundación Santa Fe de Bogotá  Bogotá Colombia"
+        },
+        {
+          "name": "Systems and Computing Engineering Department Universidad de los Andes  Bogotá Colombia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2,
+          19
+        ]
+      ]
+    },
+    "container": "Human Mutation"
+  },
+  {
+    "number": 14,
+    "status": "retrieved",
+    "doi": "10.1186/s13073-026-01661-7",
+    "url": "https://api.crossref.org/works/10.1186%2Fs13073-026-01661-7/transform/application/vnd.citationstyles.csl+json",
+    "title": "From text to translation: using language models to prioritize variants for clinical review",
+    "first_author": {
+      "given": "Weijiang",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          19
+        ]
+      ]
+    },
+    "container": "Genome Medicine"
+  },
+  {
+    "number": 15,
+    "status": "retrieved",
+    "doi": "10.1038/s41586-025-10014-0",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41586-025-10014-0/transform/application/vnd.citationstyles.csl+json",
+    "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-3119-0567",
+      "authenticated-orcid": false,
+      "given": "Žiga",
+      "family": "Avsec",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          28
+        ]
+      ]
+    },
+    "container": "Nature"
+  },
+  {
+    "number": 16,
+    "status": "retrieved",
+    "doi": "10.1093/nar/gkx1153",
+    "url": "https://api.crossref.org/works/10.1093%2Fnar%2Fgkx1153/transform/application/vnd.citationstyles.csl+json",
+    "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+    "first_author": {
+      "given": "Melissa J",
+      "family": "Landrum",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          11,
+          20
+        ]
+      ]
+    },
+    "container": "Nucleic Acids Research"
+  },
+  {
+    "number": 17,
+    "status": "retrieved",
+    "doi": "10.1186/s13059-016-0974-4",
+    "url": "https://api.crossref.org/works/10.1186%2Fs13059-016-0974-4/transform/application/vnd.citationstyles.csl+json",
+    "title": "The Ensembl Variant Effect Predictor",
+    "first_author": {
+      "given": "William",
+      "family": "McLaren",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          6
+        ]
+      ]
+    },
+    "container": "Genome Biology"
+  },
+  {
+    "number": 18,
+    "status": "retrieved",
+    "doi": "10.1038/s41586-020-2308-7",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41586-020-2308-7/transform/application/vnd.citationstyles.csl+json",
+    "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-2878-4671",
+      "authenticated-orcid": false,
+      "given": "Konrad J.",
+      "family": "Karczewski",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          27
+        ]
+      ]
+    },
+    "container": "Nature"
+  },
+  {
+    "number": 19,
+    "status": "retrieved",
+    "doi": "10.1186/s13073-020-00803-9",
+    "url": "https://api.crossref.org/works/10.1186%2Fs13073-020-00803-9/transform/application/vnd.citationstyles.csl+json",
+    "title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0001-8285-5528",
+      "authenticated-orcid": false,
+      "given": "Xiaoming",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12
+        ]
+      ]
+    },
+    "container": "Genome Medicine"
+  },
+  {
+    "number": 20,
+    "status": "retrieved",
+    "doi": "10.1093/nar/gkae1010",
+    "url": "https://api.crossref.org/works/10.1093%2Fnar%2Fgkae1010/transform/application/vnd.citationstyles.csl+json",
+    "title": "UniProt: the Universal Protein Knowledgebase in 2025",
+    "first_author": {
+      "name": "The UniProt Consortium",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          18
+        ]
+      ]
+    },
+    "container": "Nucleic Acids Research"
+  },
+  {
+    "number": 21,
+    "status": "retrieved",
+    "doi": "10.1056/NEJMsr1406261",
+    "url": "https://api.crossref.org/works/10.1056%2FNEJMsr1406261/transform/application/vnd.citationstyles.csl+json",
+    "title": "ClinGen — The Clinical Genome Resource",
+    "first_author": {
+      "given": "Heidi L.",
+      "family": "Rehm",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          6,
+          4
+        ]
+      ]
+    },
+    "container": "New England Journal of Medicine"
+  },
+  {
+    "number": 22,
+    "status": "no DOI",
+    "original": "Prokhorenkova L, Gusev G, Vorobev A, Dorogush AV, Gulin A. CatBoost: unbiased boosting with categorical features. In: Advances in Neural Information Processing Systems 31. 2018:6638–6648."
+  },
+  {
+    "number": 23,
+    "status": "retrieved",
+    "doi": "10.1038/s41436-021-01134-9",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41436-021-01134-9/transform/application/vnd.citationstyles.csl+json",
+    "title": "Computational prediction of protein subdomain stability in MYBPC3 enables clinical risk stratification in hypertrophic cardiomyopathy and enhances variant interpretation",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0001-8798-2024",
+      "authenticated-orcid": false,
+      "given": "Andrea D.",
+      "family": "Thompson",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          7
+        ]
+      ]
+    },
+    "container": "Genetics in Medicine"
+  },
+  {
+    "number": 24,
+    "status": "retrieved",
+    "doi": "10.1016/j.cell.2018.12.015",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.cell.2018.12.015/transform/application/vnd.citationstyles.csl+json",
+    "title": "Predicting Splicing from Primary Sequence with Deep Learning",
+    "first_author": {
+      "given": "Kishore",
+      "family": "Jaganathan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "container": "Cell"
+  },
+  {
+    "number": 25,
+    "status": "retrieved",
+    "doi": "10.1038/ng.2892",
+    "url": "https://api.crossref.org/works/10.1038%2Fng.2892/transform/application/vnd.citationstyles.csl+json",
+    "title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0001-9278-5471",
+      "authenticated-orcid": false,
+      "given": "Martin",
+      "family": "Kircher",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          2
+        ]
+      ]
+    },
+    "container": "Nature Genetics"
+  },
+  {
+    "number": 26,
+    "status": "retrieved",
+    "doi": "10.1016/j.ajhg.2016.08.016",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ajhg.2016.08.016/transform/application/vnd.citationstyles.csl+json",
+    "title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+    "first_author": {
+      "given": "Nilah M.",
+      "family": "Ioannidis",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          10
+        ]
+      ]
+    },
+    "container": "The American Journal of Human Genetics"
+  },
+  {
+    "number": 27,
+    "status": "retrieved",
+    "doi": "10.1126/science.adg7492",
+    "url": "https://api.crossref.org/works/10.1126%2Fscience.adg7492/transform/application/vnd.citationstyles.csl+json",
+    "title": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0001-5573-9791",
+      "authenticated-orcid": true,
+      "given": "Jun",
+      "family": "Cheng",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          22
+        ]
+      ]
+    },
+    "container": "Science"
+  },
+  {
+    "number": 28,
+    "status": "retrieved",
+    "doi": "10.1002/humu.22768",
+    "url": "https://api.crossref.org/works/10.1002%2Fhumu.22768/transform/application/vnd.citationstyles.csl+json",
+    "title": "The Evaluation of Tools Used to Predict the Impact of Missense Variants Is Hindered by Two Types of Circularity",
+    "first_author": {
+      "given": "Dominik G.",
+      "family": "Grimm",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Machine Learning and Computational Biology Research Group Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology  Tübingen Germany"
+        },
+        {
+          "name": "Zentrum für Bioinformatik Eberhard Karls Universität Tübingen  Tübingen Germany"
+        },
+        {
+          "name": "Department for Biosystems Science and Engineering  ETH Zürich Basel Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          26
+        ]
+      ]
+    },
+    "container": "Human Mutation"
+  },
+  {
+    "number": 29,
+    "status": "retrieved",
+    "doi": "10.1136/bmj-2023-078378",
+    "url": "https://api.crossref.org/works/10.1136%2Fbmj-2023-078378/transform/application/vnd.citationstyles.csl+json",
+    "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0002-2772-2316",
+      "authenticated-orcid": false,
+      "given": "Gary S",
+      "family": "Collins",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology, and Musculoskeletal Sciences, University of Oxford, Oxford OX3 7LD, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          16
+        ]
+      ]
+    },
+    "container": "BMJ"
+  },
+  {
+    "number": 30,
+    "status": "retrieved",
+    "doi": "10.1136/bmj-2024-082505",
+    "url": "https://api.crossref.org/works/10.1136%2Fbmj-2024-082505/transform/application/vnd.citationstyles.csl+json",
+    "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0003-2118-004X",
+      "authenticated-orcid": false,
+      "given": "Karel G M",
+      "family": "Moons",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          24
+        ]
+      ]
+    },
+    "container": "BMJ"
+  },
+  {
+    "number": 31,
+    "status": "retrieved",
+    "doi": "10.1161/CIRCGEN.119.002460",
+    "url": "https://api.crossref.org/works/10.1161%2FCIRCGEN.119.002460/transform/application/vnd.citationstyles.csl+json",
+    "title": "Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes",
+    "first_author": {
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.)."
+        },
+        {
+          "name": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia (J.I., C.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          2
+        ]
+      ]
+    },
+    "container": "Circulation: Genomic and Precision Medicine"
+  },
+  {
+    "number": 32,
+    "status": "retrieved",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033",
+    "url": "https://api.crossref.org/works/10.1161%2FCIRCULATIONAHA.120.053033/transform/application/vnd.citationstyles.csl+json",
+    "title": "Evidence-Based Assessment of Genes in Dilated Cardiomyopathy",
+    "first_author": {
+      "ORCID": "https://orcid.org/0000-0002-2073-3258",
+      "authenticated-orcid": true,
+      "given": "Elizabeth",
+      "family": "Jordan",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Division of Human Genetics (E.J., L.P., T.A., R.E.H.), Department of Internal Medicine, Wexner Medical Center, The Ohio State University, Columbus."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          6
+        ]
+      ]
+    },
+    "container": "Circulation"
+  },
+  {
+    "number": 33,
+    "status": "retrieved",
+    "doi": "10.1136/jmg-2024-110208",
+    "url": "https://api.crossref.org/works/10.1136%2Fjmg-2024-110208/transform/application/vnd.citationstyles.csl+json",
+    "title": "Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department",
+    "first_author": {
+      "ORCID": "https://orcid.org/0009-0002-4127-7949",
+      "authenticated-orcid": false,
+      "given": "Sinead",
+      "family": "Horgan",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          18
+        ]
+      ]
+    },
+    "container": "Journal of Medical Genetics"
+  },
+  {
+    "number": 34,
+    "status": "retrieved",
+    "doi": "10.1038/gim.2017.218",
+    "url": "https://api.crossref.org/works/10.1038%2Fgim.2017.218/transform/application/vnd.citationstyles.csl+json",
+    "title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+    "first_author": {
+      "given": "Melissa A.",
+      "family": "Kelly",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          3
+        ]
+      ]
+    },
+    "container": "Genetics in Medicine"
+  }
+]

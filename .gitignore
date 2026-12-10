@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.cbm
+.venv/
+data_and_results/
+*.gz

@@ -1,0 +1,1040 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        6,
+        24
+      ]
+    ],
+    "date-time": "2026-06-24T20:30:55Z",
+    "timestamp": 1782333055066,
+    "version": "3.54.5"
+  },
+  "reference-count": 35,
+  "publisher": "Elsevier BV",
+  "issue": "2",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2022-02-01T00:00:00Z",
+        "timestamp": 1643673600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2022-02-01T00:00:00Z",
+        "timestamp": 1643673600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 365,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100000051",
+      "name": "National Human Genome Research Institute",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000051",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008701"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008701"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008679"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008679"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008685"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008685"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008666"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008666"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008676"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008676"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000002",
+      "name": "National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008657"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008657"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000002",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100007172",
+      "name": "Cincinnati Children&apos;s Hospital Medical Center",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008679"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008679"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100007172",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100007172",
+      "name": "Cincinnati Children&apos;s Hospital Medical Center",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U01HG008701"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG008701"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100007172",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100013017",
+      "name": "Vanderbilt University Medical Center",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2015P000929"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2015P000929"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100013017",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "gimjournal.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.gim.2021.10.010",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        11,
+        30
+      ]
+    ],
+    "date-time": "2021-11-30T14:48:29Z",
+    "timestamp": 1638283709000
+  },
+  "page": "454-462",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 20,
+  "title": "Reanalysis of eMERGE phase III sequence variants in 10,500 participants and infrastructure to support the automated return of knowledge updates",
+  "prefix": "10.1016",
+  "volume": "24",
+  "author": [
+    {
+      "given": "Hana",
+      "family": "Zouk",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wanfeng",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Oza",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Megan",
+      "family": "Hawley",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Prathik K.",
+      "family": "Vijay Kumar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Koch",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lisa M.",
+      "family": "Mahanta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John B.",
+      "family": "Harley",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gail P.",
+      "family": "Jarvik",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elizabeth W.",
+      "family": "Karlson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kathleen A.",
+      "family": "Leppig",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Melanie F.",
+      "family": "Myers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cynthia A.",
+      "family": "Prows",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Marc S.",
+      "family": "Williams",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Scott T.",
+      "family": "Weiss",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew S.",
+      "family": "Lebo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Heidi L.",
+      "family": "Rehm",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "453",
+      "DOI": "10.1111/cge.12257",
+      "article-title": "A systematic approach to assessing the clinical significance of genetic variants",
+      "volume": "84",
+      "author": "Duzkale",
+      "year": "2013",
+      "journal-title": "Clin Genet"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.gim.2021.10.010_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "524",
+      "DOI": "10.1016/j.ajhg.2009.03.010",
+      "article-title": "DECIPHER: database of chromosomal imbalance and phenotype in humans using Ensembl resources",
+      "volume": "84",
+      "author": "Firth",
+      "year": "2009",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "D1",
+      "key": "10.1016/j.gim.2021.10.010_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "article-title": "ClinVar: improving access to variant interpretations and supporting evidence",
+      "volume": "46",
+      "author": "Landrum",
+      "year": "2018",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.gim.2021.10.010_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1038/s41436-019-0686-8",
+      "article-title": "Technical standards for the interpretation and reporting of constitutional copy-number variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics (ACMG) and the Clinical Genome Resource (ClinGen)",
+      "volume": "22",
+      "author": "Riggs",
+      "year": "2020",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.gim.2021.10.010_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "1067",
+      "DOI": "10.1016/j.ajhg.2016.03.024",
+      "article-title": "Performance of ACMG-AMP Variant-Interpretation Guidelines among nine laboratories in the Clinical Sequencing Exploratory Research Consortium",
+      "volume": "98",
+      "author": "Amendola",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "932",
+      "DOI": "10.1016/j.ajhg.2020.09.011",
+      "article-title": "Variant Classificationclassification concordance using the ACMG-AMP Variant Interpretation Guidelines across nine genomic implementation research studies",
+      "volume": "107",
+      "author": "Amendola",
+      "year": "2020",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "1140",
+      "DOI": "10.1016/j.ajhg.2016.09.015",
+      "article-title": "Reassessment of genomic sequence variation to harmonize interpretation for personalized medicine",
+      "volume": "99",
+      "author": "Garber",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.gim.2021.10.010_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "1096",
+      "DOI": "10.1038/gim.2017.14",
+      "article-title": "Clinical laboratories collaborate to resolve differences in variant interpretations submitted to ClinVar",
+      "volume": "19",
+      "author": "Harrison",
+      "year": "2017",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.gim.2021.10.010_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "1641",
+      "DOI": "10.1002/humu.23643",
+      "article-title": "Scaling resolution of variant classification differences in ClinVar between 41 clinical laboratories through an outlier approach",
+      "volume": "39",
+      "author": "Harrison",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.gim.2021.10.010_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "426",
+      "DOI": "10.1038/s41436-018-0063-z",
+      "article-title": "The impact of variant classification on the clinical management of hereditary cancer syndromes",
+      "volume": "21",
+      "author": "Turner",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.gim.2021.10.010_bib12",
+      "article-title": "Retrospective analysis of clinical genetic testing in pediatric primary dilated cardiomyopathy: testing outcomes and the effects of variant reclassification",
+      "volume": "9",
+      "author": "Quiat",
+      "year": "2020",
+      "journal-title": "J Am Heart Assoc"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.gim.2021.10.010_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "503",
+      "DOI": "10.1002/jgc4.1336",
+      "article-title": "Impact of variant reclassification in the clinical setting of cardiovascular genetics",
+      "volume": "30",
+      "author": "VanDyke",
+      "year": "2021",
+      "journal-title": "J Genet Couns"
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.gim.2021.10.010_bib14",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/mgg3.1300",
+      "article-title": "Reclassification of genetic variants in children with long QT syndrome",
+      "volume": "8",
+      "author": "Westphal",
+      "year": "2020",
+      "journal-title": "Mol Genet Genomic Med"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.gim.2021.10.010_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "177",
+      "DOI": "10.1016/j.ajhg.2019.05.017",
+      "article-title": "Analyzing and reanalyzing the genome: findings from the MedSeq project",
+      "volume": "105",
+      "author": "Machini",
+      "year": "2019",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "532",
+      "DOI": "10.1002/humu.21470",
+      "article-title": "The GeneInsight Suite: a platform to support laboratory and provider use of DNA-based genetic testing",
+      "volume": "32",
+      "author": "Aronson",
+      "year": "2011",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.gim.2021.10.010_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "713",
+      "DOI": "10.1038/gim.2012.19",
+      "article-title": "Communicating new knowledge on previously reported genetic variants",
+      "volume": "14",
+      "author": "Aronson",
+      "year": "2012",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "950",
+      "DOI": "10.1016/j.jbi.2012.03.007",
+      "article-title": "Usability of a novel clinician interface for genetic results",
+      "volume": "45",
+      "author": "Neri",
+      "year": "2012",
+      "journal-title": "J Biomed Inform"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.gim.2021.10.010_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "461",
+      "DOI": "10.4338/ACI-2015-11-RA-0162",
+      "article-title": "Evaluation: a qualitative pilot study of novel information technology infrastructure to communicate genetic variant updates",
+      "volume": "7",
+      "author": "Klinkenberg-Ramirez",
+      "year": "2016",
+      "journal-title": "Appl Clin Inform"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.gim.2021.10.010_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "588",
+      "DOI": "10.1016/j.ajhg.2019.07.018",
+      "article-title": "Harmonizing clinical sequencing and interpretation for the eMERGE III Network",
+      "volume": "105",
+      "year": "2019",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.gim.2021.10.010_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "1517",
+      "DOI": "10.1002/humu.23626",
+      "article-title": "Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion",
+      "volume": "39",
+      "author": "Abou Tayoun",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.gim.2021.10.010_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "351",
+      "DOI": "10.1038/gim.2017.218",
+      "article-title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+      "volume": "20",
+      "author": "Kelly",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.gim.2021.10.010_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "495",
+      "DOI": "10.1002/humu.9379",
+      "article-title": "Molecular characterization and cancer risk associated with BRCA1 and BRCA2 splice site variants identified in multiple-case breast cancer families",
+      "volume": "26",
+      "author": "Tesoriero",
+      "year": "2005",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.gim.2021.10.010_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "533",
+      "DOI": "10.1111/cge.12560",
+      "article-title": "Exceptions to the rule: case studies in the prediction of pathogenicity for genetic variants in hereditary cancer genes",
+      "volume": "88",
+      "author": "Rosenthal",
+      "year": "2015",
+      "journal-title": "Clin Genet"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.gim.2021.10.010_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "2256",
+      "DOI": "10.1093/hmg/ddw094",
+      "article-title": "Combined genetic and splicing analysis of BRCA1 c.[594-2A>C; 641A>G] highlights the relevance of naturally occurring in-frame transcripts for developing disease gene variant classification algorithms",
+      "volume": "25",
+      "author": "de La Hoya",
+      "year": "2016",
+      "journal-title": "Hum Mol Genet"
+    },
+    {
+      "key": "10.1016/j.gim.2021.10.010_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "6",
+      "DOI": "10.1186/s13053-015-0045-y",
+      "article-title": "When is a mutation not a mutation: the case of the c.594-2A>C splice variant in a woman harbouring another BRCA1 mutation in trans",
+      "volume": "14",
+      "author": "Wong-Brown",
+      "year": "2016",
+      "journal-title": "Hered Cancer Clin Pract"
+    },
+    {
+      "key": "10.1016/j.gim.2021.10.010_bib27",
+      "article-title": "Impact of a cancer gene variant reclassification program over a 20-year period",
+      "volume": "4",
+      "author": "Esterling",
+      "year": "2020",
+      "journal-title": "JCO Precis Oncol"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.gim.2021.10.010_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "417",
+      "DOI": "10.18632/oncotarget.26501",
+      "article-title": "The effects of genomic germline variant reclassification on clinical cancer care",
+      "volume": "10",
+      "author": "Slavin",
+      "year": "2019",
+      "journal-title": "Oncotarget"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.gim.2021.10.010_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "1743",
+      "DOI": "10.1038/s41431-018-0239-7",
+      "article-title": "Analysis of VUS reporting, variant reinterpretation and recontact policies in clinical genomic sequencing consent forms",
+      "volume": "26",
+      "author": "Vears",
+      "year": "2018",
+      "journal-title": "Eur J Hum Genet"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.gim.2021.10.010_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "633",
+      "DOI": "10.1038/s41436-019-0679-7",
+      "article-title": "Is there a duty to reinterpret genetic data? The ethical dimensions",
+      "volume": "22",
+      "author": "Appelbaum",
+      "year": "2020",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.gim.2021.10.010_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "1699",
+      "DOI": "10.1038/s41436-018-0432-7",
+      "article-title": "A survey assessing adoption of the ACMG-AMP guidelines for interpreting sequence variants and identification of areas for continued improvement",
+      "volume": "21",
+      "author": "Niehaus",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.gim.2021.10.010_bib32",
+      "doi-asserted-by": "crossref",
+      "first-page": "1391",
+      "DOI": "10.1038/s41436-021-01171-4",
+      "article-title": "Recommendations for reporting of secondary findings in clinical exome and genome sequencing, 2021 update: a policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+      "volume": "23",
+      "author": "Miller",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.gim.2021.10.010_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "1381",
+      "DOI": "10.1038/s41436-021-01172-3",
+      "article-title": "ACMG SF v3.0 list for reporting of secondary findings in clinical exome and genome sequencing: a policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+      "volume": "23",
+      "author": "Miller",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.gim.2021.10.010_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "1133",
+      "DOI": "10.1093/jnci/djy075",
+      "article-title": "The ancestral pace of variant reclassification",
+      "volume": "110",
+      "author": "Plon",
+      "year": "2018",
+      "journal-title": "J Natl Cancer Inst"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.gim.2021.10.010_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "578",
+      "DOI": "10.1016/j.ajhg.2019.02.025",
+      "article-title": "The responsibility to recontact research participants after reinterpretation of genetic and genomic research results",
+      "volume": "104",
+      "author": "Bombard",
+      "year": "2019",
+      "journal-title": "Am J Hum Genet"
+    }
+  ],
+  "container-title": "Genetics in Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021053600?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021053600?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        1
+      ]
+    ],
+    "date-time": "2026-05-01T04:13:23Z",
+    "timestamp": 1777608803000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1098360021053600"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        2
+      ]
+    ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+    "issue": "2",
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          2
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S1098360021053600"
+  ],
+  "URL": "http://dx.doi.org/10.1016/j.gim.2021.10.010",
+  "relation": {},
+  "ISSN": [
+    "1098-3600"
+  ],
+  "subject": [],
+  "container-title-short": "Genetics in Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        2
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Reanalysis of eMERGE phase III sequence variants in 10,500 participants and infrastructure to support the automated return of knowledge updates",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Genetics in Medicine",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.gim.2021.10.010",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2021 American College of Medical Genetics and Genomics. Published by Elsevier Inc.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

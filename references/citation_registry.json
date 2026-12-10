@@ -1,0 +1,308 @@
+[
+  {
+    "number": 1,
+    "key": "arbelo2023",
+    "doi": "10.1093/eurheartj/ehad194",
+    "source_number": 1
+  },
+  {
+    "number": 2,
+    "key": "wilde2022",
+    "doi": "10.1093/europace/euac030",
+    "source_number": 2
+  },
+  {
+    "number": 3,
+    "key": "arbustini2022",
+    "doi": "10.1093/eurheartj/ehab895",
+    "source_number": 3
+  },
+  {
+    "number": 4,
+    "key": "richards2015",
+    "doi": "10.1038/gim.2015.30",
+    "source_number": 4
+  },
+  {
+    "number": 5,
+    "key": "pejaver2022",
+    "doi": "10.1016/j.ajhg.2022.10.013",
+    "source_number": 5
+  },
+  {
+    "number": 6,
+    "key": "fernandezfalgueras2024",
+    "doi": "10.1371/journal.pone.0297914",
+    "source_number": 6
+  },
+  {
+    "number": 7,
+    "key": "grosen2024",
+    "doi": "10.1016/j.ejmg.2024.104981",
+    "source_number": 7
+  },
+  {
+    "number": 8,
+    "key": "glazer2022",
+    "doi": "10.1161/CIRCULATIONAHA.121.055562",
+    "source_number": 8
+  },
+  {
+    "number": 9,
+    "key": "kobayashi2024",
+    "doi": "10.1001/jamanetworkopen.2024.44526",
+    "source_number": 9
+  },
+  {
+    "number": 10,
+    "key": "whiffin2018",
+    "doi": "10.1038/gim.2017.258",
+    "source_number": 40
+  },
+  {
+    "number": 11,
+    "key": "nicora2018",
+    "doi": "10.1002/humu.23665",
+    "source_number": 41
+  },
+  {
+    "number": 12,
+    "key": "josephs2023",
+    "doi": "10.1186/s13073-023-01246-8",
+    "source_number": 43
+  },
+  {
+    "number": 13,
+    "key": "evans2019",
+    "doi": "10.1101/gr.240994.118",
+    "source_number": 42
+  },
+  {
+    "number": 14,
+    "key": "whiffin2017",
+    "doi": "10.1038/gim.2017.26",
+    "source_number": 45
+  },
+  {
+    "number": 15,
+    "key": "zhang2021",
+    "doi": "10.1038/s41436-020-00972-3",
+    "source_number": 11
+  },
+  {
+    "number": 16,
+    "key": "ramaker2024",
+    "doi": "10.1161/CIRCGEN.123.004464",
+    "source_number": 10
+  },
+  {
+    "number": 17,
+    "key": "almahrami2026",
+    "doi": "10.1093/bioadv/vbag135",
+    "source_number": 12
+  },
+  {
+    "number": 18,
+    "key": "bonetti2024",
+    "doi": "10.1186/s12967-024-05508-w",
+    "source_number": 44
+  },
+  {
+    "number": 19,
+    "key": "mahecha2022",
+    "doi": "10.1002/humu.24339",
+    "source_number": 13
+  },
+  {
+    "number": 20,
+    "key": "li2026",
+    "doi": "10.1186/s13073-026-01661-7",
+    "source_number": 14
+  },
+  {
+    "number": 21,
+    "key": "li2026evidence",
+    "doi": "10.64898/2026.02.28.26347206",
+    "source_number": 46
+  },
+  {
+    "number": 22,
+    "key": "clingen2021",
+    "doi": null,
+    "source_number": 51
+  },
+  {
+    "number": 23,
+    "key": "hochstadt2024",
+    "doi": "10.1161/jaha.124.036921",
+    "source_number": 47
+  },
+  {
+    "number": 24,
+    "key": "avsec2026",
+    "doi": "10.1038/s41586-025-10014-0",
+    "source_number": 15
+  },
+  {
+    "number": 25,
+    "key": "cheng2026atlas",
+    "doi": "10.64898/2026.09.16.26363192",
+    "source_number": 37
+  },
+  {
+    "number": 26,
+    "key": "miranda2026",
+    "doi": "10.64898/2026.10.31.763309",
+    "source_number": 38
+  },
+  {
+    "number": 27,
+    "key": "renberg2026",
+    "doi": "10.64898/2026.09.20.752987",
+    "source_number": 39
+  },
+  {
+    "number": 28,
+    "key": "landrum2018",
+    "doi": "10.1093/nar/gkx1153",
+    "source_number": 16
+  },
+  {
+    "number": 29,
+    "key": "hespe2026",
+    "doi": "10.64898/2026.08.05.26359735",
+    "source_number": 35
+  },
+  {
+    "number": 30,
+    "key": "sharebrowser2026",
+    "doi": null,
+    "source_number": 36
+  },
+  {
+    "number": 31,
+    "key": "mclaren2016",
+    "doi": "10.1186/s13059-016-0974-4",
+    "source_number": 17
+  },
+  {
+    "number": 32,
+    "key": "karczewski2020",
+    "doi": "10.1038/s41586-020-2308-7",
+    "source_number": 18
+  },
+  {
+    "number": 33,
+    "key": "liu2020",
+    "doi": "10.1186/s13073-020-00803-9",
+    "source_number": 19
+  },
+  {
+    "number": 34,
+    "key": "uniprot2025",
+    "doi": "10.1093/nar/gkae1010",
+    "source_number": 20
+  },
+  {
+    "number": 35,
+    "key": "rehm2015",
+    "doi": "10.1056/NEJMsr1406261",
+    "source_number": 21
+  },
+  {
+    "number": 36,
+    "key": "jaganathan2019",
+    "doi": "10.1016/j.cell.2018.12.015",
+    "source_number": 24
+  },
+  {
+    "number": 37,
+    "key": "kircher2014",
+    "doi": "10.1038/ng.2892",
+    "source_number": 25
+  },
+  {
+    "number": 38,
+    "key": "ioannidis2016",
+    "doi": "10.1016/j.ajhg.2016.08.016",
+    "source_number": 26
+  },
+  {
+    "number": 39,
+    "key": "cheng2023",
+    "doi": "10.1126/science.adg7492",
+    "source_number": 27
+  },
+  {
+    "number": 40,
+    "key": "prokhorenkova2018",
+    "doi": null,
+    "source_number": 22
+  },
+  {
+    "number": 41,
+    "key": "thompson2021",
+    "doi": "10.1038/s41436-021-01134-9",
+    "source_number": 23
+  },
+  {
+    "number": 42,
+    "key": "horgan2025",
+    "doi": "10.1136/jmg-2024-110208",
+    "source_number": 33
+  },
+  {
+    "number": 43,
+    "key": "ingles2019",
+    "doi": "10.1161/CIRCGEN.119.002460",
+    "source_number": 31
+  },
+  {
+    "number": 44,
+    "key": "jordan2021",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033",
+    "source_number": 32
+  },
+  {
+    "number": 45,
+    "key": "kelly2018",
+    "doi": "10.1038/gim.2017.218",
+    "source_number": 34
+  },
+  {
+    "number": 46,
+    "key": "grimm2015",
+    "doi": "10.1002/humu.22768",
+    "source_number": 28
+  },
+  {
+    "number": 47,
+    "key": "livesey2025",
+    "doi": "10.1186/s13059-025-03575-w",
+    "source_number": 50
+  },
+  {
+    "number": 48,
+    "key": "harrizi2026",
+    "doi": "10.64898/2026.08.21.746180",
+    "source_number": 49
+  },
+  {
+    "number": 49,
+    "key": "tao2026",
+    "doi": "10.64898/2026.10.24.761512",
+    "source_number": 48
+  },
+  {
+    "number": 50,
+    "key": "collins2024",
+    "doi": "10.1136/bmj-2023-078378",
+    "source_number": 29
+  },
+  {
+    "number": 51,
+    "key": "moons2025",
+    "doi": "10.1136/bmj-2024-082505",
+    "source_number": 30
+  }
+]

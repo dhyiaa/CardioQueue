@@ -1,0 +1,172 @@
+[
+  {
+    "number": 1,
+    "original": "Arbelo E, Protonotarios A, Gimeno JR, Arbustini E, Barriales-Villa R, Basso C, et al. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44:3503–3626. doi:10.1093/eurheartj/ehad194.",
+    "doi": "10.1093/eurheartj/ehad194"
+  },
+  {
+    "number": 2,
+    "original": "Wilde AAM, Semsarian C, Márquez MF, Shamloo AS, Ackerman MJ, Ashley EA, et al. European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society Expert Consensus Statement on the state of genetic testing for cardiac diseases. Europace. 2022;24:1307–1367. doi:10.1093/europace/euac030.",
+    "doi": "10.1093/europace/euac030"
+  },
+  {
+    "number": 3,
+    "original": "Arbustini E, Behr ER, Carrier L, van Duijn C, Evans P, Favalli V, et al. Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics. Eur Heart J. 2022;43:1901–1916. doi:10.1093/eurheartj/ehab895.",
+    "doi": "10.1093/eurheartj/ehab895"
+  },
+  {
+    "number": 4,
+    "original": "Richards S, Aziz N, Bale S, Bick D, Das S, Gastier-Foster J, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology. Genet Med. 2015;17:405–424. doi:10.1038/gim.2015.30.",
+    "doi": "10.1038/gim.2015.30"
+  },
+  {
+    "number": 5,
+    "original": "Pejaver V, Byrne AB, Feng BJ, Pagel KA, Mooney SD, Karchin R, et al. Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria. Am J Hum Genet. 2022;109:2163–2177. doi:10.1016/j.ajhg.2022.10.013.",
+    "doi": "10.1016/j.ajhg.2022.10.013"
+  },
+  {
+    "number": 6,
+    "original": "Fernandez-Falgueras A, Coll M, Iglesias A, Tiron C, Campuzano O, Brugada R. The importance of variant reinterpretation in inherited cardiovascular diseases: establishing the optimal timeframe. PLoS One. 2024;19:e0297914. doi:10.1371/journal.pone.0297914.",
+    "doi": "10.1371/journal.pone.0297914"
+  },
+  {
+    "number": 7,
+    "original": "Grosen A, Lautrup CK, Bahsen E, Jensen HK, Lildballe DL. Automated variant re-evaluation is labor-balanced and gives clinically relevant results: hereditary cardiac disease as a use case. Eur J Med Genet. 2024;72:104981. doi:10.1016/j.ejmg.2024.104981.",
+    "doi": "10.1016/j.ejmg.2024.104981"
+  },
+  {
+    "number": 8,
+    "original": "Glazer AM, Davogustto G, Shaffer CM, Vanoye CG, Desai RR, Farber-Eger EH, et al. Arrhythmia variant associations and reclassifications in the eMERGE-III sequencing study. Circulation. 2022;145:877–891. doi:10.1161/CIRCULATIONAHA.121.055562.",
+    "doi": "10.1161/CIRCULATIONAHA.121.055562"
+  },
+  {
+    "number": 9,
+    "original": "Kobayashi Y, Chen E, Facio FM, Metz H, Poll SR, Swartzlander D, et al. Clinical variant reclassification in hereditary disease genetic testing. JAMA Netw Open. 2024;7:e2444526. doi:10.1001/jamanetworkopen.2024.44526.",
+    "doi": "10.1001/jamanetworkopen.2024.44526"
+  },
+  {
+    "number": 10,
+    "original": "Ramaker ME, Abdulrahim JW, Corey KM, Ramaker RC, Kwee LC, Kraus WE, et al. Cardiovascular Disease Pathogenicity Predictor (CVD-PP): a tissue-specific in silico tool for discriminating pathogenicity of variants of unknown significance in cardiovascular disease genes. Circ Genom Precis Med. 2024;17:e004464. doi:10.1161/CIRCGEN.123.004464.",
+    "doi": "10.1161/CIRCGEN.123.004464"
+  },
+  {
+    "number": 11,
+    "original": "Zhang X, Walsh R, Whiffin N, Buchan R, Midwinter W, Wilk A, et al. Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions. Genet Med. 2021;23:69–79. doi:10.1038/s41436-020-00972-3.",
+    "doi": "10.1038/s41436-020-00972-3"
+  },
+  {
+    "number": 12,
+    "original": "Al-Mahrami N, Albalushi A, Al Hattali F, Al Balushi M, Al Shamsi B, Al-Oraimi M, et al. CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants. Bioinform Adv. 2026;6:vbag135. doi:10.1093/bioadv/vbag135.",
+    "doi": "10.1093/bioadv/vbag135"
+  },
+  {
+    "number": 13,
+    "original": "Mahecha D, Nuñez H, Lattig MC, Duitama J. Machine learning models for accurate prioritization of variants of uncertain significance. Hum Mutat. 2022;43:449–460. doi:10.1002/humu.24339.",
+    "doi": "10.1002/humu.24339"
+  },
+  {
+    "number": 14,
+    "original": "Li W, Li X, Lavallee E, Saparov A, Zitnik M, Cassa C. From text to translation: using language models to prioritize variants for clinical review. Genome Med. 2026;18:103. doi:10.1186/s13073-026-01661-7.",
+    "doi": "10.1186/s13073-026-01661-7"
+  },
+  {
+    "number": 15,
+    "original": "Avsec Ž, Latysheva N, Cheng J, Novati G, Taylor KR, Ward T, et al. Advancing regulatory variant effect prediction with AlphaGenome. Nature. 2026;649:1206–1218. doi:10.1038/s41586-025-10014-0.",
+    "doi": "10.1038/s41586-025-10014-0"
+  },
+  {
+    "number": 16,
+    "original": "Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, et al. ClinVar: improving access to variant interpretations and supporting evidence. Nucleic Acids Res. 2018;46:D1062–D1067. doi:10.1093/nar/gkx1153.",
+    "doi": "10.1093/nar/gkx1153"
+  },
+  {
+    "number": 17,
+    "original": "McLaren W, Gil L, Hunt SE, Riat HS, Ritchie GR, Thormann A, et al. The Ensembl Variant Effect Predictor. Genome Biol. 2016;17:122. doi:10.1186/s13059-016-0974-4.",
+    "doi": "10.1186/s13059-016-0974-4"
+  },
+  {
+    "number": 18,
+    "original": "Karczewski KJ, Francioli LC, Tiao G, Cummings BB, Alföldi J, Wang Q, et al. The mutational constraint spectrum quantified from variation in 141,456 humans. Nature. 2020;581:434–443. doi:10.1038/s41586-020-2308-7.",
+    "doi": "10.1038/s41586-020-2308-7"
+  },
+  {
+    "number": 19,
+    "original": "Liu X, Li C, Mou C, Dong Y, Tu Y. dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs. Genome Med. 2020;12:103. doi:10.1186/s13073-020-00803-9.",
+    "doi": "10.1186/s13073-020-00803-9"
+  },
+  {
+    "number": 20,
+    "original": "UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2025. Nucleic Acids Res. 2025;53:D609–D617. doi:10.1093/nar/gkae1010.",
+    "doi": "10.1093/nar/gkae1010"
+  },
+  {
+    "number": 21,
+    "original": "Rehm HL, Berg JS, Brooks LD, Bustamante CD, Evans JP, Landrum MJ, et al. ClinGen: the Clinical Genome Resource. N Engl J Med. 2015;372:2235–2242. doi:10.1056/NEJMsr1406261.",
+    "doi": "10.1056/NEJMsr1406261"
+  },
+  {
+    "number": 22,
+    "original": "Prokhorenkova L, Gusev G, Vorobev A, Dorogush AV, Gulin A. CatBoost: unbiased boosting with categorical features. In: Advances in Neural Information Processing Systems 31. 2018:6638–6648.",
+    "doi": null
+  },
+  {
+    "number": 23,
+    "original": "Thompson AD, Helms AS, Kannan A, Yob J, Lakdawala NK, Wittekind SG, et al. Computational prediction of protein subdomain stability in MYBPC3 enables clinical risk stratification in hypertrophic cardiomyopathy and enhances variant interpretation. Genet Med. 2021;23:1281–1287. doi:10.1038/s41436-021-01134-9.",
+    "doi": "10.1038/s41436-021-01134-9"
+  },
+  {
+    "number": 24,
+    "original": "Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, Darbandi SF, Knowles D, Li YI, et al. Predicting splicing from primary sequence with deep learning. Cell. 2019;176:535–548.e24. doi:10.1016/j.cell.2018.12.015.",
+    "doi": "10.1016/j.cell.2018.12.015"
+  },
+  {
+    "number": 25,
+    "original": "Kircher M, Witten DM, Jain P, O'Roak BJ, Cooper GM, Shendure J. A general framework for estimating the relative pathogenicity of human genetic variants. Nat Genet. 2014;46:310–315. doi:10.1038/ng.2892.",
+    "doi": "10.1038/ng.2892"
+  },
+  {
+    "number": 26,
+    "original": "Ioannidis NM, Rothstein JH, Pejaver V, Middha S, McDonnell SK, Baheti S, et al. REVEL: an ensemble method for predicting the pathogenicity of rare missense variants. Am J Hum Genet. 2016;99:877–885. doi:10.1016/j.ajhg.2016.08.016.",
+    "doi": "10.1016/j.ajhg.2016.08.016"
+  },
+  {
+    "number": 27,
+    "original": "Cheng J, Novati G, Pan J, Bycroft C, Žemgulytė A, Applebaum T, et al. Accurate proteome-wide missense variant effect prediction with AlphaMissense. Science. 2023;381:eadg7492. doi:10.1126/science.adg7492.",
+    "doi": "10.1126/science.adg7492"
+  },
+  {
+    "number": 28,
+    "original": "Grimm DG, Azencott CA, Aicheler F, Gieraths U, MacArthur DG, Samocha KE, et al. The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity. Hum Mutat. 2015;36:513–523. doi:10.1002/humu.22768.",
+    "doi": "10.1002/humu.22768"
+  },
+  {
+    "number": 29,
+    "original": "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378.",
+    "doi": "10.1136/bmj-2023-078378"
+  },
+  {
+    "number": 30,
+    "original": "Moons KGM, Damen JAA, Kaul T, Hooft L, Andaur Navarro C, Dhiman P, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025;388:e082505. doi:10.1136/bmj-2024-082505.",
+    "doi": "10.1136/bmj-2024-082505"
+  },
+  {
+    "number": 31,
+    "original": "Ingles J, Goldstein J, Thaxton C, Caleshu C, Corty EW, Crowley SB, et al. Evaluating the clinical validity of hypertrophic cardiomyopathy genes. Circ Genom Precis Med. 2019;12(2):e002460. doi:10.1161/CIRCGEN.119.002460.",
+    "doi": "10.1161/CIRCGEN.119.002460"
+  },
+  {
+    "number": 32,
+    "original": "Jordan E, Peterson L, Ai T, Asatryan B, Bronicki L, Brown E, et al. Evidence-based assessment of genes in dilated cardiomyopathy. Circulation. 2021;144(1):7–19. doi:10.1161/CIRCULATIONAHA.120.053033.",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033"
+  },
+  {
+    "number": 33,
+    "original": "Horgan S, Kotwal H, Malan A, Sekhri N, Lopes LR. Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department. J Med Genet. 2025;62(3):185–190. doi:10.1136/jmg-2024-110208.",
+    "doi": "10.1136/jmg-2024-110208"
+  },
+  {
+    "number": 34,
+    "original": "Kelly MA, Caleshu C, Morales A, Buchan J, Wolf Z, Harrison SM, et al. Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen's Inherited Cardiomyopathy Expert Panel. Genet Med. 2018;20(3):351–359. doi:10.1038/gim.2017.218.",
+    "doi": "10.1038/gim.2017.218"
+  }
+]

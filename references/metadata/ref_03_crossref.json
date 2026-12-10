@@ -1,0 +1,1347 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        14
+      ]
+    ],
+    "date-time": "2026-11-14T06:33:33Z",
+    "timestamp": 1794638013998,
+    "version": "4.9.1"
+  },
+  "reference-count": 63,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "20",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            28
+          ]
+        ],
+        "date-time": "2022-01-28T00:00:00Z",
+        "timestamp": 1643328000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        5,
+        21
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This document describes the contribution of clinical criteria to the interpretation of genetic variants using heritable Mendelian cardiomyopathies as an example. The aim is to assist cardiologists in defining the clinical contribution to a genetic diagnosis and the interpretation of molecular genetic reports. The identification of a genetic variant of unknown or uncertain significance is a limitation of genetic testing, but current guidelines for the interpretation of genetic variants include essential contributions from clinical family screening that can establish a de novo assignment of the variant or its segregation with the phenotype in the family. A partnership between clinicians and patients helps to solve major uncertainties and provides reliable and clinically actionable information.</jats:p>",
+  "DOI": "10.1093/eurheartj/ehab895",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        12,
+        20
+      ]
+    ],
+    "date-time": "2021-12-20T15:27:22Z",
+    "timestamp": 1640014042000
+  },
+  "page": "1901-1916",
+  "source": "Crossref",
+  "is-referenced-by-count": 74,
+  "title": "Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics",
+  "prefix": "10.1093",
+  "volume": "43",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2948-7994",
+      "authenticated-orcid": false,
+      "given": "Eloisa",
+      "family": "Arbustini",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Transplant Research Area and Centre for Inherited Cardiovascular Diseases, Department of Medical Sciences and Infectious Diseases, Fondazione IRCCS Policlinico San Matteo , Pavia,",
+          "place": [
+            "Italy"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8731-2853",
+      "authenticated-orcid": false,
+      "given": "Elijah R",
+      "family": "Behr",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiology Research Section and Cardiovascular Clinical Academic Group, Institute of Molecular and Clinical Sciences, St George’s, University of London and St George’s University Hospitals NHS Foundation Trust , London,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8776-5820",
+      "authenticated-orcid": false,
+      "given": "Lucie",
+      "family": "Carrier",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Experimental Pharmacology and Toxicology, University Medical Center Hamburg-Eppendorf , Hamburg,",
+          "place": [
+            "Germany"
+          ]
+        },
+        {
+          "name": "DZHK (German Centre for Cardiovascular Research), Partner Site Hamburg/Kiel/Lübeck , Hamburg,",
+          "place": [
+            "Germany"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2374-9204",
+      "authenticated-orcid": false,
+      "given": "Cornelia",
+      "family": "van Duijn",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Nuffield Department of Population Health, University of Oxford , Oxford,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Paul",
+      "family": "Evans",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Infection, Immunity and Cardiovascular Disease, and INSIGNEO Institute, University of Sheffield , Sheffield S10 2RX,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Valentina",
+      "family": "Favalli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Genetics and Bioinformatics, 4bases SA , Lugano, CH,",
+          "place": [
+            "Switzerland"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2713-686X",
+      "authenticated-orcid": false,
+      "given": "Pim",
+      "family": "van der Harst",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiology, Division of Heart and Lungs, University Medical Center Utrecht , Utrecht,",
+          "place": [
+            "The Netherlands"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4900-0453",
+      "authenticated-orcid": false,
+      "given": "Kristina Hermann",
+      "family": "Haugaa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ProCardio Center for Innovation, Department of Cardiology, Oslo University Hospital, Rikshospitalet , Postboks 4950 Nydalen, Oslo 0424,",
+          "place": [
+            "Norway"
+          ]
+        },
+        {
+          "name": "University of Oslo , Boks 1072 Blindern, Oslo 0316,",
+          "place": [
+            "Norway"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0101-2076",
+      "authenticated-orcid": false,
+      "given": "Guillaume",
+      "family": "Jondeau",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "CNMR Syndrome de Marfan et apparentés, Member of VASCERN, AP-HP Hopital Bichat, Service de Cardiologie , 46 rue Henri Huchard, Paris 75018,",
+          "place": [
+            "France"
+          ]
+        },
+        {
+          "name": "INSERM LVTS U1148 , Paris 75018,",
+          "place": [
+            "France"
+          ]
+        },
+        {
+          "name": "Université de Paris , Paris,",
+          "place": [
+            "France"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stefan",
+      "family": "Kääb",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Medizinische Klinik und Poliklinik I, LMU University Hospital Munich , Munich,",
+          "place": [
+            "Germany"
+          ]
+        },
+        {
+          "name": "German Center for Cardiovascular Research, Munich Heart Alliance , Munich,",
+          "place": [
+            "Germany"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0014-9927",
+      "authenticated-orcid": false,
+      "given": "Juan Pablo",
+      "family": "Kaski",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Cardiovascular Science, University College London , London,",
+          "place": [
+            "UK"
+          ]
+        },
+        {
+          "name": "Centre for Inherited Cardiovascular Diseases, Great Ormond Street Hospital , London,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Maryam",
+      "family": "Kavousi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Epidemiology, Erasmus MC, University Medical Center Rotterdam , Rotterdam,",
+          "place": [
+            "The Netherlands"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3703-9518",
+      "authenticated-orcid": false,
+      "given": "Bart",
+      "family": "Loeys",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cardiogenomics, Center for Medical Genetics, Antwerp University Hospital/University of Antwerp , Antwerp,",
+          "place": [
+            "Belgium"
+          ]
+        },
+        {
+          "name": "Department of Human Genetics, Radboud University Medical Center , Nijmegen,",
+          "place": [
+            "The Netherlands"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Antonis",
+      "family": "Pantazis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Royal Brompton and Harefield Hospitals, Part of Guy’s and St Thomas’ NHS Foundation Trust , London,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yigal",
+      "family": "Pinto",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Experimental Cardiology, University of Amsterdam, Amsterdam University Medical Center , Meibergdreef 15, Amsterdam 1105 AZ,",
+          "place": [
+            "The Netherlands"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Heribert",
+      "family": "Schunkert",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiology, Deutsches Herzzentrum München, Technische Universität München , München,",
+          "place": [
+            "Germany"
+          ]
+        },
+        {
+          "name": "Deutsches Zentrum für Herz- und Kreislaufforschung (DZHK), Munich Heart Alliance , Munich,",
+          "place": [
+            "Germany"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7625-1103",
+      "authenticated-orcid": false,
+      "given": "Alessandro",
+      "family": "Di Toro",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Transplant Research Area and Centre for Inherited Cardiovascular Diseases, Department of Medical Sciences and Infectious Diseases, Fondazione IRCCS Policlinico San Matteo , Pavia,",
+          "place": [
+            "Italy"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4360-1511",
+      "authenticated-orcid": false,
+      "given": "Thomas",
+      "family": "Thum",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Molecular and Translational Therapeutic Strategies (IMTTS), Hannover Medical School , Hannover,",
+          "place": [
+            "Germany"
+          ]
+        },
+        {
+          "name": "Fraunhofer Institute of Toxicology and Experimental Medicine (ITEM) , Hannover,",
+          "place": [
+            "Germany"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3289-9228",
+      "authenticated-orcid": false,
+      "given": "Mario",
+      "family": "Urtis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Transplant Research Area and Centre for Inherited Cardiovascular Diseases, Department of Medical Sciences and Infectious Diseases, Fondazione IRCCS Policlinico San Matteo , Pavia,",
+          "place": [
+            "Italy"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2417-9880",
+      "authenticated-orcid": false,
+      "given": "Johannes",
+      "family": "Waltenberger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cardiology and Cardiovascular Medicine, Medical Faculty, University of Münster , Münster,",
+          "place": [
+            "Germany"
+          ]
+        },
+        {
+          "name": "Cardiovascular Medicine, Hirslanden Klinik Im Park , Seestrasse 220, Zürich 8027,",
+          "place": [
+            "Switzerland"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3383-3984",
+      "authenticated-orcid": false,
+      "given": "Perry",
+      "family": "Elliott",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Barts Heart Centre St Bartholomew’s Hospital , London,",
+          "place": [
+            "UK"
+          ]
+        },
+        {
+          "name": "Institute for Cardiovascular Science, University College London , London,",
+          "place": [
+            "UK"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "286",
+  "published-online": {
+    "date-parts": [
+      [
+        2022,
+        1,
+        28
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2026080909421222700_ehab895-B1",
+      "doi-asserted-by": "crossref",
+      "first-page": "563",
+      "DOI": "10.1152/physiolgenomics.00046.2018",
+      "article-title": "Genome sequencing in the clinic: the past, present, and future of genomic medicine",
+      "volume": "50",
+      "author": "Prokop",
+      "year": "2018",
+      "journal-title": "Physiol Genomics"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B2",
+      "doi-asserted-by": "crossref",
+      "first-page": "798",
+      "DOI": "10.1038/s41436-018-0408-7",
+      "article-title": "Insights into genetics, human biology and disease gleaned from family based genomic studies",
+      "volume": "21",
+      "author": "Posey",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B3",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B4",
+      "doi-asserted-by": "crossref",
+      "first-page": "1699",
+      "DOI": "10.1038/s41436-018-0432-7",
+      "article-title": "A survey assessing adoption of the ACMG-AMP guidelines for interpreting sequence variants and identification of areas for continued improvement",
+      "volume": "21",
+      "author": "Niehaus",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B5",
+      "doi-asserted-by": "crossref",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "article-title": "Analysis of protein-coding genetic variation in 60,706 humans",
+      "volume": "536",
+      "author": "Lek",
+      "year": "2016",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B6",
+      "doi-asserted-by": "crossref",
+      "first-page": "1517",
+      "DOI": "10.1002/humu.23626",
+      "article-title": "Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion",
+      "volume": "39",
+      "author": "Abou Tayoun",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B7",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1186/s13073-019-0690-2",
+      "article-title": "Recommendations for application of the functional evidence PS3/BS3 criterion using the ACMG/AMP sequence variant interpretation framework",
+      "volume": "12",
+      "author": "Brnich",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B8",
+      "doi-asserted-by": "crossref",
+      "first-page": "351",
+      "DOI": "10.1038/gim.2017.218",
+      "article-title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen's Inherited Cardiomyopathy Expert Panel",
+      "volume": "20",
+      "author": "Kelly",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B9",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1186/s13073-019-0616-z",
+      "article-title": "Quantitative approaches to variant classification increase the yield and precision of genetic testing in Mendelian diseases: the case of hypertrophic cardiomyopathy",
+      "volume": "11",
+      "author": "Walsh",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B10",
+      "doi-asserted-by": "crossref",
+      "first-page": "1381",
+      "DOI": "10.1038/s41436-021-01172-3",
+      "article-title": "ACMG SF v3.0 list for reporting of secondary findings in clinical exome and genome sequencing: a policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+      "volume": "23",
+      "author": "Miller",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B11",
+      "doi-asserted-by": "crossref",
+      "first-page": "2004",
+      "DOI": "10.1136/heartjnl-2015-308190",
+      "article-title": "Genetic causes of dilated cardiomyopathy",
+      "volume": "102",
+      "author": "Favalli",
+      "year": "2016",
+      "journal-title": "Heart"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B12",
+      "doi-asserted-by": "crossref",
+      "first-page": "319",
+      "DOI": "10.1007/978-3-319-66114-8_10",
+      "volume-title": "Cardiovascular Genetics and Genomics",
+      "author": "Arbustini",
+      "year": "2018"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B13",
+      "doi-asserted-by": "crossref",
+      "first-page": "1687",
+      "DOI": "10.1038/gim.2018.42",
+      "article-title": "The ACMG/AMP reputable source criteria for the interpretation of sequence variants",
+      "volume": "20",
+      "author": "Biesecker",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B14",
+      "doi-asserted-by": "crossref",
+      "first-page": "170",
+      "DOI": "10.1186/s12920-019-0612-6",
+      "article-title": "Reinterpretation, reclassification, and its downstream effects: challenges for clinical laboratory geneticists",
+      "volume": "12",
+      "author": "El Mecky",
+      "year": "2019",
+      "journal-title": "BMC Med Genomics"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B15",
+      "doi-asserted-by": "crossref",
+      "first-page": "192",
+      "DOI": "10.1038/gim.2016.90",
+      "article-title": "Reassessment of Mendelian gene pathogenicity using 7,855 cardiomyopathy cases and 60,706 reference samples",
+      "volume": "19",
+      "author": "Walsh",
+      "year": "2017",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B16",
+      "doi-asserted-by": "crossref",
+      "first-page": "72",
+      "DOI": "10.1186/s13073-019-0688-9",
+      "article-title": "Is ‘likely pathogenic’ really 90% likely? Reclassification data in ClinVar",
+      "volume": "11",
+      "author": "Harrison",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B17",
+      "doi-asserted-by": "crossref",
+      "first-page": "229",
+      "DOI": "10.1002/jgc4.1313",
+      "article-title": "Changes in genetic variant results over time in pediatric cardiomyopathy and electrophysiology",
+      "volume": "30",
+      "author": "Cherny",
+      "year": "2021",
+      "journal-title": "J Genet Couns"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B18",
+      "doi-asserted-by": "crossref",
+      "first-page": "1052",
+      "DOI": "10.1136/bmj.322.7293.1052",
+      "article-title": "The complexities of predictive genetic testing",
+      "volume": "322",
+      "author": "Evans",
+      "year": "2001",
+      "journal-title": "BMJ"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B19",
+      "doi-asserted-by": "crossref",
+      "first-page": "1576",
+      "DOI": "10.1038/s41436-018-0375-z",
+      "article-title": "Analysis of 51 proposed hypertrophic cardiomyopathy genes from genome sequencing data in sarcomere negative cases has negligible diagnostic yield",
+      "volume": "21",
+      "author": "Thomson",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B20",
+      "doi-asserted-by": "crossref",
+      "first-page": "33",
+      "DOI": "10.1111/cge.13024",
+      "article-title": "Clinical genetic testing in pediatric cardiomyopathy: is bigger better?",
+      "volume": "93",
+      "author": "Ouellette",
+      "year": "2018",
+      "journal-title": "Clin Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B21",
+      "doi-asserted-by": "crossref",
+      "first-page": "1022",
+      "DOI": "10.1111/cge.13220",
+      "article-title": "Disclosure of cardiac variants of uncertain significance results in an exome cohort",
+      "volume": "93",
+      "author": "Lawal",
+      "year": "2018",
+      "journal-title": "Clin Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B22",
+      "doi-asserted-by": "crossref",
+      "first-page": "241",
+      "DOI": "10.1007/s10557-020-06948-4",
+      "article-title": "Advantages and perils of clinical whole-exome and whole-genome sequencing in cardiomyopathy",
+      "volume": "34",
+      "author": "Mazzarotto",
+      "year": "2020",
+      "journal-title": "Cardiovasc Drugs Ther"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B23",
+      "doi-asserted-by": "crossref",
+      "first-page": "1679",
+      "DOI": "10.1007/s00246-019-02203-2",
+      "article-title": "Reclassification of variants of uncertain significance in children with inherited arrhythmia syndromes is predicted by clinical factors",
+      "volume": "40",
+      "author": "Bennett",
+      "year": "2019",
+      "journal-title": "Pediatr Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B24",
+      "doi-asserted-by": "crossref",
+      "first-page": "1435",
+      "DOI": "10.1038/s41436-018-0335-7",
+      "article-title": "Outcomes of 92 patient-driven family studies for reclassification of variants of uncertain significance",
+      "volume": "21",
+      "author": "Tsai",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B25",
+      "doi-asserted-by": "crossref",
+      "first-page": "625",
+      "DOI": "10.1016/j.healun.2015.12.014",
+      "article-title": "Genetic basis of familial dilated cardiomyopathy patients undergoing heart transplantation",
+      "volume": "35",
+      "author": "Cuenca",
+      "year": "2016",
+      "journal-title": "J Heart Lung Transplant"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B26",
+      "doi-asserted-by": "crossref",
+      "first-page": "1743",
+      "DOI": "10.1038/s41431-018-0239-7",
+      "article-title": "Analysis of VUS reporting, variant reinterpretation and recontact policies in clinical genomic sequencing consent forms",
+      "volume": "26",
+      "author": "Vears",
+      "year": "2018",
+      "journal-title": "Eur J Hum Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B27",
+      "doi-asserted-by": "crossref",
+      "first-page": "769",
+      "DOI": "10.1038/s41436-018-0391-z",
+      "article-title": "Patient re-contact after revision of genomic test results: points to consider-a statement of the American College of Medical Genetics and Genomics (ACMG)",
+      "volume": "21",
+      "author": "David",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B28",
+      "doi-asserted-by": "crossref",
+      "first-page": "578",
+      "DOI": "10.1016/j.ajhg.2019.02.025",
+      "article-title": "The responsibility to recontact research participants after reinterpretation of genetic and genomic research results",
+      "volume": "104",
+      "author": "Bombard",
+      "year": "2019",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B29",
+      "doi-asserted-by": "crossref",
+      "first-page": "e000086",
+      "DOI": "10.1161/HCG.0000000000000086",
+      "article-title": "Genetic testing for heritable cardiovascular diseases in pediatric patients: a scientific statement from the American Heart Association",
+      "volume": "14",
+      "author": "Landstrom",
+      "year": "2021",
+      "journal-title": "Circ Genom Precis Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B30",
+      "doi-asserted-by": "crossref",
+      "first-page": "565",
+      "DOI": "10.1038/gim.2013.73",
+      "article-title": "ACMG recommendations for reporting of incidental findings in clinical exome and genome sequencing",
+      "volume": "15",
+      "author": "Green",
+      "year": "2013",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B31",
+      "doi-asserted-by": "crossref",
+      "first-page": "1391",
+      "DOI": "10.1038/s41436-021-01171-4",
+      "article-title": "Recommendations for reporting of secondary findings in clinical exome and genome sequencing, 2021 update: a policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+      "volume": "23",
+      "author": "Miller",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B32",
+      "doi-asserted-by": "crossref",
+      "first-page": "209",
+      "DOI": "10.1172/JCI200316336",
+      "article-title": "Idiopathic restrictive cardiomyopathy is part of the clinical expression of cardiac troponin I mutations",
+      "volume": "111",
+      "author": "Mogensen",
+      "year": "2003",
+      "journal-title": "J Clin Invest"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B33",
+      "doi-asserted-by": "crossref",
+      "first-page": "1593",
+      "DOI": "10.1002/humu.23630",
+      "article-title": "Expert specification of the ACMG/AMP variant interpretation guidelines for genetic hearing loss",
+      "volume": "39",
+      "author": "Oza",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B34",
+      "article-title": "ClinGen general sequence variant curation process standard operating procedure. Version 2.0, January 2021",
+      "author": "The Clinical Genome Resource ClinGen Variant Curation SOP Committee"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B35",
+      "doi-asserted-by": "crossref",
+      "first-page": "e001878",
+      "DOI": "10.1161/CIRCGENETICS.117.001878",
+      "article-title": "Analysis of 60 706 exomes questions the role of de novo variants previously implicated in cardiac disease",
+      "volume": "10",
+      "author": "Paludan-Müller",
+      "year": "2017",
+      "journal-title": "Circ Cardiovasc Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B36",
+      "doi-asserted-by": "crossref",
+      "first-page": "e002013",
+      "DOI": "10.1161/CIRCGENETICS.117.002013",
+      "article-title": "Pathogenicity of de novo rare variants: challenges and opportunities",
+      "volume": "10",
+      "author": "Mani",
+      "year": "2017",
+      "journal-title": "Circ Cardiovasc Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B37",
+      "doi-asserted-by": "crossref",
+      "first-page": "2715",
+      "DOI": "10.1093/eurheartj/ehq271",
+      "article-title": "Genetic counselling and testing in cardiomyopathies: a position statement of the European Society of Cardiology Working Group on Myocardial and Pericardial Diseases",
+      "volume": "31",
+      "author": "Charron",
+      "year": "2010",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B38",
+      "doi-asserted-by": "crossref",
+      "first-page": "1448",
+      "DOI": "10.1093/eurheartj/ehs397",
+      "article-title": "Diagnostic work-up in cardiomyopathies: bridging the gap between clinical phenotypes and final diagnosis. A position statement from the ESC Working Group on Myocardial and Pericardial Diseases",
+      "volume": "34",
+      "author": "Rapezzi",
+      "year": "2013",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B39",
+      "doi-asserted-by": "crossref",
+      "first-page": "777",
+      "DOI": "10.1002/humu.22080",
+      "article-title": "Deep phenotyping for precision medicine",
+      "volume": "33",
+      "author": "Robinson",
+      "year": "2012",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B40",
+      "doi-asserted-by": "crossref",
+      "first-page": "1091",
+      "DOI": "10.1038/s10038-019-0663-8",
+      "article-title": "Application of ACMG criteria to classify variants in the human gene mutation database",
+      "volume": "64",
+      "author": "Qu",
+      "year": "2019",
+      "journal-title": "J Hum Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B41",
+      "doi-asserted-by": "crossref",
+      "first-page": "1443",
+      "DOI": "10.1007/s00439-020-02188-6",
+      "article-title": "Bi-allelic missense disease-causing variants in RPL3L associate neonatal dilated cardiomyopathy with muscle-specific ribosome biogenesis",
+      "volume": "139",
+      "author": "Ganapathi",
+      "year": "2020",
+      "journal-title": "Hum Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B42",
+      "doi-asserted-by": "crossref",
+      "first-page": "1342",
+      "DOI": "10.1136/heartjnl-2020-316913",
+      "article-title": "Mutations in TRIM63 cause an autosomal-recessive form of hypertrophic cardiomyopathy",
+      "volume": "106",
+      "author": "Salazar-Mendiguchía",
+      "year": "2020",
+      "journal-title": "Heart"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B43",
+      "doi-asserted-by": "crossref",
+      "first-page": "2293",
+      "DOI": "10.1016/j.jacc.2018.03.462",
+      "article-title": "Genetic etiology for alcohol-induced cardiac toxicity",
+      "volume": "71",
+      "author": "Ware",
+      "year": "2018",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B44",
+      "volume-title": "GeneReviews® [Internet]",
+      "author": "Ferreira",
+      "year": "2014"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B45",
+      "doi-asserted-by": "crossref",
+      "first-page": "1725",
+      "DOI": "10.1002/ajmg.a.61635",
+      "article-title": "Familial dilated cardiomyopathy associated with pathogenic TBX5 variants: expanding the cardiac phenotype associated with Holt–Oram syndrome",
+      "volume": "182",
+      "author": "Patterson",
+      "year": "2020",
+      "journal-title": "Am J Med Genet A"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B46",
+      "doi-asserted-by": "crossref",
+      "first-page": "1037",
+      "DOI": "10.1016/j.jacc.2016.05.090",
+      "article-title": "Genetic screening of Anderson-Fabry disease in probands referred from multispecialty clinics",
+      "volume": "68",
+      "author": "Favalli",
+      "year": "2016",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B47",
+      "doi-asserted-by": "crossref",
+      "first-page": "925",
+      "DOI": "10.1016/j.jacc.2011.01.072",
+      "article-title": "Diagnostic work-up and risk stratification in X-linked dilated cardiomyopathies caused by dystrophin defects",
+      "volume": "58",
+      "author": "Diegoli",
+      "year": "2011",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B48",
+      "doi-asserted-by": "crossref",
+      "first-page": "477",
+      "DOI": "10.1016/j.ejheart.2005.11.003",
+      "article-title": "Desmin accumulation restrictive cardiomyopathy and atrioventricular block associated with desmin gene defects",
+      "volume": "8",
+      "author": "Arbustini",
+      "year": "2006",
+      "journal-title": "Eur J Heart Fail"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B49",
+      "doi-asserted-by": "crossref",
+      "first-page": "389",
+      "DOI": "10.1038/s41431-018-0294-0",
+      "article-title": "Assessment of fibroblast nuclear morphology aids interpretation of LMNA variants",
+      "volume": "27",
+      "author": "van Tienen",
+      "year": "2019",
+      "journal-title": "Eur J Hum Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B50",
+      "doi-asserted-by": "crossref",
+      "first-page": "1916",
+      "DOI": "10.1016/j.jacc.2012.05.059",
+      "article-title": "Quantitative expression of the mutated lamin A/C gene in patients with cardiolaminopathy",
+      "volume": "60",
+      "author": "Narula",
+      "year": "2012",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B51",
+      "doi-asserted-by": "crossref",
+      "first-page": "275",
+      "DOI": "10.1016/j.ymgme.2007.09.006",
+      "article-title": "Methods for a prompt and reliable laboratory diagnosis of Pompe disease: report from an international consensus meeting",
+      "volume": "93",
+      "author": "Pompe Disease Diagnostic Working Group",
+      "year": "2008",
+      "journal-title": "Mol Genet Metab."
+    },
+    {
+      "key": "2026080909421222700_ehab895-B52",
+      "doi-asserted-by": "crossref",
+      "first-page": "49",
+      "DOI": "10.3389/fgene.2019.00049",
+      "article-title": "Advancing personalized medicine through the application of whole exome sequencing and big data analytics",
+      "volume": "10",
+      "author": "Suwinski",
+      "year": "2019",
+      "journal-title": "Front Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B53",
+      "doi-asserted-by": "crossref",
+      "first-page": "491",
+      "DOI": "10.1038/ng.806",
+      "article-title": "A framework for variation discovery and genotyping using next-generation DNA sequencing data",
+      "volume": "43",
+      "author": "DePristo",
+      "year": "2011",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B54",
+      "doi-asserted-by": "crossref",
+      "first-page": "1250",
+      "DOI": "10.1016/j.jacc.2008.06.044",
+      "article-title": "Long-term outcome and risk stratification in dilated cardiolaminopathies",
+      "volume": "52",
+      "author": "Pasotti",
+      "year": "2008",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B55",
+      "doi-asserted-by": "crossref",
+      "first-page": "121",
+      "DOI": "10.1007/s10689-018-0086-2",
+      "article-title": "Physician interpretation of variants of uncertain significance",
+      "volume": "18",
+      "author": "Macklin",
+      "year": "2019",
+      "journal-title": "Fam Cancer"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B56",
+      "doi-asserted-by": "crossref",
+      "first-page": "139",
+      "DOI": "10.1007/s12687-019-00434-7",
+      "article-title": "Patients’ views on variants of uncertain significance across indications",
+      "volume": "11",
+      "author": "Clift",
+      "year": "2020",
+      "journal-title": "J Community Genet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B57",
+      "doi-asserted-by": "crossref",
+      "first-page": "2733",
+      "DOI": "10.1093/eurheartj/ehu284",
+      "article-title": "ESC guidelines on diagnosis and management of hypertrophic cardiomyopathy: the Task Force for the Diagnosis and Management of Hypertrophic Cardiomyopathy of the European Society of Cardiology (ESC)",
+      "volume": "35",
+      "author": "Elliott",
+      "year": "2014",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B58",
+      "doi-asserted-by": "crossref",
+      "first-page": "1850",
+      "DOI": "10.1093/eurheartj/ehv727",
+      "article-title": "Proposal for a revised definition of dilated cardiomyopathy, hypokinetic non-dilated cardiomyopathy, and its implications for clinical practice: a position statement of the ESC working group on myocardial and pericardial diseases",
+      "volume": "37",
+      "author": "Pinto",
+      "year": "2016",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B59",
+      "doi-asserted-by": "crossref",
+      "first-page": "1414",
+      "DOI": "10.1093/eurheartj/ehz669",
+      "article-title": "Arrhythmogenic right ventricular cardiomyopathy: evaluation of the current diagnostic criteria and differential diagnosis",
+      "volume": "41",
+      "author": "Corrado",
+      "year": "2020",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B60",
+      "doi-asserted-by": "crossref",
+      "first-page": "759",
+      "DOI": "10.1016/S0140-6736(20)31792-X",
+      "article-title": "Mavacamten for treatment of symptomatic obstructive hypertrophic cardiomyopathy (EXPLORER-HCM): a randomised, double-blind, placebo-controlled, phase 3 trial",
+      "volume": "396",
+      "author": "Olivotto",
+      "year": "2020",
+      "journal-title": "Lancet"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B61",
+      "doi-asserted-by": "crossref",
+      "first-page": "110",
+      "DOI": "10.1097/CCO.0000000000000711",
+      "article-title": "MEK inhibitors in RASopathies",
+      "volume": "33",
+      "author": "Bergqvist",
+      "year": "2021",
+      "journal-title": "Curr Opin Oncol"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B62",
+      "doi-asserted-by": "crossref",
+      "first-page": "866",
+      "DOI": "10.1002/ajmg.a.61485",
+      "article-title": "Advancing RAS/RASopathy therapies: an NCI-sponsored intramural and extramural collaboration for the study of RASopathies",
+      "volume": "182",
+      "author": "Gross",
+      "year": "2020",
+      "journal-title": "Am J Med Genet A"
+    },
+    {
+      "key": "2026080909421222700_ehab895-B63",
+      "doi-asserted-by": "crossref",
+      "first-page": "17",
+      "DOI": "10.1093/eurheartj/ehaa605",
+      "article-title": "2020 ESC guidelines on sports cardiology and exercise in patients with cardiovascular disease",
+      "volume": "42",
+      "author": "Pelliccia",
+      "year": "2021",
+      "journal-title": "Eur Heart J"
+    }
+  ],
+  "container-title": "European Heart Journal",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://academic.oup.com/eurheartj/article-pdf/43/20/1901/60913344/ehab895.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://academic.oup.com/eurheartj/article-pdf/43/20/1901/60913344/ehab895.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        9
+      ]
+    ],
+    "date-time": "2026-08-09T13:42:34Z",
+    "timestamp": 1786282954000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://academic.oup.com/eurheartj/article/43/20/1901/6516788"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        1,
+        28
+      ]
+    ]
+  },
+  "references-count": 63,
+  "journal-issue": {
+    "issue": "20",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          28
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          21
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1093/eurheartj/ehab895",
+  "relation": {},
+  "ISSN": [
+    "0195-668X",
+    "1522-9645"
+  ],
+  "subject": [],
+  "published-other": {
+    "date-parts": [
+      [
+        2022,
+        5,
+        21
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        1,
+        28
+      ]
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "key": "atlas",
+    "doi": "10.64898/2026.09.16.26363192",
+    "title": "AlphaGenome Atlas:\n                  <i>in silico</i>\n                  mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+    "type": "posted-content",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          20
+        ]
+      ]
+    },
+    "pmcid": null,
+    "access": "metadata/abstract"
+  },
+  {
+    "key": "avi_calibration",
+    "doi": "10.64898/2026.10.31.763309",
+    "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+    "type": "posted-content",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "pmcid": null,
+    "access": "metadata/abstract"
+  },
+  {
+    "key": "mybpc3_promoter",
+    "doi": "10.64898/2026.09.20.752987",
+    "title": "Mapping and rewiring the\n                  <i>MYBPC3</i>\n                  promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+    "type": "posted-content",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ]
+    },
+    "pmcid": null,
+    "access": "metadata/abstract"
+  },
+  {
+    "key": "cardiac_splicing",
+    "doi": "10.1186/s13073-024-01383-8",
+    "title": "A validated heart-specific model for splice-disrupting variants in childhood heart disease",
+    "type": "journal-article",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ]
+    },
+    "pmcid": "PMC11476204",
+    "access": "full text available"
+  },
+  {
+    "key": "minigene_alphagenome",
+    "doi": "10.1136/jmg-2026-111675",
+    "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics",
+    "type": "journal-article",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          25
+        ]
+      ]
+    },
+    "pmcid": "PMC13638327",
+    "access": "full text available"
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/ng.2892\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "24487276",
+        "source": "MED",
+        "pmid": "24487276",
+        "pmcid": "PMC3992975",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC3992975"
+          ]
+        },
+        "doi": "10.1038/ng.2892",
+        "title": "A general framework for estimating the relative pathogenicity of human genetic variants.",
+        "authorString": "Kircher M, Witten DM, Jain P, O'Roak BJ, Cooper GM, Shendure J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kircher M",
+              "lastName": "Kircher",
+              "firstName": "Martin",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9278-5471"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] Department of Genome Sciences, University of Washington, Seattle, Washington, USA. [2]."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Witten DM",
+              "lastName": "Witten",
+              "firstName": "Daniela M",
+              "initials": "DM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] Department of Biostatistics, University of Washington, Seattle, Washington, USA. [2]."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jain P",
+              "lastName": "Jain",
+              "firstName": "Preti",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] HudsonAlpha Institute for Biotechnology, Huntsville, Alabama, USA. [2]."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "O'Roak BJ",
+              "lastName": "O'Roak",
+              "firstName": "Brian J",
+              "initials": "BJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4141-0095"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "1] Department of Genome Sciences, University of Washington, Seattle, Washington, USA. [2]."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cooper GM",
+              "lastName": "Cooper",
+              "firstName": "Gregory M",
+              "initials": "GM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5509-9923"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "HudsonAlpha Institute for Biotechnology, Huntsville, Alabama, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shendure J",
+              "lastName": "Shendure",
+              "firstName": "Jay",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1516-1865"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genome Sciences, University of Washington, Seattle, Washington, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5509-9923"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9278-5471"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1516-1865"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4141-0095"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "recommended_reviews"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "46",
+          "journalIssueId": 2132574,
+          "dateOfPublication": "2014 Mar",
+          "monthOfPublication": 3,
+          "yearOfPublication": 2014,
+          "journal": {
+            "medlineAbbreviation": "Nat Genet",
+            "title": "Nature genetics",
+            "essn": "1546-1718",
+            "issn": "1061-4036",
+            "isoabbreviation": "Nat Genet",
+            "nlmid": "9216904"
+          },
+          "printPublicationDate": "2014-03-01"
+        },
+        "pubYear": "2014",
+        "pageInfo": "310-315",
+        "abstractText": "Current methods for annotating and interpreting human genetic variation tend to exploit a single information type (for example, conservation) and/or are restricted in scope (for example, to missense changes). Here we describe Combined Annotation-Dependent Depletion (CADD), a method for objectively integrating many diverse annotations into a single measure (C score) for each variant. We implement CADD as a support vector machine trained to differentiate 14.7 million high-frequency human-derived alleles from 14.7 million simulated variants. We precompute C scores for all 8.6 billion possible human single-nucleotide variants and enable scoring of short insertions-deletions. C scores correlate with allelic diversity, annotations of functionality, pathogenicity, disease severity, experimentally measured regulatory effects and complex trait associations, and they highly rank known pathogenic variants within individual genomes. The ability of CADD to prioritize functional, deleterious and pathogenic variants across many functional categories, effect sizes and genetic architectures is unmatched by any current single-annotation method.",
+        "affiliation": "1] Department of Genome Sciences, University of Washington, Seattle, Washington, USA. [2].",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIH HHS",
+              "acronym": "OD",
+              "grantId": "DP5OD009145",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCCDPHP CDC HHS",
+              "acronym": "DP",
+              "grantId": "DP1HG007811",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH HHS",
+              "acronym": "OD",
+              "grantId": "DP5 OD009145",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "UM1 HG006493",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U54HG006493",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "DP1 HG007811",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U54 HG006493",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Polymorphism, Single Nucleotide"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genome, Human"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Models, Genetic"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "INDEL Mutation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genome-Wide Association Study"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Selection, Genetic"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Molecular Sequence Annotation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Support Vector Machine"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/ng.2892"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3992975"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC3992975?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "24535247",
+              "reference": "Nat Rev Genet. 2014 Apr;15(4):216. doi: 10.1038/nrg3702",
+              "type": "Comment in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 5337,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS555958",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2014-04-23",
+        "dateOfCreation": "2014-02-04",
+        "dateOfRevision": "2024-01-04",
+        "electronicPublicationDate": "2014-02-02",
+        "firstPublicationDate": "2014-02-02",
+        "firstIndexDate": "2014-02-03",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

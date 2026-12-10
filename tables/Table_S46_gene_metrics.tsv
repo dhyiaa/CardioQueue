@@ -1,0 +1,436 @@
+cohort	gene	method	n	plp	blb	still_vus	other	at_least10_each_class	resolved_auroc	local20_budget	local20_P_found	local20_P_recovery	local20_B_found	local20_B_recovery
+historical_2020	ACTC1	CardioQueue	123	2	15	106	0	False	1.0	25	0.0	0.0	14.0	0.9333333333333333
+historical_2020	ACTC1	logistic_consequence_frequency	123	2	15	106	0	False	0.9333333333333333	25	0.4222222222222222	0.2111111111111111	14.0	0.9333333333333333
+historical_2020	ACTC1	logistic_gene_consequence_frequency	123	2	15	106	0	False	0.9333333333333333	25	0.4222222222222222	0.2111111111111111	13.0	0.8666666666666667
+historical_2020	BAG3	CardioQueue	111	0	1	110	0	False		23	0.0		1.0	1.0
+historical_2020	BAG3	logistic_consequence_frequency	111	0	1	110	0	False		23	0.0		1.0	1.0
+historical_2020	BAG3	logistic_gene_consequence_frequency	111	0	1	110	0	False		23	0.0		1.0	1.0
+historical_2020	CACNA1C	CardioQueue	296	5	20	209	62	False	0.99	60	3.0	0.6	14.0	0.7
+historical_2020	CACNA1C	logistic_consequence_frequency	296	5	20	209	62	False	1.0	60	1.96	0.392	16.0	0.8
+historical_2020	CACNA1C	logistic_gene_consequence_frequency	296	5	20	209	62	False	1.0	60	2.0	0.4	16.0	0.8
+historical_2020	CACNB2	CardioQueue	89	0	6	83	0	False		18	0.0		6.0	1.0
+historical_2020	CACNB2	logistic_consequence_frequency	89	0	6	83	0	False		18	0.0		6.0	1.0
+historical_2020	CACNB2	logistic_gene_consequence_frequency	89	0	6	83	0	False		18	0.0		6.0	1.0
+historical_2020	CALM1	CardioQueue	4	0	1	3	0	False		1	0.0		1.0	1.0
+historical_2020	CALM1	logistic_consequence_frequency	4	0	1	3	0	False		1	0.0		1.0	1.0
+historical_2020	CALM1	logistic_gene_consequence_frequency	4	0	1	3	0	False		1	0.0		1.0	1.0
+historical_2020	CALM2	CardioQueue	7	1	2	4	0	False	1.0	2	1.0	1.0	2.0	1.0
+historical_2020	CALM2	logistic_consequence_frequency	7	1	2	4	0	False	1.0	2	1.0	1.0	2.0	1.0
+historical_2020	CALM2	logistic_gene_consequence_frequency	7	1	2	4	0	False	1.0	2	1.0	1.0	2.0	1.0
+historical_2020	CALM3	CardioQueue	5	0	0	5	0	False		1	0.0		0.0	
+historical_2020	CALM3	logistic_consequence_frequency	5	0	0	5	0	False		1	0.0		0.0	
+historical_2020	CALM3	logistic_gene_consequence_frequency	5	0	0	5	0	False		1	0.0		0.0	
+historical_2020	CASQ2	CardioQueue	75	0	6	69	0	False		15	0.0		6.0	1.0
+historical_2020	CASQ2	logistic_consequence_frequency	75	0	6	69	0	False		15	0.0		5.0	0.8333333333333334
+historical_2020	CASQ2	logistic_gene_consequence_frequency	75	0	6	69	0	False		15	0.0		5.0	0.8333333333333334
+historical_2020	CSRP3	CardioQueue	85	5	1	79	0	False	1.0	17	5.0	1.0	1.0	1.0
+historical_2020	CSRP3	logistic_consequence_frequency	85	5	1	79	0	False	1.0	17	3.0	0.6	1.0	1.0
+historical_2020	CSRP3	logistic_gene_consequence_frequency	85	5	1	79	0	False	1.0	17	3.0	0.6	1.0	1.0
+historical_2020	DES	CardioQueue	144	2	0	142	0	False		29	1.0	0.5	0.0	
+historical_2020	DES	logistic_consequence_frequency	144	2	0	142	0	False		29	1.0	0.5	0.0	
+historical_2020	DES	logistic_gene_consequence_frequency	144	2	0	142	0	False		29	1.0	0.5	0.0	
+historical_2020	DSC2	CardioQueue	159	0	3	155	1	False		32	0.0		2.0	0.6666666666666666
+historical_2020	DSC2	logistic_consequence_frequency	159	0	3	155	1	False		32	0.0		2.0	0.6666666666666666
+historical_2020	DSC2	logistic_gene_consequence_frequency	159	0	3	155	1	False		32	0.0		2.0	0.6666666666666666
+historical_2020	DSG2	CardioQueue	194	1	7	184	2	False	1.0	39	1.0	1.0	7.0	1.0
+historical_2020	DSG2	logistic_consequence_frequency	194	1	7	184	2	False	1.0	39	1.0	1.0	6.0	0.8571428571428571
+historical_2020	DSG2	logistic_gene_consequence_frequency	194	1	7	184	2	False	1.0	39	1.0	1.0	6.0	0.8571428571428571
+historical_2020	DSP	CardioQueue	332	6	14	309	3	False	0.8690476190476191	67	4.0	0.6666666666666666	6.0	0.42857142857142855
+historical_2020	DSP	logistic_consequence_frequency	332	6	14	309	3	False	0.8928571428571429	67	3.0	0.5	9.0	0.6428571428571429
+historical_2020	DSP	logistic_gene_consequence_frequency	332	6	14	309	3	False	0.8928571428571429	67	3.0	0.5	9.0	0.6428571428571429
+historical_2020	EMD	CardioQueue	39	0	2	37	0	False		8	0.0		2.0	1.0
+historical_2020	EMD	logistic_consequence_frequency	39	0	2	37	0	False		8	0.0		1.0	0.5
+historical_2020	EMD	logistic_gene_consequence_frequency	39	0	2	37	0	False		8	0.0		1.0	0.5
+historical_2020	FLNC	CardioQueue	371	4	29	336	2	False	0.9396551724137931	75	3.0	0.75	20.0	0.6896551724137931
+historical_2020	FLNC	logistic_consequence_frequency	371	4	29	336	2	False	1.0	75	2.0	0.5	22.0	0.7586206896551724
+historical_2020	FLNC	logistic_gene_consequence_frequency	371	4	29	336	2	False	1.0	75	2.0	0.5	22.0	0.7586206896551724
+historical_2020	GLA	CardioQueue	65	9	0	56	0	False		13	5.0	0.5555555555555556	0.0	
+historical_2020	GLA	logistic_consequence_frequency	65	9	0	56	0	False		13	3.8947368421052633	0.43274853801169594	0.0	
+historical_2020	GLA	logistic_gene_consequence_frequency	65	9	0	56	0	False		13	4.157894736842105	0.4619883040935673	0.0	
+historical_2020	HCN4	CardioQueue	179	5	4	170	0	False	1.0	36	5.0	1.0	4.0	1.0
+historical_2020	HCN4	logistic_consequence_frequency	179	5	4	170	0	False	1.0	36	3.0	0.6	4.0	1.0
+historical_2020	HCN4	logistic_gene_consequence_frequency	179	5	4	170	0	False	1.0	36	3.0	0.6	4.0	1.0
+historical_2020	HRAS	CardioQueue	50	2	2	46	0	False	0.5	10	1.0	0.5	1.0	0.5
+historical_2020	HRAS	logistic_consequence_frequency	50	2	2	46	0	False	0.5	10	0.0	0.0	0.0	0.0
+historical_2020	HRAS	logistic_gene_consequence_frequency	50	2	2	46	0	False	0.5	10	0.0	0.0	0.0	0.0
+historical_2020	JUP	CardioQueue	125	0	5	119	1	False		25	0.0		5.0	1.0
+historical_2020	JUP	logistic_consequence_frequency	125	0	5	119	1	False		25	0.0		5.0	1.0
+historical_2020	JUP	logistic_gene_consequence_frequency	125	0	5	119	1	False		25	0.0		5.0	1.0
+historical_2020	KCNE1	CardioQueue	59	1	1	50	7	False	1.0	12	1.0	1.0	0.0	0.0
+historical_2020	KCNE1	logistic_consequence_frequency	59	1	1	50	7	False	1.0	12	1.0	1.0	0.0	0.0
+historical_2020	KCNE1	logistic_gene_consequence_frequency	59	1	1	50	7	False	1.0	12	1.0	1.0	0.0	0.0
+historical_2020	KCNE2	CardioQueue	16	0	1	15	0	False		4	0.0		1.0	1.0
+historical_2020	KCNE2	logistic_consequence_frequency	16	0	1	15	0	False		4	0.0		1.0	1.0
+historical_2020	KCNE2	logistic_gene_consequence_frequency	16	0	1	15	0	False		4	0.0		1.0	1.0
+historical_2020	KCNH2	CardioQueue	298	9	6	253	30	False	1.0	60	8.0	0.8888888888888888	6.0	1.0
+historical_2020	KCNH2	logistic_consequence_frequency	298	9	6	253	30	False	1.0	60	7.0	0.7777777777777778	6.0	1.0
+historical_2020	KCNH2	logistic_gene_consequence_frequency	298	9	6	253	30	False	1.0	60	7.0	0.7777777777777778	6.0	1.0
+historical_2020	KCNJ2	CardioQueue	75	2	1	63	9	False	1.0	15	2.0	1.0	1.0	1.0
+historical_2020	KCNJ2	logistic_consequence_frequency	75	2	1	63	9	False	1.0	15	1.1428571428571428	0.5714285714285714	1.0	1.0
+historical_2020	KCNJ2	logistic_gene_consequence_frequency	75	2	1	63	9	False	1.0	15	1.3333333333333333	0.6666666666666666	1.0	1.0
+historical_2020	KCNQ1	CardioQueue	161	14	3	131	13	False	1.0	33	10.0	0.7142857142857143	3.0	1.0
+historical_2020	KCNQ1	logistic_consequence_frequency	161	14	3	131	13	False	0.9523809523809523	33	6.970588235294118	0.49789915966386555	3.0	1.0
+historical_2020	KCNQ1	logistic_gene_consequence_frequency	161	14	3	131	13	False	0.9523809523809523	33	6.588235294117647	0.47058823529411764	3.0	1.0
+historical_2020	KRAS	CardioQueue	29	1	9	19	0	False	1.0	6	1.0	1.0	5.0	0.5555555555555556
+historical_2020	KRAS	logistic_consequence_frequency	29	1	9	19	0	False	1.0	6	1.0	1.0	5.0	0.5555555555555556
+historical_2020	KRAS	logistic_gene_consequence_frequency	29	1	9	19	0	False	1.0	6	1.0	1.0	5.0	0.5555555555555556
+historical_2020	LAMP2	CardioQueue	84	1	15	68	0	False	0.8666666666666667	17	0.0	0.0	10.0	0.6666666666666666
+historical_2020	LAMP2	logistic_consequence_frequency	84	1	15	68	0	False	0.8666666666666667	17	0.0	0.0	12.0	0.8
+historical_2020	LAMP2	logistic_gene_consequence_frequency	84	1	15	68	0	False	0.8666666666666667	17	0.0	0.0	12.0	0.8
+historical_2020	LMNA	CardioQueue	218	12	1	189	16	False	1.0	44	5.0	0.4166666666666667	1.0	1.0
+historical_2020	LMNA	logistic_consequence_frequency	218	12	1	189	16	False	1.0	44	6.88135593220339	0.5734463276836158	1.0	1.0
+historical_2020	LMNA	logistic_gene_consequence_frequency	218	12	1	189	16	False	1.0	44	5.830508474576271	0.48587570621468923	1.0	1.0
+historical_2020	MAP2K2	CardioQueue	74	0	3	71	0	False		15	0.0		2.0	0.6666666666666666
+historical_2020	MAP2K2	logistic_consequence_frequency	74	0	3	71	0	False		15	0.0		2.0	0.6666666666666666
+historical_2020	MAP2K2	logistic_gene_consequence_frequency	74	0	3	71	0	False		15	0.0		2.0	0.6666666666666666
+historical_2020	MIB1	CardioQueue	24	0	1	23	0	False		5	0.0		1.0	1.0
+historical_2020	MIB1	logistic_consequence_frequency	24	0	1	23	0	False		5	0.0		1.0	1.0
+historical_2020	MIB1	logistic_gene_consequence_frequency	24	0	1	23	0	False		5	0.0		1.0	1.0
+historical_2020	MYBPC3	CardioQueue	442	5	4	427	6	False	0.95	89	2.0	0.4	4.0	1.0
+historical_2020	MYBPC3	logistic_consequence_frequency	442	5	4	427	6	False	0.825	89	2.0	0.4	4.0	1.0
+historical_2020	MYBPC3	logistic_gene_consequence_frequency	442	5	4	427	6	False	0.825	89	2.0	0.4	4.0	1.0
+historical_2020	MYH7	CardioQueue	712	36	20	650	6	True	1.0	143	16.0	0.4444444444444444	20.0	1.0
+historical_2020	MYH7	logistic_consequence_frequency	712	36	20	650	6	True	0.9659722222222222	143	11.113122171945701	0.30869783810960283	19.0	0.95
+historical_2020	MYH7	logistic_gene_consequence_frequency	712	36	20	650	6	True	0.9659722222222222	143	12.058823529411764	0.3349673202614379	19.0	0.95
+historical_2020	MYL2	CardioQueue	70	0	3	67	0	False		14	0.0		3.0	1.0
+historical_2020	MYL2	logistic_consequence_frequency	70	0	3	67	0	False		14	0.0		2.0	0.6666666666666666
+historical_2020	MYL2	logistic_gene_consequence_frequency	70	0	3	67	0	False		14	0.0		2.0	0.6666666666666666
+historical_2020	MYL3	CardioQueue	53	0	2	51	0	False		11	0.0		2.0	1.0
+historical_2020	MYL3	logistic_consequence_frequency	53	0	2	51	0	False		11	0.0		2.0	1.0
+historical_2020	MYL3	logistic_gene_consequence_frequency	53	0	2	51	0	False		11	0.0		2.0	1.0
+historical_2020	NRAS	CardioQueue	41	0	5	36	0	False		9	0.0		4.0	0.8
+historical_2020	NRAS	logistic_consequence_frequency	41	0	5	36	0	False		9	0.0		5.0	1.0
+historical_2020	NRAS	logistic_gene_consequence_frequency	41	0	5	36	0	False		9	0.0		5.0	1.0
+historical_2020	PKP2	CardioQueue	196	1	8	187	0	False	1.0	40	1.0	1.0	7.0	0.875
+historical_2020	PKP2	logistic_consequence_frequency	196	1	8	187	0	False	1.0	40	1.0	1.0	6.0	0.75
+historical_2020	PKP2	logistic_gene_consequence_frequency	196	1	8	187	0	False	1.0	40	1.0	1.0	6.0	0.75
+historical_2020	PLN	CardioQueue	35	0	1	34	0	False		7	0.0		0.0	0.0
+historical_2020	PLN	logistic_consequence_frequency	35	0	1	34	0	False		7	0.0		1.0	1.0
+historical_2020	PLN	logistic_gene_consequence_frequency	35	0	1	34	0	False		7	0.0		1.0	1.0
+historical_2020	PRKAG2	CardioQueue	125	2	5	116	2	False	1.0	25	2.0	1.0	5.0	1.0
+historical_2020	PRKAG2	logistic_consequence_frequency	125	2	5	116	2	False	1.0	25	1.9	0.95	5.0	1.0
+historical_2020	PRKAG2	logistic_gene_consequence_frequency	125	2	5	116	2	False	1.0	25	2.0	1.0	5.0	1.0
+historical_2020	PTPN11	CardioQueue	83	0	11	72	0	False		17	0.0		10.0	0.9090909090909091
+historical_2020	PTPN11	logistic_consequence_frequency	83	0	11	72	0	False		17	0.0		10.0	0.9090909090909091
+historical_2020	PTPN11	logistic_gene_consequence_frequency	83	0	11	72	0	False		17	0.0		10.0	0.9090909090909091
+historical_2020	RAF1	CardioQueue	125	1	7	117	0	False	1.0	25	1.0	1.0	6.0	0.8571428571428571
+historical_2020	RAF1	logistic_consequence_frequency	125	1	7	117	0	False	1.0	25	0.92	0.92	7.0	1.0
+historical_2020	RAF1	logistic_gene_consequence_frequency	125	1	7	117	0	False	1.0	25	0.96	0.96	7.0	1.0
+historical_2020	RBM20	CardioQueue	173	4	7	161	1	False	1.0	35	4.0	1.0	2.0	0.2857142857142857
+historical_2020	RBM20	logistic_consequence_frequency	173	4	7	161	1	False	1.0	35	4.0	1.0	2.0	0.2857142857142857
+historical_2020	RBM20	logistic_gene_consequence_frequency	173	4	7	161	1	False	1.0	35	4.0	1.0	2.0	0.2857142857142857
+historical_2020	RIT1	CardioQueue	14	1	0	13	0	False		3	1.0	1.0	0.0	
+historical_2020	RIT1	logistic_consequence_frequency	14	1	0	13	0	False		3	0.5	0.5	0.0	
+historical_2020	RIT1	logistic_gene_consequence_frequency	14	1	0	13	0	False		3	0.5	0.5	0.0	
+historical_2020	RYR2	CardioQueue	823	16	13	690	104	True	1.0	165	11.0	0.6875	13.0	1.0
+historical_2020	RYR2	logistic_consequence_frequency	823	16	13	690	104	True	1.0	165	10.490066225165563	0.6556291390728477	13.0	1.0
+historical_2020	RYR2	logistic_gene_consequence_frequency	823	16	13	690	104	True	1.0	165	10.708609271523178	0.6692880794701986	13.0	1.0
+historical_2020	SCN1B	CardioQueue	69	1	0	68	0	False		14	0.0	0.0	0.0	
+historical_2020	SCN1B	logistic_consequence_frequency	69	1	0	68	0	False		14	0.0	0.0	0.0	
+historical_2020	SCN1B	logistic_gene_consequence_frequency	69	1	0	68	0	False		14	0.0	0.0	0.0	
+historical_2020	SCN5A	CardioQueue	518	4	10	460	44	False	1.0	104	3.0	0.75	10.0	1.0
+historical_2020	SCN5A	logistic_consequence_frequency	518	4	10	460	44	False	1.0	104	3.0	0.75	10.0	1.0
+historical_2020	SCN5A	logistic_gene_consequence_frequency	518	4	10	460	44	False	1.0	104	3.0	0.75	10.0	1.0
+historical_2020	SLC22A5	CardioQueue	92	12	2	77	1	False	1.0	19	6.0	0.5	2.0	1.0
+historical_2020	SLC22A5	logistic_consequence_frequency	92	12	2	77	1	False	1.0	19	3.0	0.25	2.0	1.0
+historical_2020	SLC22A5	logistic_gene_consequence_frequency	92	12	2	77	1	False	1.0	19	3.0	0.25	2.0	1.0
+historical_2020	SNTA1	CardioQueue	70	0	0	69	1	False		14	0.0		0.0	
+historical_2020	SNTA1	logistic_consequence_frequency	70	0	0	69	1	False		14	0.0		0.0	
+historical_2020	SNTA1	logistic_gene_consequence_frequency	70	0	0	69	1	False		14	0.0		0.0	
+historical_2020	TCAP	CardioQueue	59	0	2	57	0	False		12	0.0		2.0	1.0
+historical_2020	TCAP	logistic_consequence_frequency	59	0	2	57	0	False		12	0.0		1.0	0.5
+historical_2020	TCAP	logistic_gene_consequence_frequency	59	0	2	57	0	False		12	0.0		1.0	0.5
+historical_2020	TMEM43	CardioQueue	81	0	3	78	0	False		17	0.0		3.0	1.0
+historical_2020	TMEM43	logistic_consequence_frequency	81	0	3	78	0	False		17	0.0		3.0	1.0
+historical_2020	TMEM43	logistic_gene_consequence_frequency	81	0	3	78	0	False		17	0.0		3.0	1.0
+historical_2020	TNNI3	CardioQueue	99	1	5	90	3	False	1.0	20	1.0	1.0	5.0	1.0
+historical_2020	TNNI3	logistic_consequence_frequency	99	1	5	90	3	False	1.0	20	1.0	1.0	5.0	1.0
+historical_2020	TNNI3	logistic_gene_consequence_frequency	99	1	5	90	3	False	1.0	20	1.0	1.0	5.0	1.0
+historical_2020	TNNT2	CardioQueue	110	3	4	103	0	False	1.0	22	1.0	0.3333333333333333	4.0	1.0
+historical_2020	TNNT2	logistic_consequence_frequency	110	3	4	103	0	False	1.0	22	0.5666666666666667	0.18888888888888888	4.0	1.0
+historical_2020	TNNT2	logistic_gene_consequence_frequency	110	3	4	103	0	False	1.0	22	0.6	0.19999999999999998	4.0	1.0
+historical_2020	TPM1	CardioQueue	124	0	3	120	1	False		25	0.0		3.0	1.0
+historical_2020	TPM1	logistic_consequence_frequency	124	0	3	120	1	False		25	0.0		2.0	0.6666666666666666
+historical_2020	TPM1	logistic_gene_consequence_frequency	124	0	3	120	1	False		25	0.0		2.0	0.6666666666666666
+historical_2020	TRDN	CardioQueue	94	1	5	87	1	False	1.0	19	1.0	1.0	5.0	1.0
+historical_2020	TRDN	logistic_consequence_frequency	94	1	5	87	1	False	1.0	19	1.0	1.0	5.0	1.0
+historical_2020	TRDN	logistic_gene_consequence_frequency	94	1	5	87	1	False	1.0	19	1.0	1.0	5.0	1.0
+historical_2024_original	ACTC1	CardioQueue	280	4	3	273	0	False	1.0	56	1.0	0.25	3.0	1.0
+historical_2024_original	ACTC1	logistic_consequence_frequency	280	4	3	273	0	False	0.6666666666666666	56	0.9642857142857143	0.24107142857142858	2.0	0.6666666666666666
+historical_2024_original	ACTC1	logistic_gene_consequence_frequency	280	4	3	273	0	False	0.6666666666666666	56	0.9642857142857143	0.24107142857142858	2.0	0.6666666666666666
+historical_2024_original	BAG3	CardioQueue	472	0	4	468	0	False		95	0.0		4.0	1.0
+historical_2024_original	BAG3	logistic_consequence_frequency	472	0	4	468	0	False		95	0.0		4.0	1.0
+historical_2024_original	BAG3	logistic_gene_consequence_frequency	472	0	4	468	0	False		95	0.0		4.0	1.0
+historical_2024_original	CACNA1C	CardioQueue	857	8	25	796	28	False	1.0	172	8.0	1.0	18.0	0.72
+historical_2024_original	CACNA1C	logistic_consequence_frequency	857	8	25	796	28	False	0.99	172	6.269230769230769	0.7836538461538461	14.0	0.56
+historical_2024_original	CACNA1C	logistic_gene_consequence_frequency	857	8	25	796	28	False	0.985	172	5.288461538461538	0.6610576923076923	14.0	0.56
+historical_2024_original	CACNB2	CardioQueue	349	0	5	344	0	False		70	0.0		5.0	1.0
+historical_2024_original	CACNB2	logistic_consequence_frequency	349	0	5	344	0	False		70	0.0		4.0	0.8
+historical_2024_original	CACNB2	logistic_gene_consequence_frequency	349	0	5	344	0	False		70	0.0		4.0	0.8
+historical_2024_original	CALM1	CardioQueue	22	0	1	21	0	False		5	0.0		1.0	1.0
+historical_2024_original	CALM1	logistic_consequence_frequency	22	0	1	21	0	False		5	0.0		0.0	0.0
+historical_2024_original	CALM1	logistic_gene_consequence_frequency	22	0	1	21	0	False		5	0.0		0.0	0.0
+historical_2024_original	CALM2	CardioQueue	30	0	2	28	0	False		6	0.0		1.0	0.5
+historical_2024_original	CALM2	logistic_consequence_frequency	30	0	2	28	0	False		6	0.0		2.0	1.0
+historical_2024_original	CALM2	logistic_gene_consequence_frequency	30	0	2	28	0	False		6	0.0		2.0	1.0
+historical_2024_original	CALM3	CardioQueue	30	1	0	29	0	False		6	0.0	0.0	0.0	
+historical_2024_original	CALM3	logistic_consequence_frequency	30	1	0	29	0	False		6	0.8571428571428571	0.8571428571428571	0.0	
+historical_2024_original	CALM3	logistic_gene_consequence_frequency	30	1	0	29	0	False		6	0.8571428571428571	0.8571428571428571	0.0	
+historical_2024_original	CASQ2	CardioQueue	234	0	2	232	0	False		47	0.0		2.0	1.0
+historical_2024_original	CASQ2	logistic_consequence_frequency	234	0	2	232	0	False		47	0.0		1.0	0.5
+historical_2024_original	CASQ2	logistic_gene_consequence_frequency	234	0	2	232	0	False		47	0.0		1.0	0.5
+historical_2024_original	CSRP3	CardioQueue	212	12	3	197	0	False	1.0	43	7.0	0.5833333333333334	3.0	1.0
+historical_2024_original	CSRP3	logistic_consequence_frequency	212	12	3	197	0	False	0.9722222222222222	43	8.0	0.6666666666666666	1.0	0.3333333333333333
+historical_2024_original	CSRP3	logistic_gene_consequence_frequency	212	12	3	197	0	False	0.9722222222222222	43	8.0	0.6666666666666666	1.0	0.3333333333333333
+historical_2024_original	DES	CardioQueue	457	4	1	452	0	False	1.0	92	1.0	0.25	1.0	1.0
+historical_2024_original	DES	logistic_consequence_frequency	457	4	1	452	0	False	1.0	92	0.75	0.1875	1.0	1.0
+historical_2024_original	DES	logistic_gene_consequence_frequency	457	4	1	452	0	False	1.0	92	0.75	0.1875	1.0	1.0
+historical_2024_original	DSC2	CardioQueue	617	0	5	611	1	False		124	0.0		4.0	0.8
+historical_2024_original	DSC2	logistic_consequence_frequency	617	0	5	611	1	False		124	0.0		4.0	0.8
+historical_2024_original	DSC2	logistic_gene_consequence_frequency	617	0	5	611	1	False		124	0.0		4.0	0.8
+historical_2024_original	DSG2	CardioQueue	728	0	7	719	2	False		146	0.0		5.0	0.7142857142857143
+historical_2024_original	DSG2	logistic_consequence_frequency	728	0	7	719	2	False		146	0.0		5.0	0.7142857142857143
+historical_2024_original	DSG2	logistic_gene_consequence_frequency	728	0	7	719	2	False		146	0.0		5.0	0.7142857142857143
+historical_2024_original	DSP	CardioQueue	1438	5	27	1406	0	False	1.0	288	4.0	0.8	19.0	0.7037037037037037
+historical_2024_original	DSP	logistic_consequence_frequency	1438	5	27	1406	0	False	0.8592592592592593	288	3.737837837837838	0.7475675675675676	12.0	0.4444444444444444
+historical_2024_original	DSP	logistic_gene_consequence_frequency	1438	5	27	1406	0	False	0.8592592592592593	288	2.745945945945946	0.5491891891891891	12.0	0.4444444444444444
+historical_2024_original	EMD	CardioQueue	135	0	3	132	0	False		27	0.0		2.0	0.6666666666666666
+historical_2024_original	EMD	logistic_consequence_frequency	135	0	3	132	0	False		27	0.0		1.0	0.3333333333333333
+historical_2024_original	EMD	logistic_gene_consequence_frequency	135	0	3	132	0	False		27	0.0		1.0	0.3333333333333333
+historical_2024_original	FHOD3	CardioQueue	75	0	0	75	0	False		15	0.0		0.0	
+historical_2024_original	FHOD3	logistic_consequence_frequency	75	0	0	75	0	False		15	0.0		0.0	
+historical_2024_original	FHOD3	logistic_gene_consequence_frequency	75	0	0	75	0	False		15	0.0		0.0	
+historical_2024_original	FLNC	CardioQueue	1715	2	38	1675	0	False	1.0	343	2.0	1.0	31.0	0.8157894736842105
+historical_2024_original	FLNC	logistic_consequence_frequency	1715	2	38	1675	0	False	1.0	343	1.7651162790697674	0.8825581395348837	31.0	0.8157894736842105
+historical_2024_original	FLNC	logistic_gene_consequence_frequency	1715	2	38	1675	0	False	1.0	343	1.7651162790697674	0.8825581395348837	31.0	0.8157894736842105
+historical_2024_original	GLA	CardioQueue	191	7	1	183	0	False	1.0	39	3.0	0.42857142857142855	1.0	1.0
+historical_2024_original	GLA	logistic_consequence_frequency	191	7	1	183	0	False	1.0	39	2.458333333333333	0.35119047619047616	1.0	1.0
+historical_2024_original	GLA	logistic_gene_consequence_frequency	191	7	1	183	0	False	1.0	39	2.458333333333333	0.35119047619047616	1.0	1.0
+historical_2024_original	HCN4	CardioQueue	770	1	7	762	0	False	1.0	154	1.0	1.0	7.0	1.0
+historical_2024_original	HCN4	logistic_consequence_frequency	770	1	7	762	0	False	1.0	154	1.0	1.0	7.0	1.0
+historical_2024_original	HCN4	logistic_gene_consequence_frequency	770	1	7	762	0	False	1.0	154	1.0	1.0	7.0	1.0
+historical_2024_original	HRAS	CardioQueue	212	0	8	204	0	False		43	0.0		8.0	1.0
+historical_2024_original	HRAS	logistic_consequence_frequency	212	0	8	204	0	False		43	0.0		8.0	1.0
+historical_2024_original	HRAS	logistic_gene_consequence_frequency	212	0	8	204	0	False		43	0.0		8.0	1.0
+historical_2024_original	JUP	CardioQueue	481	0	9	472	0	False		97	0.0		9.0	1.0
+historical_2024_original	JUP	logistic_consequence_frequency	481	0	9	472	0	False		97	0.0		9.0	1.0
+historical_2024_original	JUP	logistic_gene_consequence_frequency	481	0	9	472	0	False		97	0.0		9.0	1.0
+historical_2024_original	KCNE1	CardioQueue	125	0	1	121	3	False		25	0.0		1.0	1.0
+historical_2024_original	KCNE1	logistic_consequence_frequency	125	0	1	121	3	False		25	0.0		1.0	1.0
+historical_2024_original	KCNE1	logistic_gene_consequence_frequency	125	0	1	121	3	False		25	0.0		1.0	1.0
+historical_2024_original	KCNE2	CardioQueue	60	0	0	60	0	False		12	0.0		0.0	
+historical_2024_original	KCNE2	logistic_consequence_frequency	60	0	0	60	0	False		12	0.0		0.0	
+historical_2024_original	KCNE2	logistic_gene_consequence_frequency	60	0	0	60	0	False		12	0.0		0.0	
+historical_2024_original	KCNH2	CardioQueue	972	12	9	936	15	False	1.0	195	7.0	0.5833333333333334	9.0	1.0
+historical_2024_original	KCNH2	logistic_consequence_frequency	972	12	9	936	15	False	1.0	195	5.823970037453184	0.485330836454432	9.0	1.0
+historical_2024_original	KCNH2	logistic_gene_consequence_frequency	972	12	9	936	15	False	1.0	195	5.823970037453184	0.485330836454432	9.0	1.0
+historical_2024_original	KCNJ2	CardioQueue	236	4	0	226	6	False		48	4.0	1.0	0.0	
+historical_2024_original	KCNJ2	logistic_consequence_frequency	236	4	0	226	6	False		48	2.928571428571429	0.7321428571428572	0.0	
+historical_2024_original	KCNJ2	logistic_gene_consequence_frequency	236	4	0	226	6	False		48	2.928571428571429	0.7321428571428572	0.0	
+historical_2024_original	KCNQ1	CardioQueue	493	3	9	474	7	False	1.0	99	2.0	0.6666666666666666	8.0	0.8888888888888888
+historical_2024_original	KCNQ1	logistic_consequence_frequency	493	3	9	474	7	False	0.9259259259259259	99	0.875	0.2916666666666667	8.0	0.8888888888888888
+historical_2024_original	KCNQ1	logistic_gene_consequence_frequency	493	3	9	474	7	False	0.9259259259259259	99	0.875	0.2916666666666667	8.0	0.8888888888888888
+historical_2024_original	KRAS	CardioQueue	64	0	0	64	0	False		13	0.0		0.0	
+historical_2024_original	KRAS	logistic_consequence_frequency	64	0	0	64	0	False		13	0.0		0.0	
+historical_2024_original	KRAS	logistic_gene_consequence_frequency	64	0	0	64	0	False		13	0.0		0.0	
+historical_2024_original	LAMP2	CardioQueue	204	1	2	201	0	False	1.0	41	1.0	1.0	2.0	1.0
+historical_2024_original	LAMP2	logistic_consequence_frequency	204	1	2	201	0	False	1.0	41	1.0	1.0	1.25	0.625
+historical_2024_original	LAMP2	logistic_gene_consequence_frequency	204	1	2	201	0	False	1.0	41	1.0	1.0	1.25	0.625
+historical_2024_original	LMNA	CardioQueue	585	6	4	574	1	False	1.0	117	3.0	0.5	4.0	1.0
+historical_2024_original	LMNA	logistic_consequence_frequency	585	6	4	574	1	False	0.9583333333333334	117	1.6281407035175879	0.271356783919598	3.0	0.75
+historical_2024_original	LMNA	logistic_gene_consequence_frequency	585	6	4	574	1	False	0.9583333333333334	117	1.6281407035175879	0.271356783919598	3.0	0.75
+historical_2024_original	MAP2K2	CardioQueue	246	0	4	242	0	False		50	0.0		4.0	1.0
+historical_2024_original	MAP2K2	logistic_consequence_frequency	246	0	4	242	0	False		50	0.0		4.0	1.0
+historical_2024_original	MAP2K2	logistic_gene_consequence_frequency	246	0	4	242	0	False		50	0.0		4.0	1.0
+historical_2024_original	MIB1	CardioQueue	160	0	0	160	0	False		32	0.0		0.0	
+historical_2024_original	MIB1	logistic_consequence_frequency	160	0	0	160	0	False		32	0.0		0.0	
+historical_2024_original	MIB1	logistic_gene_consequence_frequency	160	0	0	160	0	False		32	0.0		0.0	
+historical_2024_original	MYBPC3	CardioQueue	1202	3	14	1181	4	False	1.0	241	2.0	0.6666666666666666	13.0	0.9285714285714286
+historical_2024_original	MYBPC3	logistic_consequence_frequency	1202	3	14	1181	4	False	0.9166666666666666	241	0.9049429657794676	0.30164765525982257	13.0	0.9285714285714286
+historical_2024_original	MYBPC3	logistic_gene_consequence_frequency	1202	3	14	1181	4	False	0.9166666666666666	241	0.9049429657794676	0.30164765525982257	13.0	0.9285714285714286
+historical_2024_original	MYH7	CardioQueue	1864	13	15	1833	3	True	1.0	373	5.0	0.38461538461538464	15.0	1.0
+historical_2024_original	MYH7	logistic_consequence_frequency	1864	13	15	1833	3	True	0.9564102564102565	373	4.418918918918919	0.33991683991683996	13.0	0.8666666666666667
+historical_2024_original	MYH7	logistic_gene_consequence_frequency	1864	13	15	1833	3	True	0.9564102564102565	373	4.5	0.34615384615384615	13.0	0.8666666666666667
+historical_2024_original	MYL2	CardioQueue	225	0	2	223	0	False		45	0.0		2.0	1.0
+historical_2024_original	MYL2	logistic_consequence_frequency	225	0	2	223	0	False		45	0.0		0.0	0.0
+historical_2024_original	MYL2	logistic_gene_consequence_frequency	225	0	2	223	0	False		45	0.0		0.0	0.0
+historical_2024_original	MYL3	CardioQueue	172	0	1	171	0	False		35	0.0		1.0	1.0
+historical_2024_original	MYL3	logistic_consequence_frequency	172	0	1	171	0	False		35	0.0		0.0	0.0
+historical_2024_original	MYL3	logistic_gene_consequence_frequency	172	0	1	171	0	False		35	0.0		0.0	0.0
+historical_2024_original	NRAS	CardioQueue	110	0	2	108	0	False		22	0.0		1.0	0.5
+historical_2024_original	NRAS	logistic_consequence_frequency	110	0	2	108	0	False		22	0.0		1.0	0.5
+historical_2024_original	NRAS	logistic_gene_consequence_frequency	110	0	2	108	0	False		22	0.0		2.0	1.0
+historical_2024_original	PKP2	CardioQueue	629	0	9	620	0	False		126	0.0		8.0	0.8888888888888888
+historical_2024_original	PKP2	logistic_consequence_frequency	629	0	9	620	0	False		126	0.0		7.0	0.7777777777777778
+historical_2024_original	PKP2	logistic_gene_consequence_frequency	629	0	9	620	0	False		126	0.0		7.0	0.7777777777777778
+historical_2024_original	PLN	CardioQueue	72	0	0	72	0	False		15	0.0		0.0	
+historical_2024_original	PLN	logistic_consequence_frequency	72	0	0	72	0	False		15	0.0		0.0	
+historical_2024_original	PLN	logistic_gene_consequence_frequency	72	0	0	72	0	False		15	0.0		0.0	
+historical_2024_original	PRKAG2	CardioQueue	378	1	2	375	0	False	1.0	76	1.0	1.0	2.0	1.0
+historical_2024_original	PRKAG2	logistic_consequence_frequency	378	1	2	375	0	False	1.0	76	0.75	0.75	2.0	1.0
+historical_2024_original	PRKAG2	logistic_gene_consequence_frequency	378	1	2	375	0	False	1.0	76	0.75	0.75	2.0	1.0
+historical_2024_original	PTPN11	CardioQueue	267	1	5	261	0	False	1.0	54	0.0	0.0	5.0	1.0
+historical_2024_original	PTPN11	logistic_consequence_frequency	267	1	5	261	0	False	1.0	54	0.0	0.0	5.0	1.0
+historical_2024_original	PTPN11	logistic_gene_consequence_frequency	267	1	5	261	0	False	1.0	54	0.0	0.0	5.0	1.0
+historical_2024_original	RAF1	CardioQueue	402	0	5	397	0	False		81	0.0		5.0	1.0
+historical_2024_original	RAF1	logistic_consequence_frequency	402	0	5	397	0	False		81	0.0		5.0	1.0
+historical_2024_original	RAF1	logistic_gene_consequence_frequency	402	0	5	397	0	False		81	0.0		5.0	1.0
+historical_2024_original	RBM20	CardioQueue	665	19	15	630	1	True	1.0	133	18.0	0.9473684210526315	10.0	0.6666666666666666
+historical_2024_original	RBM20	logistic_consequence_frequency	665	19	15	630	1	True	1.0	133	12.0	0.631578947368421	11.0	0.7333333333333333
+historical_2024_original	RBM20	logistic_gene_consequence_frequency	665	19	15	630	1	True	1.0	133	12.0	0.631578947368421	11.0	0.7333333333333333
+historical_2024_original	RIT1	CardioQueue	96	1	0	95	0	False		20	1.0	1.0	0.0	
+historical_2024_original	RIT1	logistic_consequence_frequency	96	1	0	95	0	False		20	0.0	0.0	0.0	
+historical_2024_original	RIT1	logistic_gene_consequence_frequency	96	1	0	95	0	False		20	0.0	0.0	0.0	
+historical_2024_original	RYR2	CardioQueue	2809	11	30	2721	47	True	1.0	562	8.0	0.7272727272727273	27.0	0.9
+historical_2024_original	RYR2	logistic_consequence_frequency	2809	11	30	2721	47	True	0.9818181818181818	562	6.350574712643678	0.577324973876698	26.0	0.8666666666666667
+historical_2024_original	RYR2	logistic_gene_consequence_frequency	2809	11	30	2721	47	True	0.9818181818181818	562	6.422413793103448	0.5838557993730408	26.0	0.8666666666666667
+historical_2024_original	SCN1B	CardioQueue	241	8	1	232	0	False	1.0	49	6.0	0.75	1.0	1.0
+historical_2024_original	SCN1B	logistic_consequence_frequency	241	8	1	232	0	False	1.0	49	6.0	0.75	1.0	1.0
+historical_2024_original	SCN1B	logistic_gene_consequence_frequency	241	8	1	232	0	False	1.0	49	6.0	0.75	1.0	1.0
+historical_2024_original	SCN5A	CardioQueue	1477	4	2	1445	26	False	1.0	296	0.0	0.0	2.0	1.0
+historical_2024_original	SCN5A	logistic_consequence_frequency	1477	4	2	1445	26	False	1.0	296	0.0	0.0	2.0	1.0
+historical_2024_original	SCN5A	logistic_gene_consequence_frequency	1477	4	2	1445	26	False	1.0	296	0.0	0.0	2.0	1.0
+historical_2024_original	SLC22A5	CardioQueue	349	3	4	342	0	False	1.0	70	2.0	0.6666666666666666	4.0	1.0
+historical_2024_original	SLC22A5	logistic_consequence_frequency	349	3	4	342	0	False	0.4166666666666667	70	0.0	0.0	0.0	0.0
+historical_2024_original	SLC22A5	logistic_gene_consequence_frequency	349	3	4	342	0	False	0.4166666666666667	70	0.0	0.0	0.0	0.0
+historical_2024_original	SNTA1	CardioQueue	210	0	0	209	1	False		42	0.0		0.0	
+historical_2024_original	SNTA1	logistic_consequence_frequency	210	0	0	209	1	False		42	0.0		0.0	
+historical_2024_original	SNTA1	logistic_gene_consequence_frequency	210	0	0	209	1	False		42	0.0		0.0	
+historical_2024_original	TCAP	CardioQueue	156	0	4	152	0	False		32	0.0		4.0	1.0
+historical_2024_original	TCAP	logistic_consequence_frequency	156	0	4	152	0	False		32	0.0		4.0	1.0
+historical_2024_original	TCAP	logistic_gene_consequence_frequency	156	0	4	152	0	False		32	0.0		4.0	1.0
+historical_2024_original	TMEM43	CardioQueue	357	0	3	354	0	False		72	0.0		3.0	1.0
+historical_2024_original	TMEM43	logistic_consequence_frequency	357	0	3	354	0	False		72	0.0		3.0	1.0
+historical_2024_original	TMEM43	logistic_gene_consequence_frequency	357	0	3	354	0	False		72	0.0		3.0	1.0
+historical_2024_original	TNNI3	CardioQueue	270	8	2	259	1	False	1.0	54	5.0	0.625	2.0	1.0
+historical_2024_original	TNNI3	logistic_consequence_frequency	270	8	2	259	1	False	1.0	54	5.0	0.625	2.0	1.0
+historical_2024_original	TNNI3	logistic_gene_consequence_frequency	270	8	2	259	1	False	1.0	54	5.0	0.625	2.0	1.0
+historical_2024_original	TNNT2	CardioQueue	310	2	2	306	0	False	1.0	62	0.0	0.0	2.0	1.0
+historical_2024_original	TNNT2	logistic_consequence_frequency	310	2	2	306	0	False	1.0	62	0.0	0.0	2.0	1.0
+historical_2024_original	TNNT2	logistic_gene_consequence_frequency	310	2	2	306	0	False	1.0	62	0.0	0.0	2.0	1.0
+historical_2024_original	TPM1	CardioQueue	306	1	2	303	0	False	1.0	62	1.0	1.0	2.0	1.0
+historical_2024_original	TPM1	logistic_consequence_frequency	306	1	2	303	0	False	1.0	62	0.29357798165137616	0.29357798165137616	1.0	0.5
+historical_2024_original	TPM1	logistic_gene_consequence_frequency	306	1	2	303	0	False	1.0	62	0.30275229357798167	0.30275229357798167	1.0	0.5
+historical_2024_original	TRDN	CardioQueue	464	1	9	453	1	False	1.0	93	1.0	1.0	8.0	0.8888888888888888
+historical_2024_original	TRDN	logistic_consequence_frequency	464	1	9	453	1	False	1.0	93	1.0	1.0	8.0	0.8888888888888888
+historical_2024_original	TRDN	logistic_gene_consequence_frequency	464	1	9	453	1	False	1.0	93	1.0	1.0	8.0	0.8888888888888888
+benchmark	ACTC1	CardioQueue	2	2	0	0	0	False		1	1.0	0.5	0.0	
+benchmark	ACTC1	logistic_consequence_frequency	2	2	0	0	0	False		1	1.0	0.5	0.0	
+benchmark	ACTC1	logistic_gene_consequence_frequency	2	2	0	0	0	False		1	1.0	0.5	0.0	
+benchmark	CACNA1C	CardioQueue	33	7	26	0	0	False	0.989010989010989	7	6.0	0.8571428571428571	7.0	0.2692307692307692
+benchmark	CACNA1C	logistic_consequence_frequency	33	7	26	0	0	False	0.978021978021978	7	6.0	0.8571428571428571	7.0	0.2692307692307692
+benchmark	CACNA1C	logistic_gene_consequence_frequency	33	7	26	0	0	False	0.978021978021978	7	6.0	0.8571428571428571	7.0	0.2692307692307692
+benchmark	CACNB2	CardioQueue	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	CACNB2	logistic_consequence_frequency	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	CACNB2	logistic_gene_consequence_frequency	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	CALM2	CardioQueue	6	6	0	0	0	False		2	2.0	0.3333333333333333	0.0	
+benchmark	CALM2	logistic_consequence_frequency	6	6	0	0	0	False		2	2.0	0.3333333333333333	0.0	
+benchmark	CALM2	logistic_gene_consequence_frequency	6	6	0	0	0	False		2	2.0	0.3333333333333333	0.0	
+benchmark	CASQ2	CardioQueue	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	CASQ2	logistic_consequence_frequency	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	CASQ2	logistic_gene_consequence_frequency	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	CSRP3	CardioQueue	6	4	2	0	0	False	1.0	2	2.0	0.5	2.0	1.0
+benchmark	CSRP3	logistic_consequence_frequency	6	4	2	0	0	False	1.0	2	2.0	0.5	2.0	1.0
+benchmark	CSRP3	logistic_gene_consequence_frequency	6	4	2	0	0	False	1.0	2	2.0	0.5	2.0	1.0
+benchmark	DES	CardioQueue	6	1	5	0	0	False	1.0	2	1.0	1.0	2.0	0.4
+benchmark	DES	logistic_consequence_frequency	6	1	5	0	0	False	1.0	2	1.0	1.0	2.0	0.4
+benchmark	DES	logistic_gene_consequence_frequency	6	1	5	0	0	False	1.0	2	1.0	1.0	2.0	0.4
+benchmark	DSC2	CardioQueue	6	0	6	0	0	False		2	0.0		2.0	0.3333333333333333
+benchmark	DSC2	logistic_consequence_frequency	6	0	6	0	0	False		2	0.0		2.0	0.3333333333333333
+benchmark	DSC2	logistic_gene_consequence_frequency	6	0	6	0	0	False		2	0.0		2.0	0.3333333333333333
+benchmark	DSG2	CardioQueue	16	4	12	0	0	False	1.0	4	4.0	1.0	4.0	0.3333333333333333
+benchmark	DSG2	logistic_consequence_frequency	16	4	12	0	0	False	1.0	4	4.0	1.0	4.0	0.3333333333333333
+benchmark	DSG2	logistic_gene_consequence_frequency	16	4	12	0	0	False	1.0	4	4.0	1.0	4.0	0.3333333333333333
+benchmark	DSP	CardioQueue	18	2	16	0	0	False	1.0	4	2.0	1.0	4.0	0.25
+benchmark	DSP	logistic_consequence_frequency	18	2	16	0	0	False	1.0	4	2.0	1.0	4.0	0.25
+benchmark	DSP	logistic_gene_consequence_frequency	18	2	16	0	0	False	1.0	4	2.0	1.0	4.0	0.25
+benchmark	FLNC	CardioQueue	19	2	17	0	0	False	0.9411764705882353	4	2.0	1.0	4.0	0.23529411764705882
+benchmark	FLNC	logistic_consequence_frequency	19	2	17	0	0	False	0.9411764705882353	4	2.0	1.0	4.0	0.23529411764705882
+benchmark	FLNC	logistic_gene_consequence_frequency	19	2	17	0	0	False	0.9411764705882353	4	2.0	1.0	4.0	0.23529411764705882
+benchmark	GLA	CardioQueue	10	5	5	0	0	False	1.0	2	2.0	0.4	2.0	0.4
+benchmark	GLA	logistic_consequence_frequency	10	5	5	0	0	False	1.0	2	2.0	0.4	2.0	0.4
+benchmark	GLA	logistic_gene_consequence_frequency	10	5	5	0	0	False	1.0	2	2.0	0.4	2.0	0.4
+benchmark	HCN4	CardioQueue	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	HCN4	logistic_consequence_frequency	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	HCN4	logistic_gene_consequence_frequency	3	0	3	0	0	False		1	0.0		1.0	0.3333333333333333
+benchmark	JUP	CardioQueue	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	JUP	logistic_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	JUP	logistic_gene_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	KCNE1	CardioQueue	7	2	5	0	0	False	0.9	2	1.0	0.5	2.0	0.4
+benchmark	KCNE1	logistic_consequence_frequency	7	2	5	0	0	False	1.0	2	2.0	1.0	2.0	0.4
+benchmark	KCNE1	logistic_gene_consequence_frequency	7	2	5	0	0	False	1.0	2	2.0	1.0	2.0	0.4
+benchmark	KCNE2	CardioQueue	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	KCNE2	logistic_consequence_frequency	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	KCNE2	logistic_gene_consequence_frequency	4	0	4	0	0	False		1	0.0		1.0	0.25
+benchmark	KCNH2	CardioQueue	53	25	28	0	0	True	0.9928571428571429	11	11.0	0.44	11.0	0.39285714285714285
+benchmark	KCNH2	logistic_consequence_frequency	53	25	28	0	0	True	0.875	11	9.285714285714285	0.3714285714285714	11.0	0.39285714285714285
+benchmark	KCNH2	logistic_gene_consequence_frequency	53	25	28	0	0	True	0.8778571428571429	11	9.571428571428571	0.38285714285714284	11.0	0.39285714285714285
+benchmark	KCNJ2	CardioQueue	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	KCNJ2	logistic_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	KCNJ2	logistic_gene_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	KCNQ1	CardioQueue	60	54	6	0	0	False	0.9938271604938271	12	12.0	0.2222222222222222	6.0	1.0
+benchmark	KCNQ1	logistic_consequence_frequency	60	54	6	0	0	False	0.9074074074074074	12	12.0	0.2222222222222222	5.0	0.8333333333333334
+benchmark	KCNQ1	logistic_gene_consequence_frequency	60	54	6	0	0	False	0.9074074074074074	12	12.0	0.2222222222222222	5.0	0.8333333333333334
+benchmark	LAMP2	CardioQueue	7	4	3	0	0	False	1.0	2	2.0	0.5	2.0	0.6666666666666666
+benchmark	LAMP2	logistic_consequence_frequency	7	4	3	0	0	False	1.0	2	2.0	0.5	2.0	0.6666666666666666
+benchmark	LAMP2	logistic_gene_consequence_frequency	7	4	3	0	0	False	1.0	2	2.0	0.5	2.0	0.6666666666666666
+benchmark	LMNA	CardioQueue	17	15	2	0	0	False	0.9666666666666667	4	4.0	0.26666666666666666	2.0	1.0
+benchmark	LMNA	logistic_consequence_frequency	17	15	2	0	0	False	0.5666666666666667	4	3.0	0.2	1.0	0.5
+benchmark	LMNA	logistic_gene_consequence_frequency	17	15	2	0	0	False	0.5666666666666667	4	3.0	0.2	1.0	0.5
+benchmark	MYBPC3	CardioQueue	168	101	67	0	0	True	0.9843357470075366	34	34.0	0.33663366336633666	33.0	0.4925373134328358
+benchmark	MYBPC3	logistic_consequence_frequency	168	101	67	0	0	True	0.9612088074479089	34	34.0	0.33663366336633666	29.0	0.43283582089552236
+benchmark	MYBPC3	logistic_gene_consequence_frequency	168	101	67	0	0	True	0.9541155608098123	34	34.0	0.33663366336633666	29.0	0.43283582089552236
+benchmark	MYH7	CardioQueue	115	91	24	0	0	True	0.989010989010989	23	23.0	0.25274725274725274	21.0	0.875
+benchmark	MYH7	logistic_consequence_frequency	115	91	24	0	0	True	0.9665750915750916	23	23.0	0.25274725274725274	20.0	0.8333333333333334
+benchmark	MYH7	logistic_gene_consequence_frequency	115	91	24	0	0	True	0.9633699633699634	23	23.0	0.25274725274725274	20.0	0.8333333333333334
+benchmark	MYL2	CardioQueue	5	1	4	0	0	False	1.0	1	1.0	1.0	1.0	0.25
+benchmark	MYL2	logistic_consequence_frequency	5	1	4	0	0	False	1.0	1	1.0	1.0	1.0	0.25
+benchmark	MYL2	logistic_gene_consequence_frequency	5	1	4	0	0	False	1.0	1	1.0	1.0	1.0	0.25
+benchmark	MYL3	CardioQueue	7	5	2	0	0	False	0.9	2	2.0	0.4	1.0	0.5
+benchmark	MYL3	logistic_consequence_frequency	7	5	2	0	0	False	0.9	2	2.0	0.4	1.0	0.5
+benchmark	MYL3	logistic_gene_consequence_frequency	7	5	2	0	0	False	0.9	2	2.0	0.4	1.0	0.5
+benchmark	PKP2	CardioQueue	9	2	7	0	0	False	1.0	2	2.0	1.0	2.0	0.2857142857142857
+benchmark	PKP2	logistic_consequence_frequency	9	2	7	0	0	False	1.0	2	2.0	1.0	2.0	0.2857142857142857
+benchmark	PKP2	logistic_gene_consequence_frequency	9	2	7	0	0	False	1.0	2	2.0	1.0	2.0	0.2857142857142857
+benchmark	PLN	CardioQueue	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	PLN	logistic_consequence_frequency	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	PLN	logistic_gene_consequence_frequency	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	PRKAG2	CardioQueue	16	2	14	0	0	False	1.0	4	2.0	1.0	4.0	0.2857142857142857
+benchmark	PRKAG2	logistic_consequence_frequency	16	2	14	0	0	False	1.0	4	2.0	1.0	4.0	0.2857142857142857
+benchmark	PRKAG2	logistic_gene_consequence_frequency	16	2	14	0	0	False	1.0	4	2.0	1.0	4.0	0.2857142857142857
+benchmark	PTPN11	CardioQueue	4	3	1	0	0	False	1.0	1	1.0	0.3333333333333333	1.0	1.0
+benchmark	PTPN11	logistic_consequence_frequency	4	3	1	0	0	False	1.0	1	1.0	0.3333333333333333	1.0	1.0
+benchmark	PTPN11	logistic_gene_consequence_frequency	4	3	1	0	0	False	1.0	1	1.0	0.3333333333333333	1.0	1.0
+benchmark	RAF1	CardioQueue	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	RAF1	logistic_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	RAF1	logistic_gene_consequence_frequency	1	0	1	0	0	False		1	0.0		1.0	1.0
+benchmark	RBM20	CardioQueue	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	RBM20	logistic_consequence_frequency	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	RBM20	logistic_gene_consequence_frequency	1	1	0	0	0	False		1	1.0	1.0	0.0	
+benchmark	RYR2	CardioQueue	48	26	22	0	0	True	0.965034965034965	10	9.0	0.34615384615384615	10.0	0.45454545454545453
+benchmark	RYR2	logistic_consequence_frequency	48	26	22	0	0	True	0.9965034965034965	10	10.0	0.38461538461538464	10.0	0.45454545454545453
+benchmark	RYR2	logistic_gene_consequence_frequency	48	26	22	0	0	True	0.9965034965034965	10	10.0	0.38461538461538464	10.0	0.45454545454545453
+benchmark	SCN1B	CardioQueue	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	SCN1B	logistic_consequence_frequency	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	SCN1B	logistic_gene_consequence_frequency	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	SCN5A	CardioQueue	69	41	28	0	0	True	0.985191637630662	14	14.0	0.34146341463414637	14.0	0.5
+benchmark	SCN5A	logistic_consequence_frequency	69	41	28	0	0	True	0.9381533101045296	14	13.0	0.3170731707317073	14.0	0.5
+benchmark	SCN5A	logistic_gene_consequence_frequency	69	41	28	0	0	True	0.9381533101045296	14	13.0	0.3170731707317073	14.0	0.5
+benchmark	SNTA1	CardioQueue	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	SNTA1	logistic_consequence_frequency	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	SNTA1	logistic_gene_consequence_frequency	2	0	2	0	0	False		1	0.0		1.0	0.5
+benchmark	TMEM43	CardioQueue	3	1	2	0	0	False	0.5	1	0.0	0.0	1.0	0.5
+benchmark	TMEM43	logistic_consequence_frequency	3	1	2	0	0	False	0.5	1	0.0	0.0	1.0	0.5
+benchmark	TMEM43	logistic_gene_consequence_frequency	3	1	2	0	0	False	0.5	1	0.0	0.0	1.0	0.5
+benchmark	TNNI3	CardioQueue	15	9	6	0	0	False	0.9629629629629629	3	3.0	0.3333333333333333	3.0	0.5
+benchmark	TNNI3	logistic_consequence_frequency	15	9	6	0	0	False	0.9444444444444444	3	3.0	0.3333333333333333	3.0	0.5
+benchmark	TNNI3	logistic_gene_consequence_frequency	15	9	6	0	0	False	0.9444444444444444	3	3.0	0.3333333333333333	3.0	0.5
+benchmark	TNNT2	CardioQueue	18	13	5	0	0	False	1.0	4	4.0	0.3076923076923077	4.0	0.8
+benchmark	TNNT2	logistic_consequence_frequency	18	13	5	0	0	False	1.0	4	4.0	0.3076923076923077	4.0	0.8
+benchmark	TNNT2	logistic_gene_consequence_frequency	18	13	5	0	0	False	1.0	4	4.0	0.3076923076923077	4.0	0.8
+benchmark	TPM1	CardioQueue	6	5	1	0	0	False	1.0	2	2.0	0.4	1.0	1.0
+benchmark	TPM1	logistic_consequence_frequency	6	5	1	0	0	False	1.0	2	2.0	0.4	1.0	1.0
+benchmark	TPM1	logistic_gene_consequence_frequency	6	5	1	0	0	False	1.0	2	2.0	0.4	1.0	1.0
+benchmark	TRDN	CardioQueue	3	1	2	0	0	False	1.0	1	1.0	1.0	1.0	0.5
+benchmark	TRDN	logistic_consequence_frequency	3	1	2	0	0	False	1.0	1	1.0	1.0	1.0	0.5
+benchmark	TRDN	logistic_gene_consequence_frequency	3	1	2	0	0	False	1.0	1	1.0	1.0	1.0	0.5

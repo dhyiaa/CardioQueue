@@ -1,0 +1,530 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.gim.2021.10.010\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "34906510",
+        "source": "MED",
+        "pmid": "34906510",
+        "pmcid": "PMC10128874",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10128874"
+          ]
+        },
+        "doi": "10.1016/j.gim.2021.10.010",
+        "title": "Reanalysis of eMERGE phase III sequence variants in 10,500 participants and infrastructure to support the automated return of knowledge updates.",
+        "authorString": "Zouk H, Yu W, Oza A, Hawley M, Vijay Kumar PK, Koch C, Mahanta LM, Harley JB, Jarvik GP, Karlson EW, Leppig KA, Myers MF, Prows CA, Williams MS, Weiss ST, Lebo MS, Rehm HL.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zouk H",
+              "lastName": "Zouk",
+              "firstName": "Hana",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA; Department of Pathology, Massachusetts General Hospital, Harvard Medical School, Boston, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yu W",
+              "lastName": "Yu",
+              "firstName": "Wanfeng",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Oza A",
+              "lastName": "Oza",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hawley M",
+              "lastName": "Hawley",
+              "firstName": "Megan",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vijay Kumar PK",
+              "lastName": "Vijay Kumar",
+              "firstName": "Prathik K",
+              "initials": "PK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Koch C",
+              "lastName": "Koch",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mahanta LM",
+              "lastName": "Mahanta",
+              "firstName": "Lisa M",
+              "initials": "LM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Harley JB",
+              "lastName": "Harley",
+              "firstName": "John B",
+              "initials": "JB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH; University of Cincinnati College of Medicine, Cincinnati, OH; US Department of Veteran Affairs Medical Center, Cincinnati, OH."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jarvik GP",
+              "lastName": "Jarvik",
+              "firstName": "Gail P",
+              "initials": "GP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6710-8708"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Medicine (Medical Genetics) and Genome Sciences, University of Washington School of Medicine, Seattle, WA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Karlson EW",
+              "lastName": "Karlson",
+              "firstName": "Elizabeth W",
+              "initials": "EW",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Brigham and Women's Hospital, Harvard Medical School, Boston, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Leppig KA",
+              "lastName": "Leppig",
+              "firstName": "Kathleen A",
+              "initials": "KA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genetic Services, Kaiser Permanente of Washington, Seattle, WA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Myers MF",
+              "lastName": "Myers",
+              "firstName": "Melanie F",
+              "initials": "MF",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6845-5226"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH; University of Cincinnati College of Medicine, Cincinnati, OH."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Prows CA",
+              "lastName": "Prows",
+              "firstName": "Cynthia A",
+              "initials": "CA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Cincinnati Children's Hospital Medical Center, Cincinnati, OH."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Williams MS",
+              "lastName": "Williams",
+              "firstName": "Marc S",
+              "initials": "MS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Genomic Medicine Institute, Geisinger, Danville, PA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Weiss ST",
+              "lastName": "Weiss",
+              "firstName": "Scott T",
+              "initials": "ST",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Brigham and Women's Hospital, Harvard Medical School, Boston, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lebo MS",
+              "lastName": "Lebo",
+              "firstName": "Matthew S",
+              "initials": "MS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9733-5207"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA; Brigham and Women's Hospital, Harvard Medical School, Boston, MA; Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rehm HL",
+              "lastName": "Rehm",
+              "firstName": "Heidi L",
+              "initials": "HL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA; Department of Pathology, Massachusetts General Hospital, Harvard Medical School, Boston, MA; Brigham and Women's Hospital, Harvard Medical School, Boston, MA; Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA; Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA. Electronic address: hrehm@mgh.harvard.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6710-8708"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6845-5226"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9733-5207"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "24",
+          "journalIssueId": 3299191,
+          "dateOfPublication": "2022 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Genet Med",
+            "title": "Genetics in medicine : official journal of the American College of Medical Genetics",
+            "essn": "1530-0366",
+            "issn": "1098-3600",
+            "nlmid": "9815831",
+            "isoabbreviation": "Genet Med"
+          },
+          "printPublicationDate": "2022-02-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "454-462",
+        "abstractText": "<h4>Purpose</h4>The clinical genomics knowledgebase is dynamic with variant classifications changing as newly identified cases, additional population data, and other evidence become available. This is a challenge for the clinical laboratory because of limited resource availability for variant reassessment.<h4>Methods</h4>Throughout the Electronic Medical Records and Genomics phase III program, clinical sites associated with the Mass General Brigham/Broad sequencing center received automated, real-time notifications when reported variants were reclassified. In this study, we summarized the nature of these reclassifications and described the proactive reassessment framework we used for the Electronic Medical Records and Genomics program data set to identify variants most likely to undergo reclassification.<h4>Results</h4>Reanalysis of 1855 variants led to the reclassification of 2% (n = 45) of variants, affecting 0.6% (n = 67) of participants. Of these reclassifications, 78% (n = 35) were high-impact changes affecting reportability, with 8 variants downgraded from likely pathogenic/pathogenic to variants of uncertain significance (VUS) and 27 variants upgraded from VUS to likely pathogenic/pathogenic. Most upgraded variants (67%) were initially classified as VUS-Favor Pathogenic, highlighting the benefit of VUS subcategorization. The most common reason for reclassification was new published case data and/or functional evidence.<h4>Conclusion</h4>Our results highlight the importance of periodic sequence variant reevaluation and the need for automated approaches to advance routine implementation of variant reevaluations in clinical practice.",
+        "affiliation": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine, Cambridge, MA; Department of Pathology, Massachusetts General Hospital, Harvard Medical School, Boston, MA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008679",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008685",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008666",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008701",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008657",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cincinnati Children&amp;apos;s Hospital Medical Center",
+              "grantId": "U01HG008679",
+              "orderIn": 0
+            },
+            {
+              "agency": "Vanderbilt University Medical Center",
+              "grantId": "2015P000929",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008666",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008676",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG008701",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008657",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008676",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008679",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01HG008685",
+              "orderIn": 0
+            },
+            {
+              "agency": "Cincinnati Children&amp;apos;s Hospital Medical Center",
+              "grantId": "U01HG008701",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genomics"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Emerge",
+            "Variant Reclassification",
+            "Automated Variant Reclassification Alerts",
+            "Variant Reassessment Framework"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.gim.2021.10.010"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10128874"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10128874?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.gim.2021.10.010"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 19,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS1878467",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "dbgap",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2022-03-23",
+        "dateOfCreation": "2021-12-15",
+        "dateOfRevision": "2023-04-26",
+        "electronicPublicationDate": "2021-11-30",
+        "firstPublicationDate": "2021-11-30",
+        "firstIndexDate": "2021-12-24",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1002/humu.22768\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "25684150",
+        "source": "MED",
+        "pmid": "25684150",
+        "pmcid": "PMC4409520",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC4409520"
+          ]
+        },
+        "doi": "10.1002/humu.22768",
+        "title": "The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity.",
+        "authorString": "Grimm DG, Azencott CA, Aicheler F, Gieraths U, MacArthur DG, Samocha KE, Cooper DN, Stenson PD, Daly MJ, Smoller JW, Duncan LE, Borgwardt KM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Grimm DG",
+              "lastName": "Grimm",
+              "firstName": "Dominik G",
+              "initials": "DG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2085-4591"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Machine Learning and Computational Biology Research Group, Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology, Tübingen, Germany; Zentrum für Bioinformatik, Eberhard Karls Universität Tübingen, Tübingen, Germany; Department for Biosystems Science and Engineering, ETH Zürich, Basel, Switzerland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Azencott CA",
+              "lastName": "Azencott",
+              "firstName": "Chloé-Agathe",
+              "initials": "CA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1003-301X"
+              }
+            },
+            {
+              "fullName": "Aicheler F",
+              "lastName": "Aicheler",
+              "firstName": "Fabian",
+              "initials": "F"
+            },
+            {
+              "fullName": "Gieraths U",
+              "lastName": "Gieraths",
+              "firstName": "Udo",
+              "initials": "U",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0007-7623-9463"
+              }
+            },
+            {
+              "fullName": "MacArthur DG",
+              "lastName": "MacArthur",
+              "firstName": "Daniel G",
+              "initials": "DG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5771-2290"
+              }
+            },
+            {
+              "fullName": "Samocha KE",
+              "lastName": "Samocha",
+              "firstName": "Kaitlin E",
+              "initials": "KE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1704-3352"
+              }
+            },
+            {
+              "fullName": "Cooper DN",
+              "lastName": "Cooper",
+              "firstName": "David N",
+              "initials": "DN",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8943-8484"
+              }
+            },
+            {
+              "fullName": "Stenson PD",
+              "lastName": "Stenson",
+              "firstName": "Peter D",
+              "initials": "PD"
+            },
+            {
+              "fullName": "Daly MJ",
+              "lastName": "Daly",
+              "firstName": "Mark J",
+              "initials": "MJ"
+            },
+            {
+              "fullName": "Smoller JW",
+              "lastName": "Smoller",
+              "firstName": "Jordan W",
+              "initials": "JW"
+            },
+            {
+              "fullName": "Duncan LE",
+              "lastName": "Duncan",
+              "firstName": "Laramie E",
+              "initials": "LE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1131-661X"
+              }
+            },
+            {
+              "fullName": "Borgwardt KM",
+              "lastName": "Borgwardt",
+              "firstName": "Karsten M",
+              "initials": "KM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7221-2393"
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7221-2393"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1704-3352"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5771-2290"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8943-8484"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1003-301X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1131-661X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2085-4591"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0007-7623-9463"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "5",
+          "volume": "36",
+          "journalIssueId": 2277093,
+          "dateOfPublication": "2015 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2015,
+          "journal": {
+            "medlineAbbreviation": "Hum Mutat",
+            "title": "Human mutation",
+            "essn": "1098-1004",
+            "issn": "1059-7794",
+            "isoabbreviation": "Hum Mutat",
+            "nlmid": "9215429"
+          },
+          "printPublicationDate": "2015-05-01"
+        },
+        "pubYear": "2015",
+        "pageInfo": "513-523",
+        "abstractText": "Prioritizing missense variants for further experimental investigation is a key challenge in current sequencing studies for exploring complex and Mendelian diseases. A large number of in silico tools have been employed for the task of pathogenicity prediction, including PolyPhen-2, SIFT, FatHMM, MutationTaster-2, MutationAssessor, Combined Annotation Dependent Depletion, LRT, phyloP, and GERP++, as well as optimized methods of combining tool scores, such as Condel and Logit. Due to the wealth of these methods, an important practical question to answer is which of these tools generalize best, that is, correctly predict the pathogenic character of new variants. We here demonstrate in a study of 10 tools on five datasets that such a comparative evaluation of these tools is hindered by two types of circularity: they arise due to (1) the same variants or (2) different variants from the same protein occurring both in the datasets used for training and for evaluation of these tools, which may lead to overly optimistic results. We show that comparative evaluations of predictors that do not address these types of circularity may erroneously conclude that circularity confounded tools are most accurate among all tools, and may even outperform optimized combinations of tools.",
+        "affiliation": "Machine Learning and Computational Biology Research Group, Max Planck Institute for Intelligent Systems and Max Planck Institute for Developmental Biology, Tübingen, Germany; Zentrum für Bioinformatik, Eberhard Karls Universität Tübingen, Tübingen, Germany; Department for Biosystems Science and Engineering, ETH Zürich, Basel, Switzerland.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Alfried Krupp von Bohlen und Halbach-Stiftung",
+              "grantId": "Karsten Borgwardt",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Mental Health",
+              "grantId": "K24MH094614",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "K24 MH094614",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "K24MH094614",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reproducibility of Results"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Computational Biology",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Mutation, Missense"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Internet"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Web Browser"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Datasets as Topic"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Exome Sequencing",
+            "Pathogenicity Prediction Tools"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/humu.22768"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4409520"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4409520?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 342,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS665490",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2016-01-12",
+        "dateOfCreation": "2015-02-17",
+        "dateOfRevision": "2018-11-13",
+        "electronicPublicationDate": "2015-03-26",
+        "firstPublicationDate": "2015-03-26",
+        "firstIndexDate": "2015-02-17",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

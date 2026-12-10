@@ -1,0 +1,934 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.ajhg.2016.08.016\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "27666373",
+        "source": "MED",
+        "pmid": "27666373",
+        "pmcid": "PMC5065685",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5065685"
+          ]
+        },
+        "doi": "10.1016/j.ajhg.2016.08.016",
+        "title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants.",
+        "authorString": "Ioannidis NM, Rothstein JH, Pejaver V, Middha S, McDonnell SK, Baheti S, Musolf A, Li Q, Holzinger E, Karyadi D, Cannon-Albright LA, Teerlink CC, Stanford JL, Isaacs WB, Xu J, Cooney KA, Lange EM, Schleutker J, Carpten JD, Powell IJ, Cussenot O, Cancel-Tassin G, Giles GG, MacInnis RJ, Maier C, Hsieh CL, Wiklund F, Catalona WJ, Foulkes WD, Mandal D, Eeles RA, Kote-Jarai Z, Bustamante CD, Schaid DJ, Hastie T, Ostrander EA, Bailey-Wilson JE, Radivojac P, Thibodeau SN, Whittemore AS, Sieh W.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ioannidis NM",
+              "lastName": "Ioannidis",
+              "firstName": "Nilah M",
+              "initials": "NM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9628-8229"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Stanford University, Stanford, CA 94305, USA; Department of Health Research and Policy, Stanford University, Stanford, CA 94305, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rothstein JH",
+              "lastName": "Rothstein",
+              "firstName": "Joseph H",
+              "initials": "JH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Research and Policy, Stanford University, Stanford, CA 94305, USA; Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Population Health Science and Policy, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pejaver V",
+              "lastName": "Pejaver",
+              "firstName": "Vikas",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Informatics, Indiana University, Bloomington, IN 47405, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Middha S",
+              "lastName": "Middha",
+              "firstName": "Sumit",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4135-6268"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Memorial Sloan Kettering Cancer Center, New York, NY 10065, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McDonnell SK",
+              "lastName": "McDonnell",
+              "firstName": "Shannon K",
+              "initials": "SK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6201-369X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Sciences Research, Mayo Clinic, Rochester, MN 55905, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Baheti S",
+              "lastName": "Baheti",
+              "firstName": "Saurabh",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Sciences Research, Mayo Clinic, Rochester, MN 55905, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Musolf A",
+              "lastName": "Musolf",
+              "firstName": "Anthony",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Computational and Statistical Genomics Branch, National Human Genome Research Institute, Baltimore, MD 21224, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li Q",
+              "lastName": "Li",
+              "firstName": "Qing",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Computational and Statistical Genomics Branch, National Human Genome Research Institute, Baltimore, MD 21224, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Holzinger E",
+              "lastName": "Holzinger",
+              "firstName": "Emily",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Computational and Statistical Genomics Branch, National Human Genome Research Institute, Baltimore, MD 21224, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Karyadi D",
+              "lastName": "Karyadi",
+              "firstName": "Danielle",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4164-5625"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Genetics and Comparative Genomics Branch, National Human Genome Research Institute, Bethesda, MD 20892, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cannon-Albright LA",
+              "lastName": "Cannon-Albright",
+              "firstName": "Lisa A",
+              "initials": "LA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine, University of Utah School of Medicine, Salt Lake City, UT 84108, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Teerlink CC",
+              "lastName": "Teerlink",
+              "firstName": "Craig C",
+              "initials": "CC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine, University of Utah School of Medicine, Salt Lake City, UT 84108, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Stanford JL",
+              "lastName": "Stanford",
+              "firstName": "Janet L",
+              "initials": "JL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Public Health Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA 98109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Isaacs WB",
+              "lastName": "Isaacs",
+              "firstName": "William B",
+              "initials": "WB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Brady Urological Institute, Sidney Kimmel Comprehensive Cancer Center, Johns Hopkins University School of Medicine, Baltimore, MD 21287, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Xu J",
+              "lastName": "Xu",
+              "firstName": "Jianfeng",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "NorthShore University HealthSystem Research Institute, Evanston, IL 60201, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cooney KA",
+              "lastName": "Cooney",
+              "firstName": "Kathleen A",
+              "initials": "KA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3831-6943"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine, University of Utah School of Medicine, Salt Lake City, UT 84108, USA; Departments of Internal Medicine and Urology, University of Michigan Medical School, Ann Arbor, MI 48109, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lange EM",
+              "lastName": "Lange",
+              "firstName": "Ethan M",
+              "initials": "EM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, NC 27599, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schleutker J",
+              "lastName": "Schleutker",
+              "firstName": "Johanna",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1863-0305"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Biochemistry and Genetics, University of Turku, Turku 20014, Finland; Department of Medical Genetics, Tyks Microbiology and Genetics, Turku University Hospital, Turku 20520, Finland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Carpten JD",
+              "lastName": "Carpten",
+              "firstName": "John D",
+              "initials": "JD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Integrated Cancer Genomics Division, Translational Genomics Research Institute, Phoenix, AZ 85004, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Powell IJ",
+              "lastName": "Powell",
+              "firstName": "Isaac J",
+              "initials": "IJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Urology, Wayne State University, Detroit, MI 48201, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cussenot O",
+              "lastName": "Cussenot",
+              "firstName": "Olivier",
+              "initials": "O",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9912-0533"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre de Recherche sur les Pathologies Prostatiques et Urologiques, Universite Paris, Paris, 75013, France."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cancel-Tassin G",
+              "lastName": "Cancel-Tassin",
+              "firstName": "Geraldine",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9583-6382"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre de Recherche sur les Pathologies Prostatiques et Urologiques, Universite Paris, Paris, 75013, France."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Giles GG",
+              "lastName": "Giles",
+              "firstName": "Graham G",
+              "initials": "GG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Epidemiology Centre, Cancer Council Victoria, Melbourne, VIC 3004, Australia; Centre for Epidemiology and Biostatistics, University of Melbourne, Melbourne, VIC 3010, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "MacInnis RJ",
+              "lastName": "MacInnis",
+              "firstName": "Robert J",
+              "initials": "RJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1627-5047"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Epidemiology Centre, Cancer Council Victoria, Melbourne, VIC 3004, Australia; Centre for Epidemiology and Biostatistics, University of Melbourne, Melbourne, VIC 3010, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maier C",
+              "lastName": "Maier",
+              "firstName": "Christiane",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Human Genetics, University Hospital of Ulm, Ulm 89075, Germany; Department of Urology, University Hospital of Ulm, Ulm 89075, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hsieh CL",
+              "lastName": "Hsieh",
+              "firstName": "Chih-Lin",
+              "initials": "CL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2082-5053"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Urology, University of Southern California, Los Angeles, CA 90033, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wiklund F",
+              "lastName": "Wiklund",
+              "firstName": "Fredrik",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Epidemiology and Biostatistics, Karolinska Institutet, Stockholm 171 77, Sweden."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Catalona WJ",
+              "lastName": "Catalona",
+              "firstName": "William J",
+              "initials": "WJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Urology, Northwestern University Feinberg School of Medicine, Chicago, IL 60611, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Foulkes WD",
+              "lastName": "Foulkes",
+              "firstName": "William D",
+              "initials": "WD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Oncology and Human Genetics, Montreal General Hospital, Montreal, QC H3G 1A4, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mandal D",
+              "lastName": "Mandal",
+              "firstName": "Diptasri",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Louisiana State University Health Sciences Center, New Orleans, LA 70112, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Eeles RA",
+              "lastName": "Eeles",
+              "firstName": "Rosalind A",
+              "initials": "RA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3698-6241"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics and Epidemiology, Institute of Cancer Research, London SM2 5NG, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kote-Jarai Z",
+              "lastName": "Kote-Jarai",
+              "firstName": "Zsofia",
+              "initials": "Z",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6329-5155"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics and Epidemiology, Institute of Cancer Research, London SM2 5NG, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bustamante CD",
+              "lastName": "Bustamante",
+              "firstName": "Carlos D",
+              "initials": "CD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4187-7920"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Stanford University, Stanford, CA 94305, USA; Department of Biomedical Data Science, Stanford University, Stanford, CA 94305, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schaid DJ",
+              "lastName": "Schaid",
+              "firstName": "Daniel J",
+              "initials": "DJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Sciences Research, Mayo Clinic, Rochester, MN 55905, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hastie T",
+              "lastName": "Hastie",
+              "firstName": "Trevor",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0164-3142"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biomedical Data Science, Stanford University, Stanford, CA 94305, USA; Department of Statistics, Stanford University, Stanford, CA 94305, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ostrander EA",
+              "lastName": "Ostrander",
+              "firstName": "Elaine A",
+              "initials": "EA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6075-9738"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cancer Genetics and Comparative Genomics Branch, National Human Genome Research Institute, Bethesda, MD 20892, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bailey-Wilson JE",
+              "lastName": "Bailey-Wilson",
+              "firstName": "Joan E",
+              "initials": "JE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9153-2920"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Computational and Statistical Genomics Branch, National Human Genome Research Institute, Baltimore, MD 21224, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Radivojac P",
+              "lastName": "Radivojac",
+              "firstName": "Predrag",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Computer Science and Informatics, Indiana University, Bloomington, IN 47405, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thibodeau SN",
+              "lastName": "Thibodeau",
+              "firstName": "Stephen N",
+              "initials": "SN",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Laboratory Medicine and Pathology, Mayo Clinic, Rochester, MN 55905, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Whittemore AS",
+              "lastName": "Whittemore",
+              "firstName": "Alice S",
+              "initials": "AS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Research and Policy, Stanford University, Stanford, CA 94305, USA; Department of Biomedical Data Science, Stanford University, Stanford, CA 94305, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sieh W",
+              "lastName": "Sieh",
+              "firstName": "Weiva",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0085-1190"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Health Research and Policy, Stanford University, Stanford, CA 94305, USA; Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Population Health Science and Policy, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA. Electronic address: weiva.sieh@mssm.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6075-9738"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6201-369X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9628-8229"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0164-3142"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0654-387X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1627-5047"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1863-0305"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3698-6241"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4187-7920"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6329-5155"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9153-2920"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9583-6382"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9912-0533"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0085-1190"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2082-5053"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3831-6943"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4135-6268"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4164-5625"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "99",
+          "journalIssueId": 2460219,
+          "dateOfPublication": "2016 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2016,
+          "journal": {
+            "medlineAbbreviation": "Am J Hum Genet",
+            "title": "American journal of human genetics",
+            "essn": "1537-6605",
+            "issn": "0002-9297",
+            "isoabbreviation": "Am J Hum Genet",
+            "nlmid": "0370475"
+          },
+          "printPublicationDate": "2016-10-01"
+        },
+        "pubYear": "2016",
+        "pageInfo": "877-885",
+        "abstractText": "The vast majority of coding variants are rare, and assessment of the contribution of rare variants to complex traits is hampered by low statistical power and limited functional data. Improved methods for predicting the pathogenicity of rare coding variants are needed to facilitate the discovery of disease variants from exome sequencing studies. We developed REVEL (rare exome variant ensemble learner), an ensemble method for predicting the pathogenicity of missense variants on the basis of individual tools: MutPred, FATHMM, VEST, PolyPhen, SIFT, PROVEAN, MutationAssessor, MutationTaster, LRT, GERP, SiPhy, phyloP, and phastCons. REVEL was trained with recently discovered pathogenic and rare neutral missense variants, excluding those previously used to train its constituent tools. When applied to two independent test sets, REVEL had the best overall performance (p < 10<sup>-12</sup>) as compared to any individual tool and seven ensemble methods: MetaSVM, MetaLR, KGGSeq, Condel, CADD, DANN, and Eigen. Importantly, REVEL also had the best performance for distinguishing pathogenic from rare neutral variants with allele frequencies <0.5%. The area under the receiver operating characteristic curve (AUC) for REVEL was 0.046-0.182 higher in an independent test set of 935 recent SwissVar disease variants and 123,935 putatively neutral exome sequencing variants and 0.027-0.143 higher in an independent test set of 1,953 pathogenic and 2,406 benign variants recently reported in ClinVar than the AUCs for other ensemble methods. We provide pre-computed REVEL scores for all possible human missense variants to facilitate the identification of pathogenic variants in the sea of rare variants discovered as sequencing studies expand in scale.",
+        "affiliation": "Department of Genetics, Stanford University, Stanford, CA 94305, USA; Department of Health Research and Policy, Stanford University, Stanford, CA 94305, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "K07 CA143047",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA094069",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "F32 HG008330",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "P50 CA180995",
+              "orderIn": 0
+            },
+            {
+              "agency": "NLM NIH HHS",
+              "acronym": "LM",
+              "grantId": "R01 LM009722",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute for Health Research (NIHR)",
+              "grantId": "NF-SI-0510-10096",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "P30 CA060553",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "R01 MH105524",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "U01 CA089600",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Area Under Curve"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "ROC Curve"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "DNA Mutational Analysis"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Frequency"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mutation, Missense",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.ajhg.2016.08.016"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5065685"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5065685?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.ajhg.2016.08.016"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2736,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2017-05-24",
+        "dateOfCreation": "2016-09-27",
+        "dateOfRevision": "2022-04-08",
+        "electronicPublicationDate": "2016-09-22",
+        "firstPublicationDate": "2016-09-22",
+        "firstIndexDate": "2016-09-27",
+        "fullTextReceivedDate": "2020-07-11",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

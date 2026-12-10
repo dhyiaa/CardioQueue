@@ -1,0 +1,652 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        27
+      ]
+    ],
+    "date-time": "2026-05-27T16:11:14Z",
+    "timestamp": 1779898274001,
+    "version": "3.53.1"
+  },
+  "reference-count": 24,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            12
+          ]
+        ],
+        "date-time": "2026-05-12T00:00:00Z",
+        "timestamp": 1778544000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 131,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100012948",
+      "name": "Ministry of Higher Education, Research and Innovation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "MoH/CSR/23/26793"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "MoH/CSR/23/26793"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100012948",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        7
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Motivation</jats:title>\n                    <jats:p>CardioVar is a machine learning framework developed to predict the pathogenicity of cardiomyopathy-associated genetic variants, providing a rapid and disease-focused classification score to support variant interpretation in cardiogenetic workflows.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>This approach supports variant interpretation within cardiac-related genes and may complement existing pan-disease models within a cardiomyopathy-specific context. In prospective case study settings, CardioVar demonstrated an 85% concordance with conventional tertiary analysis results.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Availability and implementation</jats:title>\n                    <jats:p>https://github.com/nibrasissa/CardioVar</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1093/bioadv/vbag135",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        10
+      ]
+    ],
+    "date-time": "2026-05-10T11:31:14Z",
+    "timestamp": 1778412674000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": "CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants",
+  "prefix": "10.1093",
+  "volume": "6",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0003-0328-2883",
+      "authenticated-orcid": false,
+      "given": "Nabras",
+      "family": "Al-Mahrami",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Oman College of Health Sciences Medical Laboratory Sciences Program, , Muscat, PO 112 ,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Aaisha",
+      "family": "Albalushi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fahad",
+      "family": "Al Hattali",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mashael",
+      "family": "Al Balushi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bushra",
+      "family": "Al Shamsi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Musallam",
+      "family": "Al-Oraimi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tuqa",
+      "family": "Al Lawati",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Heart Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohamed",
+      "family": "Al-Rawahi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Heart Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nadia",
+      "family": "Alhashmi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ahmed",
+      "family": "Al-Amri",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Royal Hospital National Genetic Center, , Muscat, PO 111,",
+          "place": [
+            "Oman"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "286",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        12
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2026052711462965800_vbag135-B1",
+      "doi-asserted-by": "crossref",
+      "first-page": "504",
+      "DOI": "10.3390/cells13060504",
+      "article-title": "Implementing whole genome sequencing (WGS) in clinical practice: advantages, challenges, and future perspectives",
+      "volume": "13",
+      "author": "Brlek",
+      "year": "2024",
+      "journal-title": "Cells"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B2",
+      "doi-asserted-by": "publisher",
+      "first-page": "170",
+      "DOI": "10.1186/s12920-020-00818-6",
+      "article-title": "Comparative assessments of indel annotations in healthy and cancer genomes with next-generation sequencing data",
+      "volume": "13",
+      "author": "Chen",
+      "year": "2020",
+      "journal-title": "BMC Med Genomics"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B3",
+      "doi-asserted-by": "crossref",
+      "first-page": "7722",
+      "DOI": "10.3390/ijms22147722",
+      "article-title": "Cardiomyopathies: an overview",
+      "volume": "22",
+      "author": "Ciarambino",
+      "year": "2021",
+      "journal-title": "Int J Mol Sci"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B4",
+      "doi-asserted-by": "publisher",
+      "first-page": "225",
+      "DOI": "10.1186/s13059-017-1353-5",
+      "article-title": "Evaluation of in silico algorithms for use with ACMG/AMP clinical variant interpretation guidelines",
+      "volume": "18",
+      "author": "Ghosh",
+      "year": "2017",
+      "journal-title": "Genome Biol"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B5",
+      "first-page": "2211",
+      "article-title": "Multiple kernel learning algorithms",
+      "volume": "12",
+      "author": "Gönen",
+      "year": "2011",
+      "journal-title": "J Mach Learn Res"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B6",
+      "doi-asserted-by": "crossref",
+      "first-page": "877",
+      "DOI": "10.1016/j.ajhg.2016.08.016",
+      "article-title": "REVEL: an ensemble method for predicting the pathogenicity of rare missense variants",
+      "volume": "99",
+      "author": "Ioannidis",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B7",
+      "doi-asserted-by": "crossref",
+      "first-page": "36280",
+      "DOI": "10.31083/RCM36280",
+      "article-title": "Classification, diagnosis, and prognosis of cardiomyopathy: a comprehensive narrative review",
+      "volume": "26",
+      "author": "Jin",
+      "year": "2025",
+      "journal-title": "Rev Cardiovasc Med"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B8",
+      "doi-asserted-by": "crossref",
+      "first-page": "100952",
+      "DOI": "10.1016/j.jacadv.2024.100952",
+      "article-title": "Etiology and phenotypes of cardiomyopathy in Southern Africa: the IMHOTEP multicenter pilot study",
+      "volume": "3",
+      "author": "Kraus",
+      "year": "2024",
+      "journal-title": "JACC Adv"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B9",
+      "doi-asserted-by": "publisher",
+      "first-page": "1079",
+      "DOI": "10.1002/humu.24011",
+      "article-title": "LEAP: using machine learning to support variant classification in a clinical setting",
+      "volume": "41",
+      "author": "Lai",
+      "year": "2020",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B10",
+      "doi-asserted-by": "publisher",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "article-title": "ClinVar: improving access to variant interpretations and supporting evidence",
+      "volume": "46",
+      "author": "Landrum",
+      "year": "2018",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B11",
+      "doi-asserted-by": "crossref",
+      "first-page": "34",
+      "DOI": "10.1186/s12881-015-0176-z",
+      "article-title": "Assessment of the predictive accuracy of five in silico prediction tools, alone or in combination, and two metaservers to classify long QT syndrome gene mutations",
+      "volume": "16",
+      "author": "Leong",
+      "year": "2015",
+      "journal-title": "BMC Med Genet"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B12",
+      "doi-asserted-by": "publisher",
+      "first-page": "321",
+      "DOI": "10.1038/nrg3920.Machine",
+      "article-title": "Machine learning in genetics and genomics",
+      "volume": "16",
+      "author": "Libbrecht",
+      "year": "2015",
+      "journal-title": "Nat Rev Genet"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B13",
+      "doi-asserted-by": "crossref",
+      "first-page": "1297",
+      "DOI": "10.1101/gr.107524.110",
+      "article-title": "The genome analysis toolkit: a MapReduce framework for analyzing next-generation DNA sequencing data",
+      "volume": "20",
+      "author": "McKenna",
+      "year": "2010",
+      "journal-title": "Genome Res"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B14",
+      "doi-asserted-by": "crossref",
+      "first-page": "7567",
+      "DOI": "10.1038/s41598-021-87171-5",
+      "article-title": "Development of machine learning model for diagnostic disease prediction based on laboratory tests",
+      "volume": "11",
+      "author": "Park",
+      "year": "2021",
+      "journal-title": "Sci Rep"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B15",
+      "doi-asserted-by": "crossref",
+      "first-page": "13509",
+      "DOI": "10.1038/s41598-017-13841-y",
+      "article-title": "Evaluating phenotype-driven approaches for genetic diagnoses from exomes in a clinical setting",
+      "volume": "7",
+      "author": "Pengelly",
+      "year": "2017",
+      "journal-title": "Sci Rep"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B16",
+      "doi-asserted-by": "publisher",
+      "first-page": "20",
+      "DOI": "10.1038/GIM.2015.31",
+      "article-title": "The challenge of comprehensive and consistent sequence variant interpretation between clinical laboratories",
+      "volume": "18",
+      "author": "Pepin",
+      "year": "2016",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B17",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American college of medical genetics and genomics and the association for molecular pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B18",
+      "doi-asserted-by": "publisher",
+      "first-page": "141",
+      "DOI": "10.4137/CIN.S19745",
+      "article-title": "Supervised classification by filter methods and recursive feature elimination predicts risk of radiotherapy-related fatigue in patients with prostate cancer",
+      "volume": "13",
+      "author": "Saligan",
+      "year": "2014",
+      "journal-title": "Cancer Inform"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B19",
+      "doi-asserted-by": "publisher",
+      "first-page": "785",
+      "DOI": "10.1038/s41436-",
+      "article-title": "Variant interpretation is a component of clinical practice among genetic counselors in multiple specialties",
+      "volume": "22",
+      "author": "Wain",
+      "year": "2020",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B20",
+      "doi-asserted-by": "crossref",
+      "first-page": "e164",
+      "DOI": "10.1093/nar/gkq603",
+      "article-title": "ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data",
+      "volume": "38",
+      "author": "Wang",
+      "year": "2010",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B21",
+      "doi-asserted-by": "crossref",
+      "first-page": "1246",
+      "DOI": "10.1038/gim.2017.258",
+      "article-title": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+      "volume": "20",
+      "author": "Whiffin",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B22",
+      "first-page": "1",
+      "volume-title": "Ethics and Governance of Artificial Intelligence for Health: WHO Guidance: Executive Summary",
+      "author": "World Health Organization",
+      "year": "2021"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B23",
+      "doi-asserted-by": "crossref",
+      "first-page": "9468",
+      "DOI": "10.1038/s41598-023-36322-x",
+      "article-title": "Fuzzy random evaluation of creep model of frozen soft soil in metro tunnel construction using artificial ground freezing technique",
+      "volume": "13",
+      "author": "Yao",
+      "year": "2023",
+      "journal-title": "Sci Rep"
+    },
+    {
+      "key": "2026052711462965800_vbag135-B24",
+      "doi-asserted-by": "crossref",
+      "first-page": "109661",
+      "DOI": "10.1016/j.compbiomed.2025.109661",
+      "article-title": "Integrating genetics, metabolites, and clinical characteristics in predicting cardiometabolic health outcomes using machine learning algorithms – a systematic review",
+      "volume": "186",
+      "author": "Zhu",
+      "year": "2025",
+      "journal-title": "Comput Biol Med"
+    }
+  ],
+  "container-title": "Bioinformatics Advances",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://academic.oup.com/bioinformaticsadvances/advance-article-pdf/doi/10.1093/bioadv/vbag135/68273033/vbag135.pdf",
+      "content-type": "application/pdf",
+      "content-version": "am",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://academic.oup.com/bioinformaticsadvances/article-pdf/6/1/vbag135/68273033/vbag135.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://academic.oup.com/bioinformaticsadvances/article-pdf/6/1/vbag135/68273033/vbag135.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        27
+      ]
+    ],
+    "date-time": "2026-05-27T15:46:33Z",
+    "timestamp": 1779896793000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://academic.oup.com/bioinformaticsadvances/article/doi/10.1093/bioadv/vbag135/8676462"
+    }
+  },
+  "subtitle": [],
+  "editor": [
+    {
+      "given": "Michael",
+      "family": "DeGiorgio",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "editor"
+        }
+      ]
+    }
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "references-count": 24,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1093/bioadv/vbag135",
+  "relation": {},
+  "ISSN": [
+    "2635-0041"
+  ],
+  "subject": [],
+  "published-other": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "article-number": "vbag135"
+}

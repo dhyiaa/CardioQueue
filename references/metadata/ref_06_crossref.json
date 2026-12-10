@@ -1,0 +1,756 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        9
+      ]
+    ],
+    "date-time": "2026-11-09T22:21:05Z",
+    "timestamp": 1794262865248,
+    "version": "4.9.0"
+  },
+  "reference-count": 40,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "5",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2024-05-01T00:00:00Z",
+        "timestamp": 1714521600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100010434",
+      "name": "'la Caixa' Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "LCF/PR/GN16/50290001"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "LCF/PR/GN16/50290001"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010434",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100010434",
+      "name": "'la Caixa' Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "LCF/PR/GN19/50320002"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "LCF/PR/GN19/50320002"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010434",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "www.plosone.org"
+    ],
+    "crossmark-restriction": false
+  },
+  "abstract": "<jats:p>Inherited cardiovascular diseases are rare diseases that are difficult to diagnose by non-expert professionals. Genetic analyses play a key role in the diagnosis of these diseases, in which the identification of a pathogenic genetic variant is often a diagnostic criterion. Therefore, genetic variant classification and routine reinterpretation as data become available represent one of the main challenges associated with genetic analyses. Using the genetic variants identified in an inherited cardiovascular diseases unit during a 10-year period, the objectives of this study were: 1) to evaluate the impact of genetic variant reinterpretation, 2) to compare the reclassification rates between different cohorts of cardiac channelopathies and cardiomyopathies, and 3) to establish the most appropriate periodicity for genetic variant reinterpretation. All the evaluated cohorts (full cohort of inherited cardiovascular diseases, cardiomyopathies, cardiac channelopathies, hypertrophic cardiomyopathy, dilated cardiomyopathy, arrhythmogenic cardiomyopathy, Brugada syndrome, long QT syndrome and catecholaminergic polymorphic ventricular tachycardia) showed reclassification rates above 25%, showing even higher reclassification rates when there is definitive evidence of the association between the gene and the disease in the cardiac channelopathies. Evaluation of genetic variant reclassification rates based on the year of the initial classification showed that the most appropriate frequency for the reinterpretation would be 2 years, with the possibility of a more frequent reinterpretation if deemed convenient. To keep genetic variant classifications up to date, genetic counsellors play a critical role in the reinterpretation process, providing clinical evidence that genetic diagnostic laboratories often do not have at their disposal and communicating changes in classification and the potential implications of these reclassifications to patients and relatives.</jats:p>",
+  "DOI": "10.1371/journal.pone.0297914",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        1
+      ]
+    ],
+    "date-time": "2024-05-01T17:25:52Z",
+    "timestamp": 1714584352000
+  },
+  "page": "e0297914",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 11,
+  "title": "The importance of variant reinterpretation in inherited cardiovascular diseases: Establishing the optimal timeframe",
+  "prefix": "10.1371",
+  "volume": "19",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3179-8372",
+      "authenticated-orcid": true,
+      "given": "Anna",
+      "family": "Fernandez-Falgueras",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Monica",
+      "family": "Coll",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anna",
+      "family": "Iglesias",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Coloma",
+      "family": "Tiron",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Oscar",
+      "family": "Campuzano",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6607-3032",
+      "authenticated-orcid": true,
+      "given": "Ramon",
+      "family": "Brugada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "340",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        1
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "issue": "14",
+      "key": "pone.0297914.ref001",
+      "doi-asserted-by": "crossref",
+      "first-page": "e91",
+      "DOI": "10.1016/j.jacc.2017.10.054",
+      "article-title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society",
+      "volume": "72",
+      "author": "SM Al-Khatib",
+      "year": "2018",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "pone.0297914.ref002",
+      "article-title": "European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the state of genetic testing for cardiac diseases.",
+      "author": "AAM Wilde",
+      "year": "2022",
+      "journal-title": "Europace"
+    },
+    {
+      "issue": "3",
+      "key": "pone.0297914.ref003",
+      "first-page": "300",
+      "article-title": "Plan of Action for Inherited Cardiovascular Diseases: Synthesis of Recommendations and Action Algorithms.",
+      "volume": "69",
+      "author": "R Barriales-Villa",
+      "year": "2016",
+      "journal-title": "Rev Esp Cardiol (Engl Ed)."
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref004",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1002/(SICI)1098-1004(1998)12:1<1::AID-HUMU1>3.0.CO;2-M",
+      "article-title": "Proof of \"disease causing\" mutation.",
+      "volume": "12",
+      "author": "RG Cotton",
+      "year": "1998",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "5",
+      "key": "pone.0297914.ref005",
+      "doi-asserted-by": "crossref",
+      "first-page": "302",
+      "DOI": "10.1097/00125817-200009000-00009",
+      "article-title": "ACMG recommendations for standards for interpretation of sequence variations",
+      "volume": "2",
+      "author": "Jr Kazazian",
+      "year": "2000",
+      "journal-title": "Genetics in Medicine"
+    },
+    {
+      "issue": "4",
+      "key": "pone.0297914.ref006",
+      "doi-asserted-by": "crossref",
+      "first-page": "294",
+      "DOI": "10.1097/GIM.0b013e31816b5cae",
+      "article-title": "ACMG recommendations for standards for interpretation and reporting of sequence variations: Revisions 2007",
+      "volume": "10",
+      "author": "CS Richards",
+      "year": "2008",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "pone.0297914.ref007",
+      "first-page": "1",
+      "article-title": "Practice Guidelines for the Evaluation of Pathogenicity and the Reporting of Sequence Variants in Clinical Molecular Genetics.",
+      "author": "Y Wallis",
+      "year": "2013",
+      "journal-title": "Association for Clinical Genetic Science & Dutch Society of Clinical Genetic Laboratory Specialists"
+    },
+    {
+      "key": "pone.0297914.ref008",
+      "doi-asserted-by": "crossref",
+      "first-page": "7953",
+      "DOI": "10.1038/srep07953",
+      "article-title": "Determining the pathogenicity of genetic variants associated with cardiac channelopathies.",
+      "volume": "5",
+      "author": "O Campuzano",
+      "year": "2015",
+      "journal-title": "Sci Rep."
+    },
+    {
+      "issue": "5",
+      "key": "pone.0297914.ref009",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "S Richards",
+      "year": "2015",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "6",
+      "key": "pone.0297914.ref010",
+      "doi-asserted-by": "crossref",
+      "first-page": "1067",
+      "DOI": "10.1016/j.ajhg.2016.03.024",
+      "article-title": "Performance of ACMG-AMP Variant-Interpretation Guidelines among Nine Laboratories in the Clinical Sequencing Exploratory Research Consortium",
+      "volume": "98",
+      "author": "LM Amendola",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "pone.0297914.ref011",
+      "article-title": "ClinGen sequence variant interpretation working group CSW",
+      "year": "2020",
+      "journal-title": "SVI Recommendation for Absence/Rarity (PM2)—Version 1.0"
+    },
+    {
+      "key": "pone.0297914.ref012",
+      "article-title": "ClinGen sequence variant interpretation working group CSW",
+      "year": "2021",
+      "journal-title": "SVI Recommendation for De Novo Criteria (PS2&PM6)—Version 1.1"
+    },
+    {
+      "key": "pone.0297914.ref013",
+      "article-title": "ClinGen sequence variant interpretation working group CSW",
+      "year": "2019",
+      "journal-title": "SVI Recommendation for in trans Criterion (PM3)—Version 1.0"
+    },
+    {
+      "issue": "11",
+      "key": "pone.0297914.ref014",
+      "doi-asserted-by": "crossref",
+      "first-page": "1517",
+      "DOI": "10.1002/humu.23626",
+      "article-title": "Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion",
+      "volume": "39",
+      "author": "AN Abou Tayoun",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "3",
+      "key": "pone.0297914.ref015",
+      "doi-asserted-by": "crossref",
+      "first-page": "351",
+      "DOI": "10.1038/gim.2017.218",
+      "article-title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+      "volume": "20",
+      "author": "MA Kelly",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "6",
+      "key": "pone.0297914.ref016",
+      "doi-asserted-by": "crossref",
+      "first-page": "1077",
+      "DOI": "10.1016/j.ajhg.2016.04.003",
+      "article-title": "Consideration of Cosegregation in the Pathogenicity Classification of Genomic Variants",
+      "volume": "98",
+      "author": "GP Jarvik",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "key": "pone.0297914.ref017",
+      "doi-asserted-by": "crossref",
+      "first-page": "102732",
+      "DOI": "10.1016/j.ebiom.2020.102732",
+      "article-title": "Reanalysis and reclassification of rare genetic variants associated with inherited arrhythmogenic syndromes.",
+      "volume": "54",
+      "author": "O Campuzano",
+      "year": "2020",
+      "journal-title": "EBioMedicine"
+    },
+    {
+      "key": "pone.0297914.ref018",
+      "article-title": "Clinical impact of rare variants associated with inherited channelopathies: a 5-year update",
+      "author": "G Sarquella-Brugada",
+      "year": "2021",
+      "journal-title": "Hum Genet"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref019",
+      "doi-asserted-by": "crossref",
+      "first-page": "e182302",
+      "DOI": "10.1001/jamapediatrics.2018.2302",
+      "article-title": "Clinical Utility of Reinterpreting Previously Reported Genomic Epilepsy Test Results for Pediatric Patients",
+      "volume": "173",
+      "author": "JA SoRelle",
+      "year": "2019",
+      "journal-title": "JAMA Pediatr"
+    },
+    {
+      "key": "pone.0297914.ref020",
+      "author": "S Ellard",
+      "year": "2019",
+      "journal-title": "ACGS Best Practice Guidelines for Variant Classification 2019"
+    },
+    {
+      "issue": "11",
+      "key": "pone.0297914.ref021",
+      "doi-asserted-by": "crossref",
+      "first-page": "1525",
+      "DOI": "10.1002/humu.23642",
+      "article-title": "Updated recommendation for the benign stand-alone ACMG/AMP criterion",
+      "volume": "39",
+      "author": "ClinGen Sequence Variant Interpretation Working G",
+      "year": "2018",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "10",
+      "key": "pone.0297914.ref022",
+      "doi-asserted-by": "crossref",
+      "first-page": "1151",
+      "DOI": "10.1038/gim.2017.26",
+      "article-title": "Using high-resolution variant frequencies to empower clinical genome interpretation",
+      "volume": "19",
+      "author": "N Whiffin",
+      "year": "2017",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref023",
+      "doi-asserted-by": "crossref",
+      "first-page": "47",
+      "DOI": "10.1038/s41436-020-00946-5",
+      "article-title": "Enhancing rare variant interpretation in inherited arrhythmias through quantitative analysis of consortium disease cohorts and population controls",
+      "volume": "23",
+      "author": "R Walsh",
+      "year": "2021",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "9",
+      "key": "pone.0297914.ref024",
+      "doi-asserted-by": "crossref",
+      "first-page": "1488",
+      "DOI": "10.1002/humu.24051",
+      "article-title": "AutoPVS1: An automatic classification tool for PVS1 interpretation of null variants",
+      "volume": "41",
+      "author": "J Xiang",
+      "year": "2020",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "issue": "4",
+      "key": "pone.0297914.ref025",
+      "doi-asserted-by": "crossref",
+      "first-page": "877",
+      "DOI": "10.1016/j.ajhg.2016.08.016",
+      "article-title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+      "volume": "99",
+      "author": "NM Ioannidis",
+      "year": "2016",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref026",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1186/s13073-019-0690-2",
+      "article-title": "Recommendations for application of the functional evidence PS3/BS3 criterion using the ACMG/AMP sequence variant interpretation framework",
+      "volume": "12",
+      "author": "SE Brnich",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref027",
+      "doi-asserted-by": "crossref",
+      "first-page": "118",
+      "DOI": "10.1111/jce.13740",
+      "article-title": "Systematic re-evaluation of SCN5A variants associated with Brugada syndrome",
+      "volume": "30",
+      "author": "NC Denham",
+      "year": "2019",
+      "journal-title": "J Cardiovasc Electrophysiol"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref028",
+      "doi-asserted-by": "crossref",
+      "first-page": "34",
+      "DOI": "10.1016/j.yjmcc.2006.08.115",
+      "article-title": "Ryanodine receptors and ventricular arrhythmias: emerging trends in mutations, mechanisms and therapies",
+      "volume": "42",
+      "author": "CH George",
+      "year": "2007",
+      "journal-title": "J Mol Cell Cardiol"
+    },
+    {
+      "issue": "10",
+      "key": "pone.0297914.ref029",
+      "doi-asserted-by": "crossref",
+      "first-page": "930",
+      "DOI": "10.1016/j.jacc.2009.05.038",
+      "article-title": "Mutations in ribonucleic acid binding protein gene cause familial dilated cardiomyopathy",
+      "volume": "54",
+      "author": "KM Brauch",
+      "year": "2009",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "issue": "1",
+      "key": "pone.0297914.ref030",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1186/s13073-019-0616-z",
+      "article-title": "Quantitative approaches to variant classification increase the yield and precision of genetic testing in Mendelian diseases: the case of hypertrophic cardiomyopathy",
+      "volume": "11",
+      "author": "R Walsh",
+      "year": "2019",
+      "journal-title": "Genome Med"
+    },
+    {
+      "issue": "5",
+      "key": "pone.0297914.ref031",
+      "doi-asserted-by": "crossref",
+      "first-page": "561",
+      "DOI": "10.1097/00001648-199609000-00030",
+      "article-title": "How good is that agreement?",
+      "volume": "7",
+      "author": "T. Byrt",
+      "year": "1996",
+      "journal-title": "Epidemiology"
+    },
+    {
+      "issue": "3",
+      "key": "pone.0297914.ref032",
+      "doi-asserted-by": "crossref",
+      "first-page": "e003235",
+      "DOI": "10.1161/CIRCGEN.120.003235",
+      "article-title": "Variant Reinterpretation in Survivors of Cardiac Arrest With Preserved Ejection Fraction (the Cardiac Arrest Survivors With Preserved Ejection Fraction Registry) by Clinicians and Clinical Commercial Laboratories.",
+      "volume": "14",
+      "author": "B Davies",
+      "year": "2021",
+      "journal-title": "Circ Genom Precis Med."
+    },
+    {
+      "issue": "11",
+      "key": "pone.0297914.ref033",
+      "doi-asserted-by": "crossref",
+      "first-page": "e016195",
+      "DOI": "10.1161/JAHA.120.016195",
+      "article-title": "Retrospective Analysis of Clinical Genetic Testing in Pediatric Primary Dilated Cardiomyopathy: Testing Outcomes and the Effects of Variant Reclassification.",
+      "volume": "9",
+      "author": "D Quiat",
+      "year": "2020",
+      "journal-title": "J Am Heart Assoc"
+    },
+    {
+      "issue": "6",
+      "key": "pone.0297914.ref034",
+      "doi-asserted-by": "crossref",
+      "first-page": "1158",
+      "DOI": "10.1007/s12282-020-01119-7",
+      "article-title": "Retrospective reinterpretation and reclassification of BRCA1/2 variants from Chinese population",
+      "volume": "27",
+      "author": "D Li",
+      "year": "2020",
+      "journal-title": "Breast Cancer"
+    },
+    {
+      "issue": "12",
+      "key": "pone.0297914.ref035",
+      "doi-asserted-by": "crossref",
+      "first-page": "1266",
+      "DOI": "10.1001/jama.2018.13152",
+      "article-title": "Prevalence of Variant Reclassification Following Hereditary Cancer Genetic Testing",
+      "volume": "320",
+      "author": "J Mersch",
+      "year": "2018",
+      "journal-title": "JAMA"
+    },
+    {
+      "issue": "3",
+      "key": "pone.0297914.ref036",
+      "doi-asserted-by": "crossref",
+      "first-page": "346",
+      "DOI": "10.1038/gim.2017.207",
+      "article-title": "Observed frequency and challenges of variant reclassification in a hereditary cancer clinic",
+      "volume": "20",
+      "author": "S Macklin",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "10",
+      "key": "pone.0297914.ref037",
+      "doi-asserted-by": "crossref",
+      "first-page": "2248",
+      "DOI": "10.1038/s41436-019-0493-2",
+      "article-title": "Variant classification changes over time in BRCA1 and BRCA2",
+      "volume": "21",
+      "author": "C Mighton",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "2",
+      "key": "pone.0297914.ref038",
+      "doi-asserted-by": "crossref",
+      "first-page": "426",
+      "DOI": "10.1038/s41436-018-0063-z",
+      "article-title": "The impact of variant classification on the clinical management of hereditary cancer syndromes",
+      "volume": "21",
+      "author": "SA Turner",
+      "year": "2019",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "3",
+      "key": "pone.0297914.ref039",
+      "doi-asserted-by": "crossref",
+      "first-page": "365",
+      "DOI": "10.1038/gim.2017.191",
+      "article-title": "Reinterpretation of sequence variants: one diagnostic laboratory’s experience, and the need for standard guidelines",
+      "volume": "20",
+      "author": "C Chisholm",
+      "year": "2018",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "4",
+      "key": "pone.0297914.ref040",
+      "doi-asserted-by": "crossref",
+      "first-page": "751",
+      "DOI": "10.1007/s10897-017-0175-7",
+      "article-title": "Clinical Cardiovascular Genetic Counselors Take a Leading Role in Team-based Variant Classification",
+      "volume": "27",
+      "author": "C Reuter",
+      "year": "2018",
+      "journal-title": "J Genet Couns"
+    }
+  ],
+  "container-title": "PLOS ONE",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0297914",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        1
+      ]
+    ],
+    "date-time": "2024-05-01T17:26:05Z",
+    "timestamp": 1714584365000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0297914"
+    }
+  },
+  "subtitle": [],
+  "editor": [
+    {
+      "given": "Nejat",
+      "family": "Mahdieh",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "editor"
+        }
+      ]
+    }
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        1
+      ]
+    ]
+  },
+  "references-count": 40,
+  "journal-issue": {
+    "issue": "5",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          1
+        ]
+      ]
+    }
+  },
+  "URL": "http://dx.doi.org/10.1371/journal.pone.0297914",
+  "relation": {
+    "has-part": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.g001",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.g002",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.g003",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.g004",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.g005",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.t001",
+        "asserted-by": "subject"
+      },
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1371/journal.pone.0297914.s001",
+        "asserted-by": "subject"
+      }
+    ]
+  },
+  "ISSN": [
+    "1932-6203"
+  ],
+  "subject": [],
+  "container-title-short": "PLoS ONE",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        1
+      ]
+    ]
+  }
+}

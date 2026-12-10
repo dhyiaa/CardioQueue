@@ -1,0 +1,402 @@
+[
+  {
+    "reading_number": 1,
+    "key": "arbelo2023",
+    "doi": "10.1093/eurheartj/ehad194",
+    "title": "2023 ESC Guidelines for the management of cardiomyopathies",
+    "url": "https://doi.org/10.1093/eurheartj/ehad194",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Publisher guideline Section 6.8.3 confirms family testing depends on a confident P/LP finding and distinguishes VUS segregation work; broad clinical-use caution retained."
+  },
+  {
+    "reading_number": 2,
+    "key": "wilde2022",
+    "doi": "10.1093/europace/euac030",
+    "title": "European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the state of genetic testing for cardiac diseases",
+    "url": "https://doi.org/10.1093/europace/euac030",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Cardiac genetic-testing consensus identity verified; prior source review retained."
+  },
+  {
+    "reading_number": 3,
+    "key": "arbustini2022",
+    "doi": "10.1093/eurheartj/ehab895",
+    "title": "Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics",
+    "url": "https://doi.org/10.1093/eurheartj/ehab895",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract supports phenotype/family contributions to variant interpretation."
+  },
+  {
+    "reading_number": 4,
+    "key": "richards2015",
+    "doi": "10.1038/gim.2015.30",
+    "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+    "url": "https://doi.org/10.1038/gim.2015.30",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract supports five-category interpretation and multiple evidence types; prior guideline full-text review retained."
+  },
+  {
+    "reading_number": 5,
+    "key": "pejaver2022",
+    "doi": "10.1016/j.ajhg.2022.10.013",
+    "title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria",
+    "url": "https://doi.org/10.1016/j.ajhg.2022.10.013",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports calibrated, tool-specific PP3/BP4 evidence; no CardioQueue calibration claimed."
+  },
+  {
+    "reading_number": 6,
+    "key": "fernandezfalgueras2024",
+    "doi": "10.1371/journal.pone.0297914",
+    "title": "The importance of variant reinterpretation in inherited cardiovascular diseases: Establishing the optimal timeframe",
+    "url": "https://doi.org/10.1371/journal.pone.0297914",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Publisher abstract confirms reclassification above 25% in the selected disease groups; not a general population rate."
+  },
+  {
+    "reading_number": 7,
+    "key": "grosen2024",
+    "doi": "10.1016/j.ejmg.2024.104981",
+    "title": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case",
+    "url": "https://doi.org/10.1016/j.ejmg.2024.104981",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Corrected protocol description: all 742 records underwent manual reevaluation; the 120 flagged records contained 60/66 clinically impactful changes."
+  },
+  {
+    "reading_number": 8,
+    "key": "glazer2022",
+    "doi": "10.1161/CIRCULATIONAHA.121.055562",
+    "title": "Arrhythmia Variant Associations and Reclassifications in the eMERGE-III Sequencing Study",
+    "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055562",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract confirms clinical follow-up and selected electrophysiology; source assertions remain distinct from CardioQueue validation."
+  },
+  {
+    "reading_number": 9,
+    "key": "kobayashi2024",
+    "doi": "10.1001/jamanetworkopen.2024.44526",
+    "title": "Clinical Variant Reclassification in Hereditary Disease Genetic Testing",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2024.44526",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports observed classification changes over time in hereditary testing."
+  },
+  {
+    "reading_number": 10,
+    "key": "ramaker2024",
+    "doi": "10.1161/CIRCGEN.123.004464",
+    "title": "Cardiovascular Disease Pathogenicity Predictor (CVD-PP): A Tissue-Specific In Silico Tool for Discriminating Pathogenicity of Variants of Unknown Significance in Cardiovascular Disease Genes",
+    "url": "https://doi.org/10.1161/CIRCGEN.123.004464",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract confirms 47 genes, 663 later-classification records, functional evaluation and CATHGEN; removed an unsupported absence-of-endpoint formulation."
+  },
+  {
+    "reading_number": 11,
+    "key": "zhang2021",
+    "doi": "10.1038/s41436-020-00972-3",
+    "title": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions",
+    "url": "https://doi.org/10.1038/s41436-020-00972-3",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Disease-specific cardiac prediction paper verified; prior full-text review supports missense scope and outcome context."
+  },
+  {
+    "reading_number": 12,
+    "key": "almahrami2026",
+    "doi": "10.1093/bioadv/vbag135",
+    "title": "CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants",
+    "url": "https://doi.org/10.1093/bioadv/vbag135",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Full-text methods specify 250 cardiac genes; Section 3.3 reports 60 unrelated families and 51/60 concordance. Wording now reports those quantities directly."
+  },
+  {
+    "reading_number": 13,
+    "key": "mahecha2022",
+    "doi": "10.1002/humu.24339",
+    "title": "Machine learning models for accurate prioritization of variants of uncertain significance",
+    "url": "https://doi.org/10.1002/humu.24339",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract confirms training on former VUS and nonoverlapping later-reclassified ClinVar records."
+  },
+  {
+    "reading_number": 14,
+    "key": "li2026",
+    "doi": "10.1186/s13073-026-01661-7",
+    "title": "From text to translation: using language models to prioritize variants for clinical review",
+    "url": "https://doi.org/10.1186/s13073-026-01661-7",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Publisher text confirms ClinVar submission-summary input and prioritization for expert review."
+  },
+  {
+    "reading_number": 15,
+    "key": "avsec2026",
+    "doi": "10.1038/s41586-025-10014-0",
+    "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+    "url": "https://doi.org/10.1038/s41586-025-10014-0",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract confirms sequence-to-functional-track scope; pathogenicity and cardiac-specific claims remain bounded."
+  },
+  {
+    "reading_number": 16,
+    "key": "landrum2018",
+    "doi": "10.1093/nar/gkx1153",
+    "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+    "url": "https://doi.org/10.1093/nar/gkx1153",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Resource citation verified; no new historical snapshot or cohort claim inferred from the paper."
+  },
+  {
+    "reading_number": 17,
+    "key": "mclaren2016",
+    "doi": "10.1186/s13059-016-0974-4",
+    "title": "The Ensembl Variant Effect Predictor",
+    "url": "https://doi.org/10.1186/s13059-016-0974-4",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Resource identity verified; source-specific CardioQueue transformations remain documented in SI/code."
+  },
+  {
+    "reading_number": 18,
+    "key": "karczewski2020",
+    "doi": "10.1038/s41586-020-2308-7",
+    "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+    "url": "https://doi.org/10.1038/s41586-020-2308-7",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Resource identity and population size in the title verified; the citation does not establish baseline-frozen annotation use."
+  },
+  {
+    "reading_number": 19,
+    "key": "liu2020",
+    "doi": "10.1186/s13073-020-00803-9",
+    "title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+    "url": "https://doi.org/10.1186/s13073-020-00803-9",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Resource identity verified; no direct predictive-performance comparison inferred."
+  },
+  {
+    "reading_number": 20,
+    "key": "uniprot2025",
+    "doi": "10.1093/nar/gkae1010",
+    "title": "UniProt: the Universal Protein Knowledgebase in 2025",
+    "url": "https://doi.org/10.1093/nar/gkae1010",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Resource identity and PubMed consortium-only byline verified; issue year 2025 retained."
+  },
+  {
+    "reading_number": 21,
+    "key": "rehm2015",
+    "doi": "10.1056/NEJMsr1406261",
+    "title": "ClinGen — The Clinical Genome Resource",
+    "url": "https://doi.org/10.1056/NEJMsr1406261",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "ClinGen resource identity verified; does not establish CardioQueue expert-panel endorsement."
+  },
+  {
+    "reading_number": 22,
+    "key": "prokhorenkova2018",
+    "doi": null,
+    "title": "CatBoost: unbiased boosting with categorical features",
+    "url": "https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html",
+    "type": "conference paper",
+    "access": "Official proceedings",
+    "role": "Original NeurIPS authors, title, volume, editors, publisher and JSON page range verified; no DOI invented."
+  },
+  {
+    "reading_number": 23,
+    "key": "thompson2021",
+    "doi": "10.1038/s41436-021-01134-9",
+    "title": "Computational prediction of protein subdomain stability in MYBPC3 enables clinical risk stratification in hypertrophic cardiomyopathy and enhances variant interpretation",
+    "url": "https://doi.org/10.1038/s41436-021-01134-9",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract confirms STRUM-based MYBPC3 findings; text does not attribute those results to CardioQueue or FoldX."
+  },
+  {
+    "reading_number": 24,
+    "key": "jaganathan2019",
+    "doi": "10.1016/j.cell.2018.12.015",
+    "title": "Predicting Splicing from Primary Sequence with Deep Learning",
+    "url": "https://doi.org/10.1016/j.cell.2018.12.015",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "SpliceAI source identity verified; cited as excluded precomputed input, not a measured comparator."
+  },
+  {
+    "reading_number": 25,
+    "key": "kircher2014",
+    "doi": "10.1038/ng.2892",
+    "title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+    "url": "https://doi.org/10.1038/ng.2892",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "CADD source identity verified; cited as excluded precomputed input, not a measured comparator."
+  },
+  {
+    "reading_number": 26,
+    "key": "ioannidis2016",
+    "doi": "10.1016/j.ajhg.2016.08.016",
+    "title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+    "url": "https://doi.org/10.1016/j.ajhg.2016.08.016",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "REVEL source identity verified; cited as excluded precomputed input, not a measured comparator."
+  },
+  {
+    "reading_number": 27,
+    "key": "cheng2023",
+    "doi": "10.1126/science.adg7492",
+    "title": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+    "url": "https://doi.org/10.1126/science.adg7492",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "AlphaMissense source identity verified; cited as excluded precomputed input, not a measured comparator."
+  },
+  {
+    "reading_number": 28,
+    "key": "grimm2015",
+    "doi": "10.1002/humu.22768",
+    "title": "The Evaluation of Tools Used to Predict the Impact of Missense Variants Is Hindered by Two Types of Circularity",
+    "url": "https://doi.org/10.1002/humu.22768",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports variant/protein overlap circularity; exact-allele exclusion is not claimed to remove every form."
+  },
+  {
+    "reading_number": 29,
+    "key": "collins2024",
+    "doi": "10.1136/bmj-2023-078378",
+    "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+    "url": "https://doi.org/10.1136/bmj-2023-078378",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Reporting-guidance identity verified; text cites relevant guidance, without claiming completed checklist compliance."
+  },
+  {
+    "reading_number": 30,
+    "key": "moons2025",
+    "doi": "10.1136/bmj-2024-082505",
+    "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+    "url": "https://doi.org/10.1136/bmj-2024-082505",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Risk-of-bias guidance identity verified; no completed formal PROBAST+AI assessment claimed."
+  },
+  {
+    "reading_number": 31,
+    "key": "ingles2019",
+    "doi": "10.1161/CIRCGEN.119.002460",
+    "title": "Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes",
+    "url": "https://doi.org/10.1161/CIRCGEN.119.002460",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports disease-specific gene-validity limitations."
+  },
+  {
+    "reading_number": 32,
+    "key": "jordan2021",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033",
+    "title": "Evidence-Based Assessment of Genes in Dilated Cardiomyopathy",
+    "url": "https://doi.org/10.1161/CIRCULATIONAHA.120.053033",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports evidence-based gene curation and caution with low-evidence genes."
+  },
+  {
+    "reading_number": 33,
+    "key": "horgan2025",
+    "doi": "10.1136/jmg-2024-110208",
+    "title": "Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department",
+    "url": "https://doi.org/10.1136/jmg-2024-110208",
+    "type": "journal article",
+    "access": "Publisher record/abstract and documented earlier review; fresh full text not claimed",
+    "role": "Abstract supports specialist VUS reassessment and persistent uncertainty; print year 2025 retained."
+  },
+  {
+    "reading_number": 34,
+    "key": "kelly2018",
+    "doi": "10.1038/gim.2017.218",
+    "title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+    "url": "https://doi.org/10.1038/gim.2017.218",
+    "type": "journal article",
+    "access": "Targeted full-text passages in the citation audit",
+    "role": "Abstract supports MYH7-specific rules and expert interpretation."
+  },
+  {
+    "reading_number": 35,
+    "key": "hespe2026",
+    "doi": "10.64898/2026.08.05.26359735",
+    "title": "Reclassification of Genetic Variants in Patients with Hypertrophic Cardiomyopathy from the Sarcomeric Human Cardiomyopathy Registry (SHaRe)",
+    "url": "https://doi.org/10.64898/2026.08.05.26359735",
+    "type": "preprint",
+    "access": "Publisher/Crossref record; methods source identified in the project provenance",
+    "role": "Source curation for SHaRe labels; not a CardioQueue validation study."
+  },
+  {
+    "reading_number": 36,
+    "key": "atlas",
+    "doi": "10.64898/2026.09.16.26363192",
+    "title": "AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+    "url": "https://doi.org/10.64898/2026.09.16.26363192",
+    "type": "preprint",
+    "access": "Full-text relevant passages checked",
+    "role": "Direct integration prior art: AlphaGenome predictions, AlphaMissense, conservation and coding features already form a supervised impact score. Uses genome-wide and rare-disease ranking; prevents a first-integration claim."
+  },
+  {
+    "reading_number": 37,
+    "key": "avi_calibration",
+    "doi": "10.64898/2026.10.31.763309",
+    "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+    "url": "https://doi.org/10.64898/2026.10.31.763309",
+    "type": "preprint",
+    "access": "Publisher-deposited Crossref abstract and verified DOI; full text unavailable",
+    "role": "Closest endpoint prior art: calibrated AVI/CADD evidence evaluated against 2024-to-2026 VUS resolutions. Calibration is not interchangeable with CardioQueue cutoff tuning; outcomes/cohorts differ."
+  },
+  {
+    "reading_number": 38,
+    "key": "mybpc3_promoter",
+    "doi": "10.64898/2026.09.20.752987",
+    "title": "Mapping and rewiring the MYBPC3 promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+    "url": "https://doi.org/10.64898/2026.09.20.752987",
+    "type": "preprint",
+    "access": "Full-text relevant passages checked",
+    "role": "Direct cardiac AlphaGenome prior art: predictions compared with MYBPC3 promoter MPRA in cardiomyocytes. Prevents a first-cardiac-use claim; does not test an entire VUS backlog."
+  },
+  {
+    "reading_number": 39,
+    "key": "cardiac_splicing",
+    "doi": "10.1186/s13073-024-01383-8",
+    "title": "A validated heart-specific model for splice-disrupting variants in childhood heart disease",
+    "url": "https://doi.org/10.1186/s13073-024-01383-8",
+    "type": "journal article",
+    "access": "Full-text relevant passages checked",
+    "role": "Cardiac-specific supervised splicing model with myocardial RNA evidence predates this work. CardioQueue has no myocardial RNA validation or tissue-specific training."
+  },
+  {
+    "reading_number": 40,
+    "key": "minigene_alphagenome",
+    "doi": "10.1136/jmg-2026-111675",
+    "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics",
+    "url": "https://doi.org/10.1136/jmg-2026-111675",
+    "type": "journal article",
+    "access": "Full-text relevant passages checked",
+    "role": "Clinical AlphaGenome-assisted experimental prioritization/reclassification already exists in hereditary cancer. Distinct disease and functional study; prevents first-clinical-VUS-use language."
+  }
+]

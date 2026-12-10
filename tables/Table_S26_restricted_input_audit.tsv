@@ -1,0 +1,227 @@
+feature	action	reason
+genome_build	remove	Administrative cohort metadata
+primary_gene	remove	Gene/transcript/protein identifiers or counts
+modeling_scope	remove	Administrative cohort metadata
+primary_model_inclusion	remove	Administrative cohort metadata
+gnomad_browser_status	remove	Later population-resource observations and availability
+gnomad_browser_missing_reason	remove	Later population-resource observations and availability
+vep_status	remove	Annotation processing and availability metadata
+vep_missing_reason	remove	Annotation processing and availability metadata
+clingen_gene_validity_status	remove	Later gene/variant curation or panel metadata
+clingen_variant_evidence_status	remove	Later gene/variant curation or panel metadata
+dssp_status	remove	Annotation processing and availability metadata
+dssp_missing_reason	remove	Annotation processing and availability metadata
+freesasa_status	remove	Annotation processing and availability metadata
+freesasa_missing_reason	remove	Annotation processing and availability metadata
+gene_panel_decisions	remove	Later gene/variant curation or panel metadata
+dbnsfp_status	remove	Annotation processing and availability metadata
+dbnsfp_missing_reason	remove	Annotation processing and availability metadata
+dbnsfp_aaref	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_aaalt	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_aapos	remove	Positional or codon allele proxies
+dbnsfp_genename	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_Ensembl_transcriptid	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_Uniprot_acc	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_HGVSc_VEP	remove	HGVS allele annotation strings
+dbnsfp_HGVSp_VEP	remove	HGVS allele annotation strings
+dbnsfp_Interpro_domain	remove	Later curated protein/resource context
+dbnsfp_GERP++_RS	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_phyloP100way_vertebrate	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_phastCons100way_vertebrate	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_gnomAD4.1_joint_AF	remove	Later population-resource observations and availability
+dbnsfp_gnomAD4.1_joint_nhomalt	remove	Later population-resource observations and availability
+dbnsfp_gnomAD4.1_joint_POPMAX_AF	remove	Later population-resource observations and availability
+dbnsfp_gnomAD4.1_joint_POPMAX_nhomalt	remove	Later population-resource observations and availability
+dbnsfp_dbNSFP_POPMAX_AF	remove	Later population-resource observations and availability
+dbnsfp_dbNSFP_POPMAX_POP	remove	Later population-resource observations and availability
+protein_feature_status	remove	Later curated protein/resource context
+protein_feature_missing_reason	remove	Later curated protein/resource context
+uniprot_accession	remove	Later curated protein/resource context
+uniprot_length	remove	Later curated protein/resource context
+protein_position	remove	Positional or codon allele proxies
+protein_ref_aa	retain	Generic consequence, amino-acid substitution or conservation
+protein_alt_aa	retain	Generic consequence, amino-acid substitution or conservation
+protein_variant_type	retain	Generic consequence, amino-acid substitution or conservation
+protein_position_normalized	remove	Positional or codon allele proxies
+uniprot_domain_hit	remove	Later curated protein/resource context
+uniprot_domain_names	remove	Later curated protein/resource context
+uniprot_region_hit	remove	Later curated protein/resource context
+uniprot_region_names	remove	Later curated protein/resource context
+uniprot_motif_hit	remove	Later curated protein/resource context
+uniprot_motif_names	remove	Later curated protein/resource context
+uniprot_binding_site_hit	remove	Later curated protein/resource context
+uniprot_binding_site_names	remove	Later curated protein/resource context
+uniprot_active_site_hit	remove	Later curated protein/resource context
+uniprot_active_site_names	remove	Later curated protein/resource context
+uniprot_any_functional_feature_hit	remove	Later curated protein/resource context
+dbnsfp_ref_aa	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_alt_aa	retain	Generic consequence, amino-acid substitution or conservation
+dbnsfp_protein_position_raw	remove	Positional or codon allele proxies
+dbnsfp_gene_name_raw	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_ensembl_transcript_raw	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_uniprot_accession_raw	remove	Gene/transcript/protein identifiers or counts
+dbnsfp_hgvsc_vep_raw	remove	HGVS allele annotation strings
+dbnsfp_hgvsp_vep_raw	remove	HGVS allele annotation strings
+dbnsfp_interpro_domain_raw	remove	Later curated protein/resource context
+gerp_rs	retain	Generic consequence, amino-acid substitution or conservation
+phylop100way_vertebrate	retain	Generic consequence, amino-acid substitution or conservation
+phastcons100way_vertebrate	retain	Generic consequence, amino-acid substitution or conservation
+gnomad41_joint_af_dbnsfp	remove	Later population-resource observations and availability
+gnomad41_joint_nhomalt_dbnsfp	remove	Later population-resource observations and availability
+gnomad41_joint_popmax_af_dbnsfp	remove	Later population-resource observations and availability
+gnomad41_joint_popmax_nhomalt_dbnsfp	remove	Later population-resource observations and availability
+dbnsfp_popmax_af	remove	Later population-resource observations and availability
+dbnsfp_popmax_pop	remove	Later population-resource observations and availability
+gerp_rs_is_missing	remove	Annotation processing and availability metadata
+phylop100way_vertebrate_is_missing	remove	Annotation processing and availability metadata
+phastcons100way_vertebrate_is_missing	remove	Annotation processing and availability metadata
+gnomad41_joint_af_dbnsfp_is_missing	remove	Later population-resource observations and availability
+gnomad41_joint_nhomalt_dbnsfp_is_missing	remove	Later population-resource observations and availability
+gnomad41_joint_popmax_af_dbnsfp_is_missing	remove	Later population-resource observations and availability
+gnomad41_joint_popmax_nhomalt_dbnsfp_is_missing	remove	Later population-resource observations and availability
+dbnsfp_popmax_af_is_missing	remove	Later population-resource observations and availability
+dbnsfp_popmax_pop_is_missing	remove	Later population-resource observations and availability
+gnomad_browser_has_joint	remove	Later population-resource observations and availability
+gnomad_browser_has_exome	remove	Later population-resource observations and availability
+gnomad_browser_has_genome	remove	Later population-resource observations and availability
+gnomad_browser_any_flags	remove	Later population-resource observations and availability
+gnomad_browser_any_filters	remove	Later population-resource observations and availability
+gnomad_browser_max_af	remove	Later population-resource observations and availability
+gnomad_browser_max_af_source	remove	Later population-resource observations and availability
+gnomad_browser_max_popmax_af	remove	Later population-resource observations and availability
+gnomad_browser_max_popmax_source	remove	Later population-resource observations and availability
+gnomad_browser_max_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_max_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_canonical_gene_symbol	remove	Later population-resource observations and availability
+gnomad_browser_canonical_transcript_id	remove	Later population-resource observations and availability
+gnomad_browser_canonical_major_consequence	remove	Later population-resource observations and availability
+gnomad_browser_canonical_hgvsc	remove	HGVS allele annotation strings
+gnomad_browser_canonical_hgvsp	remove	HGVS allele annotation strings
+gnomad_browser_canonical_lof	remove	Later population-resource observations and availability
+gnomad_browser_mane_gene_symbol	remove	Later population-resource observations and availability
+gnomad_browser_mane_transcript_id	remove	Later population-resource observations and availability
+gnomad_browser_mane_major_consequence	remove	Later population-resource observations and availability
+gnomad_browser_mane_hgvsc	remove	HGVS allele annotation strings
+gnomad_browser_mane_hgvsp	remove	HGVS allele annotation strings
+gnomad_browser_mane_lof	remove	Later population-resource observations and availability
+gnomad_browser_consequence_terms	remove	Later population-resource observations and availability
+gnomad_browser_joint_status	remove	Later population-resource observations and availability
+gnomad_browser_joint_ac	remove	Later population-resource observations and availability
+gnomad_browser_joint_ac_raw	remove	Later population-resource observations and availability
+gnomad_browser_joint_an	remove	Later population-resource observations and availability
+gnomad_browser_joint_af	remove	Later population-resource observations and availability
+gnomad_browser_joint_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_joint_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_af	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_ac	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_an	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_joint_popmax_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_joint_grpmax_af	remove	Later population-resource observations and availability
+gnomad_browser_joint_grpmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_joint_faf95_max	remove	Later population-resource observations and availability
+gnomad_browser_joint_faf95_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_joint_faf99_max	remove	Later population-resource observations and availability
+gnomad_browser_joint_faf99_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_joint_flags	remove	Later population-resource observations and availability
+gnomad_browser_joint_filters	remove	Later population-resource observations and availability
+gnomad_browser_joint_subsets	remove	Later population-resource observations and availability
+gnomad_browser_exome_status	remove	Later population-resource observations and availability
+gnomad_browser_exome_ac	remove	Later population-resource observations and availability
+gnomad_browser_exome_ac_raw	remove	Later population-resource observations and availability
+gnomad_browser_exome_an	remove	Later population-resource observations and availability
+gnomad_browser_exome_af	remove	Later population-resource observations and availability
+gnomad_browser_exome_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_exome_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_af	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_ac	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_an	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_exome_popmax_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_exome_grpmax_af	remove	Later population-resource observations and availability
+gnomad_browser_exome_grpmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_exome_faf95_max	remove	Later population-resource observations and availability
+gnomad_browser_exome_faf95_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_exome_faf99_max	remove	Later population-resource observations and availability
+gnomad_browser_exome_faf99_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_exome_flags	remove	Later population-resource observations and availability
+gnomad_browser_exome_filters	remove	Later population-resource observations and availability
+gnomad_browser_exome_subsets	remove	Later population-resource observations and availability
+gnomad_browser_genome_status	remove	Later population-resource observations and availability
+gnomad_browser_genome_ac	remove	Later population-resource observations and availability
+gnomad_browser_genome_ac_raw	remove	Later population-resource observations and availability
+gnomad_browser_genome_an	remove	Later population-resource observations and availability
+gnomad_browser_genome_af	remove	Later population-resource observations and availability
+gnomad_browser_genome_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_genome_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_af	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_ac	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_an	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_homozygote_count	remove	Later population-resource observations and availability
+gnomad_browser_genome_popmax_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_browser_genome_grpmax_af	remove	Later population-resource observations and availability
+gnomad_browser_genome_grpmax_pop	remove	Later population-resource observations and availability
+gnomad_browser_genome_faf95_max	remove	Later population-resource observations and availability
+gnomad_browser_genome_faf95_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_genome_faf99_max	remove	Later population-resource observations and availability
+gnomad_browser_genome_faf99_max_pop	remove	Later population-resource observations and availability
+gnomad_browser_genome_flags	remove	Later population-resource observations and availability
+gnomad_browser_genome_filters	remove	Later population-resource observations and availability
+gnomad_browser_genome_subsets	remove	Later population-resource observations and availability
+gnomad_final_status	remove	Later population-resource observations and availability
+gnomad_final_source	remove	Later population-resource observations and availability
+gnomad_final_missing_reason	remove	Later population-resource observations and availability
+gnomad_final_af	remove	Later population-resource observations and availability
+gnomad_final_popmax_af	remove	Later population-resource observations and availability
+gnomad_final_popmax_pop	remove	Later population-resource observations and availability
+gnomad_final_homozygote_count	remove	Later population-resource observations and availability
+gnomad_final_hemizygote_count	remove	Later population-resource observations and availability
+gnomad_final_af_is_missing	remove	Later population-resource observations and availability
+gnomad_confirmed_absent_flag	remove	Later population-resource observations and availability
+gnomad_observed_flag	remove	Later population-resource observations and availability
+gnomad_not_joined_flag	remove	Later population-resource observations and availability
+vep_annotation_status	remove	Annotation processing and availability metadata
+vep_transcript_count	remove	Gene/transcript/protein identifiers or counts
+vep_symbol	remove	Gene/transcript/protein identifiers or counts
+vep_gene_id	remove	Gene/transcript/protein identifiers or counts
+vep_feature	remove	Gene/transcript/protein identifiers or counts
+vep_feature_type	retain	Generic consequence, amino-acid substitution or conservation
+vep_consequence	retain	Generic consequence, amino-acid substitution or conservation
+vep_worst_consequence	retain	Generic consequence, amino-acid substitution or conservation
+vep_impact	retain	Generic consequence, amino-acid substitution or conservation
+vep_canonical	remove	Later transcript-selection metadata
+vep_mane_select	remove	Later transcript-selection metadata
+vep_mane_plus_clinical	remove	Later transcript-selection metadata
+vep_hgvsc	remove	HGVS allele annotation strings
+vep_hgvsp	remove	HGVS allele annotation strings
+vep_protein_position	remove	Positional or codon allele proxies
+vep_amino_acids	retain	Generic consequence, amino-acid substitution or conservation
+vep_codons	remove	Positional or codon allele proxies
+vep_all_consequences	retain	Generic consequence, amino-acid substitution or conservation
+vep_all_impacts	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_high_impact	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_moderate_impact	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_missense	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_splice_region	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_frameshift	retain	Generic consequence, amino-acid substitution or conservation
+vep_any_stop_gained	retain	Generic consequence, amino-acid substitution or conservation
+vep_annotation_missing_reason	remove	Annotation processing and availability metadata
+ag_splice_sites_raw	retain	Retain complete AlphaGenome block, including availability
+ag_splice_usage_raw	retain	Retain complete AlphaGenome block, including availability
+ag_splice_junctions_raw	retain	Retain complete AlphaGenome block, including availability
+ag_merged_splicing_raw	retain	Retain complete AlphaGenome block, including availability
+ag_expression_signed	retain	Retain complete AlphaGenome block, including availability
+ag_expression_abs	retain	Retain complete AlphaGenome block, including availability
+ag_tss_signed	retain	Retain complete AlphaGenome block, including availability
+ag_tss_abs	retain	Retain complete AlphaGenome block, including availability
+ag_accessibility_signed	retain	Retain complete AlphaGenome block, including availability
+ag_accessibility_abs	retain	Retain complete AlphaGenome block, including availability
+ag_available_splice_sites	retain	Retain complete AlphaGenome block, including availability
+ag_available_splice_site_usage	retain	Retain complete AlphaGenome block, including availability
+ag_available_splice_junctions	retain	Retain complete AlphaGenome block, including availability
+ag_available_rna_seq	retain	Retain complete AlphaGenome block, including availability
+ag_available_cage	retain	Retain complete AlphaGenome block, including availability
+ag_available_atac	retain	Retain complete AlphaGenome block, including availability

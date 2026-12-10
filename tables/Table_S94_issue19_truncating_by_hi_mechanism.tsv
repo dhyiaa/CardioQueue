@@ -1,0 +1,3 @@
+cohort	hi_group	n	genes	plp	blb	still_vus	other	score_ge_0.5	plp_ge_0.5	blb_ge_0.5	still_vus_ge_0.5
+historical_2020_truncating	HI_score_3_sufficient_LOF	22	7	10	0	12	0	22	10	0	12
+historical_2020_truncating	HI_score_other_or_missing	206	33	15	2	186	3	205	15	2	185

@@ -1,0 +1,1032 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:43:33Z",
+    "timestamp": 1794739413401,
+    "version": "4.9.1"
+  },
+  "reference-count": 52,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2019-01-01T00:00:00Z",
+        "timestamp": 1546300800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2019-01-01T00:00:00Z",
+        "timestamp": 1546300800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            1,
+            25
+          ]
+        ],
+        "date-time": "2020-01-25T00:00:00Z",
+        "timestamp": 1579910400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 389,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100014370",
+      "name": "Simons Foundation Autism Research Initiative",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "402281"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "402281"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100014370",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100014370",
+      "name": "Simons Foundation Autism Research Initiative",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "574598"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "574598"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100014370",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000893",
+      "name": "Simons Foundation",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100000893",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "cell.com",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2019,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.cell.2018.12.015",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2019,
+        1,
+        17
+      ]
+    ],
+    "date-time": "2019-01-17T12:40:14Z",
+    "timestamp": 1547728814000
+  },
+  "page": "535-548.e24",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3073,
+  "title": "Predicting Splicing from Primary Sequence with Deep Learning",
+  "prefix": "10.1016",
+  "volume": "176",
+  "author": [
+    {
+      "given": "Kishore",
+      "family": "Jaganathan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sofia",
+      "family": "Kyriazopoulou Panagiotopoulou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jeremy F.",
+      "family": "McRae",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Siavash Fazel",
+      "family": "Darbandi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Knowles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yang I.",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jack A.",
+      "family": "Kosmicki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Juan",
+      "family": "Arbelaez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wenwu",
+      "family": "Cui",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Grace B.",
+      "family": "Schwartz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eric D.",
+      "family": "Chow",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Efstathios",
+      "family": "Kanterakis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hong",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Amirali",
+      "family": "Kia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Serafim",
+      "family": "Batzoglou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stephan J.",
+      "family": "Sanders",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kyle Kai-How",
+      "family": "Farh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "543",
+      "DOI": "10.1016/j.celrep.2012.03.013",
+      "article-title": "Differential GC content between exons and introns establishes distinct strategies of splice-site recognition",
+      "volume": "1",
+      "author": "Amit",
+      "year": "2012",
+      "journal-title": "Cell Rep."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "2411",
+      "DOI": "10.1074/jbc.270.6.2411",
+      "article-title": "Exon recognition in vertebrate splicing",
+      "volume": "270",
+      "author": "Berget",
+      "year": "1995",
+      "journal-title": "J. Biol. Chem."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib3",
+      "first-page": "887",
+      "article-title": "Leaky splicing mutation in the acid maltase gene is associated with delayed onset of glycogenosis type II",
+      "volume": "56",
+      "author": "Boerkoel",
+      "year": "1995",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib4",
+      "series-title": "Advances in Neural Processing Systems",
+      "first-page": "953",
+      "article-title": "Accuracy at the top",
+      "author": "Boyd",
+      "year": "2012"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "386",
+      "DOI": "10.1038/nature10925",
+      "article-title": "DBIRD complex integrates alternative mRNA splicing with RNA polymerase II transcript elongation",
+      "volume": "484",
+      "author": "Close",
+      "year": "2012",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "777",
+      "DOI": "10.1016/j.cell.2009.02.011",
+      "article-title": "RNA and disease",
+      "volume": "136",
+      "author": "Cooper",
+      "year": "2009",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib7",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/scitranslmed.aal5209",
+      "article-title": "Improving genetic diagnosis in Mendelian disease with transcriptome sequencing",
+      "author": "Cummings",
+      "year": "2017",
+      "journal-title": "Sci. Transl. Med."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "209",
+      "DOI": "10.1038/nature13772",
+      "article-title": "Synaptic, transcriptional and chromatin genes disrupted in autism",
+      "volume": "515",
+      "author": "De Rubeis",
+      "year": "2014",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "1007",
+      "DOI": "10.1126/science.1073774",
+      "article-title": "Predictive identification of exonic splicing enhancers in human genes",
+      "volume": "297",
+      "author": "Fairbrother",
+      "year": "2002",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "337",
+      "DOI": "10.1038/nature13835",
+      "article-title": "Genetic and epigenetic fine mapping of causal autoimmune disease variants",
+      "volume": "518",
+      "author": "Farh",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "1723",
+      "DOI": "10.1056/NEJMoa1702752",
+      "article-title": "Nusinersen versus sham control in infantile-onset spinal muscular atrophy",
+      "volume": "377",
+      "author": "Finkel",
+      "year": "2017",
+      "journal-title": "N. Engl. J. Med."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "223",
+      "DOI": "10.1038/nature14135",
+      "article-title": "Large-scale discovery of novel genetic causes of developmental disorders",
+      "volume": "519",
+      "author": "Fitzgerald",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "27",
+      "DOI": "10.1038/ng809",
+      "article-title": "The penetrance of dominant erythropoietic protoporphyria is modulated by expression of wildtype FECH",
+      "volume": "30",
+      "author": "Gouya",
+      "year": "2002",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "1760",
+      "DOI": "10.1101/gr.135350.111",
+      "article-title": "GENCODE: The reference human genome annotation for The ENCODE Project",
+      "volume": "22",
+      "author": "Harrow",
+      "year": "2012",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "He, K., Zhang, X., Ren, S., and Sun, J. (2016). Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), L. O’Conner, ed. (IEEE), pp. 770–778.",
+      "DOI": "10.1109/CVPR.2016.90"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "216",
+      "DOI": "10.1038/nature13908",
+      "article-title": "The contribution of de novo coding mutations to autism spectrum disorder",
+      "volume": "515",
+      "author": "Iossifov",
+      "year": "2014",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "1511",
+      "DOI": "10.1016/j.cell.2014.11.035",
+      "article-title": "A highly conserved program of neuronal microexons is misregulated in autistic brains",
+      "volume": "159",
+      "author": "Irimia",
+      "year": "2014",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "e02407",
+      "DOI": "10.7554/eLife.02407",
+      "article-title": "Genome-wide dynamics of Pol II elongation and its interplay with promoter proximal pausing, chromatin, and exons",
+      "volume": "3",
+      "author": "Jonkers",
+      "year": "2014",
+      "journal-title": "eLife"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "1242",
+      "DOI": "10.1038/ng.3414",
+      "article-title": "Intron retention is a widespread mechanism of tumor-suppressor inactivation",
+      "volume": "47",
+      "author": "Jung",
+      "year": "2015",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "1880",
+      "DOI": "10.1001/jama.2014.14604",
+      "article-title": "Clinical exome sequencing for genetic identification of rare Mendelian disorders",
+      "volume": "312",
+      "author": "Lee",
+      "year": "2014",
+      "journal-title": "JAMA"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "article-title": "Analysis of protein-coding genetic variation in 60,706 humans",
+      "volume": "536",
+      "author": "Lek",
+      "year": "2016",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "151",
+      "DOI": "10.1038/s41588-017-0004-9",
+      "article-title": "Annotation-free quantification of RNA splicing using LeafCutter",
+      "volume": "50",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "580",
+      "DOI": "10.1038/ng.2653",
+      "article-title": "The Genotype-Tissue Expression (GTEx) project",
+      "volume": "45",
+      "author": "Lonsdale",
+      "year": "2013",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "996",
+      "DOI": "10.1126/science.1184208",
+      "article-title": "Regulation of alternative splicing by histone modifications",
+      "volume": "327",
+      "author": "Luco",
+      "year": "2010",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "1190",
+      "DOI": "10.1126/science.1222794",
+      "article-title": "Systematic localization of common disease-associated variation in regulatory DNA",
+      "volume": "337",
+      "author": "Maurano",
+      "year": "2012",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "122",
+      "DOI": "10.1186/s13059-016-0974-4",
+      "article-title": "The Ensembl variant effect predictor",
+      "volume": "17",
+      "author": "McLaren",
+      "year": "2016",
+      "journal-title": "Genome Biol."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "433",
+      "DOI": "10.1038/nature21062",
+      "article-title": "Prevalence and architecture of de novo mutations in developmental disorders",
+      "volume": "542",
+      "author": "McRae",
+      "year": "2017",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "242",
+      "DOI": "10.1038/nature11011",
+      "article-title": "Patterns and rates of exonic de novo mutations in autism spectrum disorders",
+      "volume": "485",
+      "author": "Neale",
+      "year": "2012",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "1185",
+      "DOI": "10.1093/nar/29.5.1185",
+      "article-title": "GeneSplicer: A new computational method for splice site prediction",
+      "volume": "29",
+      "author": "Pertea",
+      "year": "2001",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "311",
+      "DOI": "10.1089/cmb.1997.4.311",
+      "article-title": "Improved splice site detection in Genie",
+      "volume": "4",
+      "author": "Reese",
+      "year": "1997",
+      "journal-title": "J. Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "944",
+      "DOI": "10.1038/ng.3050",
+      "article-title": "A framework for the interpretation of de novo mutation in human disease",
+      "volume": "46",
+      "author": "Samocha",
+      "year": "2014",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib32",
+      "doi-asserted-by": "crossref",
+      "first-page": "237",
+      "DOI": "10.1038/nature10945",
+      "article-title": "De novo mutations revealed by whole-exome sequencing are strongly associated with autism",
+      "volume": "485",
+      "author": "Sanders",
+      "year": "2012",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "1215",
+      "DOI": "10.1016/j.neuron.2015.09.016",
+      "article-title": "Insights into autism spectrum disorder genomic architecture and biology from 71 risk loci",
+      "volume": "87",
+      "author": "Sanders",
+      "year": "2015",
+      "journal-title": "Neuron"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "990",
+      "DOI": "10.1038/nsmb.1659",
+      "article-title": "Chromatin organization marks exon-intron structure",
+      "volume": "16",
+      "author": "Schwartz",
+      "year": "2009",
+      "journal-title": "Nat. Struct. Mol. Biol."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "631",
+      "DOI": "10.1016/j.ccell.2015.04.008",
+      "article-title": "Mutant U2AF1 expression alters hematopoiesis and Pre-mRNA splicing in vivo",
+      "volume": "27",
+      "author": "Shirai",
+      "year": "2015",
+      "journal-title": "Cancer Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "848",
+      "DOI": "10.1038/ng.3837",
+      "article-title": "Pathogenic variants that alter protein code often disrupt splicing",
+      "volume": "49",
+      "author": "Soemedi",
+      "year": "2017",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1016/j.molcel.2009.10.008",
+      "article-title": "Biased chromatin signatures around polyadenylation sites and exons",
+      "volume": "36",
+      "author": "Spies",
+      "year": "2009",
+      "journal-title": "Mol. Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "1324",
+      "DOI": "10.1016/j.cell.2014.01.051",
+      "article-title": "Synonymous mutations frequently act as driver mutations in human cancers",
+      "volume": "156",
+      "author": "Supek",
+      "year": "2014",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib39",
+      "doi-asserted-by": "crossref",
+      "first-page": "855",
+      "DOI": "10.1001/jamapediatrics.2017.1755",
+      "article-title": "Diagnostic impact and cost-effectiveness of whole-exome sequencing for ambulant children with suspected monogenic conditions",
+      "volume": "171",
+      "author": "Tan",
+      "year": "2017",
+      "journal-title": "JAMA Pediatr."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "64",
+      "DOI": "10.1126/science.1219240",
+      "article-title": "Evolution and functional impact of rare coding variation from deep sequencing of human exomes",
+      "volume": "337",
+      "author": "Tennessen",
+      "year": "2012",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "648",
+      "DOI": "10.1126/science.1262110",
+      "article-title": "The Genotype-Tissue Expression (GTEx) pilot analysis: Multitissue gene regulation in humans",
+      "volume": "348",
+      "author": "Welter",
+      "year": "2015",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib42",
+      "doi-asserted-by": "crossref",
+      "first-page": "58",
+      "DOI": "10.1016/j.ajhg.2015.11.023",
+      "article-title": "Genome sequencing of autism-affected families reveals disruption of putative noncoding regulatory DNA",
+      "volume": "98",
+      "author": "Turner",
+      "year": "2016",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib43",
+      "doi-asserted-by": "crossref",
+      "first-page": "1212",
+      "DOI": "10.1126/science.1090095",
+      "article-title": "CLIP identifies Nova-regulated RNA networks in the brain",
+      "volume": "302",
+      "author": "Ule",
+      "year": "2003",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib44",
+      "article-title": "WaveNet: A generative model for raw audio",
+      "author": "van den Oord",
+      "year": "2016",
+      "journal-title": "ArXiv"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "802",
+      "DOI": "10.1261/rna.876308",
+      "article-title": "Splicing regulation: From a parts list of regulatory elements to an integrated splicing code",
+      "volume": "14",
+      "author": "Wang",
+      "year": "2008",
+      "journal-title": "RNA"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib46",
+      "doi-asserted-by": "crossref",
+      "first-page": "831",
+      "DOI": "10.1016/j.cell.2004.11.010",
+      "article-title": "Systematic identification and analysis of exonic splicing silencers",
+      "volume": "119",
+      "author": "Wang",
+      "year": "2004",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib47",
+      "doi-asserted-by": "crossref",
+      "first-page": "470",
+      "DOI": "10.1038/nature07509",
+      "article-title": "Alternative isoform regulation in human tissue transcriptomes",
+      "volume": "456",
+      "author": "Wang",
+      "year": "2008",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib48",
+      "doi-asserted-by": "crossref",
+      "first-page": "5149",
+      "DOI": "10.1093/nar/gkt216",
+      "article-title": "OLego: Fast and sensitive mapping of spliced mRNA-seq reads using small seeds",
+      "volume": "41",
+      "author": "Wu",
+      "year": "2013",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib49",
+      "doi-asserted-by": "crossref",
+      "first-page": "1254806",
+      "DOI": "10.1126/science.1254806",
+      "article-title": "The human splicing code reveals new insights into the genetic determinants of disease",
+      "volume": "347",
+      "author": "Xiong",
+      "year": "2015",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib50",
+      "doi-asserted-by": "crossref",
+      "first-page": "1870",
+      "DOI": "10.1001/jama.2014.14601",
+      "article-title": "Molecular findings among patients referred for clinical whole-exome sequencing",
+      "volume": "312",
+      "author": "Yang",
+      "year": "2014",
+      "journal-title": "JAMA"
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib51",
+      "doi-asserted-by": "crossref",
+      "first-page": "377",
+      "DOI": "10.1089/1066527041410418",
+      "article-title": "Maximum entropy modeling of short sequence motifs with applications to RNA splicing signals",
+      "volume": "11",
+      "author": "Yeo",
+      "year": "2004",
+      "journal-title": "J. Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.cell.2018.12.015_bib52",
+      "doi-asserted-by": "crossref",
+      "first-page": "64",
+      "DOI": "10.1038/nature10496",
+      "article-title": "Frequent pathway mutations of splicing machinery in myelodysplasia",
+      "volume": "478",
+      "author": "Yoshida",
+      "year": "2011",
+      "journal-title": "Nature"
+    }
+  ],
+  "container-title": "Cell",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0092867418316295?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0092867418316295?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        25
+      ]
+    ],
+    "date-time": "2025-09-25T11:36:12Z",
+    "timestamp": 1758800172000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0092867418316295"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        1
+      ]
+    ]
+  },
+  "references-count": 52,
+  "journal-issue": {
+    "issue": "3",
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S0092867418316295"
+  ],
+  "URL": "http://dx.doi.org/10.1016/j.cell.2018.12.015",
+  "relation": {},
+  "ISSN": [
+    "0092-8674"
+  ],
+  "subject": [],
+  "container-title-short": "Cell",
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        1
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Predicting Splicing from Primary Sequence with Deep Learning",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Cell",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.cell.2018.12.015",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2018 Elsevier Inc.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

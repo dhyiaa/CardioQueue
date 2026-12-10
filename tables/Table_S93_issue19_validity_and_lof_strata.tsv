@@ -1,0 +1,5 @@
+cohort	validity_group	genes	n	plp	blb	still_vus	other	auroc_cq	auroc_cf	auroc_gcf	diff_vs_cf	ci95_low_cf	ci95_high_cf	diff_vs_gcf	ci95_low_gcf	ci95_high_gcf	interval_eligible
+historical_2020	Definitive_or_Strong	44	7202	167	262	6475	298	0.9899437765689995	0.9660145358138684	0.9770306714814646	0.02392924075513103	0.008396961629400781	0.039851291581630484	0.012913105087534849	0.0009621166991205856	0.024356522150838472	True
+historical_2020	Moderate_Limited_Disputed_Refuted_Uncurated	8	497	3	17	459	18	1.0	1.0	1.0							False
+classified_benchmark	Definitive_or_Strong	34	757	434	323	0	0	0.986824271304447									False
+classified_benchmark	Moderate_Limited_Disputed_Refuted_Uncurated	6	18	2	16	0	0	0.96875									False

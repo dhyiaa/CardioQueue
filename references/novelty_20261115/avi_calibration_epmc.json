@@ -1,0 +1,108 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.64898/2026.10.31.763309\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "PPR1357813",
+        "source": "PPR",
+        "doi": "10.64898/2026.10.31.763309",
+        "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+        "authorString": "Miranda JP, Carvajal L, Aldana I, Alarcón P, Saavedra C.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Miranda JP",
+              "lastName": "Miranda",
+              "firstName": "José Patricio",
+              "initials": "JP"
+            },
+            {
+              "fullName": "Carvajal L",
+              "lastName": "Carvajal",
+              "firstName": "Lorena",
+              "initials": "L"
+            },
+            {
+              "fullName": "Aldana I",
+              "lastName": "Aldana",
+              "firstName": "Ignacio",
+              "initials": "I"
+            },
+            {
+              "fullName": "Alarcón P",
+              "lastName": "Alarcón",
+              "firstName": "Pablo",
+              "initials": "P"
+            },
+            {
+              "fullName": "Saavedra C",
+              "lastName": "Saavedra",
+              "firstName": "Cristian",
+              "initials": "C"
+            }
+          ]
+        },
+        "pubYear": "2026",
+        "abstractText": "Clinical laboratories use computational predictors as supporting evidence for or against pathogenicity under the ACMG/AMP guidelines, but this evidence is reliable only when score thresholds are calibrated. Genome-wide predictors such as CADD are often applied using a single cutoff across all variant types and model versions, and the new AlphaGenome Variant Impact score (AVI) has not been calibrated. Following a prespecified plan and the ClinGen calibration method, we calibrated CADD v1.7 and AVI on rare ClinVar missense variants. Both predictors provided moderate evidence of pathogenicity and strong evidence of benignity, and their thresholds held for variants classified after calibration. AVI performed better than CADD in each comparison and approached the missense-specific predictors. Thresholds available in 2024 gave AVI evidence in the final direction for 72.5% of the variants of uncertain significance (VUS) resolved by 2026, compared with 60.5% for CADD. Applied to 1.2 million current missense VUS, the calibrated predictors agreed on pathogenic or benign evidence for four in ten, and on strong pathogenic evidence for 186 VUS reviewed by expert panels, which can be reassessed first. Outside missense variants, the same thresholds failed, producing false-benign evidence for pathogenic noncoding variants. A change in CADD version altered the evidence level for a third of variants without improving discrimination. Our results suggest that computational evidence is most reliable within the variant class and model version in which it was calibrated. In practice, laboratories may prioritize missense-specific predictors, use AVI when a genome-wide predictor is needed, and reassess thresholds after model updates.",
+        "pubTypeList": {
+          "pubType": [
+            "Preprint"
+          ]
+        },
+        "bookOrReportDetails": {
+          "publisher": "bioRxiv",
+          "yearOfPublication": 2026
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "This work was funded by Bupa Chile through the 1000 Genomas Para Chile project.",
+              "orderIn": 0
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.64898/2026.10.31.763309"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 0,
+        "hasReferences": "N",
+        "hasTextMinedTerms": "N",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2026-11-04",
+        "firstPublicationDate": "2026-11-02",
+        "firstIndexDate": "2026-11-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

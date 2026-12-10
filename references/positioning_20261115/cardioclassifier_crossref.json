@@ -1,0 +1,612 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        19
+      ]
+    ],
+    "date-time": "2026-09-19T03:03:25Z",
+    "timestamp": 1789787005486,
+    "version": "4.0.1"
+  },
+  "reference-count": 25,
+  "publisher": "Elsevier BV",
+  "issue": "10",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2018-10-01T00:00:00Z",
+        "timestamp": 1538352000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2018-10-01T00:00:00Z",
+        "timestamp": 1538352000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2021-11-24T00:00:00Z",
+        "timestamp": 1637712000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 1150,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "gimjournal.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1038/gim.2017.258",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        25
+      ]
+    ],
+    "date-time": "2018-01-25T10:45:53Z",
+    "timestamp": 1516877153000
+  },
+  "page": "1246-1254",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 101,
+  "title": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+  "prefix": "10.1016",
+  "volume": "20",
+  "author": [
+    {
+      "given": "Nicola",
+      "family": "Whiffin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Risha",
+      "family": "Govind",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Edwards",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mian",
+      "family": "Ahmad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaolei",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Upasana",
+      "family": "Tayal",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rachel",
+      "family": "Buchan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "William",
+      "family": "Midwinter",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alicja E.",
+      "family": "Wilk",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hanna",
+      "family": "Najgebauer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Catherine",
+      "family": "Francis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sam",
+      "family": "Wilkinson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Thomas",
+      "family": "Monk",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laura",
+      "family": "Brett",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Declan P.",
+      "family": "O’Regan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sanjay K.",
+      "family": "Prasad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Deborah J.",
+      "family": "Morris-Rosendahl",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Paul J.R.",
+      "family": "Barton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elizabeth",
+      "family": "Edwards",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stuart A.",
+      "family": "Cook",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1038/gim.2017.258_bb0010",
+      "author": "Pua"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0015",
+      "author": "Richards"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0020",
+      "author": "Harrison"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0025",
+      "author": "Rehm"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0030",
+      "author": "Patel"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0035",
+      "author": "Kleinberger"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0040",
+      "author": "Li"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0045",
+      "author": "Whiffin"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0050",
+      "author": "Walsh"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0055",
+      "author": "Lek"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0060",
+      "author": "Roberts"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0065",
+      "author": "Ware"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0070",
+      "author": "Walsh"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0075",
+      "author": "Kapplinger"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0080",
+      "author": "Kapplinger"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0085",
+      "author": "McLaren"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0090",
+      "author": "Landrum"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0095",
+      "author": "Zhang"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0100",
+      "author": "Karczewski"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0105",
+      "author": "Alfares"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0110",
+      "author": "Pugh"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0115",
+      "author": "Kapplinger"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0120",
+      "author": "Kapplinger"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0125",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kelly MA, Caleshu C, Morales A et al. Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inheritedcardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel. Genet Med 2017; Jan 4 [Epub ahead of print].",
+      "DOI": "10.1038/gim.2017.218"
+    },
+    {
+      "key": "10.1038/gim.2017.258_bb0130",
+      "author": "Amendola"
+    }
+  ],
+  "container-title": "Genetics in Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://www.nature.com/articles/gim2017258",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim2017258.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021046815?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021046815?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/doifinder/10.1038/gim.2017.258",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim2017258.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        22
+      ]
+    ],
+    "date-time": "2025-10-22T01:48:24Z",
+    "timestamp": 1761097704000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1098360021046815"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "references-count": 25,
+  "journal-issue": {
+    "issue": "10",
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          10
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S1098360021046815"
+  ],
+  "URL": "http://dx.doi.org/10.1038/gim.2017.258",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/180109",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1098-3600"
+  ],
+  "subject": [],
+  "container-title-short": "Genetics in Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Genetics in Medicine",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1038/gim.2017.258",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2018, The Author(s), under exclusive licence to the American College of Medical Genetics and Genomics",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

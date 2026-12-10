@@ -1,0 +1,970 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:53:48Z",
+    "timestamp": 1794740028036,
+    "version": "4.9.1"
+  },
+  "reference-count": 103,
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "issue": "6664",
+  "content-domain": {
+    "domain": [
+      "www.science.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        22
+      ]
+    ]
+  },
+  "abstract": "<jats:p>The vast majority of missense variants observed in the human genome are of unknown clinical significance. We present AlphaMissense, an adaptation of AlphaFold fine-tuned on human and primate variant population frequency databases to predict missense variant pathogenicity. By combining structural context and evolutionary conservation, our model achieves state-of-the-art results across a wide range of genetic and experimental benchmarks, all without explicitly training on such data. The average pathogenicity score of genes is also predictive for their cell essentiality, capable of identifying short essential genes that existing statistical approaches are underpowered to detect. As a resource to the community, we provide a database of predictions for all possible human single amino acid substitutions and classify 89% of missense variants as either likely benign or likely pathogenic.</jats:p>",
+  "DOI": "10.1126/science.adg7492",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        19
+      ]
+    ],
+    "date-time": "2023-09-19T16:06:00Z",
+    "timestamp": 1695139560000
+  },
+  "update-policy": "https://doi.org/10.34133/aaas_crossmark",
+  "source": "Crossref",
+  "is-referenced-by-count": 2517,
+  "title": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+  "prefix": "10.1126",
+  "volume": "381",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-5573-9791",
+      "authenticated-orcid": true,
+      "given": "Jun",
+      "family": "Cheng",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guido",
+      "family": "Novati",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joshua",
+      "family": "Pan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1139-0732",
+      "authenticated-orcid": true,
+      "given": "Clare",
+      "family": "Bycroft",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Akvilė",
+      "family": "Žemgulytė",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6716-8006",
+      "authenticated-orcid": true,
+      "given": "Taylor",
+      "family": "Applebaum",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alexander",
+      "family": "Pritzel",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lai Hong",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5758-5167",
+      "authenticated-orcid": true,
+      "given": "Michal",
+      "family": "Zielinski",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0909-7182",
+      "authenticated-orcid": true,
+      "given": "Tobias",
+      "family": "Sargeant",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6651-2530",
+      "authenticated-orcid": true,
+      "given": "Rosalia G.",
+      "family": "Schneider",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2401-5691",
+      "authenticated-orcid": true,
+      "given": "Andrew W.",
+      "family": "Senior",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6169-6580",
+      "authenticated-orcid": true,
+      "given": "John",
+      "family": "Jumper",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2812-9917",
+      "authenticated-orcid": true,
+      "given": "Demis",
+      "family": "Hassabis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7466-7997",
+      "authenticated-orcid": true,
+      "given": "Pushmeet",
+      "family": "Kohli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7790-8936",
+      "authenticated-orcid": true,
+      "given": "Žiga",
+      "family": "Avsec",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind, London, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "221",
+  "reference": [
+    {
+      "key": "e_1_3_2_2_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature19057"
+    },
+    {
+      "key": "e_1_3_2_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-018-0579-z"
+    },
+    {
+      "key": "e_1_3_2_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-020-2308-7"
+    },
+    {
+      "key": "e_1_3_2_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nmeth.3027"
+    },
+    {
+      "key": "e_1_3_2_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-018-0461-z"
+    },
+    {
+      "key": "e_1_3_2_7_2",
+      "unstructured": "AVE Alliance Founding Members The Atlas of Variant Effects (AVE) Alliance: understanding genetic variation at nucleotide resolution version 4a Zenodo (2021); https://doi.org/10.5281/zenodo.7508716."
+    },
+    {
+      "key": "e_1_3_2_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/0471142905.hg0720s76"
+    },
+    {
+      "key": "e_1_3_2_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2016.08.016"
+    },
+    {
+      "key": "e_1_3_2_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2021.08.012"
+    },
+    {
+      "key": "e_1_3_2_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s42256-022-00561-w"
+    },
+    {
+      "key": "e_1_3_2_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.22768"
+    },
+    {
+      "key": "e_1_3_2_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-018-0167-z"
+    },
+    {
+      "key": "e_1_3_2_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.2892"
+    },
+    {
+      "key": "e_1_3_2_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkg509"
+    },
+    {
+      "key": "e_1_3_2_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nbt.3769"
+    },
+    {
+      "key": "e_1_3_2_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/molbev/msz179"
+    },
+    {
+      "key": "e_1_3_2_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-021-04043-8"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_19_2.1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "J. Meier R. Rao R. Verkuil J. Liu T. Sercu A. Rives Language models enable zero-shot prediction of the effects of mutations on protein function. bioRxiv 2021.07.09.450648 [Preprint] (2021)",
+      "DOI": "10.1101/2021.07.09.450648"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_19_2.2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "https://doi.org/10.1101/2021.07.09.450648. 2021.07.09.450648",
+      "DOI": "10.55434/CBI.2021.9106"
+    },
+    {
+      "key": "e_1_3_2_20_2",
+      "first-page": "16990",
+      "article-title": "Tranception: Protein fitness prediction with autoregressive transformers and inference-time retrieval",
+      "volume": "162",
+      "author": "Notin P.",
+      "year": "2022",
+      "unstructured": "P. Notin, M. Dias, J. Frazer, J. Marchena Hurtado, A. N. Gomez, D. Marks, Y. Gal, Tranception: Protein fitness prediction with autoregressive transformers and inference-time retrieval. Proc. Mach. Learn. Res.162, 16990–17017 (2022).",
+      "journal-title": "Proc. Mach. Learn. Res."
+    },
+    {
+      "key": "e_1_3_2_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.ade2574"
+    },
+    {
+      "key": "e_1_3_2_22_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-021-03819-2"
+    },
+    {
+      "key": "e_1_3_2_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jmb.2019.04.009"
+    },
+    {
+      "key": "e_1_3_2_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btad280"
+    },
+    {
+      "key": "e_1_3_2_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-022-30936-x"
+    },
+    {
+      "key": "e_1_3_2_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-021-03828-1"
+    },
+    {
+      "key": "e_1_3_2_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41594-021-00714-2"
+    },
+    {
+      "key": "e_1_3_2_28_2",
+      "first-page": "8844",
+      "article-title": "MSA Transformer",
+      "volume": "139",
+      "author": "Rao R. M.",
+      "year": "2021",
+      "unstructured": "R. M. Rao, J. Liu, R. Verkuil, J. Meier, J. Canny, P. Abbeel, T. Sercu, A. Rives, MSA Transformer. Proc. Mach. Learn. Res.139, 8844–8856 (2021).",
+      "journal-title": "Proc. Mach. Learn. Res."
+    },
+    {
+      "key": "e_1_3_2_29_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.2016239118"
+    },
+    {
+      "key": "e_1_3_2_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.15252/msb.20199380"
+    },
+    {
+      "key": "e_1_3_2_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkx1153"
+    },
+    {
+      "key": "e_1_3_2_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-018-0294-6"
+    },
+    {
+      "key": "e_1_3_2_33_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.gim.2022.04.006"
+    },
+    {
+      "key": "e_1_3_2_34_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btaa1008"
+    },
+    {
+      "key": "e_1_3_2_35_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "e_1_3_2_36_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.celrep.2021.110207"
+    },
+    {
+      "key": "e_1_3_2_37_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-018-0122-z"
+    },
+    {
+      "key": "e_1_3_2_38_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pbio.3001207"
+    },
+    {
+      "key": "e_1_3_2_39_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btaa1030"
+    },
+    {
+      "key": "e_1_3_2_40_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.89.22.10915"
+    },
+    {
+      "key": "e_1_3_2_41_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2021.11.001"
+    },
+    {
+      "key": "e_1_3_2_42_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.15252/msb.202211474"
+    },
+    {
+      "key": "e_1_3_2_43_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1128/MCB.00627-20"
+    },
+    {
+      "key": "e_1_3_2_44_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-022-04928-2"
+    },
+    {
+      "key": "e_1_3_2_45_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.abb.2019.01.011"
+    },
+    {
+      "key": "e_1_3_2_46_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-023-02935-8"
+    },
+    {
+      "key": "e_1_3_2_47_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1534/g3.117.041277"
+    },
+    {
+      "key": "e_1_3_2_48_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.097857.109"
+    },
+    {
+      "key": "e_1_3_2_49_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "J. M. Dempster J. Rossen M. Kazachkova J. Pan G. Kugener D. E. Root A. Tsherniak Extracting biological insights from the Project Achilles genome-scale CRISPR screens in cancer cell lines. bioRxiv 720243 [Preprint] (2019); https://doi.org/10.1101/720243. 720243",
+      "DOI": "10.1101/720243"
+    },
+    {
+      "key": "e_1_3_2_50_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00018-020-03493-z"
+    },
+    {
+      "key": "e_1_3_2_51_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-017-1212-4"
+    },
+    {
+      "key": "e_1_3_2_52_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2014.06.009"
+    },
+    {
+      "key": "e_1_3_2_53_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.xgen.2022.100168"
+    },
+    {
+      "key": "e_1_3_2_54_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkab1061"
+    },
+    {
+      "key": "e_1_3_2_55_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature21062"
+    },
+    {
+      "key": "e_1_3_2_56_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1107/S0907444911036729"
+    },
+    {
+      "key": "e_1_3_2_57_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. L. Gloyn S. Odili C. Buettger P. R. Njølstad C. Shiota M. A. Magnuson F. M. Matschinsky “Glucokinase and the regulation of blood sugar: A mathematical model predicts the threshold for glucose stimulated insulin release for GCK gene mutations that cause hyper- and hypoglycemia” in Glucokinase and Glycemic Disease: From Basics to Novel Therapeutics F. M. Matschinsky M. A. Magnuson Eds. vol. 16 of Frontiers in Diabetes (S. Karger AG 2004) pp. 92–109.",
+      "DOI": "10.1159/000079009"
+    },
+    {
+      "key": "e_1_3_2_58_2",
+      "unstructured": "J. Cheng G. Novati J. Pan C. Bycroft A. Žemgulytė T. Applebaum A. Pritzel L. H. Wong M. Zielinski T. Sargeant R. G. Schneider A. W. Senior J. Jumper D. Hassabis P. Kohli Ž. Avsec Source code for AlphaMissense version 1.0.0 Zenodo (2023); https://doi.org/10.5281/zenodo.8208697."
+    },
+    {
+      "key": "e_1_3_2_59_2",
+      "unstructured": "J. Cheng et al. Predictions of AlphaMissense version 1.0.0 Zenodo (2023); https://doi.org/10.5281/zenodo.8208688."
+    },
+    {
+      "key": "e_1_3_2_60_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2022.02.003"
+    },
+    {
+      "key": "e_1_3_2_61_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1158/2159-8290.CD-17-0321"
+    },
+    {
+      "key": "e_1_3_2_62_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.aaf6814"
+    },
+    {
+      "key": "e_1_3_2_63_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature13908"
+    },
+    {
+      "key": "e_1_3_2_64_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature12228"
+    },
+    {
+      "key": "e_1_3_2_65_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkab1049"
+    },
+    {
+      "key": "e_1_3_2_66_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/gbe/evz047"
+    },
+    {
+      "key": "e_1_3_2_67_2",
+      "unstructured": "M. Kuhlwilm Han_etal_Data.tsv.gz version 1 figshare (2019); https://doi.org/10.6084/m9.figshare.7855850.v1.10.6084/m9.figshare.7855850.v1"
+    },
+    {
+      "key": "e_1_3_2_68_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.aag2602"
+    },
+    {
+      "key": "e_1_3_2_69_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12859-019-3019-7"
+    },
+    {
+      "key": "e_1_3_2_70_2",
+      "first-page": "D570",
+      "article-title": "Mgnify: The microbiome analysis resource in 2020",
+      "volume": "48",
+      "author": "Mitchell A. L.",
+      "year": "2020",
+      "unstructured": "A. L. Mitchell, A. Almeida, M. Beracochea, M. Boland, J. Burgin, G. Cochrane, M. R. Crusoe, V. Kale, S. C. Potter, L. J. Richardson, E. Sakharova, M. Scheremetjew, A. Korobeynikov, A. Shlemov, O. Kunyavskaya, A. Lapidus, R. D. Finn, Mgnify: The microbiome analysis resource in 2020. Nucleic Acids Res.48, D570–D578 (2020). 31696235",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "e_1_3_2_71_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btu739"
+    },
+    {
+      "key": "e_1_3_2_72_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13073-020-00803-9"
+    },
+    {
+      "key": "e_1_3_2_73_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.176601"
+    },
+    {
+      "key": "e_1_3_2_74_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gky1016"
+    },
+    {
+      "key": "e_1_3_2_75_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.3477"
+    },
+    {
+      "key": "e_1_3_2_76_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-023-01465-0"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_77_2.1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "C. Weng A. J. Faure B. Lehner The energetic and allosteric landscape for KRAS inhibition. bioRxiv2022.12.06.519122 [Preprint] (2022)",
+      "DOI": "10.1101/2022.12.06.519122"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_77_2.2",
+      "unstructured": "https://doi.org/10.1101/2022.12.06.519122.10.1101/2022.12.06.519122 2022.12.06.519122"
+    },
+    {
+      "key": "e_1_3_2_78_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btz679"
+    },
+    {
+      "key": "e_1_3_2_79_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-10016-3"
+    },
+    {
+      "key": "e_1_3_2_80_2",
+      "unstructured": "Broad DepMap DepMap 23Q2 Public version 3 figshare (2023); https://doi.org/10.6084/m9.figshare.22765112.v3.10.6084/m9.figshare.22765112.v3"
+    },
+    {
+      "key": "e_1_3_2_81_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.aac7557"
+    },
+    {
+      "key": "e_1_3_2_82_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cell.2015.11.015"
+    },
+    {
+      "key": "e_1_3_2_83_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2020.10.015"
+    },
+    {
+      "key": "e_1_3_2_84_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.76903"
+    },
+    {
+      "key": "e_1_3_2_85_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41587-021-01201-1"
+    },
+    {
+      "key": "e_1_3_2_86_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13073-020-0711-1"
+    },
+    {
+      "key": "e_1_3_2_87_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2021.05.009"
+    },
+    {
+      "key": "e_1_3_2_88_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/acschembio.9b00669"
+    },
+    {
+      "key": "e_1_3_2_89_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.23762"
+    },
+    {
+      "key": "e_1_3_2_90_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/jimd.12227"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_91_2.1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "R. A. Silverstein S. Sun M. Verby J. Weile Y. Wu M. Gebbia I. Fotiadou J. Kitaygorodsky F. P. Roth A systematic genotype-phenotype map for missense variants in the human intellectual disability-associated gene GDI1 . bioRxiv2021.10.06.463360 [Preprint] (2022)",
+      "DOI": "10.1101/2021.10.06.463360"
+    },
+    {
+      "key": "#cr-split#-e_1_3_2_91_2.2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "https://doi.org/10.1101/2021.10.06.463360. 2021.10.06.463360",
+      "DOI": "10.1101/2021.10.06.463360"
+    },
+    {
+      "key": "e_1_3_2_92_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.3700"
+    },
+    {
+      "key": "e_1_3_2_93_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/acs.molpharmaceut.9b00418"
+    },
+    {
+      "key": "e_1_3_2_94_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.12125"
+    },
+    {
+      "key": "e_1_3_2_95_2",
+      "unstructured": "R. J. Jiang “Exhaustive mapping of missense variation in coronary heart disease-related genes ” thesis University of Toronto (2019); http://hdl.handle.net/1807/98076."
+    },
+    {
+      "key": "e_1_3_2_96_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.abc0870"
+    },
+    {
+      "key": "e_1_3_2_97_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-022-30463-9"
+    },
+    {
+      "key": "e_1_3_2_98_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jbc.2022.102608"
+    },
+    {
+      "key": "e_1_3_2_99_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7554/eLife.47014"
+    },
+    {
+      "key": "e_1_3_2_100_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2012.112"
+    },
+    {
+      "key": "e_1_3_2_101_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cub.2008.04.074"
+    }
+  ],
+  "container-title": "Science",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.science.org/doi/pdf/10.1126/science.adg7492",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        1,
+        15
+      ]
+    ],
+    "date-time": "2024-01-15T23:11:50Z",
+    "timestamp": 1705360310000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.science.org/doi/10.1126/science.adg7492"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        22
+      ]
+    ]
+  },
+  "references-count": 103,
+  "journal-issue": {
+    "issue": "6664",
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          22
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1126/science.adg7492"
+  ],
+  "URL": "http://dx.doi.org/10.1126/science.adg7492",
+  "relation": {},
+  "ISSN": [
+    "0036-8075",
+    "1095-9203"
+  ],
+  "subject": [],
+  "container-title-short": "Science",
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        22
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2023-01-19",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-08-23",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2023-09-22",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ],
+  "article-number": "eadg7492"
+}

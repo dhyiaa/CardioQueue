@@ -1,0 +1,27 @@
+cohort	axis	category	count	cohort_n
+Source registry	Clinical label	B/LB	33923	85677
+Source registry	Clinical label	VUS	42361	85677
+Source registry	Clinical label	P/LP	9148	85677
+Source registry	Clinical label	Other / unavailable	245	85677
+Source registry	Worst VEP consequence	Missense	41672	85677
+Source registry	Worst VEP consequence	Synonymous	17054	85677
+Source registry	Worst VEP consequence	Frameshift	4311	85677
+Source registry	Worst VEP consequence	Stop gained	2360	85677
+Source registry	Worst VEP consequence	Other coding	1489	85677
+Source registry	Worst VEP consequence	Canonical splice	1812	85677
+Source registry	Worst VEP consequence	Splice region	3186	85677
+Source registry	Worst VEP consequence	Intronic / UTR / other noncoding	13776	85677
+Source registry	Worst VEP consequence	No recorded consequence	17	85677
+Final training	Clinical label	B/LB	28560	35796
+Final training	Clinical label	VUS	0	35796
+Final training	Clinical label	P/LP	7236	35796
+Final training	Clinical label	Other / unavailable	0	35796
+Final training	Worst VEP consequence	Missense	4377	35796
+Final training	Worst VEP consequence	Synonymous	14226	35796
+Final training	Worst VEP consequence	Frameshift	2818	35796
+Final training	Worst VEP consequence	Stop gained	1354	35796
+Final training	Worst VEP consequence	Other coding	285	35796
+Final training	Worst VEP consequence	Canonical splice	885	35796
+Final training	Worst VEP consequence	Splice region	2093	35796
+Final training	Worst VEP consequence	Intronic / UTR / other noncoding	9758	35796
+Final training	Worst VEP consequence	No recorded consequence	0	35796

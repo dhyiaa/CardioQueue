@@ -1,0 +1,266 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.3389/fgene.2022.824510\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "35299955",
+        "source": "MED",
+        "pmid": "35299955",
+        "pmcid": "PMC8921548",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC8921548"
+          ]
+        },
+        "doi": "10.3389/fgene.2022.824510",
+        "title": "Validation of New Gene Variant Classification Methods: a Field-Test in Diagnostic Cardiogenetics.",
+        "authorString": "Alimohamed MZ, Westers H, Vos YJ, Van der Velde KJ, Sijmons RH, Van der Zwaag PA, Sikkema-Raddatz B, Jongbloed JDH.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Alimohamed MZ",
+              "lastName": "Alimohamed",
+              "firstName": "Mohamed Z",
+              "initials": "MZ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1240-928X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  },
+                  {
+                    "affiliation": "Department of Haematology and Blood Transfusion, Muhimbili University of Health and Allied Sciences, Dar-es-Salaam, Tanzania."
+                  },
+                  {
+                    "affiliation": "Department of Research and Training, Shree Hindu Mandal Hospital, Dar-es-salaam, Tanzania."
+                  },
+                  {
+                    "affiliation": "Tanzania Human Genetics Organization, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Westers H",
+              "lastName": "Westers",
+              "firstName": "Helga",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8291-5949"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vos YJ",
+              "lastName": "Vos",
+              "firstName": "Yvonne J",
+              "initials": "YJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Van der Velde KJ",
+              "lastName": "Van der Velde",
+              "firstName": "K Joeri",
+              "initials": "KJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sijmons RH",
+              "lastName": "Sijmons",
+              "firstName": "Rolf H",
+              "initials": "RH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Van der Zwaag PA",
+              "lastName": "Van der Zwaag",
+              "firstName": "Paul A",
+              "initials": "PA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sikkema-Raddatz B",
+              "lastName": "Sikkema-Raddatz",
+              "firstName": "Birgit",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jongbloed JDH",
+              "lastName": "Jongbloed",
+              "firstName": "Jan D H",
+              "initials": "JDH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8291-5949"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1240-928X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "volume": "13",
+          "journalIssueId": 3306976,
+          "dateOfPublication": "2022 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Front Genet",
+            "title": "Frontiers in genetics",
+            "essn": "1664-8021",
+            "issn": "1664-8021",
+            "isoabbreviation": "Front Genet",
+            "nlmid": "101560621"
+          },
+          "printPublicationDate": "2022-01-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "824510",
+        "abstractText": "<b>Background:</b> In the molecular genetic diagnostics of Mendelian disorders, solutions are needed for the major challenge of dealing with the large number of variants of uncertain significance (VUSs) identified using next-generation sequencing (NGS). Recently, promising approaches using constraint metrics to calculate case excess scores (CE), etiological fractions (EF), and gnomAD-derived constraint scores have been reported that estimate the likelihood of rare variants in specific genes or regions that are pathogenic. Our objective is to study the usability of these constraint data into variant interpretation in a diagnostic setting, using our cardiomyopathy cohort. <b>Methods and Results:</b> Patients (N = 2002) referred for clinical genetic diagnostics underwent NGS testing of 55-61 genes associated with cardiomyopathies. Previously classified likely pathogenic (LP) and pathogenic (P) variants were used to validate the use of data from CE, EF, and gnomAD constraint analyses for (re)classification of associated variant types in specific cardiomyopathy subtype-related genes. The classifications corroborated in 94% (354/378) of cases. Next, we reclassified 23 unique VUSs to LP, increasing the diagnostic yield by 1.2%. In addition, 106 unique VUSs (5.3% of patients) were prioritized for co-segregation or functional analyses. <b>Conclusions:</b> Our analysis confirms that the use of constraint metrics data can improve variant interpretation, and we, therefore, recommend using constraint scores on other cohorts and disorders and its inclusion in variant interpretation protocols.",
+        "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Cardiomyopathy",
+            "Variant Classification",
+            "Cardiogenetics",
+            "Ngs Gene Panel",
+            "Constraint Metrics"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.3389/fgene.2022.824510"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3389/fgene.2022.824510"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8921548"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC8921548?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2022-03-18",
+        "dateOfRevision": "2022-03-19",
+        "electronicPublicationDate": "2022-03-01",
+        "firstPublicationDate": "2022-03-01",
+        "firstIndexDate": "2022-03-19",
+        "fullTextReceivedDate": "2025-02-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "cheng2026atlas",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Jun"
+      },
+      {
+        "family": "Taylor",
+        "given": "Kyle R"
+      },
+      {
+        "family": "Nicolaisen",
+        "given": "Lauren"
+      },
+      {
+        "family": "Pan",
+        "given": "Joshua"
+      },
+      {
+        "family": "Bycroft",
+        "given": "Clare"
+      },
+      {
+        "family": "Perino",
+        "given": "Matteo"
+      },
+      {
+        "family": "Ward",
+        "given": "Tom"
+      },
+      {
+        "family": "Hawkes",
+        "given": "Gareth"
+      },
+      {
+        "family": "Covill",
+        "given": "Laura E"
+      },
+      {
+        "family": "Weilert",
+        "given": "Melanie"
+      },
+      {
+        "family": "Thomas",
+        "given": "Raina W"
+      },
+      {
+        "family": "Latysheva",
+        "given": "Natasha"
+      },
+      {
+        "family": "Hirschmann",
+        "given": "Maile J"
+      },
+      {
+        "family": "Chen",
+        "given": "Xi Dawn"
+      },
+      {
+        "family": "Beaumont",
+        "given": "Robin N"
+      },
+      {
+        "family": "Chundru",
+        "given": "V Kartik"
+      },
+      {
+        "family": "Weedon",
+        "given": "Michael N"
+      },
+      {
+        "family": "Bourdareau",
+        "given": "Simon"
+      },
+      {
+        "family": "Chu",
+        "given": "Hoyin"
+      },
+      {
+        "family": "Hariharan",
+        "given": "Dhavanthi"
+      },
+      {
+        "family": "Kagohara",
+        "given": "Thais"
+      },
+      {
+        "family": "Tenório",
+        "given": "Lucas"
+      },
+      {
+        "family": "Ushigome",
+        "given": "Yosuke"
+      },
+      {
+        "family": "Shearer",
+        "given": "Courtney A"
+      },
+      {
+        "family": "Ikica",
+        "given": "Barbara"
+      },
+      {
+        "family": "Fang",
+        "given": "Ada"
+      },
+      {
+        "family": "Naciri",
+        "given": "Mouad"
+      },
+      {
+        "family": "Johnston",
+        "given": "Victoria"
+      },
+      {
+        "family": "Green",
+        "given": "Richard"
+      },
+      {
+        "family": "Wong",
+        "given": "Lai Hong"
+      },
+      {
+        "family": "Dutordoir",
+        "given": "Vincent"
+      },
+      {
+        "family": "Mottram",
+        "given": "Anne"
+      },
+      {
+        "family": "Gayoso",
+        "given": "Adam"
+      },
+      {
+        "family": "Arvaniti",
+        "given": "Eirini"
+      },
+      {
+        "family": "Novati",
+        "given": "Guido"
+      },
+      {
+        "family": "Rehm",
+        "given": "Heidi L"
+      },
+      {
+        "family": "Chen",
+        "given": "Fei"
+      },
+      {
+        "family": "Lareau",
+        "given": "Caleb A"
+      },
+      {
+        "family": "Wright",
+        "given": "Caroline F"
+      },
+      {
+        "family": "O’Donnell-Luria",
+        "given": "Anne"
+      },
+      {
+        "family": "Zeitlinger",
+        "given": "Julia"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      },
+      {
+        "family": "Avsec",
+        "given": "Žiga"
+      }
+    ],
+    "publisher": "medRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          20
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.09.16.26363192",
+    "URL": "https://doi.org/10.64898/2026.09.16.26363192"
+  },
+  {
+    "id": "miranda2026",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+    "author": [
+      {
+        "given": "José Patricio",
+        "family": "Miranda"
+      },
+      {
+        "given": "Lorena",
+        "family": "Carvajal"
+      },
+      {
+        "given": "Ignacio",
+        "family": "Aldana"
+      },
+      {
+        "given": "Pablo",
+        "family": "Alarcón"
+      },
+      {
+        "given": "Cristian",
+        "family": "Saavedra"
+      }
+    ],
+    "publisher": "bioRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.10.31.763309",
+    "URL": "https://doi.org/10.64898/2026.10.31.763309"
+  },
+  {
+    "id": "renberg2026",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "Mapping and rewiring the MYBPC3 promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+    "author": [
+      {
+        "given": "Aaron",
+        "family": "Renberg"
+      },
+      {
+        "given": "Savannah",
+        "family": "Coppersmith"
+      },
+      {
+        "given": "Owen",
+        "family": "Merritt"
+      },
+      {
+        "given": "Yao-Chang",
+        "family": "Tsan"
+      },
+      {
+        "given": "Esraa",
+        "family": "Ismail"
+      },
+      {
+        "given": "Jennasea",
+        "family": "Licata"
+      },
+      {
+        "given": "Maya",
+        "family": "Sheth"
+      },
+      {
+        "given": "Revant",
+        "family": "Gupta"
+      },
+      {
+        "given": "Anshul",
+        "family": "Kundaje"
+      },
+      {
+        "given": "Sabrina",
+        "family": "Friedline"
+      },
+      {
+        "given": "Hayden C.",
+        "family": "Helms"
+      },
+      {
+        "given": "Elizabeth D.",
+        "family": "Hughes"
+      },
+      {
+        "given": "Zachary T.",
+        "family": "Freeman"
+      },
+      {
+        "given": "George",
+        "family": "Powell"
+      },
+      {
+        "given": "James S.",
+        "family": "Ware"
+      },
+      {
+        "given": "Joshua",
+        "family": "Meisner"
+      },
+      {
+        "given": "Eric M.",
+        "family": "Smith"
+      },
+      {
+        "given": "Adelaide",
+        "family": "Tovar"
+      },
+      {
+        "given": "Jesse M.",
+        "family": "Engreitz"
+      },
+      {
+        "given": "Jacob",
+        "family": "Kitzman"
+      },
+      {
+        "given": "Adam S.",
+        "family": "Helms"
+      }
+    ],
+    "publisher": "bioRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.09.20.752987",
+    "URL": "https://doi.org/10.64898/2026.09.20.752987"
+  },
+  {
+    "id": "whiffin2018",
+    "type": "article-journal",
+    "title": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+    "author": [
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Govind",
+        "given": "Risha"
+      },
+      {
+        "family": "Edwards",
+        "given": "Matthew"
+      },
+      {
+        "family": "Ahmad",
+        "given": "Mian"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xiaolei"
+      },
+      {
+        "family": "Tayal",
+        "given": "Upasana"
+      },
+      {
+        "family": "Buchan",
+        "given": "Rachel"
+      },
+      {
+        "family": "Midwinter",
+        "given": "William"
+      },
+      {
+        "family": "Wilk",
+        "given": "Alicja E."
+      },
+      {
+        "family": "Najgebauer",
+        "given": "Hanna"
+      },
+      {
+        "family": "Francis",
+        "given": "Catherine"
+      },
+      {
+        "family": "Wilkinson",
+        "given": "Sam"
+      },
+      {
+        "family": "Monk",
+        "given": "Thomas"
+      },
+      {
+        "family": "Brett",
+        "given": "Laura"
+      },
+      {
+        "family": "O’Regan",
+        "given": "Declan P."
+      },
+      {
+        "family": "Prasad",
+        "given": "Sanjay K."
+      },
+      {
+        "family": "Morris-Rosendahl",
+        "given": "Deborah J."
+      },
+      {
+        "family": "Barton",
+        "given": "Paul J.R."
+      },
+      {
+        "family": "Edwards",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Cook",
+        "given": "Stuart A."
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "1246-1254",
+    "DOI": "10.1038/gim.2017.258",
+    "URL": "https://doi.org/10.1038/gim.2017.258",
+    "issue": "10"
+  },
+  {
+    "id": "nicora2018",
+    "type": "article-journal",
+    "title": "CardioVAI: An automatic implementation of ACMG-AMP variant interpretation guidelines in the diagnosis of cardiovascular diseases",
+    "author": [
+      {
+        "family": "Nicora",
+        "given": "Giovanna"
+      },
+      {
+        "family": "Limongelli",
+        "given": "Ivan"
+      },
+      {
+        "family": "Gambelli",
+        "given": "Patrick"
+      },
+      {
+        "family": "Memmi",
+        "given": "Mirella"
+      },
+      {
+        "family": "Malovini",
+        "given": "Alberto"
+      },
+      {
+        "family": "Mazzanti",
+        "given": "Andrea"
+      },
+      {
+        "family": "Napolitano",
+        "given": "Carlo"
+      },
+      {
+        "family": "Priori",
+        "given": "Silvia"
+      },
+      {
+        "family": "Bellazzi",
+        "given": "Riccardo"
+      }
+    ],
+    "container-title": "Human Mutation",
+    "container-title-short": "Hum Mutat",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "1835-1846",
+    "DOI": "10.1002/humu.23665",
+    "URL": "https://doi.org/10.1002/humu.23665",
+    "issue": "12"
+  },
+  {
+    "id": "evans2019",
+    "type": "article-journal",
+    "title": "Genetic variant pathogenicity prediction trained using disease-specific clinical sequencing data sets",
+    "author": [
+      {
+        "family": "Evans",
+        "given": "Perry"
+      },
+      {
+        "family": "Wu",
+        "given": "Chao"
+      },
+      {
+        "family": "Lindy",
+        "given": "Amanda"
+      },
+      {
+        "family": "McKnight",
+        "given": "Dianalee A."
+      },
+      {
+        "family": "Lebo",
+        "given": "Matthew"
+      },
+      {
+        "family": "Sarmady",
+        "given": "Mahdi"
+      },
+      {
+        "family": "Abou Tayoun",
+        "given": "Ahmad N."
+      }
+    ],
+    "container-title": "Genome Research",
+    "container-title-short": "Genome Res",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "1144-1151",
+    "DOI": "10.1101/gr.240994.118",
+    "URL": "https://doi.org/10.1101/gr.240994.118",
+    "issue": "7"
+  },
+  {
+    "id": "josephs2023",
+    "type": "article-journal",
+    "title": "Beyond gene-disease validity: capturing structured data on inheritance, allelic requirement, disease-relevant variant classes, and disease mechanism for inherited cardiac conditions",
+    "author": [
+      {
+        "family": "Josephs",
+        "given": "Katherine S."
+      },
+      {
+        "family": "Roberts",
+        "given": "Angharad M."
+      },
+      {
+        "family": "Theotokis",
+        "given": "Pantazis"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "Philip J."
+      },
+      {
+        "family": "Edwards",
+        "given": "Matthew"
+      },
+      {
+        "family": "Fleming",
+        "given": "Andrew"
+      },
+      {
+        "family": "Thaxton",
+        "given": "Courtney"
+      },
+      {
+        "family": "Roberts",
+        "given": "Jason D."
+      },
+      {
+        "family": "Care",
+        "given": "Melanie"
+      },
+      {
+        "family": "Zareba",
+        "given": "Wojciech"
+      },
+      {
+        "family": "Adler",
+        "given": "Arnon"
+      },
+      {
+        "family": "Sturm",
+        "given": "Amy C."
+      },
+      {
+        "family": "Tadros",
+        "given": "Rafik"
+      },
+      {
+        "family": "Novelli",
+        "given": "Valeria"
+      },
+      {
+        "family": "Owens",
+        "given": "Emma"
+      },
+      {
+        "family": "Bronicki",
+        "given": "Lucas"
+      },
+      {
+        "family": "Jarinova",
+        "given": "Olga"
+      },
+      {
+        "family": "Callewaert",
+        "given": "Bert"
+      },
+      {
+        "family": "Peters",
+        "given": "Stacey"
+      },
+      {
+        "family": "Lumbers",
+        "given": "Tom"
+      },
+      {
+        "family": "Jordan",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Asatryan",
+        "given": "Babken"
+      },
+      {
+        "family": "Krishnan",
+        "given": "Neesha"
+      },
+      {
+        "family": "Hershberger",
+        "given": "Ray E."
+      },
+      {
+        "family": "Chahal",
+        "given": "C. Anwar A."
+      },
+      {
+        "family": "Landstrom",
+        "given": "Andrew P."
+      },
+      {
+        "family": "James",
+        "given": "Cynthia"
+      },
+      {
+        "family": "McNally",
+        "given": "Elizabeth M."
+      },
+      {
+        "family": "Judge",
+        "given": "Daniel P."
+      },
+      {
+        "family": "van Tintelen",
+        "given": "Peter"
+      },
+      {
+        "family": "Wilde",
+        "given": "Arthur"
+      },
+      {
+        "family": "Gollob",
+        "given": "Michael"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      }
+    ],
+    "container-title": "Genome Medicine",
+    "container-title-short": "Genome Med",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "86",
+    "DOI": "10.1186/s13073-023-01246-8",
+    "URL": "https://doi.org/10.1186/s13073-023-01246-8",
+    "issue": "1"
+  },
+  {
+    "id": "bonetti2024",
+    "type": "article-journal",
+    "title": "Accuracy of renovo predictions on variants reclassified over time",
+    "author": [
+      {
+        "given": "Emanuele",
+        "family": "Bonetti"
+      },
+      {
+        "given": "Giulia",
+        "family": "Tini"
+      },
+      {
+        "given": "Luca",
+        "family": "Mazzarella"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          31
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12967-024-05508-w",
+    "URL": "https://doi.org/10.1186/s12967-024-05508-w",
+    "container-title": "Journal of Translational Medicine",
+    "volume": "22",
+    "page": "713",
+    "issue": "1"
+  },
+  {
+    "id": "whiffin2017",
+    "type": "article-journal",
+    "title": "Using high-resolution variant frequencies to empower clinical genome interpretation",
+    "author": [
+      {
+        "given": "Nicola",
+        "family": "Whiffin"
+      },
+      {
+        "given": "Eric",
+        "family": "Minikel"
+      },
+      {
+        "given": "Roddy",
+        "family": "Walsh"
+      },
+      {
+        "given": "Anne H",
+        "family": "O’Donnell-Luria"
+      },
+      {
+        "given": "Konrad",
+        "family": "Karczewski"
+      },
+      {
+        "given": "Alexander Y",
+        "family": "Ing"
+      },
+      {
+        "given": "Paul J R",
+        "family": "Barton"
+      },
+      {
+        "given": "Birgit",
+        "family": "Funke"
+      },
+      {
+        "given": "Stuart A",
+        "family": "Cook"
+      },
+      {
+        "given": "Daniel",
+        "family": "MacArthur"
+      },
+      {
+        "given": "James S",
+        "family": "Ware"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1038/gim.2017.26",
+    "URL": "https://doi.org/10.1038/gim.2017.26",
+    "container-title": "Genetics in Medicine",
+    "volume": "19",
+    "page": "1151-1158",
+    "issue": "10"
+  },
+  {
+    "id": "li2026evidence",
+    "type": "report",
+    "title": "Language models reveal evidence gaps in variants of uncertain significance",
+    "author": [
+      {
+        "given": "Weijiang",
+        "family": "Li"
+      },
+      {
+        "given": "Vineel",
+        "family": "Bhat"
+      },
+      {
+        "given": "Tian",
+        "family": "Yu"
+      },
+      {
+        "given": "Matthew",
+        "family": "Lebo"
+      },
+      {
+        "given": "Marinka",
+        "family": "Zitnik"
+      },
+      {
+        "given": "Christopher",
+        "family": "Cassa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.02.28.26347206",
+    "URL": "https://doi.org/10.64898/2026.02.28.26347206",
+    "genre": "Preprint",
+    "publisher": "medRxiv"
+  },
+  {
+    "id": "hochstadt2024",
+    "type": "article-journal",
+    "title": "Performance of a Protein Language Model for Variant Annotation in Cardiac Disease",
+    "author": [
+      {
+        "given": "Aviram",
+        "family": "Hochstadt"
+      },
+      {
+        "given": "Chirag",
+        "family": "Barbhaiya"
+      },
+      {
+        "given": "Anthony",
+        "family": "Aizer"
+      },
+      {
+        "given": "Scott",
+        "family": "Bernstein"
+      },
+      {
+        "given": "Marina",
+        "family": "Cerrone"
+      },
+      {
+        "given": "Leonid",
+        "family": "Garber"
+      },
+      {
+        "given": "Douglas",
+        "family": "Holmes"
+      },
+      {
+        "given": "Robert J.",
+        "family": "Knotts"
+      },
+      {
+        "given": "Alex",
+        "family": "Kushnir"
+      },
+      {
+        "given": "Jacob",
+        "family": "Martin"
+      },
+      {
+        "given": "David",
+        "family": "Park"
+      },
+      {
+        "given": "Michael",
+        "family": "Spinelli"
+      },
+      {
+        "given": "Felix",
+        "family": "Yang"
+      },
+      {
+        "given": "Larry A.",
+        "family": "Chinitz"
+      },
+      {
+        "given": "Lior",
+        "family": "Jankelson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ]
+    },
+    "DOI": "10.1161/jaha.124.036921",
+    "URL": "https://doi.org/10.1161/jaha.124.036921",
+    "container-title": "Journal of the American Heart Association",
+    "volume": "13",
+    "page": "e036921",
+    "issue": "20"
+  },
+  {
+    "id": "tao2026",
+    "type": "report",
+    "title": "Variant effect predictors are shaping the ClinVar classifications used to train and evaluate them",
+    "author": [
+      {
+        "given": "Minyu",
+        "family": "Tao"
+      },
+      {
+        "given": "Joseph A.",
+        "family": "Marsh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          27
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.10.24.761512",
+    "URL": "https://doi.org/10.64898/2026.10.24.761512",
+    "genre": "Preprint",
+    "publisher": "bioRxiv"
+  },
+  {
+    "id": "harrizi2026",
+    "type": "report",
+    "title": "Gene identity, not variant effect, dominates ClinVar benchmarks of missense pathogenicity predictors",
+    "author": [
+      {
+        "given": "Saad",
+        "family": "Harrizi"
+      },
+      {
+        "given": "Imane",
+        "family": "Nait Irahal"
+      },
+      {
+        "given": "Kabine",
+        "family": "Mostafa"
+      },
+      {
+        "given": "Damien",
+        "family": "Arnoult"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.08.21.746180",
+    "URL": "https://doi.org/10.64898/2026.08.21.746180",
+    "genre": "Preprint",
+    "publisher": "bioRxiv"
+  },
+  {
+    "id": "livesey2025",
+    "type": "article-journal",
+    "title": "Variant effect predictor correlation with functional assays is reflective of clinical classification performance",
+    "author": [
+      {
+        "given": "Benjamin J.",
+        "family": "Livesey"
+      },
+      {
+        "given": "Joseph A.",
+        "family": "Marsh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1186/s13059-025-03575-w",
+    "URL": "https://doi.org/10.1186/s13059-025-03575-w",
+    "container-title": "Genome Biology",
+    "volume": "26",
+    "page": "104",
+    "issue": "1"
+  },
+  {
+    "id": "clingen2021",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "ClinGen"
+      }
+    ],
+    "title": "ClinGen Variant Curation Expert Panel (VCEP) Protocol. Version 9.2",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8
+        ]
+      ]
+    },
+    "URL": "https://www.clinicalgenome.org/site/assets/files/3635/variant_curation_expert_panel_vcep_protocol_version_9-2_3.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  }
+]

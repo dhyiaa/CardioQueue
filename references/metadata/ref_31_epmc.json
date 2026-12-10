@@ -1,0 +1,668 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1161/CIRCGEN.119.002460\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30681346",
+        "source": "MED",
+        "pmid": "30681346",
+        "pmcid": "PMC6410971",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6410971"
+          ]
+        },
+        "doi": "10.1161/circgen.119.002460",
+        "title": "Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes.",
+        "authorString": "Ingles J, Goldstein J, Thaxton C, Caleshu C, Corty EW, Crowley SB, Dougherty K, Harrison SM, McGlaughon J, Milko LV, Morales A, Seifert BA, Strande N, Thomson K, Peter van Tintelen J, Wallace K, Walsh R, Wells Q, Whiffin N, Witkowski L, Semsarian C, Ware JS, Hershberger RE, Funke B.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ingles J",
+              "lastName": "Ingles",
+              "firstName": "Jodie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4846-7676"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.)."
+                  },
+                  {
+                    "affiliation": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia (J.I., C.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Goldstein J",
+              "lastName": "Goldstein",
+              "firstName": "Jennifer",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thaxton C",
+              "lastName": "Thaxton",
+              "firstName": "Courtney",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6733-369X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Caleshu C",
+              "lastName": "Caleshu",
+              "firstName": "Colleen",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Stanford Center for Inherited Cardiovascular Disease, Stanford University, CA (C.C.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Corty EW",
+              "lastName": "Corty",
+              "firstName": "Edward W",
+              "initials": "EW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0001-2687-3702"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Crowley SB",
+              "lastName": "Crowley",
+              "firstName": "Stephanie B",
+              "initials": "SB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dougherty K",
+              "lastName": "Dougherty",
+              "firstName": "Kristen",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Eastern Virginia Medical School, Norfolk, VA (K.D.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Harrison SM",
+              "lastName": "Harrison",
+              "firstName": "Steven M",
+              "initials": "SM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare, Harvard Medical School, Cambridge, MA (S.M.H.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McGlaughon J",
+              "lastName": "McGlaughon",
+              "firstName": "Jennifer",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7582-8334"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Milko LV",
+              "lastName": "Milko",
+              "firstName": "Laura V",
+              "initials": "LV",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8060-9013"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Morales A",
+              "lastName": "Morales",
+              "firstName": "Ana",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Davis Heart and Lung Research Institute (A.M., R.E.H.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Seifert BA",
+              "lastName": "Seifert",
+              "firstName": "Bryce A",
+              "initials": "BA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7970-3611"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Strande N",
+              "lastName": "Strande",
+              "firstName": "Natasha",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5148-9772"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thomson K",
+              "lastName": "Thomson",
+              "firstName": "Kate",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2807-3431"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Oxford Medical Genetics Laboratory, United Kingdom (K.T.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peter van Tintelen J",
+              "lastName": "Peter van Tintelen",
+              "firstName": "J",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Genetics, Amsterdam University Medical Centers, University of Amsterdam, Cardiovascular Sciences, The Netherlands (J.P.v.T.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wallace K",
+              "lastName": "Wallace",
+              "firstName": "Kathleen",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, UNC Chapel Hill, NC (J.G., C.T., E.W.C., S.B.C., J.M., L.V.M., B.A.S., N.S., K.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walsh R",
+              "lastName": "Walsh",
+              "firstName": "Roddy",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5092-8825"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute & MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre at Royal Brompton & Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wells Q",
+              "lastName": "Wells",
+              "firstName": "Quinn",
+              "initials": "Q",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine, Vanderbilt University Medical Center, Nashville, TN (Q.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Whiffin N",
+              "lastName": "Whiffin",
+              "firstName": "Nicola",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1554-6594"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute & MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre at Royal Brompton & Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Witkowski L",
+              "lastName": "Witkowski",
+              "firstName": "Leora",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School/Massachusetts General Hospital, Boston (L.W., B.F.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Semsarian C",
+              "lastName": "Semsarian",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.)."
+                  },
+                  {
+                    "affiliation": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia (J.I., C.S.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute & MRC London Institute of Medical Sciences, Imperial College London, United Kingdom (R.W., N.W., J.S.W.)."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre at Royal Brompton & Harefield Hospitals NHS Trust, London, United Kingdom (R.W., N.W., J.S.W.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hershberger RE",
+              "lastName": "Hershberger",
+              "firstName": "Ray E",
+              "initials": "RE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5683-6526"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Davis Heart and Lung Research Institute (A.M., R.E.H.)."
+                  },
+                  {
+                    "affiliation": "Division of Cardiovascular Medicine, The Ohio State University, Columbus (R.E.H.)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Funke B",
+              "lastName": "Funke",
+              "firstName": "Birgit",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology, Harvard Medical School/Massachusetts General Hospital, Boston (L.W., B.F.)."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5092-8825"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5148-9772"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5683-6526"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7970-3611"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4846-7676"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6733-369X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7582-8334"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8060-9013"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1554-6594"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2807-3431"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3854-6749"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0001-2687-3702"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "12",
+          "journalIssueId": 2784361,
+          "dateOfPublication": "2019 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Circ Genom Precis Med",
+            "title": "Circulation. Genomic and precision medicine",
+            "essn": "2574-8300",
+            "issn": "2574-8300",
+            "nlmid": "101714113",
+            "isoabbreviation": "Circ Genom Precis Med"
+          },
+          "printPublicationDate": "2019-02-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "e002460",
+        "abstractText": "<h4>Background</h4>Genetic testing for families with hypertrophic cardiomyopathy (HCM) provides a significant opportunity to improve care. Recent trends to increase gene panel sizes often mean variants in genes with questionable association are reported to patients. Classification of HCM genes and variants is critical, as misclassification can lead to genetic misdiagnosis. We show the validity of previously reported HCM genes using an established method for evaluating gene-disease associations.<h4>Methods</h4>A systematic approach was used to assess the validity of reported gene-disease associations, including associations with isolated HCM and syndromes including left ventricular hypertrophy. Genes were categorized as having definitive, strong, moderate, limited, or no evidence of disease causation. We also reviewed current variant classifications for HCM in ClinVar, a publicly available variant resource.<h4>Results</h4>Fifty-seven genes were selected for curation based on their frequent inclusion in HCM testing and prior association reports. Of 33 HCM genes, only 8 (24%) were categorized as definitive ( MYBPC3, MYH7, TNNT2, TNNI3, TPM1, ACTC1, MYL2, and MYL3); 3 had moderate evidence ( CSRP3, TNNC1, and JPH2; 33%); and 22 (66%) had limited (n=16) or no evidence (n=6). There were 12 of 24 syndromic genes definitively associated with isolated left ventricular hypertrophy. Of 4191 HCM variants in ClinVar, 31% were in genes with limited or no evidence of disease association.<h4>Conclusions</h4>The majority of genes previously reported as causative of HCM and commonly included in diagnostic tests have limited or no evidence of disease association. Systematically curated HCM genes are essential to guide appropriate reporting of variants and ensure the best possible outcomes for HCM families.",
+        "affiliation": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute and Faculty of Medicine and Health, The University of Sydney, University of Sydney, Australia (J.I., C.S.).",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rosetrees",
+              "grantId": "M735",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG006834",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute for Health Research (NIHR)",
+              "acronym": "DH_",
+              "grantId": "NIHR-HCS-D13-04-006",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG009650",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG007437",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG009650",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathy, Hypertrophic, Familial",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phenotype"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Uncertainty",
+            "Syndrome",
+            "Heart Failure",
+            "Genetic Testing"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1161/CIRCGEN.119.002460"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6410971"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6410971?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 336,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-04-06",
+        "dateOfCreation": "2019-01-26",
+        "dateOfRevision": "2025-05-30",
+        "firstPublicationDate": "2019-02-01",
+        "firstIndexDate": "2019-01-26",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

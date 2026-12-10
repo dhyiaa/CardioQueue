@@ -1,0 +1,620 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T11:09:28Z",
+    "timestamp": 1794740968138,
+    "version": "4.9.1"
+  },
+  "reference-count": 59,
+  "publisher": "Elsevier BV",
+  "issue": "5",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2015-05-01T00:00:00Z",
+        "timestamp": 1430438400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2015,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2015-05-01T00:00:00Z",
+        "timestamp": 1430438400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            19
+          ]
+        ],
+        "date-time": "2022-01-19T00:00:00Z",
+        "timestamp": 1642550400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 2455,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "gimjournal.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2015,
+        5
+      ]
+    ]
+  },
+  "DOI": "10.1038/gim.2015.30",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2015,
+        3,
+        5
+      ]
+    ],
+    "date-time": "2015-03-05T11:15:19Z",
+    "timestamp": 1425554119000
+  },
+  "page": "405-424",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 30874,
+  "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+  "prefix": "10.1016",
+  "volume": "17",
+  "author": [
+    {
+      "given": "Sue",
+      "family": "Richards",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nazneen",
+      "family": "Aziz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sherri",
+      "family": "Bale",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Bick",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Soma",
+      "family": "Das",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Julie",
+      "family": "Gastier-Foster",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wayne W.",
+      "family": "Grody",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Madhuri",
+      "family": "Hegde",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elaine",
+      "family": "Lyon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elaine",
+      "family": "Spector",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Karl",
+      "family": "Voelkerding",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Heidi L.",
+      "family": "Rehm",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1038/gim.2015.30_bb0010",
+      "author": "Molecular Subcommittee of the ACMG Laboratory Quality Assurance Committee"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0015",
+      "author": "IARC Unclassified Genetic Variants Working Group"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0020",
+      "author": "Sosnay"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0025",
+      "author": "InSiGHT"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0030",
+      "author": "MacArthur"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0035",
+      "author": "Working Group of the American College of Medical Genetics Laboratory Quality Assurance Committee"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0040",
+      "unstructured": "Nomenclature for the description of sequence variants: Human Genome Variation Society. https://www.hgvs.org/mutnomen. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0045",
+      "author": "Wildeman"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0050",
+      "unstructured": "RefSeq: NCBI Reference Sequence Database. https://www.ncbi.nlm.nih.gov/refseq. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0055",
+      "unstructured": "Locus Reference Genomic. https://www.lrg-sequence.org. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0060",
+      "unstructured": "Concensus CDS Database NCBI. https://www.ncbi.nlm.nih.gov/CCDS/CcdsBrowse.cgi. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0065",
+      "author": "Taschner"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0070",
+      "author": "Kircher"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0075",
+      "author": "Hicks"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0080",
+      "author": "IARC Unclassified Genetic Variants Working Group"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0085",
+      "author": "Thusberg"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0090",
+      "author": "Thompson"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0095",
+      "author": "Choi"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0100",
+      "author": "Adzhubei"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0105",
+      "author": "Kumar"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0110",
+      "author": "Schwarz"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0115",
+      "author": "Jian"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0120",
+      "author": "Houdayer"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0125",
+      "author": "Vreeswijk"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0130",
+      "author": "Henderson"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0135",
+      "author": "Popp"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0140",
+      "unstructured": "Calculator for confidence intervals of odds ratio in an unmatched case control study. For example groups of cases and controls studied to assess a treatment or exposure to a suspected causal factor. http://www.hutchon.net/confidor.htm. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0145",
+      "unstructured": "Odds Ratio Confidence Interval Calculator. http://www.easycalculation.com/statistics/odds-ratio. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0150",
+      "author": "Bayrak-Toydemir"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0155",
+      "author": "Thompson"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0160",
+      "author": "Breast Cancer Information Core (BIC) Steering Committee"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0165",
+      "author": "members of the RAND Molecular Genetic Test Report Advisory Board"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0170",
+      "author": "Lubin"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0175",
+      "author": "Lubin"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0180",
+      "author": "Working Group of the American College of Medical Genetics and Genomics Laboratory Quality Assurance Commitee"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0185",
+      "author": "Aziz"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0190",
+      "author": "Aronson"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0195",
+      "author": "Bean"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0200",
+      "author": "Hirschhorn"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0205",
+      "unstructured": "Revised Cambridge Reference Sequence (rCRS) of the Human Mitochondrial DNA: GenBank sequence NC_012920 gi:251831106. http://www.mitomap.org/MITOMAP/HumanMitoSeq."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0210",
+      "author": "Behar"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0215",
+      "unstructured": "MITOMAP: A human mitochondrial genome database. http://mitomap.org/bin/view.pl/MITOMAP/WebHome. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0220",
+      "unstructured": "mtDB-Human Mitochondrial Genome Database. http://www.mtdb.igp.uu.se. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0225",
+      "unstructured": "Compilation of mammalian mitochondrial tRNA genes. http://mamit-trna.u-strasbg.fr/Summary.asp. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0230",
+      "author": "van Oven"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0235",
+      "unstructured": "mtDNA Community. http://www.mtdnacommunity.org/default.aspx/. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0240",
+      "author": "Wong"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0245",
+      "unstructured": "PharmGKB. http://www.pharmgkb.org. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0250",
+      "unstructured": "The Human Cytochrome P450 (CYP) Allele Nomenclature Database. http://www.cypalleles.ki.se/. Accessed 4 November 2014."
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0255",
+      "author": "Manolio"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0260",
+      "author": "Hardy"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0265",
+      "author": "Kruglyak"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0270",
+      "author": "McClellan"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0275",
+      "author": "Topol"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0280",
+      "author": "Meigs"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0285",
+      "author": "Paynter"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0290",
+      "author": "Kerem"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0295",
+      "author": "Kobayashi"
+    },
+    {
+      "key": "10.1038/gim.2015.30_bb0300",
+      "author": "Zelante"
+    }
+  ],
+  "container-title": "Genetics in Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://www.nature.com/articles/gim201530.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim201530",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021030318?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021030318?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim201530.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        7,
+        3
+      ]
+    ],
+    "date-time": "2025-07-03T18:31:57Z",
+    "timestamp": 1751567517000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1098360021030318"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2015,
+        5
+      ]
+    ]
+  },
+  "references-count": 59,
+  "journal-issue": {
+    "issue": "5",
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          5
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S1098360021030318"
+  ],
+  "URL": "http://dx.doi.org/10.1038/gim.2015.30",
+  "relation": {
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.3410/f.725378375.793543190",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1098-3600"
+  ],
+  "subject": [],
+  "container-title-short": "Genetics in Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2015,
+        5
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Genetics in Medicine",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1038/gim.2015.30",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2015, The Author(s), under exclusive licence to the American College of Medical Genetics and Genomics",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

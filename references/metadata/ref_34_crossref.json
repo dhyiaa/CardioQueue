@@ -1,0 +1,678 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        29
+      ]
+    ],
+    "date-time": "2026-10-29T18:28:00Z",
+    "timestamp": 1793298480966,
+    "version": "4.5.0"
+  },
+  "reference-count": 26,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2018-03-01T00:00:00Z",
+        "timestamp": 1519862400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2018-03-01T00:00:00Z",
+        "timestamp": 1519862400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2021-11-24T00:00:00Z",
+        "timestamp": 1637712000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 1364,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "gimjournal.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        3
+      ]
+    ]
+  },
+  "DOI": "10.1038/gim.2017.218",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        4
+      ]
+    ],
+    "date-time": "2018-01-04T10:49:01Z",
+    "timestamp": 1515062941000
+  },
+  "page": "351-359",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 350,
+  "title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+  "prefix": "10.1016",
+  "volume": "20",
+  "author": [
+    {
+      "given": "Melissa A.",
+      "family": "Kelly",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Colleen",
+      "family": "Caleshu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ana",
+      "family": "Morales",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jillian",
+      "family": "Buchan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zena",
+      "family": "Wolf",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven M.",
+      "family": "Harrison",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stuart",
+      "family": "Cook",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mitchell W.",
+      "family": "Dillon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John",
+      "family": "Garcia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eden",
+      "family": "Haverfield",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jan D.H.",
+      "family": "Jongbloed",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniela",
+      "family": "Macaya",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Arjun",
+      "family": "Manrai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kate",
+      "family": "Orland",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gabriele",
+      "family": "Richard",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Katherine",
+      "family": "Spoonamore",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kate",
+      "family": "Thomson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lisa M.",
+      "family": "Vincent",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hugh",
+      "family": "Watkins",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicola",
+      "family": "Whiffin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J. Peter",
+      "family": "van Tintelen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Semsarian",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ray",
+      "family": "Hershberger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Birgit",
+      "family": "Funke",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1038/gim.2017.218_bb0010",
+      "author": "Balmana"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0015",
+      "author": "Pepin"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0020",
+      "author": "Rehm"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0025",
+      "author": "Gaba"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0030",
+      "author": "Richards"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0035",
+      "unstructured": "Association for Clinical Genetic Science. Consensus statement on adoption of the American College of Medical Genetics and Genomics (ACMG) guidelines for sequence variant classification and interpretation [press release]. http://www.acgs.uk.com/media/1032817/acgs_consensus_statement_on_adoption_of_acmg_guidelines__1_.pdf11 November 2016."
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0040",
+      "author": "Amendola"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0045",
+      "author": "Song"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0050",
+      "author": "Jarvik"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0055",
+      "author": "MacArthur"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0060",
+      "author": "Whiffin"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0065",
+      "author": "Semsarian"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0070",
+      "author": "Hershberger"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0075",
+      "author": "Alfares"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0080",
+      "author": "Pugh"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0085",
+      "author": "Duzkale"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0090",
+      "unstructured": "Tavtigian SV, Greenblatt MS, Harrison SM et al. Modeling the ACMG/AMP variant classification guidelines as a Bayesian classification framework. Genet Med, in press."
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0095",
+      "author": "Weir-McCall"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0100",
+      "author": "Towbin"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0105",
+      "author": "Sen-Chowdhry"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0110",
+      "author": "Sivaramakrishnan"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0115",
+      "author": "Lek"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0120",
+      "author": "Walsh"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0125",
+      "author": "Homburger"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0130",
+      "author": "Hougs"
+    },
+    {
+      "key": "10.1038/gim.2017.218_bb0135",
+      "author": "Girolami"
+    }
+  ],
+  "container-title": "Genetics in Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://www.nature.com/articles/gim2017218.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim2017218",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021018840?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1098360021018840?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/doifinder/10.1038/gim.2017.218",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    },
+    {
+      "URL": "http://www.nature.com/articles/gim2017218.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        22
+      ]
+    ],
+    "date-time": "2025-10-22T01:47:11Z",
+    "timestamp": 1761097631000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1098360021018840"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        3
+      ]
+    ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+    "issue": "3",
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S1098360021018840"
+  ],
+  "URL": "http://dx.doi.org/10.1038/gim.2017.218",
+  "relation": {},
+  "ISSN": [
+    "1098-3600"
+  ],
+  "subject": [],
+  "container-title-short": "Genetics in Medicine",
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        3
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Genetics in Medicine",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1038/gim.2017.218",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2018, The Author(s), under exclusive licence to the American College of Medical Genetics and Genomics",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

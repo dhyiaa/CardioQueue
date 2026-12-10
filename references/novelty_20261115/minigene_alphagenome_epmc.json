@@ -1,0 +1,470 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1136/jmg-2026-111675\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42642213",
+        "source": "MED",
+        "pmid": "42642213",
+        "pmcid": "PMC13638327",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13638327"
+          ]
+        },
+        "doi": "10.1136/jmg-2026-111675",
+        "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics.",
+        "authorString": "Calandra N, Mereu E, Ogliara P, Casalis Cavalchini G, Giachino DF, Parasiliti Caprino M, Gai G, Mussa A, Vallero S, Grosso E, Zonta A, Fagioli F, Ruggiu M, Pasini B, Piva R.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Calandra N",
+              "lastName": "Calandra",
+              "firstName": "Noemi",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy."
+                  },
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mereu E",
+              "lastName": "Mereu",
+              "firstName": "Elisabetta",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ogliara P",
+              "lastName": "Ogliara",
+              "firstName": "Paola",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Casalis Cavalchini G",
+              "lastName": "Casalis Cavalchini",
+              "firstName": "Guido",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8519-1923"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Giachino DF",
+              "lastName": "Giachino",
+              "firstName": "Daniela Francesca",
+              "initials": "DF",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3186-6726"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Unit of Medical Genetics, San Luigi Gonzaga University Hospital, Orbassano, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Parasiliti Caprino M",
+              "lastName": "Parasiliti Caprino",
+              "firstName": "Mirko",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Sciences, University of Turin, Turin, Italy."
+                  },
+                  {
+                    "affiliation": "Division of Endocrinology, Diabetes and Metabolism, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gai G",
+              "lastName": "Gai",
+              "firstName": "Giorgia",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mussa A",
+              "lastName": "Mussa",
+              "firstName": "Alessandro",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2795-6013"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Paediatric and Public Health Sciences, University of Turin, Turin, Italy."
+                  },
+                  {
+                    "affiliation": "Unit of Paediatric and Clinical Genetics, Regina Margherita Children's Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vallero S",
+              "lastName": "Vallero",
+              "firstName": "Stefano",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Paediatric Onco-Hematology, Stem Cell Transplantation and Cellular Therapy Division, Regina Margherita Children's Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Grosso E",
+              "lastName": "Grosso",
+              "firstName": "Enrico",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zonta A",
+              "lastName": "Zonta",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fagioli F",
+              "lastName": "Fagioli",
+              "firstName": "Franca",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Paediatric and Public Health Sciences, University of Turin, Turin, Italy."
+                  },
+                  {
+                    "affiliation": "Paediatric Onco-Hematology, Stem Cell Transplantation and Cellular Therapy Division, Regina Margherita Children's Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ruggiu M",
+              "lastName": "Ruggiu",
+              "firstName": "Matteo",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6404-1210"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biological Sciences, Laboratory of RNA Biology & Molecular Neuroscience, St John's University, Queens, New York, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pasini B",
+              "lastName": "Pasini",
+              "firstName": "Barbara",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  },
+                  {
+                    "affiliation": "Department of Medical Sciences, University of Turin, Turin, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Piva R",
+              "lastName": "Piva",
+              "firstName": "Roberto",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2273-3470"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy roberto.piva@unito.it."
+                  },
+                  {
+                    "affiliation": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8519-1923"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2273-3470"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3186-6726"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6404-1210"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2795-6013"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "10",
+          "volume": "63",
+          "journalIssueId": 4274912,
+          "dateOfPublication": "2026 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "J Med Genet",
+            "title": "Journal of medical genetics",
+            "essn": "1468-6244",
+            "issn": "0022-2593",
+            "nlmid": "2985087R",
+            "isoabbreviation": "J Med Genet"
+          },
+          "printPublicationDate": "2026-09-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "666-675",
+        "abstractText": "<h4>Background</h4>Next-generation sequencing of cancer predisposition genes is routinely used in hereditary cancer diagnostics. However, a substantial fraction of detected variants remains clinically unresolved. Using a customised 77-gene panel, we analysed 2142 individuals and identified 384 pathogenic or likely pathogenic variants across 54 genes, corresponding to a diagnostic yield of approximately 18%. Despite this, 17% of cases carried variants of uncertain significance, many of which were suspected to affect pre-mRNA splicing and are particularly challenging to interpret due to the limited reliability of in silico predictions and lack of experimental evidence.<h4>Methods</h4>To address this diagnostic gap, we developed a streamlined minigene-based workflow for rapid functional evaluation of splicing variants and applied it retrospectively. The approach relies on synthetic DNA and recombination-based cloning, eliminating the need for patient-derived RNA and enabling efficient construct generation within a clinically compatible timeframe. Computational prioritisation using AlphaGenome was integrated to support variant selection, while experimental assays provided direct evidence of splicing outcomes.<h4>Results</h4>Application of this strategy allowed the reclassification of previously unresolved variants and clarified cases with discordant computational evidence. Importantly, the workflow is designed for implementation in routine diagnostic settings, with a turnaround time aligned with clinical reporting requirements.<h4>Conclusion</h4>This approach provides a robust and scalable framework for functional interpretation of splicing variants, improving diagnostic resolution and supporting more informed clinical decision-making in hereditary cancer genetics.",
+        "affiliation": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neoplasms",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "RNA Splicing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Workflow"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "High-Throughput Nucleotide Sequencing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Human genetics",
+            "Genetic variation",
+            "Genetic predisposition to disease",
+            "Genetic Techniques"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1136/jmg-2026-111675"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13638327"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13638327?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-09-29",
+        "dateOfCreation": "2026-08-25",
+        "dateOfRevision": "2026-10-08",
+        "electronicPublicationDate": "2026-09-29",
+        "firstPublicationDate": "2026-09-29",
+        "firstIndexDate": "2026-08-26",
+        "fullTextReceivedDate": "2026-10-07",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

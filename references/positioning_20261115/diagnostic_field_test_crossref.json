@@ -1,0 +1,416 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        3
+      ]
+    ],
+    "date-time": "2026-01-03T21:08:30Z",
+    "timestamp": 1767474510255,
+    "version": "3.41.2"
+  },
+  "reference-count": 17,
+  "publisher": "Frontiers Media SA",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2022-03-01T00:00:00Z",
+        "timestamp": 1646092800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "frontiersin.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "abstract": "<jats:p><jats:bold>Background:</jats:bold> In the molecular genetic diagnostics of Mendelian disorders, solutions are needed for the major challenge of dealing with the large number of variants of uncertain significance (VUSs) identified using next-generation sequencing (NGS). Recently, promising approaches using constraint metrics to calculate case excess scores (CE), etiological fractions (EF), and gnomAD-derived constraint scores have been reported that estimate the likelihood of rare variants in specific genes or regions that are pathogenic. Our objective is to study the usability of these constraint data into variant interpretation in a diagnostic setting, using our cardiomyopathy cohort.</jats:p><jats:p><jats:bold>Methods and Results:</jats:bold> Patients (N = 2002) referred for clinical genetic diagnostics underwent NGS testing of 55–61 genes associated with cardiomyopathies. Previously classified likely pathogenic (LP) and pathogenic (P) variants were used to validate the use of data from CE, EF, and gnomAD constraint analyses for (re)classification of associated variant types in specific cardiomyopathy subtype-related genes. The classifications corroborated in 94% (354/378) of cases. Next, we reclassified 23 unique VUSs to LP, increasing the diagnostic yield by 1.2%. In addition, 106 unique VUSs (5.3% of patients) were prioritized for co-segregation or functional analyses.</jats:p><jats:p><jats:bold>Conclusions:</jats:bold> Our analysis confirms that the use of constraint metrics data can improve variant interpretation, and we, therefore, recommend using constraint scores on other cohorts and disorders and its inclusion in variant interpretation protocols.</jats:p>",
+  "DOI": "10.3389/fgene.2022.824510",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        1
+      ]
+    ],
+    "date-time": "2022-03-01T06:19:42Z",
+    "timestamp": 1646115582000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": "Validation of New Gene Variant Classification Methods: a Field-Test in Diagnostic Cardiogenetics",
+  "prefix": "10.3389",
+  "volume": "13",
+  "author": [
+    {
+      "given": "Mohamed Z.",
+      "family": "Alimohamed",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Helga",
+      "family": "Westers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yvonne J.",
+      "family": "Vos",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "K. Joeri",
+      "family": "Van der Velde",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Rolf H.",
+      "family": "Sijmons",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Paul A.",
+      "family": "Van der Zwaag",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Birgit",
+      "family": "Sikkema-Raddatz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Jan D. H.",
+      "family": "Jongbloed",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "1965",
+  "published-online": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        1
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "B1",
+      "doi-asserted-by": "publisher",
+      "first-page": "99",
+      "DOI": "10.1016/j.ijcard.2021.02.069",
+      "article-title": "Diagnostic Yield of Targeted Next Generation Sequencing in 2002 Dutch Cardiomyopathy Patients",
+      "volume": "332",
+      "author": "Alimohamed",
+      "year": "2021",
+      "journal-title": "Int. J. Cardiol."
+    },
+    {
+      "key": "B2",
+      "doi-asserted-by": "publisher",
+      "first-page": "286",
+      "DOI": "10.1038/gim.2013.138",
+      "article-title": "Determining Pathogenicity of Genetic Variants in Hypertrophic Cardiomyopathy: Importance of Periodic Reassessment",
+      "volume": "16",
+      "author": "Das K",
+      "year": "2014",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "B3",
+      "doi-asserted-by": "publisher",
+      "first-page": "453",
+      "DOI": "10.1111/cge.12257",
+      "article-title": "A Systematic Approach to Assessing the Clinical Significance of Genetic Variants",
+      "volume": "84",
+      "author": "Duzkale",
+      "year": "2013",
+      "journal-title": "Clin. Genet."
+    },
+    {
+      "key": "B4",
+      "doi-asserted-by": "publisher",
+      "first-page": "599",
+      "DOI": "10.1038/nrg.2017.52",
+      "article-title": "Settling the Score: Variant Prioritization and Mendelian Disease",
+      "volume": "18",
+      "author": "Eilbeck",
+      "year": "2017",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "B5",
+      "doi-asserted-by": "publisher",
+      "first-page": "434",
+      "DOI": "10.1038/s41586-020-2308-7",
+      "article-title": "The Mutational Constraint Spectrum Quantified from Variation in 141,456 Humans",
+      "volume": "581",
+      "author": "Karczewski",
+      "year": "2020",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "B6",
+      "doi-asserted-by": "publisher",
+      "first-page": "351",
+      "DOI": "10.1038/gim.2017.218",
+      "article-title": "Adaptation and Validation of the ACMG/AMP Variant Classification Framework for MYH7-Associated Inherited Cardiomyopathies: Recommendations by ClinGen's Inherited Cardiomyopathy Expert Panel",
+      "volume": "20",
+      "author": "Kelly",
+      "year": "2018",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "B7",
+      "doi-asserted-by": "publisher",
+      "first-page": "285",
+      "DOI": "10.1038/nature19057",
+      "article-title": "Analysis of Protein-Coding Genetic Variation in 60,706 Humans",
+      "volume": "536",
+      "author": "Lek",
+      "year": "2016",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "B8",
+      "doi-asserted-by": "publisher",
+      "first-page": "75",
+      "DOI": "10.1186/s13073-020-00775-w",
+      "article-title": "CAPICE: a Computational Method for Consequence-Agnostic Pathogenicity Interpretation of Clinical Exome Variations",
+      "volume": "12",
+      "author": "Li",
+      "year": "2020",
+      "journal-title": "Genome Med."
+    },
+    {
+      "key": "B9",
+      "doi-asserted-by": "publisher",
+      "first-page": "469",
+      "DOI": "10.1038/nature13127",
+      "article-title": "Guidelines for Investigating Causality of Sequence Variants in Human Disease",
+      "volume": "508",
+      "author": "MacArthur",
+      "year": "2014",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "B10",
+      "doi-asserted-by": "publisher",
+      "first-page": "387",
+      "DOI": "10.1161/CIRCULATIONAHA.119.037661",
+      "article-title": "Reevaluating the Genetic Contribution of Monogenic Dilated Cardiomyopathy",
+      "volume": "141",
+      "author": "Mazzarotto",
+      "year": "2020",
+      "journal-title": "Circulation"
+    },
+    {
+      "key": "B11",
+      "doi-asserted-by": "publisher",
+      "first-page": "167",
+      "DOI": "10.1161/CIRCGENETICS.111.961805",
+      "article-title": "Evaluating Pathogenicity of Rare Variants from Dilated Cardiomyopathy in the Exome Era",
+      "volume": "5",
+      "author": "Norton",
+      "year": "2012",
+      "journal-title": "Circ. Cardiovasc. Genet."
+    },
+    {
+      "key": "B12",
+      "doi-asserted-by": "publisher",
+      "first-page": "601",
+      "DOI": "10.1038/gim.2013.204",
+      "article-title": "The Landscape of Genetic Variation in Dilated Cardiomyopathy as Surveyed by Clinical DNA Sequencing",
+      "volume": "16",
+      "author": "Pugh",
+      "year": "2014",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "B13",
+      "doi-asserted-by": "publisher",
+      "first-page": "D886",
+      "DOI": "10.1093/nar/gky1016",
+      "article-title": "CADD: Predicting the Deleteriousness of Variants throughout the Human Genome",
+      "volume": "47",
+      "author": "Rentzsch",
+      "year": "2019",
+      "journal-title": "Nucl. Acids Res."
+    },
+    {
+      "key": "B14",
+      "doi-asserted-by": "publisher",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and Guidelines for the Interpretation of Sequence Variants: A Joint Consensus Recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "B15",
+      "doi-asserted-by": "publisher",
+      "first-page": "1584",
+      "DOI": "10.3390/ijms19061584",
+      "article-title": "Prioritization of Variants Detected by Next Generation Sequencing According to the Mutation Tolerance and Mutational Architecture of the Corresponding Genes",
+      "volume": "19",
+      "author": "Roca",
+      "year": "2018",
+      "journal-title": "Ijms"
+    },
+    {
+      "key": "B16",
+      "doi-asserted-by": "publisher",
+      "first-page": "5",
+      "DOI": "10.1186/s13073-019-0616-z",
+      "article-title": "Quantitative Approaches to Variant Classification Increase the Yield and Precision of Genetic Testing in Mendelian Diseases: The Case of Hypertrophic Cardiomyopathy",
+      "volume": "11",
+      "author": "Walsh",
+      "year": "2019",
+      "journal-title": "Genome Med."
+    },
+    {
+      "key": "B17",
+      "doi-asserted-by": "publisher",
+      "first-page": "192",
+      "DOI": "10.1038/gim.2016.90",
+      "article-title": "Reassessment of Mendelian Gene Pathogenicity Using 7,855 Cardiomyopathy Cases and 60,706 Reference Samples",
+      "volume": "19",
+      "author": "Walsh",
+      "year": "2017",
+      "journal-title": "Genet. Med."
+    }
+  ],
+  "container-title": "Frontiers in Genetics",
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fgene.2022.824510/full",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        1
+      ]
+    ],
+    "date-time": "2022-03-01T06:19:45Z",
+    "timestamp": 1646115585000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fgene.2022.824510/full"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        1
+      ]
+    ]
+  },
+  "references-count": 17,
+  "alternative-id": [
+    "10.3389/fgene.2022.824510"
+  ],
+  "URL": "http://dx.doi.org/10.3389/fgene.2022.824510",
+  "relation": {},
+  "ISSN": [
+    "1664-8021"
+  ],
+  "subject": [],
+  "container-title-short": "Front. Genet.",
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        1
+      ]
+    ]
+  },
+  "article-number": "824510"
+}

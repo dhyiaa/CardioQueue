@@ -1,0 +1,398 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1371/journal.pone.0297914\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38691546",
+        "source": "MED",
+        "pmid": "38691546",
+        "pmcid": "PMC11062523",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11062523"
+          ]
+        },
+        "doi": "10.1371/journal.pone.0297914",
+        "title": "The importance of variant reinterpretation in inherited cardiovascular diseases: Establishing the optimal timeframe.",
+        "authorString": "Fernandez-Falgueras A, Coll M, Iglesias A, Tiron C, Campuzano O, Brugada R.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Fernandez-Falgueras A",
+              "lastName": "Fernandez-Falgueras",
+              "firstName": "Anna",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3179-8372"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Molecular Diagnostics and Personalized Medicine Unit, Clinical Laboratory, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Coll M",
+              "lastName": "Coll",
+              "firstName": "Monica",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Molecular Diagnostics and Personalized Medicine Unit, Clinical Laboratory, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Iglesias A",
+              "lastName": "Iglesias",
+              "firstName": "Anna",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Molecular Diagnostics and Personalized Medicine Unit, Clinical Laboratory, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tiron C",
+              "lastName": "Tiron",
+              "firstName": "Coloma",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Medical Science Department, School of Medicine, University of Girona, Girona, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Campuzano O",
+              "lastName": "Campuzano",
+              "firstName": "Oscar",
+              "initials": "O",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Medical Science Department, School of Medicine, University of Girona, Girona, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brugada R",
+              "lastName": "Brugada",
+              "firstName": "Ramon",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6607-3032"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Molecular Diagnostics and Personalized Medicine Unit, Clinical Laboratory, Hospital Trueta, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, University of Girona-IDIBGI, Girona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigación Biomédica en Red, Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Medical Science Department, School of Medicine, University of Girona, Girona, Spain."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6607-3032"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3179-8372"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "5",
+          "volume": "19",
+          "journalIssueId": 3763110,
+          "dateOfPublication": "2024 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "PLoS One",
+            "title": "PloS one",
+            "essn": "1932-6203",
+            "issn": "1932-6203",
+            "isoabbreviation": "PLoS One",
+            "nlmid": "101285081"
+          },
+          "printPublicationDate": "2024-01-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "e0297914",
+        "abstractText": "Inherited cardiovascular diseases are rare diseases that are difficult to diagnose by non-expert professionals. Genetic analyses play a key role in the diagnosis of these diseases, in which the identification of a pathogenic genetic variant is often a diagnostic criterion. Therefore, genetic variant classification and routine reinterpretation as data become available represent one of the main challenges associated with genetic analyses. Using the genetic variants identified in an inherited cardiovascular diseases unit during a 10-year period, the objectives of this study were: 1) to evaluate the impact of genetic variant reinterpretation, 2) to compare the reclassification rates between different cohorts of cardiac channelopathies and cardiomyopathies, and 3) to establish the most appropriate periodicity for genetic variant reinterpretation. All the evaluated cohorts (full cohort of inherited cardiovascular diseases, cardiomyopathies, cardiac channelopathies, hypertrophic cardiomyopathy, dilated cardiomyopathy, arrhythmogenic cardiomyopathy, Brugada syndrome, long QT syndrome and catecholaminergic polymorphic ventricular tachycardia) showed reclassification rates above 25%, showing even higher reclassification rates when there is definitive evidence of the association between the gene and the disease in the cardiac channelopathies. Evaluation of genetic variant reclassification rates based on the year of the initial classification showed that the most appropriate frequency for the reinterpretation would be 2 years, with the possibility of a more frequent reinterpretation if deemed convenient. To keep genetic variant classifications up to date, genetic counsellors play a critical role in the reinterpretation process, providing clinical evidence that genetic diagnostic laboratories often do not have at their disposal and communicating changes in classification and the potential implications of these reclassifications to patients and relatives.",
+        "affiliation": "Department of Cardiology, Hospital Trueta, Girona, Spain.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "&apos;la Caixa&apos; Foundation",
+              "grantId": "LCF/PR/GN19/50320002",
+              "orderIn": 0
+            },
+            {
+              "agency": "&apos;la Caixa&apos; Foundation",
+              "grantId": "LCF/PR/GN16/50290001",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiovascular Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Long QT Syndrome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brugada Syndrome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Channelopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1371/journal.pone.0297914"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11062523"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11062523?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 5,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "N",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-05-01",
+        "dateOfCreation": "2024-05-01",
+        "dateOfRevision": "2026-08-05",
+        "electronicPublicationDate": "2024-05-01",
+        "firstPublicationDate": "2024-05-01",
+        "firstIndexDate": "2024-05-01",
+        "fullTextReceivedDate": "2025-02-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

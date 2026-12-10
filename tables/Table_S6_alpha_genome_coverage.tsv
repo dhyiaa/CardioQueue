@@ -1,0 +1,3 @@
+cohort	complete_six_output_records	total_records	complete_six_output_fraction	definition
+Ordinary training	31020	35796	0.8665772712034864	All six AlphaGenome output-availability indicators present
+Classified benchmark	238	775	0.3070967741935484	All six AlphaGenome output-availability indicators present

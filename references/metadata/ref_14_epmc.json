@@ -1,0 +1,323 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1186/s13073-026-01661-7\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42157253",
+        "source": "MED",
+        "pmid": "42157253",
+        "pmcid": "PMC13352863",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13352863"
+          ]
+        },
+        "doi": "10.1186/s13073-026-01661-7",
+        "title": "From text to translation: using language models to prioritize variants for clinical review.",
+        "authorString": "Li W, Li X, Lavallee E, Saparov A, Zitnik M, Cassa C.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Li W",
+              "lastName": "Li",
+              "firstName": "Weijiang",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, 02115, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li X",
+              "lastName": "Li",
+              "firstName": "Xiaomin",
+              "initials": "X",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Engineering and Applied Sciences, Harvard University, Boston, 02138, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lavallee E",
+              "lastName": "Lavallee",
+              "firstName": "Ethan",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, 02115, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Saparov A",
+              "lastName": "Saparov",
+              "firstName": "Alice",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute of Human Genetics, Technical University of Munich, Munich, 80333, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zitnik M",
+              "lastName": "Zitnik",
+              "firstName": "Marinka",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biomedical Informatics, Harvard Medical School, Boston, 02115, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cassa C",
+              "lastName": "Cassa",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, 02115, MA, USA. ccassa@bwh.harvard.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "18",
+          "journalIssueId": 4187659,
+          "dateOfPublication": "2026 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Genome Med",
+            "title": "Genome medicine",
+            "essn": "1756-994X",
+            "issn": "1756-994X",
+            "isoabbreviation": "Genome Med",
+            "nlmid": "101475844"
+          },
+          "printPublicationDate": "2026-05-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "103",
+        "abstractText": "<h4>Background</h4>Despite rapid advances in genomic sequencing, most rare coding variants remain insufficiently characterized for clinical use, limiting the potential of personalized medicine. When classifying whether a variant is pathogenic, clinical labs adhere to diagnostic guidelines that integrate many forms of evidence, including case data, computational predictions, and functional screening data. While a great deal of clinical evidence has been curated for many variants, the majority still cannot be definitively classified as 'pathogenic' or 'benign', and thus persist as 'Variants of Uncertain Significance' (VUS). Variant Curation Expert Panels (VCEPs) are tasked with analyzing the available evidence for each variant to reach a classification.<h4>Methods</h4>To make use of previously curated evidence, we processed over 2.3 million free-text variant summaries from ClinVar, employing sentence-level classification to restrict to sentences that contain different forms of evidence, and removing uninformative or similar summaries. We then used labeled text summaries to train ClinVar-BERT, a model that can discern evidence of pathogenicity or benignity within variant text summaries.<h4>Results</h4>We validated ClinVar-BERT model predictions for variant summaries that are classified as uncertain using variants curated by expert panels, orthogonal functional screening data, and computational predictions. ClinVar-BERT model predictions of VUS had significantly different estimates of functional impact in clinically actionable genes, including BRCA1 (p = [Formula: see text]), TP53 (p = [Formula: see text]), and PTEN (p = [Formula: see text]) with an AUROC = 0.927 when classifying whether variants are damaging or are expected to retain function. Similarly, ClinVar-BERT model predictions of VUS had significantly different AlphaMissense computational scores: BRCA1 (p = [Formula: see text]), TP53 (p = [Formula: see text]), and PTEN (p = [Formula: see text]). In genes screened for secondary findings or included on ClinGen expert panels, ClinVar-BERT prioritizes 7,644 variants for expert review, where 2 or more clinical summaries related to the same VUS were model-predicted to contain pathogenic evidence, and 7,042 variants with 2 or more summaries predicted to contain benign evidence. This would result in the average VCEP having 143 variants prioritized for review, ranging from 8 to 907 variants across VCEPs.<h4>Conclusions</h4>These findings suggest that ClinVar-BERT can discern evidence from diagnostic reports, useful for prioritizing variants for re-assessment by expert curation panels.",
+        "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, 02115, MA, USA.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R01 HG010372",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "R01HG010372",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R21HG014015",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R21 HG014015",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "R21HG014015",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R01HG010372",
+              "orderIn": 0
+            },
+            {
+              "agency": "American Heart Association-American Stroke Association",
+              "acronym": "AHA",
+              "grantId": "24TPA1300072",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "PTEN Phosphohydrolase",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Large Language Models"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Genetic Diagnostics",
+            "Variant Classification",
+            "Clinvar",
+            "Large Language Models"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "PTEN Phosphohydrolase",
+              "registryNumber": "EC 3.1.3.67"
+            },
+            {
+              "name": "PTEN protein, human",
+              "registryNumber": "EC 3.1.3.67"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13073-026-01661-7"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13352863"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13352863?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "39802773",
+              "reference": "medRxiv. 2025 Apr 17:2024.12.31.24319792. doi: 10.1101/2024.12.31.24319792.",
+              "type": "Update of",
+              "orderIn": 1
+            },
+            {
+              "source": "PPR",
+              "id": "PPR961127",
+              "type": "Preprint in",
+              "note": "Link created based on a title-first author match",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-07-10",
+        "dateOfCreation": "2026-05-20",
+        "dateOfRevision": "2026-08-17",
+        "electronicPublicationDate": "2026-05-19",
+        "firstPublicationDate": "2026-05-19",
+        "firstIndexDate": "2026-05-21",
+        "fullTextReceivedDate": "2026-09-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

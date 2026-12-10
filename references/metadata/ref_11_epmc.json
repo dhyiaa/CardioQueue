@@ -1,0 +1,990 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41436-020-00972-3\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "33046849",
+        "source": "MED",
+        "pmid": "33046849",
+        "pmcid": "PMC7790749",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7790749"
+          ]
+        },
+        "doi": "10.1038/s41436-020-00972-3",
+        "title": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions.",
+        "authorString": "Zhang X, Walsh R, Whiffin N, Buchan R, Midwinter W, Wilk A, Govind R, Li N, Ahmad M, Mazzarotto F, Roberts A, Theotokis PI, Mazaika E, Allouba M, de Marvao A, Pua CJ, Day SM, Ashley E, Colan SD, Michels M, Pereira AC, Jacoby D, Ho CY, Olivotto I, Gunnarsson GT, Jefferies JL, Semsarian C, Ingles J, O'Regan DP, Aguib Y, Yacoub MH, Cook SA, Barton PJR, Bottolo L, Ware JS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Zhang X",
+              "lastName": "Zhang",
+              "firstName": "Xiaolei",
+              "initials": "X",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2369-2719"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walsh R",
+              "lastName": "Walsh",
+              "firstName": "Roddy",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5092-8825"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Whiffin N",
+              "lastName": "Whiffin",
+              "firstName": "Nicola",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1554-6594"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Buchan R",
+              "lastName": "Buchan",
+              "firstName": "Rachel",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2490-9289"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Midwinter W",
+              "lastName": "Midwinter",
+              "firstName": "William",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wilk A",
+              "lastName": "Wilk",
+              "firstName": "Alicja",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Govind R",
+              "lastName": "Govind",
+              "firstName": "Risha",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9925-7866"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Li N",
+              "lastName": "Li",
+              "firstName": "Nicholas",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "MRC London Institute of Medical Sciences, Imperial College London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ahmad M",
+              "lastName": "Ahmad",
+              "firstName": "Mian",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mazzarotto F",
+              "lastName": "Mazzarotto",
+              "firstName": "Francesco",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiomyopathy Unit, Careggi University Hospital, Florence, Italy."
+                  },
+                  {
+                    "affiliation": "Department of Clinical and Experimental Medicine, University of Florence, Florence, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roberts A",
+              "lastName": "Roberts",
+              "firstName": "Angharad",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5145-3729"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Theotokis PI",
+              "lastName": "Theotokis",
+              "firstName": "Pantazis I",
+              "initials": "PI",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mazaika E",
+              "lastName": "Mazaika",
+              "firstName": "Erica",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Allouba M",
+              "lastName": "Allouba",
+              "firstName": "Mona",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Aswan Heart Centre, Magdi Yacoub Heart Foundation, Aswan, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "de Marvao A",
+              "lastName": "de Marvao",
+              "firstName": "Antonio",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9095-5887"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC London Institute of Medical Sciences, Imperial College London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pua CJ",
+              "lastName": "Pua",
+              "firstName": "Chee Jian",
+              "initials": "CJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4683-3043"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart Centre, Singapore, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Day SM",
+              "lastName": "Day",
+              "firstName": "Sharlene M",
+              "initials": "SM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiovascular Medicine and Penn Cardiovascular Institute, Perelman School of Medicine, University of Pennsylvania, Philadelphia, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ashley E",
+              "lastName": "Ashley",
+              "firstName": "Euan",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiovascular Medicine, Stanford University Medical Center, Stanford, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Colan SD",
+              "lastName": "Colan",
+              "firstName": "Steven D",
+              "initials": "SD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Boston Children's Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Michels M",
+              "lastName": "Michels",
+              "firstName": "Michelle",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6432-0431"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Thoraxcenter, Erasmus MC Rotterdam, Rotterdam, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pereira AC",
+              "lastName": "Pereira",
+              "firstName": "Alexandre C",
+              "initials": "AC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Heart Institute (InCor), University of Sao Paulo Medical School, Sao Paulo, Brazil."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jacoby D",
+              "lastName": "Jacoby",
+              "firstName": "Daniel",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Internal Medicine, Yale University, New Haven, CT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ho CY",
+              "lastName": "Ho",
+              "firstName": "Carolyn Y",
+              "initials": "CY",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Division, Brigham and Women's Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Olivotto I",
+              "lastName": "Olivotto",
+              "firstName": "Iacopo",
+              "initials": "I",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1751-9266"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiomyopathy Unit, Careggi University Hospital, Florence, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gunnarsson GT",
+              "lastName": "Gunnarsson",
+              "firstName": "Gunnar T",
+              "initials": "GT",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Faculty of Medicine, University of Iceland, Akureyri, Iceland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jefferies JL",
+              "lastName": "Jefferies",
+              "firstName": "John L",
+              "initials": "JL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Cardiovascular Institute, University of Tennessee, Memphis, TN, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Semsarian C",
+              "lastName": "Semsarian",
+              "firstName": "Chris",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centenary Institute, The University of Sydney, Sydney, Australia."
+                  },
+                  {
+                    "affiliation": "Department of Cardiology, Royal Prince Alfred Hospital, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ingles J",
+              "lastName": "Ingles",
+              "firstName": "Jodie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4846-7676"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centenary Institute, The University of Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "O'Regan DP",
+              "lastName": "O'Regan",
+              "firstName": "Declan P",
+              "initials": "DP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0691-0270"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC London Institute of Medical Sciences, Imperial College London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aguib Y",
+              "lastName": "Aguib",
+              "firstName": "Yasmine",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6115-6752"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Aswan Heart Centre, Magdi Yacoub Heart Foundation, Aswan, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Yacoub MH",
+              "lastName": "Yacoub",
+              "firstName": "Magdi H",
+              "initials": "MH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Aswan Heart Centre, Magdi Yacoub Heart Foundation, Aswan, Egypt."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cook SA",
+              "lastName": "Cook",
+              "firstName": "Stuart A",
+              "initials": "SA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "National Heart Centre, Singapore, Singapore."
+                  },
+                  {
+                    "affiliation": "Duke-National University of Singapore, Singapore, Singapore."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Barton PJR",
+              "lastName": "Barton",
+              "firstName": "Paul J R",
+              "initials": "PJR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1165-7767"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bottolo L",
+              "lastName": "Bottolo",
+              "firstName": "Leonardo",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6381-2327"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical Genetics, University of Cambridge, Cambridge, United Kingdom. lb664@cam.ac.uk."
+                  },
+                  {
+                    "affiliation": "Alan Turing Institute, London, United Kingdom. lb664@cam.ac.uk."
+                  },
+                  {
+                    "affiliation": "MRC Biostatistics Unit, University of Cambridge, Cambridge, United Kingdom. lb664@cam.ac.uk."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom. j.ware@imperial.ac.uk."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton and Harefield NHS, Foundation Trust London, London, United Kingdom. j.ware@imperial.ac.uk."
+                  },
+                  {
+                    "affiliation": "MRC London Institute of Medical Sciences, Imperial College London, London, United Kingdom. j.ware@imperial.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5092-8825"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5145-3729"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6115-6752"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6432-0431"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9095-5887"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9925-7866"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0691-0270"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1165-7767"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4846-7676"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6381-2327"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1554-6594"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1751-9266"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2369-2719"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2490-9289"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4683-3043"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "23",
+          "journalIssueId": 3087246,
+          "dateOfPublication": "2021 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2021,
+          "journal": {
+            "medlineAbbreviation": "Genet Med",
+            "title": "Genetics in medicine : official journal of the American College of Medical Genetics",
+            "essn": "1530-0366",
+            "issn": "1098-3600",
+            "nlmid": "9815831",
+            "isoabbreviation": "Genet Med"
+          },
+          "printPublicationDate": "2021-01-01"
+        },
+        "pubYear": "2021",
+        "pageInfo": "69-79",
+        "abstractText": "<h4>Purpose</h4>Accurate discrimination of benign and pathogenic rare variation remains a priority for clinical genome interpretation. State-of-the-art machine learning variant prioritization tools are imprecise and ignore important parameters defining gene-disease relationships, e.g., distinct consequences of gain-of-function versus loss-of-function variants. We hypothesized that incorporating disease-specific information would improve tool performance.<h4>Methods</h4>We developed a disease-specific variant classifier, CardioBoost, that estimates the probability of pathogenicity for rare missense variants in inherited cardiomyopathies and arrhythmias. We assessed CardioBoost's ability to discriminate known pathogenic from benign variants, prioritize disease-associated variants, and stratify patient outcomes.<h4>Results</h4>CardioBoost has high global discrimination accuracy (precision recall area under the curve [AUC] 0.91 for cardiomyopathies; 0.96 for arrhythmias), outperforming existing tools (4-24% improvement). CardioBoost obtains excellent accuracy (cardiomyopathies 90.2%; arrhythmias 91.9%) for variants classified with >90% confidence, and increases the proportion of variants classified with high confidence more than twofold compared with existing tools. Variants classified as disease-causing are associated with both disease status and clinical severity, including a 21% increased risk (95% confidence interval [CI] 11-29%) of severe adverse outcomes by age 60 in patients with hypertrophic cardiomyopathy.<h4>Conclusions</h4>A disease-specific variant classifier outperforms state-of-the-art genome-wide tools for rare missense variants in inherited cardiac conditions ( https://www.cardiodb.org/cardioboost/ ), highlighting broad opportunities for improved pathogenicity prediction through disease specificity.",
+        "affiliation": "National Heart and Lung Institute, Imperial College London, London, United Kingdom.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Engineering and Physical Sciences Research Council",
+              "grantId": "EP/N510129/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rosetrees",
+              "grantId": "M735",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "NH/17/1/32725",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "RE/18/4/34215",
+              "orderIn": 0
+            },
+            {
+              "agency": "Science and Technology Development Fund",
+              "orderIn": 0
+            },
+            {
+              "agency": "Al-Alfi Foundation",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Health and Medical Research Council",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rosetrees and Stoneygate Imperial College Research Fellowship",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_U120085815",
+              "orderIn": 0
+            },
+            {
+              "agency": "Academy of Medical Sciences",
+              "acronym": "AMS_",
+              "grantId": "SGL015\\1006",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/19",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute for Health Research (NIHR)",
+              "acronym": "DH_",
+              "orderIn": 0
+            },
+            {
+              "agency": "Magdi Yacoub Heart Foundation",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1605/13",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCATS NIH HHS",
+              "acronym": "TR",
+              "grantId": "UL1 TR001863",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "200990/A/16/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rosetrees",
+              "grantId": "PGL19-2 10025",
+              "orderIn": 0
+            },
+            {
+              "agency": "Alan Turing Institute",
+              "grantId": "EP/N510129/1",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Area Under Curve"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Virulence"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Mutation, Missense",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Algorithms"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Brugada syndrome",
+            "Cardiomyopathy",
+            "Pathogenicity Prediction",
+            "Missense Variant Interpretation",
+            "Long Qt syndrome"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Unpaywall",
+              "url": "https://scholarbank.nus.edu.sg/handle/10635/232254"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41436-020-00972-3"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7790749"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7790749?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR130411",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 59,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2021-06-03",
+        "dateOfCreation": "2020-10-13",
+        "dateOfRevision": "2026-11-02",
+        "electronicPublicationDate": "2020-10-13",
+        "firstPublicationDate": "2020-10-13",
+        "firstIndexDate": "2020-10-16",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

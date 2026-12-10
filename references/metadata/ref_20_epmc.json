@@ -1,0 +1,1169 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/nar/gkae1010\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39552041",
+        "source": "MED",
+        "pmid": "39552041",
+        "pmcid": "PMC11701636",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11701636"
+          ]
+        },
+        "doi": "10.1093/nar/gkae1010",
+        "title": "UniProt: the Universal Protein Knowledgebase in 2025.",
+        "authorString": "UniProt Consortium\n.",
+        "authorList": {
+          "author": [
+            {
+              "collectiveName": "UniProt Consortium\n"
+            }
+          ]
+        },
+        "investigatorList": {
+          "investigator": [
+            {
+              "fullName": "Bateman A",
+              "lastName": "Bateman",
+              "firstName": "Alex",
+              "initials": "A"
+            },
+            {
+              "fullName": "Martin MJ",
+              "lastName": "Martin",
+              "firstName": "Maria-Jesus",
+              "initials": "MJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5454-2815"
+              }
+            },
+            {
+              "fullName": "Orchard S",
+              "lastName": "Orchard",
+              "firstName": "Sandra",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8878-3972"
+              }
+            },
+            {
+              "fullName": "Magrane M",
+              "lastName": "Magrane",
+              "firstName": "Michele",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3544-996X"
+              }
+            },
+            {
+              "fullName": "Adesina A",
+              "lastName": "Adesina",
+              "firstName": "Aduragbemi",
+              "initials": "A"
+            },
+            {
+              "fullName": "Ahmad S",
+              "lastName": "Ahmad",
+              "firstName": "Shadab",
+              "initials": "S"
+            },
+            {
+              "fullName": "Bowler-Barnett EH",
+              "lastName": "Bowler-Barnett",
+              "firstName": "Emily H",
+              "initials": "EH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4785-7231"
+              }
+            },
+            {
+              "fullName": "Bye-A-Jee H",
+              "lastName": "Bye-A-Jee",
+              "firstName": "Hema",
+              "initials": "H"
+            },
+            {
+              "fullName": "Carpentier D",
+              "lastName": "Carpentier",
+              "firstName": "David",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8172-9121"
+              }
+            },
+            {
+              "fullName": "Denny P",
+              "lastName": "Denny",
+              "firstName": "Paul",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4659-6893"
+              }
+            },
+            {
+              "fullName": "Fan J",
+              "lastName": "Fan",
+              "firstName": "Jun",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3899-2191"
+              }
+            },
+            {
+              "fullName": "Garmiri P",
+              "lastName": "Garmiri",
+              "firstName": "Penelope",
+              "initials": "P"
+            },
+            {
+              "fullName": "Gonzales LJDC",
+              "lastName": "Gonzales",
+              "firstName": "Leonardo Jose da Costa",
+              "initials": "LJDC"
+            },
+            {
+              "fullName": "Hussein A",
+              "lastName": "Hussein",
+              "firstName": "Abdulrahman",
+              "initials": "A"
+            },
+            {
+              "fullName": "Ignatchenko A",
+              "lastName": "Ignatchenko",
+              "firstName": "Alexandr",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6083-941X"
+              }
+            },
+            {
+              "fullName": "Insana G",
+              "lastName": "Insana",
+              "firstName": "Giuseppe",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8186-1026"
+              }
+            },
+            {
+              "fullName": "Ishtiaq R",
+              "lastName": "Ishtiaq",
+              "firstName": "Rizwan",
+              "initials": "R"
+            },
+            {
+              "fullName": "Joshi V",
+              "lastName": "Joshi",
+              "firstName": "Vishal",
+              "initials": "V"
+            },
+            {
+              "fullName": "Jyothi D",
+              "lastName": "Jyothi",
+              "firstName": "Dushyanth",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0448-5303"
+              }
+            },
+            {
+              "fullName": "Kandasaamy S",
+              "lastName": "Kandasaamy",
+              "firstName": "Swaathi",
+              "initials": "S"
+            },
+            {
+              "fullName": "Lock A",
+              "lastName": "Lock",
+              "firstName": "Antonia",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1179-5999"
+              }
+            },
+            {
+              "fullName": "Luciani A",
+              "lastName": "Luciani",
+              "firstName": "Aurelien",
+              "initials": "A"
+            },
+            {
+              "fullName": "Luo J",
+              "lastName": "Luo",
+              "firstName": "Jie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9404-1302"
+              }
+            },
+            {
+              "fullName": "Lussi Y",
+              "lastName": "Lussi",
+              "firstName": "Yvonne",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5753-0235"
+              }
+            },
+            {
+              "fullName": "Marin JSM",
+              "lastName": "Marin",
+              "firstName": "Juan Sebastian Martinez",
+              "initials": "JSM"
+            },
+            {
+              "fullName": "Raposo P",
+              "lastName": "Raposo",
+              "firstName": "Pedro",
+              "initials": "P"
+            },
+            {
+              "fullName": "Rice DL",
+              "lastName": "Rice",
+              "firstName": "Daniel L",
+              "initials": "DL"
+            },
+            {
+              "fullName": "Santos R",
+              "lastName": "Santos",
+              "firstName": "Rafael",
+              "initials": "R"
+            },
+            {
+              "fullName": "Speretta E",
+              "lastName": "Speretta",
+              "firstName": "Elena",
+              "initials": "E"
+            },
+            {
+              "fullName": "Stephenson J",
+              "lastName": "Stephenson",
+              "firstName": "James",
+              "initials": "J"
+            },
+            {
+              "fullName": "Totoo P",
+              "lastName": "Totoo",
+              "firstName": "Prabhat",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5923-4467"
+              }
+            },
+            {
+              "fullName": "Tyagi N",
+              "lastName": "Tyagi",
+              "firstName": "Nidhi",
+              "initials": "N"
+            },
+            {
+              "fullName": "Urakova N",
+              "lastName": "Urakova",
+              "firstName": "Nadya",
+              "initials": "N"
+            },
+            {
+              "fullName": "Vasudev P",
+              "lastName": "Vasudev",
+              "firstName": "Preethi",
+              "initials": "P"
+            },
+            {
+              "fullName": "Warner K",
+              "lastName": "Warner",
+              "firstName": "Kate",
+              "initials": "K"
+            },
+            {
+              "fullName": "Wijerathne S",
+              "lastName": "Wijerathne",
+              "firstName": "Supun",
+              "initials": "S"
+            },
+            {
+              "fullName": "Yu CW",
+              "lastName": "Yu",
+              "firstName": "Conny Wing-Heng",
+              "initials": "CW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6478-5762"
+              }
+            },
+            {
+              "fullName": "Zaru R",
+              "lastName": "Zaru",
+              "firstName": "Rossana",
+              "initials": "R"
+            },
+            {
+              "fullName": "Bridge AJ",
+              "lastName": "Bridge",
+              "firstName": "Alan J",
+              "initials": "AJ"
+            },
+            {
+              "fullName": "Aimo L",
+              "lastName": "Aimo",
+              "firstName": "Lucila",
+              "initials": "L"
+            },
+            {
+              "fullName": "Argoud-Puy G",
+              "lastName": "Argoud-Puy",
+              "firstName": "Ghislaine",
+              "initials": "G"
+            },
+            {
+              "fullName": "Auchincloss AH",
+              "lastName": "Auchincloss",
+              "firstName": "Andrea H",
+              "initials": "AH"
+            },
+            {
+              "fullName": "Axelsen KB",
+              "lastName": "Axelsen",
+              "firstName": "Kristian B",
+              "initials": "KB"
+            },
+            {
+              "fullName": "Bansal P",
+              "lastName": "Bansal",
+              "firstName": "Parit",
+              "initials": "P"
+            },
+            {
+              "fullName": "Baratin D",
+              "lastName": "Baratin",
+              "firstName": "Delphine",
+              "initials": "D"
+            },
+            {
+              "fullName": "Batista Neto TM",
+              "lastName": "Batista Neto",
+              "firstName": "Teresa M",
+              "initials": "TM"
+            },
+            {
+              "fullName": "Blatter MC",
+              "lastName": "Blatter",
+              "firstName": "Marie-Claude",
+              "initials": "MC"
+            },
+            {
+              "fullName": "Bolleman JT",
+              "lastName": "Bolleman",
+              "firstName": "Jerven T",
+              "initials": "JT"
+            },
+            {
+              "fullName": "Boutet E",
+              "lastName": "Boutet",
+              "firstName": "Emmanuel",
+              "initials": "E"
+            },
+            {
+              "fullName": "Breuza L",
+              "lastName": "Breuza",
+              "firstName": "Lionel",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8075-8625"
+              }
+            },
+            {
+              "fullName": "Gil BC",
+              "lastName": "Gil",
+              "firstName": "Blanca Cabrera",
+              "initials": "BC"
+            },
+            {
+              "fullName": "Casals-Casas C",
+              "lastName": "Casals-Casas",
+              "firstName": "Cristina",
+              "initials": "C"
+            },
+            {
+              "fullName": "Echioukh KC",
+              "lastName": "Echioukh",
+              "firstName": "Kamal Chikh",
+              "initials": "KC"
+            },
+            {
+              "fullName": "Coudert E",
+              "lastName": "Coudert",
+              "firstName": "Elisabeth",
+              "initials": "E"
+            },
+            {
+              "fullName": "Cuche B",
+              "lastName": "Cuche",
+              "firstName": "Beatrice",
+              "initials": "B"
+            },
+            {
+              "fullName": "de Castro E",
+              "lastName": "de Castro",
+              "firstName": "Edouard",
+              "initials": "E"
+            },
+            {
+              "fullName": "Estreicher A",
+              "lastName": "Estreicher",
+              "firstName": "Anne",
+              "initials": "A"
+            },
+            {
+              "fullName": "Famiglietti ML",
+              "lastName": "Famiglietti",
+              "firstName": "Maria L",
+              "initials": "ML"
+            },
+            {
+              "fullName": "Feuermann M",
+              "lastName": "Feuermann",
+              "firstName": "Marc",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4187-2863"
+              }
+            },
+            {
+              "fullName": "Gasteiger E",
+              "lastName": "Gasteiger",
+              "firstName": "Elisabeth",
+              "initials": "E"
+            },
+            {
+              "fullName": "Gaudet P",
+              "lastName": "Gaudet",
+              "firstName": "Pascale",
+              "initials": "P"
+            },
+            {
+              "fullName": "Gehant S",
+              "lastName": "Gehant",
+              "firstName": "Sebastien",
+              "initials": "S"
+            },
+            {
+              "fullName": "Gerritsen V",
+              "lastName": "Gerritsen",
+              "firstName": "Vivienne",
+              "initials": "V"
+            },
+            {
+              "fullName": "Gos A",
+              "lastName": "Gos",
+              "firstName": "Arnaud",
+              "initials": "A"
+            },
+            {
+              "fullName": "Gruaz N",
+              "lastName": "Gruaz",
+              "firstName": "Nadine",
+              "initials": "N"
+            },
+            {
+              "fullName": "Hulo C",
+              "lastName": "Hulo",
+              "firstName": "Chantal",
+              "initials": "C"
+            },
+            {
+              "fullName": "Hyka-Nouspikel N",
+              "lastName": "Hyka-Nouspikel",
+              "firstName": "Nevila",
+              "initials": "N"
+            },
+            {
+              "fullName": "Jungo F",
+              "lastName": "Jungo",
+              "firstName": "Florence",
+              "initials": "F"
+            },
+            {
+              "fullName": "Kerhornou A",
+              "lastName": "Kerhornou",
+              "firstName": "Arnaud",
+              "initials": "A"
+            },
+            {
+              "fullName": "Mercier PL",
+              "lastName": "Mercier",
+              "firstName": "Philippe Le",
+              "initials": "PL"
+            },
+            {
+              "fullName": "Lieberherr D",
+              "lastName": "Lieberherr",
+              "firstName": "Damien",
+              "initials": "D"
+            },
+            {
+              "fullName": "Masson P",
+              "lastName": "Masson",
+              "firstName": "Patrick",
+              "initials": "P"
+            },
+            {
+              "fullName": "Morgat A",
+              "lastName": "Morgat",
+              "firstName": "Anne",
+              "initials": "A"
+            },
+            {
+              "fullName": "Paesano S",
+              "lastName": "Paesano",
+              "firstName": "Salvo",
+              "initials": "S"
+            },
+            {
+              "fullName": "Pedruzzi I",
+              "lastName": "Pedruzzi",
+              "firstName": "Ivo",
+              "initials": "I",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8561-7170"
+              }
+            },
+            {
+              "fullName": "Pilbout S",
+              "lastName": "Pilbout",
+              "firstName": "Sandrine",
+              "initials": "S"
+            },
+            {
+              "fullName": "Pourcel L",
+              "lastName": "Pourcel",
+              "firstName": "Lucille",
+              "initials": "L"
+            },
+            {
+              "fullName": "Poux S",
+              "lastName": "Poux",
+              "firstName": "Sylvain",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7299-6685"
+              }
+            },
+            {
+              "fullName": "Pozzato M",
+              "lastName": "Pozzato",
+              "firstName": "Monica",
+              "initials": "M"
+            },
+            {
+              "fullName": "Pruess M",
+              "lastName": "Pruess",
+              "firstName": "Manuela",
+              "initials": "M"
+            },
+            {
+              "fullName": "Redaschi N",
+              "lastName": "Redaschi",
+              "firstName": "Nicole",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8890-2268"
+              }
+            },
+            {
+              "fullName": "Rivoire C",
+              "lastName": "Rivoire",
+              "firstName": "Catherine",
+              "initials": "C"
+            },
+            {
+              "fullName": "Sigrist CJA",
+              "lastName": "Sigrist",
+              "firstName": "Christian J A",
+              "initials": "CJA"
+            },
+            {
+              "fullName": "Sonesson K",
+              "lastName": "Sonesson",
+              "firstName": "Karin",
+              "initials": "K"
+            },
+            {
+              "fullName": "Sundaram S",
+              "lastName": "Sundaram",
+              "firstName": "Shyamala",
+              "initials": "S"
+            },
+            {
+              "fullName": "Sveshnikova A",
+              "lastName": "Sveshnikova",
+              "firstName": "Anastasia",
+              "initials": "A"
+            },
+            {
+              "fullName": "Wu CH",
+              "lastName": "Wu",
+              "firstName": "Cathy H",
+              "initials": "CH"
+            },
+            {
+              "fullName": "Arighi CN",
+              "lastName": "Arighi",
+              "firstName": "Cecilia N",
+              "initials": "CN"
+            },
+            {
+              "fullName": "Chen C",
+              "lastName": "Chen",
+              "firstName": "Chuming",
+              "initials": "C"
+            },
+            {
+              "fullName": "Chen Y",
+              "lastName": "Chen",
+              "firstName": "Yongxing",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Huang H",
+              "lastName": "Huang",
+              "firstName": "Hongzhan",
+              "initials": "H"
+            },
+            {
+              "fullName": "Laiho K",
+              "lastName": "Laiho",
+              "firstName": "Kati",
+              "initials": "K"
+            },
+            {
+              "fullName": "Lehvaslaiho M",
+              "lastName": "Lehvaslaiho",
+              "firstName": "Minna",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8506-7364"
+              }
+            },
+            {
+              "fullName": "McGarvey P",
+              "lastName": "McGarvey",
+              "firstName": "Peter",
+              "initials": "P"
+            },
+            {
+              "fullName": "Natale DA",
+              "lastName": "Natale",
+              "firstName": "Darren A",
+              "initials": "DA"
+            },
+            {
+              "fullName": "Ross K",
+              "lastName": "Ross",
+              "firstName": "Karen",
+              "initials": "K"
+            },
+            {
+              "fullName": "Vinayaka CR",
+              "lastName": "Vinayaka",
+              "firstName": "C R",
+              "initials": "CR"
+            },
+            {
+              "fullName": "Wang Y",
+              "lastName": "Wang",
+              "firstName": "Yuqi",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Zhang J",
+              "lastName": "Zhang",
+              "firstName": "Jian",
+              "initials": "J"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5454-2815"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5923-4467"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7299-6685"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8561-7170"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8890-2268"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9404-1302"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0448-5303"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4187-2863"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5753-0235"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6083-941X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6478-5762"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7287-9013"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8075-8625"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8172-9121"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8186-1026"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8506-7364"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8878-3972"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1179-5999"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3544-996X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3899-2191"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4659-6893"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4785-7231"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "D1",
+          "volume": "53",
+          "journalIssueId": 3884742,
+          "dateOfPublication": "2025 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "Nucleic Acids Res",
+            "title": "Nucleic acids research",
+            "essn": "1362-4962",
+            "issn": "0305-1048",
+            "nlmid": "0411011",
+            "isoabbreviation": "Nucleic Acids Res"
+          },
+          "printPublicationDate": "2025-01-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "D609-D617",
+        "abstractText": "The aim of the UniProt Knowledgebase (UniProtKB; https://www.uniprot.org/) is to provide users with a comprehensive, high-quality and freely accessible set of protein sequences annotated with functional information. In this publication, we describe ongoing changes to our production pipeline to limit the sequences available in UniProtKB to high-quality, non-redundant reference proteomes. We continue to manually curate the scientific literature to add the latest functional data and use machine learning techniques. We also encourage community curation to ensure key publications are not missed. We provide an update on the automatic annotation methods used by UniProtKB to predict information for unreviewed entries describing unstudied proteins. Finally, updates to the UniProt website are described, including a new tab linking protein to genomic information. In recognition of its value to the scientific community, the UniProt database has been awarded Global Core Biodata Resource status.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "European Molecular Biology Laboratory (EMBL) Australia",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Cancer Institute",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Science Foundation’s Directorate for Biological Sciences",
+              "grantId": "BB/X002179/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "HG002273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R01 HG002273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG012212",
+              "orderIn": 0
+            },
+            {
+              "agency": "State Secretariat for Education, Research and Innovation",
+              "orderIn": 0
+            },
+            {
+              "agency": "Horizon 2020 - Research and Innovation Framework Programme",
+              "grantId": "825575",
+              "orderIn": 0
+            },
+            {
+              "agency": "Biotechnology and Biological Sciences Research Council",
+              "acronym": "BB_",
+              "grantId": "BB/T015608/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIH HHS",
+              "acronym": "OD",
+              "grantId": "U24 OD038424",
+              "orderIn": 0
+            },
+            {
+              "agency": "ODCDC CDC HHS",
+              "acronym": "CD",
+              "grantId": "U24HG007822",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Heart, Lung, and Blood Institute",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG002273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG007822",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG007822",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute on Aging",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Science Foundation's Directorate for Biological Sciences",
+              "grantId": "BB/X002179/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "HG002273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NEI NIH HHS",
+              "acronym": "EY",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "R35 GM141873",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIA NIH HHS",
+              "acronym": "AG",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "P41 HG002273",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "R35GM141873",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of General Medical Sciences",
+              "grantId": "R35GM141873",
+              "orderIn": 0
+            },
+            {
+              "agency": "Office of the Director",
+              "grantId": "U24HG007822",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Eye Institute",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Allergy and Infectious Diseases",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CH",
+                    "qualifierName": "chemistry"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proteomics",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Internet"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Databases, Protein"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Knowledge Bases"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Molecular Sequence Annotation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Machine Learning"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proteome",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/nar/gkae1010"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11701636"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11701636?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 2568,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "hgnc",
+            "uniprot"
+          ]
+        },
+        "dateOfCompletion": "2025-01-08",
+        "dateOfCreation": "2024-11-18",
+        "dateOfRevision": "2026-03-07",
+        "firstPublicationDate": "2025-01-01",
+        "firstIndexDate": "2024-11-18",
+        "fullTextReceivedDate": "2025-11-27",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

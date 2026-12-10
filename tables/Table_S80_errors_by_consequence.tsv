@@ -1,0 +1,32 @@
+cohort	dimension	group	n	eligible_n	plp	blb	false_positive	false_negative	true_positive	true_negative	false_positive_rate	fpr95_low	fpr95_high	false_negative_rate	fnr95_low	fnr95_high	small_blb_n	small_plp_n	source_memberships_overlap
+historical_2020	consequence	3_prime_UTR_variant	66	351	0	66	0	0	0	66	0.0	0.0	0.05500255701354127				False	True	False
+historical_2020	consequence	5_prime_UTR_variant	15	117	0	15	0	0	0	15	0.0	0.0	0.20388330103584854				False	True	False
+historical_2020	consequence	frameshift_variant	16	116	14	2	0	0	14	2	0.0	0.0	0.6576197724933468	0.0	0.0	0.21531080273763575	True	False	False
+historical_2020	consequence	inframe_deletion	6	113	6	0	0	0	6	0				0.0	0.0	0.39033428790216523	True	True	False
+historical_2020	consequence	inframe_insertion	2	45	2	0	0	0	2	0				0.0	0.0	0.6576197724933468	True	True	False
+historical_2020	consequence	intron_variant	27	163	5	22	0	2	3	22	0.0	0.0	0.14865487460862087	0.4	0.11762077423264794	0.769275718723987	False	True	False
+historical_2020	consequence	missense_variant	184	6304	125	59	30	0	125	29	0.5084745762711864	0.38435143059389665	0.6315616309225984	0.0	0.0	0.02981539370832644	False	False	False
+historical_2020	consequence	non_coding_transcript_exon_variant	6	23	1	5	0	0	1	5	0.0	0.0	0.43448246478317465	0.0	0.0	0.7934506856227626	True	True	False
+historical_2020	consequence	protein_altering_variant	1	5	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+historical_2020	consequence	splice_acceptor_variant	1	33	0	1	1	0	0	0	1.0	0.20654931437723745	1.0				True	True	False
+historical_2020	consequence	splice_donor_variant	6	48	6	0	0	0	6	0				0.0	0.0	0.39033428790216523	True	True	False
+historical_2020	consequence	splice_region_variant	21	112	1	20	0	0	1	20	0.0	0.0	0.1611251580528193	0.0	0.0	0.7934506856227626	False	True	False
+historical_2020	consequence	start_lost	0	17	0	0	0	0	0	0							True	True	False
+historical_2020	consequence	stop_gained	10	109	8	2	1	0	8	1	0.5	0.09453120573423074	0.9054687942657693	0.0	0.0	0.3244075648838801	True	True	False
+historical_2020	consequence	stop_lost	1	22	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+historical_2020	consequence	synonymous_variant	87	121	0	87	0	0	0	87	0.0	0.0	0.042287506944120326				False	True	False
+benchmark	consequence	coding_sequence_variant	1	1	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+benchmark	consequence	frameshift_variant	78	78	78	0	0	0	78	0				0.0	0.0	0.046937809712194266	True	False	False
+benchmark	consequence	inframe_deletion	7	7	5	2	2	0	5	0	1.0	0.3423802275066532	1.0	0.0	0.0	0.43448246478317465	True	True	False
+benchmark	consequence	inframe_insertion	1	1	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+benchmark	consequence	intergenic_variant	1	1	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+benchmark	consequence	intron_variant	18	18	5	13	1	1	4	12	0.07692307692307693	0.013710421242556586	0.3331395092109958	0.2	0.03622410863243014	0.6244653702374745	False	True	False
+benchmark	consequence	missense_variant	546	546	265	281	24	6	259	257	0.08540925266903915	0.05806517764759105	0.12393592231632958	0.022641509433962263	0.010417157444419727	0.04850775276170926	False	False	False
+benchmark	consequence	non_coding_transcript_exon_variant	1	1	0	1	0	0	0	1	0.0	0.0	0.7934506856227626				True	True	False
+benchmark	consequence	splice_acceptor_variant	14	14	13	1	1	0	13	0	1.0	0.20654931437723745	1.0	0.0	0.0	0.2280953723541983	True	False	False
+benchmark	consequence	splice_donor_variant	22	22	21	1	1	0	21	0	1.0	0.20654931437723745	1.0	0.0	0.0	0.15463901892484688	True	False	False
+benchmark	consequence	splice_region_variant	13	13	1	12	0	1	0	12	0.0	0.0	0.2424940066552408	1.0	0.20654931437723745	1.0	False	True	False
+benchmark	consequence	start_lost	1	1	1	0	0	0	1	0				0.0	0.0	0.7934506856227626	True	True	False
+benchmark	consequence	stop_gained	42	42	40	2	1	0	40	1	0.5	0.09453120573423074	0.9054687942657693	0.0	0.0	0.0876216011972866	True	False	False
+benchmark	consequence	stop_lost	2	2	2	0	0	0	2	0				0.0	0.0	0.6576197724933468	True	True	False
+benchmark	consequence	synonymous_variant	28	28	2	26	0	1	1	26	0.0	0.0	0.12872892185921525	0.5	0.09453120573423074	0.9054687942657693	False	True	False

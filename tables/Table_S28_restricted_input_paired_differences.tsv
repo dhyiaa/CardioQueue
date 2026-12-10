@@ -1,0 +1,3 @@
+outcome	direction	budget	baseline_found	restricted_found	difference_restricted_minus_baseline	gene_bootstrap_95_low	gene_bootstrap_95_high	replicates	genes
+later_plp	high	500	62	53	-9	-26.0	9.0	5000	53
+later_blb	low	500	177	145	-32	-62.0	-8.0	5000	53

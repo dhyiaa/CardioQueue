@@ -1,0 +1,16 @@
+{
+  "pandoc_version": "pandoc 3.9",
+  "style": "biomed-central.csl",
+  "journal_style": "bmc-medical-genomics.csl",
+  "records": 51,
+  "citation_cluster_occurrences": 59,
+  "shared_ms_si_numbering": true,
+  "warnings": "",
+  "command_arguments": [
+    "--from=markdown",
+    "--to=json",
+    "--citeproc",
+    "--bibliography=/Users/dheyaa/Documents/Dheyaa_Research/catBoost-Largedata-synth/main_cardioqueue/references/cardioqueue.csl.json",
+    "--csl=/Users/dheyaa/Documents/Dheyaa_Research/catBoost-Largedata-synth/main_cardioqueue/references/biomed-central.csl"
+  ]
+}

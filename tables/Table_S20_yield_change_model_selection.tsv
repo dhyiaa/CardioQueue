@@ -1,0 +1,13 @@
+target	minimum_segment	breaks	bic	boundaries	analysis
+later_plp	300	0	1641.6032532324546		candidate comparison
+later_plp	300	1	1444.560224924523	1800	candidate comparison
+later_plp	300	2	1409.0725110018407	1000,2800	candidate comparison
+later_blb	300	0	2407.9536622608		candidate comparison
+later_blb	300	1	1630.9401341741952	900	candidate comparison
+later_blb	300	2	1555.784070172769	400,1000	candidate comparison
+later_plp	200	2	1409.0725110018407	1000,2800	minimum segment sensitivity
+later_plp	300	2	1409.0725110018407	1000,2800	minimum segment sensitivity
+later_plp	500	2	1409.0725110018407	1000,2800	minimum segment sensitivity
+later_blb	200	2	1555.784070172769	400,1000	minimum segment sensitivity
+later_blb	300	2	1555.784070172769	400,1000	minimum segment sensitivity
+later_blb	500	2	1571.3447267505178	500,1000	minimum segment sensitivity

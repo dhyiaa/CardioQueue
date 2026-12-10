@@ -1,0 +1,689 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41586-025-10014-0\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41606153",
+        "source": "MED",
+        "pmid": "41606153",
+        "pmcid": "PMC12851941",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12851941"
+          ]
+        },
+        "doi": "10.1038/s41586-025-10014-0",
+        "title": "Advancing regulatory variant effect prediction with AlphaGenome.",
+        "authorString": "Avsec Ž, Latysheva N, Cheng J, Novati G, Taylor KR, Ward T, Bycroft C, Nicolaisen L, Arvaniti E, Pan J, Thomas R, Dutordoir V, Perino M, De S, Karollus A, Gayoso A, Sargeant T, Mottram A, Wong LH, Drotár P, Kosiorek A, Senior A, Tanburn R, Applebaum T, Basu S, Hassabis D, Kohli P.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Avsec Ž",
+              "lastName": "Avsec",
+              "firstName": "Žiga",
+              "initials": "Ž",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3119-0567"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK. avsec@google.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Latysheva N",
+              "lastName": "Latysheva",
+              "firstName": "Natasha",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng J",
+              "lastName": "Cheng",
+              "firstName": "Jun",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Novati G",
+              "lastName": "Novati",
+              "firstName": "Guido",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0681-4892"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Taylor KR",
+              "lastName": "Taylor",
+              "firstName": "Kyle R",
+              "initials": "KR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ward T",
+              "lastName": "Ward",
+              "firstName": "Tom",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bycroft C",
+              "lastName": "Bycroft",
+              "firstName": "Clare",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1139-0732"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nicolaisen L",
+              "lastName": "Nicolaisen",
+              "firstName": "Lauren",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Arvaniti E",
+              "lastName": "Arvaniti",
+              "firstName": "Eirini",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pan J",
+              "lastName": "Pan",
+              "firstName": "Joshua",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thomas R",
+              "lastName": "Thomas",
+              "firstName": "Raina",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8027-3460"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dutordoir V",
+              "lastName": "Dutordoir",
+              "firstName": "Vincent",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Perino M",
+              "lastName": "Perino",
+              "firstName": "Matteo",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "De S",
+              "lastName": "De",
+              "firstName": "Soham",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Karollus A",
+              "lastName": "Karollus",
+              "firstName": "Alexander",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gayoso A",
+              "lastName": "Gayoso",
+              "firstName": "Adam",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sargeant T",
+              "lastName": "Sargeant",
+              "firstName": "Toby",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mottram A",
+              "lastName": "Mottram",
+              "firstName": "Anne",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wong LH",
+              "lastName": "Wong",
+              "firstName": "Lai Hong",
+              "initials": "LH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Drotár P",
+              "lastName": "Drotár",
+              "firstName": "Pavol",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kosiorek A",
+              "lastName": "Kosiorek",
+              "firstName": "Adam",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Senior A",
+              "lastName": "Senior",
+              "firstName": "Andrew",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2401-5691"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tanburn R",
+              "lastName": "Tanburn",
+              "firstName": "Richard",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Applebaum T",
+              "lastName": "Applebaum",
+              "firstName": "Taylor",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Basu S",
+              "lastName": "Basu",
+              "firstName": "Souradeep",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hassabis D",
+              "lastName": "Hassabis",
+              "firstName": "Demis",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kohli P",
+              "lastName": "Kohli",
+              "firstName": "Pushmeet",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7466-7997"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Google DeepMind, London, UK. pushmeet@google.com."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8027-3460"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1139-0732"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2401-5691"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7466-7997"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0681-4892"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3119-0567"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8099",
+          "volume": "649",
+          "journalIssueId": 4099675,
+          "dateOfPublication": "2026 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Nature",
+            "title": "Nature",
+            "essn": "1476-4687",
+            "issn": "0028-0836",
+            "isoabbreviation": "Nature",
+            "nlmid": "0410462"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "1206-1218",
+        "abstractText": "Deep learning models that predict functional genomic measurements from DNA sequences are powerful tools for deciphering the genetic regulatory code. Existing methods involve a trade-off between input sequence length and prediction resolution, thereby limiting their modality scope and performance<sup>1-5</sup>. We present AlphaGenome, a unified DNA sequence model, which takes as input 1 Mb of DNA sequence and predicts thousands of functional genomic tracks up to single-base-pair resolution across diverse modalities. The modalities include gene expression, transcription initiation, chromatin accessibility, histone modifications, transcription factor binding, chromatin contact maps, splice site usage and splice junction coordinates and strength. Trained on human and mouse genomes, AlphaGenome matches or exceeds the strongest available external models in 25 of 26 evaluations of variant effect prediction. The ability of AlphaGenome to simultaneously score variant effects across all modalities accurately recapitulates the mechanisms of clinically relevant variants near the TAL1 oncogene<sup>6</sup>. To facilitate broader use, we provide tools for making genome track and variant effect predictions from sequence.",
+        "affiliation": "Google DeepMind, London, UK. avsec@google.com.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Chromatin",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mice"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proto-Oncogene Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Transcription Factors",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "RNA Splice Sites",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sequence Analysis, DNA"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genomics",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Expression Regulation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genome"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genome, Human"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Models, Genetic"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Deep Learning"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Chromatin",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Transcription Factors",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proto-Oncogene Proteins",
+              "registryNumber": "0"
+            },
+            {
+              "name": "RNA Splice Sites",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41586-025-10014-0"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12851941"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12851941?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "42088426",
+              "reference": "Int J Biol Sci. 2026 Mar 30;22(8):4144-4147. doi: 10.7150/ijbs.133555.",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "PPR",
+              "id": "PPR1043300",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 363,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "refsnp",
+            "omim",
+            "igsr"
+          ]
+        },
+        "dateOfCompletion": "2026-01-28",
+        "dateOfCreation": "2026-01-28",
+        "dateOfRevision": "2026-09-20",
+        "electronicPublicationDate": "2026-01-28",
+        "firstPublicationDate": "2026-01-28",
+        "firstIndexDate": "2026-02-06",
+        "fullTextReceivedDate": "2026-01-30",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

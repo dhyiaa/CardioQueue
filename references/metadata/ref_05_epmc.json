@@ -1,0 +1,678 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.ajhg.2022.10.013\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "36413997",
+        "source": "MED",
+        "pmid": "36413997",
+        "pmcid": "PMC9748256",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC9748256"
+          ]
+        },
+        "doi": "10.1016/j.ajhg.2022.10.013",
+        "title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria.",
+        "authorString": "Pejaver V, Byrne AB, Feng BJ, Pagel KA, Mooney SD, Karchin R, O'Donnell-Luria A, Harrison SM, Tavtigian SV, Greenblatt MS, Biesecker LG, Radivojac P, Brenner SE, ClinGen Sequence Variant Interpretation Working Group.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Pejaver V",
+              "lastName": "Pejaver",
+              "firstName": "Vikas",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute for Genomic Health, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Biomedical Informatics and Medical Education, University of Washington, Seattle, WA 98195, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Byrne AB",
+              "lastName": "Byrne",
+              "firstName": "Alicia B",
+              "initials": "AB",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8141-1818"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA 02114, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Feng BJ",
+              "lastName": "Feng",
+              "firstName": "Bing-Jian",
+              "initials": "BJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6669-6640"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Dermatology, University of Utah, Salt Lake City, UT 84132, USA; Huntsman Cancer Institute, University of Utah, Salt Lake City, UT 84112, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pagel KA",
+              "lastName": "Pagel",
+              "firstName": "Kymberleigh A",
+              "initials": "KA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Institute for Computational Medicine, The Johns Hopkins University, Baltimore, MD 21218, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mooney SD",
+              "lastName": "Mooney",
+              "firstName": "Sean D",
+              "initials": "SD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biomedical Informatics and Medical Education, University of Washington, Seattle, WA 98195, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Karchin R",
+              "lastName": "Karchin",
+              "firstName": "Rachel",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Institute for Computational Medicine, The Johns Hopkins University, Baltimore, MD 21218, USA; Departments of Biomedical Engineering, Oncology, and Computer Science, The Johns Hopkins University, Baltimore, MD 21218, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "O'Donnell-Luria A",
+              "lastName": "O'Donnell-Luria",
+              "firstName": "Anne",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA 02114, USA; Division of Genetics and Genomics, Boston Children's Hospital, Boston, MA 02115, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Harrison SM",
+              "lastName": "Harrison",
+              "firstName": "Steven M",
+              "initials": "SM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Ambry Genetics, Aliso Viejo, CA 92656, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tavtigian SV",
+              "lastName": "Tavtigian",
+              "firstName": "Sean V",
+              "initials": "SV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Oncological Sciences, Huntsman Cancer Institute, University of Utah School of Medicine, Salt Lake City, UT 84112, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Greenblatt MS",
+              "lastName": "Greenblatt",
+              "firstName": "Marc S",
+              "initials": "MS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medicine and University of Vermont Cancer Center, University of Vermont, Larner College of Medicine, Burlington, VT 05405, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Biesecker LG",
+              "lastName": "Biesecker",
+              "firstName": "Leslie G",
+              "initials": "LG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Precision Health Research, National Human Genome Research Institute, National Institutes of Health, Bethesda, MD 20892, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Radivojac P",
+              "lastName": "Radivojac",
+              "firstName": "Predrag",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Khoury College of Computer Sciences, Northeastern University, Boston, MA 02115, USA. Electronic address: predrag@northeastern.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brenner SE",
+              "lastName": "Brenner",
+              "firstName": "Steven E",
+              "initials": "SE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Plant and Microbial Biology and Center for Computational Biology, University of California, Berkeley, Berkeley, CA 94720, USA. Electronic address: brenner@compbio.berkeley.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "ClinGen Sequence Variant Interpretation Working Group"
+            }
+          ]
+        },
+        "investigatorList": {
+          "investigator": [
+            {
+              "fullName": "Biesecker LG",
+              "lastName": "Biesecker",
+              "firstName": "Leslie G",
+              "initials": "LG"
+            },
+            {
+              "fullName": "Harrison SM",
+              "lastName": "Harrison",
+              "firstName": "Steven M",
+              "initials": "SM"
+            },
+            {
+              "fullName": "Tayoun AA",
+              "lastName": "Tayoun",
+              "firstName": "Ahmad A",
+              "initials": "AA"
+            },
+            {
+              "fullName": "Berg JS",
+              "lastName": "Berg",
+              "firstName": "Jonathan S",
+              "initials": "JS"
+            },
+            {
+              "fullName": "Brenner SE",
+              "lastName": "Brenner",
+              "firstName": "Steven E",
+              "initials": "SE"
+            },
+            {
+              "fullName": "Cutting GR",
+              "lastName": "Cutting",
+              "firstName": "Garry R",
+              "initials": "GR"
+            },
+            {
+              "fullName": "Ellard S",
+              "lastName": "Ellard",
+              "firstName": "Sian",
+              "initials": "S"
+            },
+            {
+              "fullName": "Greenblatt MS",
+              "lastName": "Greenblatt",
+              "firstName": "Marc S",
+              "initials": "MS"
+            },
+            {
+              "fullName": "Kang P",
+              "lastName": "Kang",
+              "firstName": "Peter",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4270-7325"
+              }
+            },
+            {
+              "fullName": "Karbassi I",
+              "lastName": "Karbassi",
+              "firstName": "Izabela",
+              "initials": "I"
+            },
+            {
+              "fullName": "Karchin R",
+              "lastName": "Karchin",
+              "firstName": "Rachel",
+              "initials": "R"
+            },
+            {
+              "fullName": "Mester J",
+              "lastName": "Mester",
+              "firstName": "Jessica",
+              "initials": "J"
+            },
+            {
+              "fullName": "O'Donnell-Luria A",
+              "lastName": "O'Donnell-Luria",
+              "firstName": "Anne",
+              "initials": "A"
+            },
+            {
+              "fullName": "Pesaran T",
+              "lastName": "Pesaran",
+              "firstName": "Tina",
+              "initials": "T"
+            },
+            {
+              "fullName": "Plon SE",
+              "lastName": "Plon",
+              "firstName": "Sharon E",
+              "initials": "SE"
+            },
+            {
+              "fullName": "Rehm HL",
+              "lastName": "Rehm",
+              "firstName": "Heidi L",
+              "initials": "HL"
+            },
+            {
+              "fullName": "Strande NT",
+              "lastName": "Strande",
+              "firstName": "Natasha T",
+              "initials": "NT"
+            },
+            {
+              "fullName": "Tavtigian SV",
+              "lastName": "Tavtigian",
+              "firstName": "Sean V",
+              "initials": "SV"
+            },
+            {
+              "fullName": "Topper S",
+              "lastName": "Topper",
+              "firstName": "Scott",
+              "initials": "S"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6418-9592"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4270-7325"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6669-6640"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8141-1818"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "12",
+          "volume": "109",
+          "journalIssueId": 3467089,
+          "dateOfPublication": "2022 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Am J Hum Genet",
+            "title": "American journal of human genetics",
+            "essn": "1537-6605",
+            "issn": "0002-9297",
+            "nlmid": "0370475",
+            "isoabbreviation": "Am J Hum Genet"
+          },
+          "printPublicationDate": "2022-12-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "2163-2177",
+        "abstractText": "Recommendations from the American College of Medical Genetics and Genomics and the Association for Molecular Pathology (ACMG/AMP) for interpreting sequence variants specify the use of computational predictors as \"supporting\" level of evidence for pathogenicity or benignity using criteria PP3 and BP4, respectively. However, score intervals defined by tool developers, and ACMG/AMP recommendations that require the consensus of multiple predictors, lack quantitative support. Previously, we described a probabilistic framework that quantified the strengths of evidence (supporting, moderate, strong, very strong) within ACMG/AMP recommendations. We have extended this framework to computational predictors and introduce a new standard that converts a tool's scores to PP3 and BP4 evidence strengths. Our approach is based on estimating the local positive predictive value and can calibrate any computational tool or other continuous-scale evidence on any variant type. We estimate thresholds (score intervals) corresponding to each strength of evidence for pathogenicity and benignity for thirteen missense variant interpretation tools, using carefully assembled independent data sets. Most tools achieved supporting evidence level for both pathogenic and benign classification using newly established thresholds. Multiple tools reached score thresholds justifying moderate and several reached strong evidence levels. One tool reached very strong evidence level for benign classification on some variants. Based on these findings, we provide recommendations for evidence-based revisions of the PP3 and BP4 ACMG/AMP criteria using individual tools and future assessment of computational methods for clinical interpretation.",
+        "affiliation": "Institute for Genomic Health, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA; Department of Biomedical Informatics and Medical Education, University of Washington, Seattle, WA 98195, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG009649",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U24 HG011450",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Cancer Institute",
+              "grantId": "U24 HG009650",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA264971",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R13 HG006650",
+              "orderIn": 0
+            },
+            {
+              "agency": "NLM NIH HHS",
+              "acronym": "LM",
+              "grantId": "K99 LM012992",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG011755",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01 HG011755",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "U24 CA258119",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG007346",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U24 HG007346",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG009649",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "UM1 HG008900",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R01 CA121245",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "R01 CA264971",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG006834",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U24 HG006834",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U41 HG009649",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "ZI AHG200359",
+              "orderIn": 0
+            },
+            {
+              "agency": "Intramural NIH HHS",
+              "acronym": "ImNIH",
+              "grantId": "ZIA HG200359",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "R13 HG006650",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "UM1 HG008900",
+              "orderIn": 0
+            },
+            {
+              "agency": "Pfizer",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "K99 LM012992",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG012022",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U24 CA258119",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCI NIH HHS",
+              "acronym": "CA",
+              "grantId": "R01 CA121245",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institutes of Health",
+              "grantId": "U01 HG012022",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG009650",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG011450",
+              "orderIn": 0
+            },
+            {
+              "agency": "AstraZeneca",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Calibration"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Consensus"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Virulence"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Educational Status"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Likelihood Ratio",
+            "Posterior probability",
+            "Clinical Classification",
+            "In Silico Tools",
+            "Variant Interpretation",
+            "Acmg/amp Recommendations",
+            "Pp3/bp4 Criteria",
+            "Computational Predictors"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.ajhg.2022.10.013"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC9748256"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC9748256?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR470819",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 613,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2022-12-27",
+        "dateOfCreation": "2022-11-22",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2022-11-21",
+        "firstPublicationDate": "2022-11-21",
+        "firstIndexDate": "2022-11-23",
+        "fullTextReceivedDate": "2022-12-20",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

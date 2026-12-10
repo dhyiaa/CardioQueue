@@ -1,0 +1,978 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/europace/euac030\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "35373836",
+        "source": "MED",
+        "pmid": "35373836",
+        "pmcid": "PMC9435643",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC9435643"
+          ]
+        },
+        "doi": "10.1093/europace/euac030",
+        "title": "European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the state of genetic testing for cardiac diseases.",
+        "authorString": "Wilde AAM, Semsarian C, Márquez MF, Shamloo AS, Ackerman MJ, Ashley EA, Sternick EB, Barajas-Martinez H, Behr ER, Bezzina CR, Breckpot J, Charron P, Chockalingam P, Crotti L, Gollob MH, Lubitz S, Makita N, Ohno S, Ortiz-Genga M, Sacilotto L, Schulze-Bahr E, Shimizu W, Sotoodehnia N, Tadros R, Ware JS, Winlaw DS, Kaufman ES, Document Reviewers, Aiba T, Bollmann A, Choi JI, Dalal A, Darrieux F, Giudicessi J, Guerchicoff M, Hong K, Krahn AD, MacIntyre C, Mackall JA, Mont L, Napolitano C, Ochoa JP, Peichl P, Pereira AC, Schwartz PJ, Skinner J, Stellbrink C, Tfelt-Hansen J, Deneke T, Developed in partnership with and endorsed by the European Heart Rhythm Association (EHRA), a branch of the European Society of Cardiology (ESC), the Heart Rhythm Society (HRS), the Asia Pacific Heart Rhythm Society (APHRS), and the Latin American Heart Rhythm Society (LAHRS)..",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Wilde AAM",
+              "lastName": "Wilde",
+              "firstName": "Arthur A M",
+              "initials": "AAM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Heart Centre, Department of Cardiology, Amsterdam Universitair Medische Centra, Amsterdam, location AMC, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Semsarian C",
+              "lastName": "Semsarian",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Agnes Ginges Centre for Molecular Cardiology at Centenary Institute, University of Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Márquez MF",
+              "lastName": "Márquez",
+              "firstName": "Manlio F",
+              "initials": "MF",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Instituto Nacional de Cardiología Ignacio Chávez, Ciudad de México, Mexico."
+                  },
+                  {
+                    "affiliation": "Member of the Latin American Heart Rhythm Society (LAHRS)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shamloo AS",
+              "lastName": "Shamloo",
+              "firstName": "Alireza Sepehri",
+              "initials": "AS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Electrophysiology, Heart Center at University of Leipzig, Leipzig, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ackerman MJ",
+              "lastName": "Ackerman",
+              "firstName": "Michael J",
+              "initials": "MJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Departments of Cardiovascular Medicine, Pediatric and Adolescent Medicine, and Molecular Pharmacology & Experimental Therapeutics; Divisions of Heart Rhythm Services and Pediatric Cardiology; Windland Smith Rice Genetic Heart Rhythm Clinic and Windland Smith Rice Sudden Death Genomics Laboratory, Mayo Clinic, Rochester, MN, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ashley EA",
+              "lastName": "Ashley",
+              "firstName": "Euan A",
+              "initials": "EA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine, Stanford University, Stanford, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sternick EB",
+              "lastName": "Sternick",
+              "firstName": "Eduardo Back",
+              "initials": "EB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Arrhythmia and Electrophysiology Unit, Biocor Institute, Minas Gerais, Brazil; and Member of the Latin American Heart Rhythm Society (LAHRS)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Barajas-Martinez H",
+              "lastName": "Barajas-Martinez",
+              "firstName": "Héctor",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Research, Lankenau Institute of Medical Research, Wynnewood, PA, USA; and Member of the Latin American Heart Rhythm Society (LAHRS)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Behr ER",
+              "lastName": "Behr",
+              "firstName": "Elijah R",
+              "initials": "ER",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8731-2853"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Clinical Academic Group, Institute of Molecular and Clinical Sciences, St. George's, University of London; St. George's University Hospitals NHS Foundation Trust, London, UK; Mayo Clinic Healthcare, London."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bezzina CR",
+              "lastName": "Bezzina",
+              "firstName": "Connie R",
+              "initials": "CR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Amsterdam UMC Heart Center, Department of Experimental Cardiology, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Breckpot J",
+              "lastName": "Breckpot",
+              "firstName": "Jeroen",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0734-5154"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Human Genetics, University Hospitals Leuven, Leuven, Belgium."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Charron P",
+              "lastName": "Charron",
+              "firstName": "Philippe",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Sorbonne Université, APHP, Centre de Référence des Maladies Cardiaques Héréditaires, ICAN, Inserm UMR1166, Hôpital Pitié-Salpêtrière, Paris, France."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chockalingam P",
+              "lastName": "Chockalingam",
+              "firstName": "Priya",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5837-1686"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiac Wellness Institute, Chennai, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Crotti L",
+              "lastName": "Crotti",
+              "firstName": "Lia",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8739-6527"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Cardiac Arrhythmias of Genetic Origin, Istituto Auxologico Italiano, IRCCS, Milan, Italy."
+                  },
+                  {
+                    "affiliation": "Cardiomyopathy Unit and Cardiac Rehabilitation Unit, San Luca Hospital, Istituto Auxologico Italiano, IRCCS, Milan, Italy."
+                  },
+                  {
+                    "affiliation": "Department of Medicine and Surgery, University of Milano-Bicocca, Milan, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gollob MH",
+              "lastName": "Gollob",
+              "firstName": "Michael H",
+              "initials": "MH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Inherited Arrhythmia and Cardiomyopathy Program, Division of Cardiology, University of Toronto, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lubitz S",
+              "lastName": "Lubitz",
+              "firstName": "Steven",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9599-4866"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiac Arrhythmia Service, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Makita N",
+              "lastName": "Makita",
+              "firstName": "Naomasa",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1807-672X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Cerebral and Cardiovascular Center, Research Institute, Suita, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ohno S",
+              "lastName": "Ohno",
+              "firstName": "Seiko",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Bioscience and Genetics, National Cerebral and Cardiovascular Center, Suita, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ortiz-Genga M",
+              "lastName": "Ortiz-Genga",
+              "firstName": "Martín",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Department, Health in Code, A Coruña, Spain; and Member of the Latin American Heart Rhythm Society (LAHRS)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sacilotto L",
+              "lastName": "Sacilotto",
+              "firstName": "Luciana",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3679-5349"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Arrhythmia Unit, Instituto do Coracao, Hospital das Clinicas HCFMUSP, Faculdade de Medicina, Universidade de Sao Paulo, Sao Paulo, Brazil; and Member of the Latin American Heart Rhythm Society (LAHRS)."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schulze-Bahr E",
+              "lastName": "Schulze-Bahr",
+              "firstName": "Eric",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institute for Genetics of Heart Diseases, University Hospital Münster, Münster, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shimizu W",
+              "lastName": "Shimizu",
+              "firstName": "Wataru",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine, Graduate School of Medicine, Nippon Medical School, Bunkyo-ku, Tokyo, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sotoodehnia N",
+              "lastName": "Sotoodehnia",
+              "firstName": "Nona",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Health Research Unit, Division of Cardiology, Department of Medicine, University of Washington, Seattle, WA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tadros R",
+              "lastName": "Tadros",
+              "firstName": "Rafik",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, Department of Medicine, Montreal Heart Institute, Université de Montréal, Montreal, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute and MRC London Institute of Medical Sciences, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Royal Brompton & Harefield Hospitals, Guy's and St. Thomas' NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Winlaw DS",
+              "lastName": "Winlaw",
+              "firstName": "David S",
+              "initials": "DS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cincinnati Children's Hospital Medical Centre, University of Cincinnati, Cincinnati, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaufman ES",
+              "lastName": "Kaufman",
+              "firstName": "Elizabeth S",
+              "initials": "ES",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Metrohealth Medical Center, Case Western Reserve University, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "Document Reviewers"
+            },
+            {
+              "fullName": "Aiba T",
+              "lastName": "Aiba",
+              "firstName": "Takeshi",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Laboratory Medicine and Genetics, National Cerebral and Cardiovascular Center, Suita, Osaka, Japan."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bollmann A",
+              "lastName": "Bollmann",
+              "firstName": "Andreas",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Electrophysiology, Heart Center Leipzig at University of Leipzig, Leipzig, Germany."
+                  },
+                  {
+                    "affiliation": "Leipzig Heart Institute, Leipzig Heart Digital, Leipzig, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Choi JI",
+              "lastName": "Choi",
+              "firstName": "Jong Il",
+              "initials": "JI",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6617-508X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Department of Internal Medicine, Korea University Anam Hospital, Korea University College of Medicine, Seoul, Republic of Korea."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dalal A",
+              "lastName": "Dalal",
+              "firstName": "Aarti",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6380-1900"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, Division of Cardiology, Vanderbilt University School of Medicine, Nashville, TN, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Darrieux F",
+              "lastName": "Darrieux",
+              "firstName": "Francisco",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5818-5958"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Arrhythmia Unit, Instituto do Coração, Hospital das Clínicas HCFMUSP, Faculdade de Medicina, Universidade de São Paulo, São Paulo, Brazil."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Giudicessi J",
+              "lastName": "Giudicessi",
+              "firstName": "John",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine (Divisions of Heart Rhythm Services and Circulatory Failure and the Windland Smith Rice Genetic Heart Rhythm Clinic), Mayo Clinic, Rochester, MN, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Guerchicoff M",
+              "lastName": "Guerchicoff",
+              "firstName": "Mariana",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Pediatric Arrhythmia and Electrophysiology, Italian Hospital of Buenos Aires, Buenos Aires, Argentina."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hong K",
+              "lastName": "Hong",
+              "firstName": "Kui",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine, The Second Affiliated Hospital of Nanchang University, Nanchang, China."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Krahn AD",
+              "lastName": "Krahn",
+              "firstName": "Andrew D",
+              "initials": "AD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, University of British Columbia, Vancouver, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "MacIntyre C",
+              "lastName": "MacIntyre",
+              "firstName": "Ciorsti",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine, Division of Heart Rhythm Services, Windland Smith Rice Genetic Heart Rhythm Clinic, Mayo Clinic, Rochester, MN, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mackall JA",
+              "lastName": "Mackall",
+              "firstName": "Judith A",
+              "initials": "JA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Cardiac Electrophysiology and Pacing, University Hospitals Cleveland Medical Center, Case Western Reserve University School of Medicine, Cleveland, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mont L",
+              "lastName": "Mont",
+              "firstName": "Lluís",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Institut d'Investigacions Biomèdiques August Pi Sunyer (IDIBAPS) Barcelona, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigacion Biomedica en Red en Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Napolitano C",
+              "lastName": "Napolitano",
+              "firstName": "Carlo",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7643-4628"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Molecular Cardiology, Istituti Clinici Scientifici Maugeri, IRCCS, Pavia, Italy."
+                  },
+                  {
+                    "affiliation": "Department of Molecular Medicine, University of Pavia, Pavia, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ochoa JP",
+              "lastName": "Ochoa",
+              "firstName": "Juan Pablo",
+              "initials": "JP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7966-0313"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Heart Failure and Inherited Cardiac Diseases Unit, Department of Cardiology, Hospital Universitario Puerta de Hierro, Madrid, Spain."
+                  },
+                  {
+                    "affiliation": "Centro de Investigacion Biomedica en Red en Enfermedades Cariovasculares (CIBERCV), Madrid, Spain."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peichl P",
+              "lastName": "Peichl",
+              "firstName": "Petr",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5625-0071"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Institute for Clinical and Experimental Medicine, Prague, Czech Republic."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pereira AC",
+              "lastName": "Pereira",
+              "firstName": "Alexandre C",
+              "initials": "AC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory of Genetics and Molecular Cardiology, Heart Institute, University of São Paulo Medical School, São Paulo 05403-000, Brazil."
+                  },
+                  {
+                    "affiliation": "Hipercol Brasil Program, São Paulo, Brazil."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schwartz PJ",
+              "lastName": "Schwartz",
+              "firstName": "Peter J",
+              "initials": "PJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Cardiac Arrhythmias of Genetic Origin, Istituto Auxologico Italiano, IRCCS, Milan, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Skinner J",
+              "lastName": "Skinner",
+              "firstName": "Jon",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Sydney Childrens Hospital Network, University of Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Stellbrink C",
+              "lastName": "Stellbrink",
+              "firstName": "Christoph",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology and Intensive Care Medicine, University Hospital Campus Klinikum Bielefeld, Bielefeld, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tfelt-Hansen J",
+              "lastName": "Tfelt-Hansen",
+              "firstName": "Jacob",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3895-9316"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "The Department of Cardiology, the Heart Centre, Copenhagen University Hospital, Rigshopitalet, Copenhagen, Denmark."
+                  },
+                  {
+                    "affiliation": "Section of genetics, Department of Forensic Medicine, Faculty of Medical Sciences, University of Copenhagen, Denmark."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Deneke T",
+              "lastName": "Deneke",
+              "firstName": "Thomas",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Heart Center Bad Neustadt, Bad Neustadt a.d. Saale, Germany."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "Developed in partnership with and endorsed by the European Heart Rhythm Association (EHRA), a branch of the European Society of Cardiology (ESC), the Heart Rhythm Society (HRS), the Asia Pacific Heart Rhythm Society (APHRS), and the Latin American Heart Rhythm Society (LAHRS)."
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5818-5958"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6617-508X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8739-6527"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0734-5154"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1807-672X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3679-5349"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4894-8664"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5625-0071"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5837-1686"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6380-1900"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7643-4628"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7966-0313"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8731-2853"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9599-4866"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3895-9316"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "8",
+          "volume": "24",
+          "journalIssueId": 3414552,
+          "dateOfPublication": "2022 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Europace",
+            "title": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+            "essn": "1532-2092",
+            "issn": "1099-5129",
+            "isoabbreviation": "Europace",
+            "nlmid": "100883649"
+          },
+          "printPublicationDate": "2022-09-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "1307-1367",
+        "affiliation": "Heart Centre, Department of Cardiology, Amsterdam Universitair Medische Centra, Amsterdam, location AMC, The Netherlands.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Consensus Statement",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "FWO – Flanders",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL152201",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Atrial Fibrillation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Latin America"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Asia"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/europace/euac030"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC9435643"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC9435643?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "36040308",
+              "reference": "Europace. 2022 Sep 1;24(8):1367. doi: 10.1093/europace/euac106.",
+              "type": "Erratum in",
+              "orderIn": 1
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 293,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "refsnp",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2022-09-08",
+        "dateOfCreation": "2022-04-04",
+        "dateOfRevision": "2026-08-10",
+        "firstPublicationDate": "2022-09-01",
+        "firstIndexDate": "2022-04-04",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

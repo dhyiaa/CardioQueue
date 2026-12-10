@@ -1,0 +1,16 @@
+[
+  {
+    "key": "atlas",
+    "pmcid": "PMC13596691",
+    "doi": "10.64898/2026.09.16.26363192",
+    "status": "full text retrieved and DOI matched",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13596691/fullTextXML"
+  },
+  {
+    "key": "mybpc3_promoter",
+    "pmcid": "PMC13622176",
+    "doi": "10.64898/2026.09.20.752987",
+    "status": "full text retrieved and DOI matched",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13622176/fullTextXML"
+  }
+]

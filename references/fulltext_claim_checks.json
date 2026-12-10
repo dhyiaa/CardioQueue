@@ -1,0 +1,552 @@
+[
+  {
+    "key": "wilde2022",
+    "citation_number": 2,
+    "original_metadata_source_number": 2,
+    "pmcid": "PMC9435643",
+    "doi": "10.1093/europace/euac030",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9435643/fullTextXML",
+    "sha256": "a0d063192538870c46430688f13365365aed10c1939724e52ed5db76d85c17fa",
+    "locators": [
+      {
+        "body_element_index": 160,
+        "element_id": null,
+        "section_path": [
+          "Choice of genetic tests and interpretation of variants",
+          "Background"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "pejaver2022",
+    "citation_number": 5,
+    "original_metadata_source_number": 5,
+    "pmcid": "PMC9748256",
+    "doi": "10.1016/j.ajhg.2022.10.013",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9748256/fullTextXML",
+    "sha256": "a78c7bcaacb0ccb72291264bbe7c1f9a16867b0c6207dcbb45c3c59a14af6b3b",
+    "locators": [
+      {
+        "body_element_index": 3,
+        "element_id": "p0025",
+        "section_path": [
+          "Introduction"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "fernandezfalgueras2024",
+    "citation_number": 6,
+    "original_metadata_source_number": 6,
+    "pmcid": "PMC11062523",
+    "doi": "10.1371/journal.pone.0297914",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11062523/fullTextXML",
+    "sha256": "9e6f63c7fe808a88a7caa6e67f72969651e5395b77f37c7f29c8e8598339356a",
+    "locators": [
+      {
+        "body_element_index": 7,
+        "element_id": null,
+        "section_path": [
+          "Materials and methods"
+        ]
+      },
+      {
+        "body_element_index": 15,
+        "element_id": null,
+        "section_path": [
+          "Results",
+          "Variant reinterpretation in the inherited cardiovascular cohort"
+        ]
+      },
+      {
+        "body_element_index": 16,
+        "element_id": null,
+        "section_path": [
+          "Results",
+          "Variant reinterpretation in the inherited cardiovascular cohort"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "kobayashi2024",
+    "citation_number": 9,
+    "original_metadata_source_number": 9,
+    "pmcid": "PMC11541632",
+    "doi": "10.1001/jamanetworkopen.2024.44526",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11541632/fullTextXML",
+    "sha256": "bc0ec39e008263a2fa16e024e3a6ab39afd560694ffd7b1aa5dbf1d1aedc3fb9",
+    "locators": [
+      {
+        "body_element_index": 3,
+        "element_id": null,
+        "section_path": [
+          "Introduction"
+        ]
+      },
+      {
+        "body_element_index": 7,
+        "element_id": null,
+        "section_path": [
+          "Methods",
+          "VCs and Reclassifications"
+        ]
+      },
+      {
+        "body_element_index": 13,
+        "element_id": null,
+        "section_path": [
+          "Results",
+          "Empirical Estimates of VC Accuracy"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "zhang2021",
+    "citation_number": 14,
+    "original_metadata_source_number": 11,
+    "pmcid": "PMC7790749",
+    "doi": "10.1038/s41436-020-00972-3",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7790749/fullTextXML",
+    "sha256": "dd9683fd3cfed675ddb33f15617fef6610a41393e08f44dc0a586c908850e399",
+    "locators": [
+      {
+        "body_element_index": 6,
+        "element_id": "Par10",
+        "section_path": [
+          "INTRODUCTION"
+        ]
+      },
+      {
+        "body_element_index": 7,
+        "element_id": "Par11",
+        "section_path": [
+          "MATERIALS AND METHODS"
+        ]
+      },
+      {
+        "body_element_index": 8,
+        "element_id": "Par12",
+        "section_path": [
+          "MATERIALS AND METHODS"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "almahrami2026",
+    "citation_number": 16,
+    "original_metadata_source_number": 12,
+    "pmcid": "PMC13215092",
+    "doi": "10.1093/bioadv/vbag135",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13215092/fullTextXML",
+    "sha256": "32134ceda6168316eb3a88eb67c31254e99f825f426a842e7bc3703d67f98285",
+    "locators": [
+      {
+        "body_element_index": 20,
+        "element_id": null,
+        "section_path": [
+          "3 Results",
+          "3.3 Application of CardioVar using prospective cases"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "li2026",
+    "citation_number": 18,
+    "original_metadata_source_number": 14,
+    "pmcid": "PMC13352863",
+    "doi": "10.1186/s13073-026-01661-7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13352863/fullTextXML",
+    "sha256": "327df9fbd55aabc6fd910f8ddd90f8b5d2f817062a799542931d20250ae102e1",
+    "locators": [
+      {
+        "body_element_index": 6,
+        "element_id": "Par10",
+        "section_path": [
+          "Methods",
+          "Overview"
+        ]
+      },
+      {
+        "body_element_index": 9,
+        "element_id": "Par13",
+        "section_path": [
+          "Methods",
+          "Data sources and study samples"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "avsec2026",
+    "citation_number": 19,
+    "original_metadata_source_number": 15,
+    "pmcid": "PMC12851941",
+    "doi": "10.1038/s41586-025-10014-0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851941/fullTextXML",
+    "sha256": "50d10530afd474d85702813bc9c9e5431406515e44f3425d64603fdb647fee13",
+    "locators": [
+      {
+        "body_element_index": 2,
+        "element_id": "Par4",
+        "section_path": [
+          "Main"
+        ]
+      },
+      {
+        "body_element_index": 4,
+        "element_id": "Par6",
+        "section_path": [
+          "Main"
+        ]
+      },
+      {
+        "body_element_index": 5,
+        "element_id": "Par7",
+        "section_path": [
+          "Main"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "landrum2018",
+    "citation_number": 23,
+    "original_metadata_source_number": 16,
+    "pmcid": "PMC5753237",
+    "doi": "10.1093/nar/gkx1153",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753237/fullTextXML",
+    "sha256": "2c47a21a8b09c56a82ee59382d656b53a84b5150ee92e5e6bfe6503bd4964f5f",
+    "locators": [
+      {
+        "body_element_index": 1,
+        "element_id": null,
+        "section_path": [
+          "INTRODUCTION"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "mclaren2016",
+    "citation_number": 26,
+    "original_metadata_source_number": 17,
+    "pmcid": "PMC4893825",
+    "doi": "10.1186/s13059-016-0974-4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4893825/fullTextXML",
+    "sha256": "ffb4f79df289b9fcf369b8e0207595780654bb0b66e17b683d04612a3d85d622",
+    "locators": [
+      {
+        "body_element_index": 7,
+        "element_id": null,
+        "section_path": [
+          "Background"
+        ]
+      },
+      {
+        "body_element_index": 8,
+        "element_id": null,
+        "section_path": [
+          "Background"
+        ]
+      },
+      {
+        "body_element_index": 17,
+        "element_id": null,
+        "section_path": [
+          "Results",
+          "Transcript annotation"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "karczewski2020",
+    "citation_number": 27,
+    "original_metadata_source_number": 18,
+    "pmcid": "PMC7334197",
+    "doi": "10.1038/s41586-020-2308-7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7334197/fullTextXML",
+    "sha256": "47b0040d8cbdf548cf82d7263923f21051bf919220c8531e0f71f072c79813a4",
+    "locators": [
+      {
+        "body_element_index": 7,
+        "element_id": "Par9",
+        "section_path": [
+          "A high-quality catalogue of variation"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "liu2020",
+    "citation_number": 28,
+    "original_metadata_source_number": 19,
+    "pmcid": "PMC7709417",
+    "doi": "10.1186/s13073-020-00803-9",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709417/fullTextXML",
+    "sha256": "3f5cf50c9052bbf802240495accaef66522e375b8a701e62a88ddf846e91c4e0",
+    "locators": [
+      {
+        "body_element_index": 3,
+        "element_id": "Par19",
+        "section_path": [
+          "Background"
+        ]
+      },
+      {
+        "body_element_index": 4,
+        "element_id": "Par20",
+        "section_path": [
+          "Construction and content"
+        ]
+      },
+      {
+        "body_element_index": 8,
+        "element_id": "Par24",
+        "section_path": [
+          "Utility and discussion",
+          "Comparison of prediction scores"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "uniprot2025",
+    "citation_number": 29,
+    "original_metadata_source_number": 20,
+    "pmcid": "PMC11701636",
+    "doi": "10.1093/nar/gkae1010",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11701636/fullTextXML",
+    "sha256": "218edb5235bda38f94d89e54a5d2d97c11011519ca66206149f6ec9d070ad413",
+    "locators": [
+      {
+        "body_element_index": 1,
+        "element_id": null,
+        "section_path": [
+          "Introduction"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "grimm2015",
+    "citation_number": 41,
+    "original_metadata_source_number": 28,
+    "pmcid": "PMC4409520",
+    "doi": "10.1002/humu.22768",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4409520/fullTextXML",
+    "sha256": "1742216a2de2a1054315fded7da4a11300a48336b5429d7cd3f4933a9e58ed7b",
+    "locators": [
+      {
+        "body_element_index": 22,
+        "element_id": null,
+        "section_path": [
+          "Introduction"
+        ]
+      },
+      {
+        "body_element_index": 55,
+        "element_id": null,
+        "section_path": [
+          "Results",
+          "Discussion"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "collins2024",
+    "citation_number": 42,
+    "original_metadata_source_number": 29,
+    "pmcid": "PMC11019967",
+    "doi": "10.1136/bmj-2023-078378",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11019967/fullTextXML",
+    "sha256": "48f1f82c4f9f74d9a72a580690634651e095161c9bf8a0a1078afc691d54705a",
+    "locators": [
+      {
+        "body_element_index": 15,
+        "element_id": null,
+        "section_path": [
+          "Evaluation or test data"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "moons2025",
+    "citation_number": 43,
+    "original_metadata_source_number": 30,
+    "pmcid": "PMC11931409",
+    "doi": "10.1136/bmj-2024-082505",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11931409/fullTextXML",
+    "sha256": "69f1f7f327b46ee945d7ba08b70326199153a48ea6a0823298aa7baa8638715d",
+    "locators": [
+      {
+        "body_element_index": 4,
+        "element_id": null,
+        "section_path": []
+      },
+      {
+        "body_element_index": 80,
+        "element_id": null,
+        "section_path": [
+          "Steps for using PROBAST+AI",
+          "Step 3: Assess quality, risk of bias, and applicability of the prediction model for each domain"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "ingles2019",
+    "citation_number": 38,
+    "original_metadata_source_number": 31,
+    "pmcid": "PMC6410971",
+    "doi": "10.1161/CIRCGEN.119.002460",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6410971/fullTextXML",
+    "sha256": "b1a7fe9200aaf3a8c68a199b942be5d6f305f876cf2c975b11f88d9f43cbbe5f",
+    "locators": [
+      {
+        "body_element_index": 2,
+        "element_id": null,
+        "section_path": []
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "jordan2021",
+    "citation_number": 39,
+    "original_metadata_source_number": 32,
+    "pmcid": "PMC8247549",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8247549/fullTextXML",
+    "sha256": "d793222343bc05f8cfc92e10546cc39c6e810eb3241db7b615e2546fbba16900",
+    "locators": [
+      {
+        "body_element_index": 9,
+        "element_id": "P13",
+        "section_path": [
+          "Methods",
+          "Gene curation and evidence scoring process"
+        ]
+      },
+      {
+        "body_element_index": 12,
+        "element_id": "P16",
+        "section_path": [
+          "Results",
+          "Summary of DCM Gene Classifications"
+        ]
+      },
+      {
+        "body_element_index": 13,
+        "element_id": "P17",
+        "section_path": [
+          "Results",
+          "Definitive/Strong Classifications"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "kelly2018",
+    "citation_number": 40,
+    "original_metadata_source_number": 34,
+    "pmcid": "PMC5876064",
+    "doi": "10.1038/gim.2017.218",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5876064/fullTextXML",
+    "sha256": "4492b08aa802bdbd77b72a18534c6159e4bbe6dc1e30ce26ba1c90e68f4ee8f3",
+    "locators": [
+      {
+        "body_element_index": 28,
+        "element_id": null,
+        "section_path": [
+          "Results and discussion",
+          "Clinical judgment"
+        ]
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "cheng2026atlas",
+    "citation_number": 20,
+    "original_metadata_source_number": 37,
+    "pmcid": "PMC13596691",
+    "doi": "10.64898/2026.09.16.26363192",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13596691/fullTextXML",
+    "sha256": "ba4bc7c9642751c6ae2059d8f4d3c957fb60eedc3200fadb8dccb837428d265a",
+    "locators": [
+      {
+        "body_element_index": 13,
+        "element_id": "P12"
+      },
+      {
+        "body_element_index": 92,
+        "element_id": "P90"
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "renberg2026",
+    "citation_number": 22,
+    "original_metadata_source_number": 39,
+    "pmcid": "PMC13622176",
+    "doi": "10.64898/2026.09.20.752987",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13622176/fullTextXML",
+    "sha256": "04c58c3e906099a1c51f50d71447629bfea31430d983b84c6d3e290364bdd1c0",
+    "locators": [
+      {
+        "body_element_index": 14,
+        "element_id": "P13"
+      },
+      {
+        "body_element_index": 40,
+        "element_id": "P36"
+      }
+    ],
+    "review": "targeted passages checked; no claim of complete full-article review"
+  },
+  {
+    "key": "evans2019",
+    "citation_number": 13,
+    "pmcid": "PMC6633260",
+    "doi": "10.1101/gr.240994.118",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6633260/fullTextXML",
+    "sha256": "1cafef93edbce5fa62502d2cf4b3b391b9e0306adffb945e396fa25d6d16844c",
+    "review": "Targeted abstract/methods/results passages inspected; full-article review not claimed."
+  },
+  {
+    "key": "josephs2023",
+    "citation_number": 12,
+    "pmcid": "PMC10594882",
+    "doi": "10.1186/s13073-023-01246-8",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10594882/fullTextXML",
+    "sha256": "d770cc9e9efe85b14e9bf9c91b5e3b42b74a6f40891c1427f5156508bd64b026",
+    "review": "Targeted abstract/methods/results passages inspected; full-article review not claimed."
+  }
+]

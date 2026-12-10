@@ -1,0 +1,1279 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:42:44Z",
+    "timestamp": 1794739364005,
+    "version": "4.9.1"
+  },
+  "reference-count": 54,
+  "publisher": "Elsevier BV",
+  "issue": "4",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2016,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2016-10-01T00:00:00Z",
+        "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            4,
+            6
+          ]
+        ],
+        "date-time": "2017-04-06T00:00:00Z",
+        "timestamp": 1491436800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 187,
+      "URL": "https://www.elsevier.com/open-access/userlicense/1.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "ajhg.org",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2016,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ajhg.2016.08.016",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2016,
+        9,
+        22
+      ]
+    ],
+    "date-time": "2016-09-22T16:20:40Z",
+    "timestamp": 1474561240000
+  },
+  "page": "877-885",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3068,
+  "title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+  "prefix": "10.1016",
+  "volume": "99",
+  "author": [
+    {
+      "given": "Nilah M.",
+      "family": "Ioannidis",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joseph H.",
+      "family": "Rothstein",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vikas",
+      "family": "Pejaver",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sumit",
+      "family": "Middha",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shannon K.",
+      "family": "McDonnell",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Saurabh",
+      "family": "Baheti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anthony",
+      "family": "Musolf",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qing",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emily",
+      "family": "Holzinger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Danielle",
+      "family": "Karyadi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lisa A.",
+      "family": "Cannon-Albright",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Craig C.",
+      "family": "Teerlink",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Janet L.",
+      "family": "Stanford",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "William B.",
+      "family": "Isaacs",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianfeng",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kathleen A.",
+      "family": "Cooney",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ethan M.",
+      "family": "Lange",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Johanna",
+      "family": "Schleutker",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John D.",
+      "family": "Carpten",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Isaac J.",
+      "family": "Powell",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olivier",
+      "family": "Cussenot",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Geraldine",
+      "family": "Cancel-Tassin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Graham G.",
+      "family": "Giles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Robert J.",
+      "family": "MacInnis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christiane",
+      "family": "Maier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chih-Lin",
+      "family": "Hsieh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fredrik",
+      "family": "Wiklund",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "William J.",
+      "family": "Catalona",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "William D.",
+      "family": "Foulkes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Diptasri",
+      "family": "Mandal",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rosalind A.",
+      "family": "Eeles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zsofia",
+      "family": "Kote-Jarai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos D.",
+      "family": "Bustamante",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel J.",
+      "family": "Schaid",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Trevor",
+      "family": "Hastie",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elaine A.",
+      "family": "Ostrander",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joan E.",
+      "family": "Bailey-Wilson",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Predrag",
+      "family": "Radivojac",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stephen N.",
+      "family": "Thibodeau",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alice S.",
+      "family": "Whittemore",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Weiva",
+      "family": "Sieh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "4047",
+      "DOI": "10.1016/j.jmb.2013.08.008",
+      "article-title": "Towards precision medicine: advances in computational approaches for the analysis of human variants",
+      "volume": "425",
+      "author": "Peterson",
+      "year": "2013",
+      "journal-title": "J. Mol. Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "1502",
+      "DOI": "10.1056/NEJMoa1306555",
+      "article-title": "Clinical whole-exome sequencing for the diagnosis of mendelian disorders",
+      "volume": "369",
+      "author": "Yang",
+      "year": "2013",
+      "journal-title": "N. Engl. J. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "56",
+      "DOI": "10.1038/nature11632",
+      "article-title": "An integrated map of genetic variation from 1,092 human genomes",
+      "volume": "491",
+      "author": "Abecasis",
+      "year": "2012",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "64",
+      "DOI": "10.1126/science.1219240",
+      "article-title": "Evolution and functional impact of rare coding variation from deep sequencing of human exomes",
+      "volume": "337",
+      "author": "Tennessen",
+      "year": "2012",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "415",
+      "DOI": "10.1038/nrg2779",
+      "article-title": "Uncovering the roles of rare variants in common disease through whole-genome sequencing",
+      "volume": "11",
+      "author": "Cirulli",
+      "year": "2010",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "745",
+      "DOI": "10.1038/nrg3031",
+      "article-title": "Exome sequencing as a tool for Mendelian disease gene discovery",
+      "volume": "12",
+      "author": "Bamshad",
+      "year": "2011",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1073",
+      "DOI": "10.1038/nprot.2009.86",
+      "article-title": "Predicting the effects of coding non-synonymous variants on protein function using the SIFT algorithm",
+      "volume": "4",
+      "author": "Kumar",
+      "year": "2009",
+      "journal-title": "Nat. Protoc."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "2744",
+      "DOI": "10.1093/bioinformatics/btp528",
+      "article-title": "Automated inference of molecular mechanisms of disease from amino acid substitutions",
+      "volume": "25",
+      "author": "Li",
+      "year": "2009",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "1553",
+      "DOI": "10.1101/gr.092619.109",
+      "article-title": "Identification of deleterious mutations within three human genomes",
+      "volume": "19",
+      "author": "Chun",
+      "year": "2009",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1038/nmeth0410-248",
+      "article-title": "A method and server for predicting damaging missense mutations",
+      "volume": "7",
+      "author": "Adzhubei",
+      "year": "2010",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "575",
+      "DOI": "10.1038/nmeth0810-575",
+      "article-title": "MutationTaster evaluates disease-causing potential of sequence alterations",
+      "volume": "7",
+      "author": "Schwarz",
+      "year": "2010",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "e118",
+      "DOI": "10.1093/nar/gkr407",
+      "article-title": "Predicting the functional impact of protein mutations: application to cancer genomics",
+      "volume": "39",
+      "author": "Reva",
+      "year": "2011",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "e46688",
+      "DOI": "10.1371/journal.pone.0046688",
+      "article-title": "Predicting the functional effect of amino acid substitutions and indels",
+      "volume": "7",
+      "author": "Choi",
+      "year": "2012",
+      "journal-title": "PLoS ONE"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "57",
+      "DOI": "10.1002/humu.22225",
+      "article-title": "Predicting the functional, molecular, and phenotypic consequences of amino acid substitutions using hidden Markov models",
+      "volume": "34",
+      "author": "Shihab",
+      "year": "2013",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "issue": "Suppl 3",
+      "key": "10.1016/j.ajhg.2016.08.016_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "S3",
+      "DOI": "10.1186/1471-2164-14-S3-S3",
+      "article-title": "Identifying Mendelian disease genes with the variant effect scoring tool",
+      "volume": "14",
+      "author": "Carter",
+      "year": "2013",
+      "journal-title": "BMC Genomics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "310",
+      "DOI": "10.1038/ng.2892",
+      "article-title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+      "volume": "46",
+      "author": "Kircher",
+      "year": "2014",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "761",
+      "DOI": "10.1093/bioinformatics/btu703",
+      "article-title": "DANN: a deep learning approach for annotating the pathogenicity of genetic variants",
+      "volume": "31",
+      "author": "Quang",
+      "year": "2015",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "e0117380",
+      "DOI": "10.1371/journal.pone.0117380",
+      "article-title": "PON-P2: prediction method for fast and reliable identification of harmful variants",
+      "volume": "10",
+      "author": "Niroula",
+      "year": "2015",
+      "journal-title": "PLoS ONE"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "440",
+      "DOI": "10.1016/j.ajhg.2011.03.004",
+      "article-title": "Improving the assessment of the outcome of nonsynonymous SNVs with a consensus deleteriousness score, Condel",
+      "volume": "88",
+      "author": "González-Pérez",
+      "year": "2011",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "48",
+      "DOI": "10.1186/gm347",
+      "article-title": "Consensus: a framework for evaluation of uncertain gene variants in laboratory test reporting",
+      "volume": "4",
+      "author": "Crockett",
+      "year": "2012",
+      "journal-title": "Genome Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "47",
+      "DOI": "10.1159/000334984",
+      "article-title": "A combined functional annotation score for non-synonymous variants",
+      "volume": "73",
+      "author": "Lopes",
+      "year": "2012",
+      "journal-title": "Hum. Hered."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "1166",
+      "DOI": "10.1002/humu.22102",
+      "article-title": "PON-P: integrated predictor for pathogenicity of missense variants",
+      "volume": "33",
+      "author": "Olatubosun",
+      "year": "2012",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "e53",
+      "DOI": "10.1093/nar/gkr1257",
+      "article-title": "A comprehensive framework for prioritizing variants in exome sequencing studies of Mendelian diseases",
+      "volume": "40",
+      "author": "Li",
+      "year": "2012",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1003143",
+      "DOI": "10.1371/journal.pgen.1003143",
+      "article-title": "Predicting mendelian disease-causing non-synonymous single nucleotide variants in exome sequencing studies",
+      "volume": "9",
+      "author": "Li",
+      "year": "2013",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "223",
+      "DOI": "10.1016/j.ygeno.2013.06.005",
+      "article-title": "Predicting the functional consequences of non-synonymous DNA sequence variants--evaluation of bioinformatics tools and development of a consensus strategy",
+      "volume": "102",
+      "author": "Frousios",
+      "year": "2013",
+      "journal-title": "Genomics"
+    },
+    {
+      "issue": "Suppl 3",
+      "key": "10.1016/j.ajhg.2016.08.016_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "S2",
+      "DOI": "10.1186/1471-2164-14-S3-S2",
+      "article-title": "Collective judgment predicts disease-associated single nucleotide variants",
+      "volume": "14",
+      "author": "Capriotti",
+      "year": "2013",
+      "journal-title": "BMC Genomics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1003440",
+      "DOI": "10.1371/journal.pcbi.1003440",
+      "article-title": "PredictSNP: robust and accurate consensus classifier for prediction of disease-related mutations",
+      "volume": "10",
+      "author": "Bendl",
+      "year": "2014",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "2125",
+      "DOI": "10.1093/hmg/ddu733",
+      "article-title": "Comparison and integration of deleteriousness prediction methods for nonsynonymous SNVs in whole exome sequencing studies",
+      "volume": "24",
+      "author": "Dong",
+      "year": "2015",
+      "journal-title": "Hum. Mol. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "495",
+      "DOI": "10.1186/1471-2164-14-495",
+      "article-title": "Selective constraint, background selection, and mutation accumulation variability within and between human populations",
+      "volume": "14",
+      "author": "Hodgkinson",
+      "year": "2013",
+      "journal-title": "BMC Genomics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "513",
+      "DOI": "10.1002/humu.22768",
+      "article-title": "The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity",
+      "volume": "36",
+      "author": "Grimm",
+      "year": "2015",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "E2393",
+      "DOI": "10.1002/humu.22376",
+      "article-title": "dbNSFP v2.0: a database of human non-synonymous SNVs and their functional predictions and annotations",
+      "volume": "34",
+      "author": "Liu",
+      "year": "2013",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib32",
+      "first-page": "18",
+      "article-title": "Classification and regression by randomForest",
+      "volume": "2",
+      "author": "Liaw",
+      "year": "2002",
+      "journal-title": "R News"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1023/A:1010933404324",
+      "article-title": "Random forests",
+      "volume": "45",
+      "author": "Breiman",
+      "year": "2001",
+      "journal-title": "Mach. Learn."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib34",
+      "series-title": "The Elements of Statistical Learning: Data Mining, Inference, and Prediction",
+      "author": "Hastie",
+      "year": "2009"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1007/s00439-013-1358-4",
+      "article-title": "The Human Gene Mutation Database: building a comprehensive mutation repository for clinical and molecular genetics, diagnostic testing and personalized genomic medicine",
+      "volume": "133",
+      "author": "Stenson",
+      "year": "2014",
+      "journal-title": "Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "687",
+      "DOI": "10.1093/oxfordjournals.aje.a115184",
+      "article-title": "The Atherosclerosis Risk in Communities (ARIC) Study: design and objectives. The ARIC investigators",
+      "volume": "129",
+      "year": "1989",
+      "journal-title": "Am. J. Epidemiol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "bar009",
+      "DOI": "10.1093/database/bar009",
+      "article-title": "UniProt Knowledgebase: a hub of integrated protein data",
+      "volume": "2011",
+      "author": "Magrane",
+      "year": "2011",
+      "journal-title": "Database (Oxford)"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "D749",
+      "DOI": "10.1093/nar/gkt1196",
+      "article-title": "Ensembl 2014",
+      "volume": "42",
+      "author": "Flicek",
+      "year": "2014",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib39",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1001025",
+      "DOI": "10.1371/journal.pcbi.1001025",
+      "article-title": "Identifying a high fraction of the human genome to be under selective constraint using GERP++",
+      "volume": "6",
+      "author": "Davydov",
+      "year": "2010",
+      "journal-title": "PLoS Comput. Biol."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "i54",
+      "DOI": "10.1093/bioinformatics/btp190",
+      "article-title": "Identifying novel constrained elements by exploiting biased substitution patterns",
+      "volume": "25",
+      "author": "Garber",
+      "year": "2009",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "110",
+      "DOI": "10.1101/gr.097857.109",
+      "article-title": "Detection of nonneutral substitution rates on mammalian phylogenies",
+      "volume": "20",
+      "author": "Pollard",
+      "year": "2010",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib42",
+      "doi-asserted-by": "crossref",
+      "first-page": "1034",
+      "DOI": "10.1101/gr.3715005",
+      "article-title": "Evolutionarily conserved elements in vertebrate, insect, worm, and yeast genomes",
+      "volume": "15",
+      "author": "Siepel",
+      "year": "2005",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib43",
+      "doi-asserted-by": "crossref",
+      "first-page": "520",
+      "DOI": "10.1093/bioinformatics/17.6.520",
+      "article-title": "Missing value estimation methods for DNA microarrays",
+      "volume": "17",
+      "author": "Troyanskaya",
+      "year": "2001",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib44",
+      "doi-asserted-by": "crossref",
+      "first-page": "851",
+      "DOI": "10.1093/bioinformatics/btq028",
+      "article-title": "Easy retrieval of single amino-acid polymorphisms and phenotype information using SwissVar",
+      "volume": "26",
+      "author": "Mottaz",
+      "year": "2010",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "D980",
+      "DOI": "10.1093/nar/gkt1113",
+      "article-title": "ClinVar: public archive of relationships among sequence variation and human phenotype",
+      "volume": "42",
+      "author": "Landrum",
+      "year": "2014",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "issue": "D1",
+      "key": "10.1016/j.ajhg.2016.08.016_bib46",
+      "doi-asserted-by": "crossref",
+      "first-page": "D862",
+      "DOI": "10.1093/nar/gkv1222",
+      "article-title": "ClinVar: public archive of interpretations of clinically relevant variants",
+      "volume": "44",
+      "author": "Landrum",
+      "year": "2016",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib47",
+      "doi-asserted-by": "crossref",
+      "first-page": "294",
+      "DOI": "10.1097/GIM.0b013e31816b5cae",
+      "article-title": "ACMG recommendations for standards for interpretation and reporting of sequence variations: Revisions 2007",
+      "volume": "10",
+      "author": "Richards",
+      "year": "2008",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib48",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib49",
+      "doi-asserted-by": "crossref",
+      "first-page": "453",
+      "DOI": "10.1111/cge.12257",
+      "article-title": "A systematic approach to assessing the clinical significance of genetic variants",
+      "volume": "84",
+      "author": "Duzkale",
+      "year": "2013",
+      "journal-title": "Clin. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib50",
+      "doi-asserted-by": "crossref",
+      "first-page": "214",
+      "DOI": "10.1038/ng.3477",
+      "article-title": "A spectral approach integrating functional genomic annotations for coding and noncoding variants",
+      "volume": "48",
+      "author": "Ionita-Laza",
+      "year": "2016",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib51",
+      "doi-asserted-by": "crossref",
+      "first-page": "837",
+      "DOI": "10.2307/2531595",
+      "article-title": "Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach",
+      "volume": "44",
+      "author": "DeLong",
+      "year": "1988",
+      "journal-title": "Biometrics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib52",
+      "doi-asserted-by": "crossref",
+      "first-page": "77",
+      "DOI": "10.1186/1471-2105-12-77",
+      "article-title": "pROC: an open-source package for R and S+ to analyze and compare ROC curves",
+      "volume": "12",
+      "author": "Robin",
+      "year": "2011",
+      "journal-title": "BMC Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib53",
+      "doi-asserted-by": "crossref",
+      "first-page": "3940",
+      "DOI": "10.1093/bioinformatics/bti623",
+      "article-title": "ROCR: visualizing classifier performance in R",
+      "volume": "21",
+      "author": "Sing",
+      "year": "2005",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "key": "10.1016/j.ajhg.2016.08.016_bib54",
+      "doi-asserted-by": "crossref",
+      "first-page": "1760",
+      "DOI": "10.1101/gr.135350.111",
+      "article-title": "GENCODE: the reference human genome annotation for The ENCODE Project",
+      "volume": "22",
+      "author": "Harrow",
+      "year": "2012",
+      "journal-title": "Genome Res."
+    }
+  ],
+  "container-title": "The American Journal of Human Genetics",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0002929716303706?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0002929716303706?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2018,
+        9,
+        8
+      ]
+    ],
+    "date-time": "2018-09-08T01:59:37Z",
+    "timestamp": 1536371977000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0002929716303706"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2016,
+        10
+      ]
+    ]
+  },
+  "references-count": 54,
+  "journal-issue": {
+    "issue": "4",
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          10
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "S0002929716303706"
+  ],
+  "URL": "http://dx.doi.org/10.1016/j.ajhg.2016.08.016",
+  "relation": {},
+  "ISSN": [
+    "0002-9297"
+  ],
+  "subject": [],
+  "container-title-short": "The American Journal of Human Genetics",
+  "published": {
+    "date-parts": [
+      [
+        2016,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "The American Journal of Human Genetics",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ajhg.2016.08.016",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2016 American Society of Human Genetics.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

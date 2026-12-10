@@ -1,0 +1,351 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1001/jamanetworkopen.2024.44526\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39504018",
+        "source": "MED",
+        "pmid": "39504018",
+        "pmcid": "PMC11541632",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC11541632"
+          ]
+        },
+        "doi": "10.1001/jamanetworkopen.2024.44526",
+        "title": "Clinical Variant Reclassification in Hereditary Disease Genetic Testing.",
+        "authorString": "Kobayashi Y, Chen E, Facio FM, Metz H, Poll SR, Swartzlander D, Johnson B, Aradhya S.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kobayashi Y",
+              "lastName": "Kobayashi",
+              "firstName": "Yuya",
+              "initials": "Y",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chen E",
+              "lastName": "Chen",
+              "firstName": "Elaine",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California."
+                  },
+                  {
+                    "affiliation": "Now with Midi Health, Los Altos Hills, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Facio FM",
+              "lastName": "Facio",
+              "firstName": "Flavia M",
+              "initials": "FM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7472-471X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Metz H",
+              "lastName": "Metz",
+              "firstName": "Hillery",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Poll SR",
+              "lastName": "Poll",
+              "firstName": "Sarah R",
+              "initials": "SR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2101-1203"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Swartzlander D",
+              "lastName": "Swartzlander",
+              "firstName": "Dan",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Johnson B",
+              "lastName": "Johnson",
+              "firstName": "Britt",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1883-5201"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California."
+                  },
+                  {
+                    "affiliation": "Now with GeneDx, Stamford, Connecticut."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Aradhya S",
+              "lastName": "Aradhya",
+              "firstName": "Swaroop",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Invitae Corporation (now part of Labcorp Genetics), San Francisco, California."
+                  },
+                  {
+                    "affiliation": "Now with Illumina, San Diego, California."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Stanford University, Stanford, California."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7472-471X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1883-5201"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2101-1203"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "11",
+          "volume": "7",
+          "journalIssueId": 3844966,
+          "dateOfPublication": "2024 Nov",
+          "monthOfPublication": 11,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "JAMA Netw Open",
+            "title": "JAMA network open",
+            "essn": "2574-3805",
+            "issn": "2574-3805",
+            "nlmid": "101729235",
+            "isoabbreviation": "JAMA Netw Open"
+          },
+          "printPublicationDate": "2024-11-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "e2444526",
+        "abstractText": "<h4>Importance</h4>Because accurate and consistent classification of DNA sequence variants is fundamental to germline genetic testing, understanding patterns of initial variant classification (VC) and subsequent reclassification from large-scale, empirical data can help improve VC methods, promote equity among race, ethnicity, and ancestry (REA) groups, and provide insights to inform clinical practice.<h4>Objectives</h4>To measure the degree to which initial VCs met certainty thresholds set by professional guidelines and quantify the rates of, the factors associated with, and the impact of reclassification among more than 2 million variants.<h4>Design, setting, and participants</h4>This cohort study used clinical multigene panel and exome sequencing data from diagnostic testing for hereditary disorders, carrier screening, or preventive genetic screening from individuals for whom genetic testing was performed between January 1, 2015, and June 30, 2023.<h4>Exposure</h4>DNA variants were classified into 1 of 5 categories: benign, likely benign, variant of uncertain significance (VUS), likely pathogenic, or pathogenic.<h4>Main outcomes and measures</h4>The main outcomes were accuracy of classifications, rates and directions of reclassifications, evidence contributing to reclassifications, and their impact across different clinical areas and REA groups. One-way analysis of variance followed by post hoc pairwise Tukey honest significant difference tests were used to analyze differences among means, and pairwise Pearson χ2 tests with Bonferroni corrections were used to compare categorical variables among groups.<h4>Results</h4>The cohort comprised 3 272 035 individuals (median [range] age, 44 [0-89] years; 2 240 506 female [68.47%] and 1 030 729 male [31.50%]; 216 752 Black [6.62%]; 336 414 Hispanic [10.28%]; 1 804 273 White [55.14%]). Among 2 051 736 variants observed over 8 years in this cohort, 94 453 (4.60%) were reclassified. Some variants were reclassified more than once, resulting in 105 172 total reclassification events. The majority (64 752 events [61.65%]) were changes from VUS to either likely benign, benign, likely pathogenic, or pathogenic categories. An additional 37.66% of reclassifications (39 608 events) were gains in classification certainty to terminal categories (ie, likely benign to benign and likely pathogenic to pathogenic). Only a small fraction (663 events [0.63%]) moved toward less certainty, or very rarely (61 events [0.06%]) were classification reversals. When normalized by the number of individuals tested, VUS reclassification rates were higher among specific underrepresented REA populations (Ashkenazi Jewish, Asian, Black, Hispanic, Pacific Islander, and Sephardic Jewish). Approximately one-half of VUS reclassifications (37 074 of 64 840 events [57.18%]) resulted from improved use of data from computational modeling.<h4>Conclusions and relevance</h4>In this cohort study of individuals undergoing genetic testing, the empirically estimated accuracy of pathogenic, likely pathogenic, benign, and likely benign classifications exceeded the certainty thresholds set by current VC guidelines, suggesting the need to reevaluate definitions of these classifications. The relative contribution of various strategies to resolve VUS, including emerging machine learning-based computational methods, RNA analysis, and cascade family testing, provides useful insights that can be applied toward further improving VC methods, reducing the rate of VUS, and generating more definitive results for patients.",
+        "affiliation": "Labcorp Genetics Inc (formerly Invitae Corporation), San Francisco, California.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Diseases, Inborn",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CL",
+                    "qualifierName": "classification"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cohort Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adolescent"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Child"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Young Adult"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1001/jamanetworkopen.2024.44526"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC11541632"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 40,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-11-06",
+        "dateOfCreation": "2024-11-06",
+        "dateOfRevision": "2025-07-07",
+        "electronicPublicationDate": "2024-11-04",
+        "firstPublicationDate": "2024-11-04",
+        "firstIndexDate": "2024-11-07",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

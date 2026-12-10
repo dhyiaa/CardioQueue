@@ -1,0 +1,252 @@
+[
+  {
+    "number": 1,
+    "doi": "10.1093/eurheartj/ehad194",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 2,
+    "pmcid": "PMC9435643",
+    "doi": "10.1093/europace/euac030",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9435643/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "a0d063192538870c46430688f13365365aed10c1939724e52ed5db76d85c17fa",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_02_PMC9435643.xml"
+  },
+  {
+    "number": 3,
+    "doi": "10.1093/eurheartj/ehab895",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 4,
+    "pmcid": "PMC4544753",
+    "doi": "10.1038/gim.2015.30",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4544753/fullTextXML",
+    "status": "unavailable",
+    "error": "Command '['curl', '-fsSL', '--retry', '1', '--max-time', '30', 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4544753/fullTextXML']' returned non-zero exit status 56."
+  },
+  {
+    "number": 5,
+    "pmcid": "PMC9748256",
+    "doi": "10.1016/j.ajhg.2022.10.013",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9748256/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "a78c7bcaacb0ccb72291264bbe7c1f9a16867b0c6207dcbb45c3c59a14af6b3b",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_05_PMC9748256.xml"
+  },
+  {
+    "number": 6,
+    "pmcid": "PMC11062523",
+    "doi": "10.1371/journal.pone.0297914",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11062523/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "9e6f63c7fe808a88a7caa6e67f72969651e5395b77f37c7f29c8e8598339356a",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_06_PMC11062523.xml"
+  },
+  {
+    "number": 7,
+    "doi": "10.1016/j.ejmg.2024.104981",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 8,
+    "doi": "10.1161/CIRCULATIONAHA.121.055562",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 9,
+    "pmcid": "PMC11541632",
+    "doi": "10.1001/jamanetworkopen.2024.44526",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11541632/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "bc0ec39e008263a2fa16e024e3a6ab39afd560694ffd7b1aa5dbf1d1aedc3fb9",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_09_PMC11541632.xml"
+  },
+  {
+    "number": 10,
+    "doi": "10.1161/CIRCGEN.123.004464",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 11,
+    "pmcid": "PMC7790749",
+    "doi": "10.1038/s41436-020-00972-3",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7790749/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "dd9683fd3cfed675ddb33f15617fef6610a41393e08f44dc0a586c908850e399",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_11_PMC7790749.xml"
+  },
+  {
+    "number": 12,
+    "pmcid": "PMC13215092",
+    "doi": "10.1093/bioadv/vbag135",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13215092/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "32134ceda6168316eb3a88eb67c31254e99f825f426a842e7bc3703d67f98285",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_12_PMC13215092.xml"
+  },
+  {
+    "number": 13,
+    "doi": "10.1002/humu.24339",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 14,
+    "pmcid": "PMC13352863",
+    "doi": "10.1186/s13073-026-01661-7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13352863/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "327df9fbd55aabc6fd910f8ddd90f8b5d2f817062a799542931d20250ae102e1",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_14_PMC13352863.xml"
+  },
+  {
+    "number": 15,
+    "pmcid": "PMC12851941",
+    "doi": "10.1038/s41586-025-10014-0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851941/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "50d10530afd474d85702813bc9c9e5431406515e44f3425d64603fdb647fee13",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_15_PMC12851941.xml"
+  },
+  {
+    "number": 16,
+    "pmcid": "PMC5753237",
+    "doi": "10.1093/nar/gkx1153",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753237/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "2c47a21a8b09c56a82ee59382d656b53a84b5150ee92e5e6bfe6503bd4964f5f",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_16_PMC5753237.xml"
+  },
+  {
+    "number": 17,
+    "pmcid": "PMC4893825",
+    "doi": "10.1186/s13059-016-0974-4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4893825/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "ffb4f79df289b9fcf369b8e0207595780654bb0b66e17b683d04612a3d85d622",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_17_PMC4893825.xml"
+  },
+  {
+    "number": 18,
+    "pmcid": "PMC7334197",
+    "doi": "10.1038/s41586-020-2308-7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7334197/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "47b0040d8cbdf548cf82d7263923f21051bf919220c8531e0f71f072c79813a4",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_18_PMC7334197.xml"
+  },
+  {
+    "number": 19,
+    "pmcid": "PMC7709417",
+    "doi": "10.1186/s13073-020-00803-9",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709417/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "3f5cf50c9052bbf802240495accaef66522e375b8a701e62a88ddf846e91c4e0",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_19_PMC7709417.xml"
+  },
+  {
+    "number": 20,
+    "pmcid": "PMC11701636",
+    "doi": "10.1093/nar/gkae1010",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11701636/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "218edb5235bda38f94d89e54a5d2d97c11011519ca66206149f6ec9d070ad413",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_20_PMC11701636.xml"
+  },
+  {
+    "number": 21,
+    "doi": "10.1056/NEJMsr1406261",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 23,
+    "pmcid": "PMC8257482",
+    "doi": "10.1038/s41436-021-01134-9",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8257482/fullTextXML",
+    "status": "unavailable",
+    "error": "Command '['curl', '-fsSL', '--retry', '1', '--max-time', '30', 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8257482/fullTextXML']' returned non-zero exit status 56."
+  },
+  {
+    "number": 24,
+    "doi": "10.1016/j.cell.2018.12.015",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 25,
+    "pmcid": "PMC3992975",
+    "doi": "10.1038/ng.2892",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3992975/fullTextXML",
+    "status": "unavailable",
+    "error": "Command '['curl', '-fsSL', '--retry', '1', '--max-time', '30', 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3992975/fullTextXML']' returned non-zero exit status 56."
+  },
+  {
+    "number": 26,
+    "doi": "10.1016/j.ajhg.2016.08.016",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 27,
+    "doi": "10.1126/science.adg7492",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 28,
+    "pmcid": "PMC4409520",
+    "doi": "10.1002/humu.22768",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4409520/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "1742216a2de2a1054315fded7da4a11300a48336b5429d7cd3f4933a9e58ed7b",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_28_PMC4409520.xml"
+  },
+  {
+    "number": 29,
+    "pmcid": "PMC11019967",
+    "doi": "10.1136/bmj-2023-078378",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11019967/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "48f1f82c4f9f74d9a72a580690634651e095161c9bf8a0a1078afc691d54705a",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_29_PMC11019967.xml"
+  },
+  {
+    "number": 30,
+    "pmcid": "PMC11931409",
+    "doi": "10.1136/bmj-2024-082505",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11931409/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "69f1f7f327b46ee945d7ba08b70326199153a48ea6a0823298aa7baa8638715d",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_30_PMC11931409.xml"
+  },
+  {
+    "number": 31,
+    "pmcid": "PMC6410971",
+    "doi": "10.1161/CIRCGEN.119.002460",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6410971/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "b1a7fe9200aaf3a8c68a199b942be5d6f305f876cf2c975b11f88d9f43cbbe5f",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_31_PMC6410971.xml"
+  },
+  {
+    "number": 32,
+    "pmcid": "PMC8247549",
+    "doi": "10.1161/CIRCULATIONAHA.120.053033",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8247549/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "d793222343bc05f8cfc92e10546cc39c6e810eb3241db7b615e2546fbba16900",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_32_PMC8247549.xml"
+  },
+  {
+    "number": 33,
+    "doi": "10.1136/jmg-2024-110208",
+    "status": "not available through OA PMC API; use publisher/abstract source"
+  },
+  {
+    "number": 34,
+    "pmcid": "PMC5876064",
+    "doi": "10.1038/gim.2017.218",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5876064/fullTextXML",
+    "status": "retrieved DOI-matched full text",
+    "sha256": "4492b08aa802bdbd77b72a18534c6159e4bbe6dc1e30ce26ba1c90e68f4ee8f3",
+    "cache_path": "/tmp/cardioqueue-reference-fulltext/ref_34_PMC5876064.xml"
+  }
+]

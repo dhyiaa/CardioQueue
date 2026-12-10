@@ -1,0 +1,724 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        29
+      ]
+    ],
+    "date-time": "2026-09-29T10:58:06Z",
+    "timestamp": 1790679486325,
+    "version": "4.1.0"
+  },
+  "reference-count": 35,
+  "publisher": "BMJ",
+  "issue": "10",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            25
+          ]
+        ],
+        "date-time": "2026-08-25T00:00:00Z",
+        "timestamp": 1787616000000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100005010",
+      "name": "Associazione Italiana per la Ricerca sul Cancro",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21585"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21585"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100005010",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100007364",
+      "name": "Fondazione CRT",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "Progetto ordinario 2022-AI1391"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Progetto ordinario 2022-AI1391"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100007364",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100006692",
+      "name": "Università degli Studi di Torino",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "RILO grant 2023-2025"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "RILO grant 2023-2025"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100006692",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "bmj.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        5
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        10
+      ]
+    ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>Next-generation sequencing of cancer predisposition genes is routinely used in hereditary cancer diagnostics. However, a substantial fraction of detected variants remains clinically unresolved. Using a customised 77-gene panel, we analysed 2142 individuals and identified 384 pathogenic or likely pathogenic variants across 54 genes, corresponding to a diagnostic yield of approximately 18%. Despite this, 17% of cases carried variants of uncertain significance, many of which were suspected to affect pre-mRNA splicing and are particularly challenging to interpret due to the limited reliability of in silico predictions and lack of experimental evidence.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>To address this diagnostic gap, we developed a streamlined minigene-based workflow for rapid functional evaluation of splicing variants and applied it retrospectively. The approach relies on synthetic DNA and recombination-based cloning, eliminating the need for patient-derived RNA and enabling efficient construct generation within a clinically compatible timeframe. Computational prioritisation using AlphaGenome was integrated to support variant selection, while experimental assays provided direct evidence of splicing outcomes.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Application of this strategy allowed the reclassification of previously unresolved variants and clarified cases with discordant computational evidence. Importantly, the workflow is designed for implementation in routine diagnostic settings, with a turnaround time aligned with clinical reporting requirements.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>This approach provides a robust and scalable framework for functional interpretation of splicing variants, improving diagnostic resolution and supporting more informed clinical decision-making in hereditary cancer genetics.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1136/jmg-2026-111675",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        25
+      ]
+    ],
+    "date-time": "2026-08-25T17:20:22Z",
+    "timestamp": 1787678422000
+  },
+  "page": "666-675",
+  "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": "Rapid minigene workflow for functional reclassification of splicing variants in hereditary cancer diagnostics",
+  "prefix": "10.1136",
+  "volume": "63",
+  "author": [
+    {
+      "given": "Noemi",
+      "family": "Calandra",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elisabetta",
+      "family": "Mereu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Paola",
+      "family": "Ogliara",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8519-1923",
+      "authenticated-orcid": false,
+      "given": "Guido",
+      "family": "Casalis Cavalchini",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniela Francesca",
+      "family": "Giachino",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Unit of Medical Genetics, San Luigi Gonzaga University Hospital, Orbassano, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mirko",
+      "family": "Parasiliti Caprino",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Medical Sciences, University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Division of Endocrinology, Diabetes and Metabolism, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Giorgia",
+      "family": "Gai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2795-6013",
+      "authenticated-orcid": false,
+      "given": "Alessandro",
+      "family": "Mussa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Paediatric and Public Health Sciences, University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Unit of Paediatric and Clinical Genetics, Regina Margherita Children’s Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stefano",
+      "family": "Vallero",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Paediatric Onco-Hematology, Stem Cell Transplantation and Cellular Therapy Division, Regina Margherita Children’s Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Enrico",
+      "family": "Grosso",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Zonta",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Franca",
+      "family": "Fagioli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Paediatric and Public Health Sciences, University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Paediatric Onco-Hematology, Stem Cell Transplantation and Cellular Therapy Division, Regina Margherita Children’s Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matteo",
+      "family": "Ruggiu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Biological Sciences, Laboratory of RNA Biology & Molecular Neuroscience, St John’s University, Queens, New York, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Barbara",
+      "family": "Pasini",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        },
+        {
+          "name": "Department of Medical Sciences, University of Turin, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2273-3470",
+      "authenticated-orcid": false,
+      "given": "Roberto",
+      "family": "Piva",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center 'Guido Tarone', University of Turin, Turin, Italy"
+        },
+        {
+          "name": "Division of Medical Genetics, Città Della Salute e della Scienza University Hospital, Turin, Italy"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "239",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        25
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2026092903151188000_63.10.666.1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cell.2018.03.039"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature12981"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.3",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1200/PO-25-00742",
+      "article-title": "Germline Cancer Predisposition Results From the National Cancer Institute-Children’s Oncology Group Pediatric MATCH Trial",
+      "volume": "9",
+      "author": "Scollon",
+      "year": "2025",
+      "journal-title": "JCO Precis Oncol"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/annonc/mdz136"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18632/oncotarget.26501"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/jmg-2023-109488"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa1500596"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMoa1706450"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.6004/jnccn.2024.0061"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.10",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1200/JCO.2024.42.16_suppl.10513",
+      "article-title": "Tracking uncertainty in germline genetic testing for hereditary cancer syndromes: Sources, attributes, and resolution of variants of uncertain significance in over 1 million individuals",
+      "volume": "42",
+      "author": "Reys",
+      "year": "2024",
+      "journal-title": "JCO"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Lucas MC , Keßler T , Benet-Pagès A , et al . Validation structures for sequence variants of uncertain significance in hereditary cancer. Eur J Hum Genet 2026. doi:10.1038/s41431-026-02073-2",
+      "DOI": "10.1038/s41431-026-02073-2"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2016.03.024"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jama.2018.13152"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.15",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.gimo.2024.101914",
+      "article-title": "Refining the interpretation of variants of uncertain significance in hereditary cancer screening through integrated RNA sequencing",
+      "volume": "3",
+      "author": "Sha",
+      "year": "2025",
+      "journal-title": "Genet Med Open"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2021.03.006"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2023.06.002"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-022-01293-8"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/J.CELL.2018.12.015"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/humu.23869"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.21",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/cells8121513",
+      "article-title": "Machine Learning Approaches for the Prioritization of Genomic Variants Impacting Pre-mRNA Splicing",
+      "volume": "8",
+      "author": "Rowlands",
+      "year": "2019",
+      "journal-title": "Cells"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-025-10014-0"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41431-025-01881-2"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gku1206"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.25",
+      "doi-asserted-by": "crossref",
+      "first-page": "327",
+      "DOI": "10.1002/mgg3.145",
+      "article-title": "Splicing analysis for exonic and intronic mismatch repair gene variants associated with Lynch syndrome confirms high concordance between minigene assays and patient rna analyses",
+      "volume": "3",
+      "author": "van der Klift",
+      "year": "2015",
+      "journal-title": "Molec Gen & Gen Med"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.26",
+      "doi-asserted-by": "crossref",
+      "first-page": "355",
+      "DOI": "10.1042/CS20160211",
+      "article-title": "RNA splicing in human disease and in the clinic",
+      "volume": "131",
+      "author": "Baralle",
+      "year": "2017",
+      "journal-title": "Clin Sci (Lond)"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ymeth.2005.07.015"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.gene.2008.09.021"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/hmg/ddi246"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng1834"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1200/JCO.19.01907"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.32",
+      "doi-asserted-by": "crossref",
+      "first-page": "266",
+      "DOI": "10.1093/clinchem/hvaf177",
+      "article-title": "Splicing Predictions, Splicing Assays, and Variant Classification Using ACMG/AMP Guidelines: Challenges Observed with BRCA1 and BRCA2 Variants",
+      "volume": "72",
+      "author": "Santamariña",
+      "year": "2026",
+      "journal-title": "Clin Chem"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.33",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/ijms22105154",
+      "article-title": "Principles and Practical Considerations for the Analysis of Disease-Associated Alternative Splicing Events Using the Gateway Cloning-Based Minigene Vectors pDESTsplice and pSpliceExpress",
+      "volume": "22",
+      "author": "Putscher",
+      "year": "2021",
+      "journal-title": "Int J Mol Sci"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/jmg.2007.056895"
+    },
+    {
+      "key": "2026092903151188000_63.10.666.35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41431-022-01106-w"
+    }
+  ],
+  "container-title": "Journal of Medical Genetics",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/jmg-2026-111675",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        29
+      ]
+    ],
+    "date-time": "2026-09-29T10:15:24Z",
+    "timestamp": 1790676924000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://jmg.bmj.com/lookup/doi/10.1136/jmg-2026-111675"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        25
+      ]
+    ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+    "issue": "10",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          29
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          10
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1136/jmg-2026-111675"
+  ],
+  "URL": "http://dx.doi.org/10.1136/jmg-2026-111675",
+  "relation": {},
+  "ISSN": [
+    "0022-2593",
+    "1468-6244"
+  ],
+  "subject": [],
+  "container-title-short": "J Med Genet",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        25
+      ]
+    ]
+  }
+}

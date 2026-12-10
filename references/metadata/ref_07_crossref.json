@@ -1,0 +1,589 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        8
+      ]
+    ],
+    "date-time": "2026-02-08T10:59:19Z",
+    "timestamp": 1770548359639,
+    "version": "3.49.0"
+  },
+  "reference-count": 32,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            28
+          ]
+        ],
+        "date-time": "2024-10-28T00:00:00Z",
+        "timestamp": 1730073600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "clinicalkey.fr",
+      "clinicalkey.jp",
+      "clinicalkey.es",
+      "clinicalkey.com.au",
+      "clinicalkey.com",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ejmg.2024.104981",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        30
+      ]
+    ],
+    "date-time": "2024-10-30T20:16:57Z",
+    "timestamp": 1730319417000
+  },
+  "page": "104981",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "special_numbering": "C",
+  "title": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case",
+  "prefix": "10.1016",
+  "volume": "72",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-5158-4112",
+      "authenticated-orcid": false,
+      "given": "Anne",
+      "family": "Grosen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7549-885X",
+      "authenticated-orcid": false,
+      "given": "Charlotte K.",
+      "family": "Lautrup",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4867-8051",
+      "authenticated-orcid": false,
+      "given": "Emil",
+      "family": "Bahsen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1802-4302",
+      "authenticated-orcid": false,
+      "given": "Henrik K.",
+      "family": "Jensen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0223-1673",
+      "authenticated-orcid": false,
+      "given": "Dorte L.",
+      "family": "Lildballe",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib1",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3389/fonc.2023.1111191",
+      "article-title": "Genetic analyses of DNA repair pathway associated genes implicate new candidate cancer predisposing genes in ancestrally defined ovarian cancer cases",
+      "volume": "13",
+      "author": "Alenezi",
+      "year": "2023",
+      "journal-title": "Front. Oncol."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib2",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.gene.2023.147281",
+      "article-title": "Challenges in periodic revision of genetic testing results: comparison of the main classification guidelines and report of a retrospective analysis involving BRCA1/BRCA2 variants of uncertain significance",
+      "volume": "862",
+      "author": "Andreis",
+      "year": "2023",
+      "journal-title": "Gene"
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.ejmg.2024.104981_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "1878",
+      "DOI": "10.1016/j.gim.2022.06.002",
+      "article-title": "Challenges of variant reinterpretation: opinions of stakeholders and need for guidelines",
+      "volume": "24",
+      "author": "Berger",
+      "year": "2022",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib4",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ebiom.2020.102732",
+      "article-title": "Reanalysis and reclassification of rare genetic variants associated with inherited arrhythmogenic syndromes",
+      "volume": "54",
+      "author": "Campuzano",
+      "year": "2020",
+      "journal-title": "EBioMedicine"
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.ejmg.2024.104981_bib5",
+      "article-title": "Rates and classification of variants of uncertain significance in hereditary disease genetic testing",
+      "volume": "6",
+      "author": "Chen Ef",
+      "year": "2023",
+      "journal-title": "JAMA Netw. Open"
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib6",
+      "series-title": "GeneReviews((R))",
+      "article-title": "Hypertrophic cardiomyopathy Overview",
+      "author": "Cirino",
+      "year": "1993"
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib7",
+      "series-title": "Hypertrophic Cardiomyopathy Overview. GeneReviews [Internet]",
+      "author": "Cirino Ah",
+      "year": "1993"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.ejmg.2024.104981_bib8",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1371/journal.pgen.1007752",
+      "article-title": "BRCA Challenge: BRCA Exchange as a global resource for variants in BRCA1 and BRCA2",
+      "volume": "14",
+      "author": "Cline",
+      "year": "2018",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib9",
+      "unstructured": "ClinicalGenomeResource. [Available from:: https://cspec.genome.network/cspec/ui/svi/."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib10",
+      "article-title": "ACGS best practice guidelines for variant classification in rare disease 2020",
+      "author": "Ellard",
+      "year": "2020",
+      "journal-title": "ACGS"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ejmg.2024.104981_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "524",
+      "DOI": "10.1016/j.ajhg.2009.03.010",
+      "article-title": "DECIPHER: database of chromosomal imbalance and phenotype in humans using ensembl resources",
+      "volume": "84",
+      "author": "Firth",
+      "year": "2009",
+      "journal-title": "Am. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib12",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/s41431-023-01421-w",
+      "article-title": "EMQN: recommendations for genetic testing in inherited cardiomyopathies and arrhythmias",
+      "author": "Hayesmoore",
+      "year": "2023",
+      "journal-title": "Eur. J. Hum. Genet."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib13",
+      "series-title": "GeneReviews, [Internet]",
+      "author": "Hershberger",
+      "year": "1993"
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib14",
+      "series-title": "GeneReviews((R))",
+      "article-title": "Dilated cardiomyopathy Overview",
+      "author": "Hershberger",
+      "year": "1993"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ejmg.2024.104981_bib15",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/genes14020262",
+      "article-title": "Functional analyses of rare germline missense BRCA1 variants located within and outside protein domains with known functions",
+      "volume": "14",
+      "author": "Hovland",
+      "year": "2023",
+      "journal-title": "Genes"
+    },
+    {
+      "issue": "20",
+      "key": "10.1016/j.ejmg.2024.104981_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "1868",
+      "DOI": "10.1056/NEJMoa2035790",
+      "article-title": "100,000 genomes pilot on rare-disease diagnosis in health care - preliminary report",
+      "volume": "385",
+      "author": "Investigators",
+      "year": "2021",
+      "journal-title": "N. Engl. J. Med."
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ejmg.2024.104981_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "1978",
+      "DOI": "10.1093/bioinformatics/bty897",
+      "article-title": "VarSome: the human genomic variant search engine",
+      "volume": "35",
+      "author": "Kopanos",
+      "year": "2019",
+      "journal-title": "Bioinformatics"
+    },
+    {
+      "issue": "D1",
+      "key": "10.1016/j.ejmg.2024.104981_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "D862",
+      "DOI": "10.1093/nar/gkv1222",
+      "article-title": "ClinVar: public archive of interpretations of clinically relevant variants",
+      "volume": "44",
+      "author": "Landrum",
+      "year": "2016",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "issue": "D1",
+      "key": "10.1016/j.ejmg.2024.104981_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "article-title": "ClinVar: improving access to variant interpretations and supporting evidence",
+      "volume": "46",
+      "author": "Landrum",
+      "year": "2018",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.ejmg.2024.104981_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "1867",
+      "DOI": "10.1016/j.gim.2022.05.002",
+      "article-title": "Reclassification of clinically-detected sequence variants: framework for genetic clinicians and clinical scientists by CanVIG-UK (Cancer Variant Interpretation Group UK)",
+      "volume": "24",
+      "author": "Loong",
+      "year": "2022",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ejmg.2024.104981_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "345",
+      "DOI": "10.1007/s00414-023-02951-0",
+      "article-title": "Reevaluation of ambiguous genetic variants in sudden unexplained deaths of a young cohort",
+      "volume": "137",
+      "author": "Martinez-Barrios",
+      "year": "2023",
+      "journal-title": "Int. J. Leg. Med."
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib23",
+      "series-title": "GeneReviews((R))",
+      "article-title": "Arrhythmogenic right ventricular cardiomyopathy Overview",
+      "author": "McNally",
+      "year": "1993"
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib24",
+      "series-title": "GeneReviews® [Internet",
+      "article-title": "Arrhythmogenic right ventricular cardiomyopathy Overview",
+      "author": "McNally Em",
+      "year": "1993"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ejmg.2024.104981_bib25",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1161/CIRCGEN.119.002480",
+      "article-title": "Variant interpretation for dilated cardiomyopathy: refinement of the American College of medical genetics and genomics/ClinGen guidelines for the DCM precision medicine study",
+      "volume": "13",
+      "author": "Morales",
+      "year": "2020",
+      "journal-title": "Circ Genom Precis Med"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ejmg.2024.104981_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "2896",
+      "DOI": "10.1038/s41598-023-29452-9",
+      "article-title": "Systematic analysis of CNGA3 splice variants identifies different mechanisms of aberrant splicing",
+      "volume": "13",
+      "author": "Reuter",
+      "year": "2023",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ejmg.2024.104981_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1038/gim.2015.30",
+      "article-title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of medical genetics and Genomics and the association for molecular Pathology",
+      "volume": "17",
+      "author": "Richards",
+      "year": "2015",
+      "journal-title": "Genet. Med."
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ejmg.2024.104981_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "1614",
+      "DOI": "10.1002/humu.23645",
+      "article-title": "ClinGen Variant Curation Expert Panel experiences and standardized processes for disease and gene-level specification of the ACMG/AMP guidelines for sequence variant interpretation",
+      "volume": "39",
+      "author": "Rivera-Munoz",
+      "year": "2018",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ejmg.2024.104981_bib30",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1161/CIRCGEN.121.003491",
+      "article-title": "Pathogenicity assignment of variants in genes associated with cardiac channelopathies evolve toward diagnostic uncertainty",
+      "volume": "15",
+      "author": "Rosamilia",
+      "year": "2022",
+      "journal-title": "Circ Genom Precis Med"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ejmg.2024.104981_bib31",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/genes14020295",
+      "article-title": "Molecular analysis and reclassification of NSD1 gene variants in a cohort of patients with clinical suspicion of sotos syndrome",
+      "volume": "14",
+      "author": "Testa",
+      "year": "2023",
+      "journal-title": "Genes"
+    },
+    {
+      "key": "10.1016/j.ejmg.2024.104981_bib32",
+      "unstructured": "Varsome W. [webpage]. https://varsome.com/about/resources/germline-implementation/2024 [."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ejmg.2024.104981_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "207",
+      "DOI": "10.1136/jmg-2023-109488",
+      "article-title": "Variant reclassification and clinical implications",
+      "volume": "61",
+      "author": "Walsh",
+      "year": "2024",
+      "journal-title": "J. Med. Genet."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ejmg.2024.104981_bib35",
+      "article-title": "It is not carved in stone-the need for a genetic reevaluation of variants in pediatric cardiomyopathies",
+      "volume": "9",
+      "author": "Westphal",
+      "year": "2022",
+      "journal-title": "J Cardiovasc Dev Dis"
+    }
+  ],
+  "container-title": "European Journal of Medical Genetics",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1769721224000739?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1769721224000739?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        17
+      ]
+    ],
+    "date-time": "2024-12-17T08:45:34Z",
+    "timestamp": 1734425134000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1769721224000739"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "references-count": 32,
+  "alternative-id": [
+    "S1769721224000739"
+  ],
+  "URL": "http://dx.doi.org/10.1016/j.ejmg.2024.104981",
+  "relation": {},
+  "ISSN": [
+    "1769-7212"
+  ],
+  "subject": [],
+  "container-title-short": "European Journal of Medical Genetics",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "European Journal of Medical Genetics",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ejmg.2024.104981",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2024 The Authors. Published by Elsevier Masson SAS.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "104981"
+}

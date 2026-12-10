@@ -1,0 +1,196 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.64898/2026.09.20.752987\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "PPR1328432",
+        "source": "PPR",
+        "doi": "10.64898/2026.09.20.752987",
+        "title": "Mapping and rewiring the  <i>MYBPC3</i>  promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+        "authorString": "Renberg A, Coppersmith S, Merritt O, Tsan Y, Ismail E, Licata J, Sheth M, Gupta R, Kundaje A, Friedline S, Helms HC, Hughes ED, Freeman ZT, Powell G, Ware JS, Meisner J, Smith EM, Tovar A, Engreitz JM, Kitzman J, Helms AS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Renberg A",
+              "lastName": "Renberg",
+              "firstName": "Aaron",
+              "initials": "A"
+            },
+            {
+              "fullName": "Coppersmith S",
+              "lastName": "Coppersmith",
+              "firstName": "Savannah",
+              "initials": "S"
+            },
+            {
+              "fullName": "Merritt O",
+              "lastName": "Merritt",
+              "firstName": "Owen",
+              "initials": "O"
+            },
+            {
+              "fullName": "Tsan Y",
+              "lastName": "Tsan",
+              "firstName": "Yao-Chang",
+              "initials": "Y"
+            },
+            {
+              "fullName": "Ismail E",
+              "lastName": "Ismail",
+              "firstName": "Esraa",
+              "initials": "E"
+            },
+            {
+              "fullName": "Licata J",
+              "lastName": "Licata",
+              "firstName": "Jennasea",
+              "initials": "J"
+            },
+            {
+              "fullName": "Sheth M",
+              "lastName": "Sheth",
+              "firstName": "Maya",
+              "initials": "M"
+            },
+            {
+              "fullName": "Gupta R",
+              "lastName": "Gupta",
+              "firstName": "Revant",
+              "initials": "R"
+            },
+            {
+              "fullName": "Kundaje A",
+              "lastName": "Kundaje",
+              "firstName": "Anshul",
+              "initials": "A"
+            },
+            {
+              "fullName": "Friedline S",
+              "lastName": "Friedline",
+              "firstName": "Sabrina",
+              "initials": "S"
+            },
+            {
+              "fullName": "Helms HC",
+              "lastName": "Helms",
+              "firstName": "Hayden",
+              "initials": "HC"
+            },
+            {
+              "fullName": "Hughes ED",
+              "lastName": "Hughes",
+              "firstName": "Elizabeth",
+              "initials": "ED"
+            },
+            {
+              "fullName": "Freeman ZT",
+              "lastName": "Freeman",
+              "firstName": "Zachary",
+              "initials": "ZT"
+            },
+            {
+              "fullName": "Powell G",
+              "lastName": "Powell",
+              "firstName": "George",
+              "initials": "G"
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James",
+              "initials": "JS"
+            },
+            {
+              "fullName": "Meisner J",
+              "lastName": "Meisner",
+              "firstName": "Joshua",
+              "initials": "J"
+            },
+            {
+              "fullName": "Smith EM",
+              "lastName": "Smith",
+              "firstName": "Eric",
+              "initials": "EM"
+            },
+            {
+              "fullName": "Tovar A",
+              "lastName": "Tovar",
+              "firstName": "Adelaide",
+              "initials": "A"
+            },
+            {
+              "fullName": "Engreitz JM",
+              "lastName": "Engreitz",
+              "firstName": "Jesse",
+              "initials": "JM"
+            },
+            {
+              "fullName": "Kitzman J",
+              "lastName": "Kitzman",
+              "firstName": "Jacob",
+              "initials": "J"
+            },
+            {
+              "fullName": "Helms AS",
+              "lastName": "Helms",
+              "firstName": "Adam",
+              "initials": "AS"
+            }
+          ]
+        },
+        "pubYear": "2026",
+        "abstractText": "Autosomal dominant loss-of-function variants in the gene  MYBPC3 are, collectively, the most common genetic cause of hypertrophic cardiomyopathy (HCM) and are a prototype of haploinsufficient human disease. Typical for haploinsufficiency-associated genes, hundreds of unique loss-of-function pathogenic variants have been reported for  MYBPC3 – therapeutic gene editing to correct each of these variants poses major regulatory and logistical hurdles. Upregulating wild-type allele expression could offer a generalizable therapeutic strategy, but the capacity to modulate native  MYBPC3 transcription is unknown. Here, we present a variant-agnostic approach to rescue haploinsufficiency by mapping and rationally redesigning the  MYBPC3 promoter. Using massively parallel reporter assays (MPRAs) in human induced pluripotent stem cell-derived cardiomyocytes, we performed saturation mutagenesis of the  MYBPC3 promoter at single base-pair resolution. This defined a new class of clinically relevant noncoding loss-of-function variants while revealing essential cis-regulatory grammar anchored by key transcription factor binding sites (TFBSs). Furthermore, by systematically screening thousands of variant combinations, modular promoter elements, and heterologous TFBS insertions, we identified synergistic sequence edits that drive robust increases in  MYBPC3 expression. Together, our findings improve the clinical interpretation of noncoding variants and establish a scalable blueprint for promoter editing to treat  MYBPC3 -associated HCM and other haploinsufficient diseases.",
+        "pubTypeList": {
+          "pubType": [
+            "Preprint"
+          ]
+        },
+        "bookOrReportDetails": {
+          "publisher": "bioRxiv",
+          "yearOfPublication": 2026
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.64898/2026.09.20.752987"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2026-09-27",
+        "firstPublicationDate": "2026-09-22",
+        "firstIndexDate": "2026-09-27",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

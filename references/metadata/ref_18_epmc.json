@@ -1,0 +1,2503 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/s41586-020-2308-7\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "32461654",
+        "source": "MED",
+        "pmid": "32461654",
+        "pmcid": "PMC7334197",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7334197"
+          ]
+        },
+        "doi": "10.1038/s41586-020-2308-7",
+        "title": "The mutational constraint spectrum quantified from variation in 141,456 humans.",
+        "authorString": "Karczewski KJ, Francioli LC, Tiao G, Cummings BB, Alföldi J, Wang Q, Collins RL, Laricchia KM, Ganna A, Birnbaum DP, Gauthier LD, Brand H, Solomonson M, Watts NA, Rhodes D, Singer-Berk M, England EM, Seaby EG, Kosmicki JA, Walters RK, Tashman K, Farjoun Y, Banks E, Poterba T, Wang A, Seed C, Whiffin N, Chong JX, Samocha KE, Pierce-Hoffman E, Zappala Z, O'Donnell-Luria AH, Minikel EV, Weisburd B, Lek M, Ware JS, Vittal C, Armean IM, Bergelson L, Cibulskis K, Connolly KM, Covarrubias M, Donnelly S, Ferriera S, Gabriel S, Gentry J, Gupta N, Jeandet T, Kaplan D, Llanwarne C, Munshi R, Novod S, Petrillo N, Roazen D, Ruano-Rubio V, Saltzman A, Schleicher M, Soto J, Tibbetts K, Tolonen C, Wade G, Talkowski ME, Genome Aggregation Database Consortium, Neale BM, Daly MJ, MacArthur DG.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Karczewski KJ",
+              "lastName": "Karczewski",
+              "firstName": "Konrad J",
+              "initials": "KJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2878-4671"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA. konradk@broadinstitute.org."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA. konradk@broadinstitute.org."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Francioli LC",
+              "lastName": "Francioli",
+              "firstName": "Laurent C",
+              "initials": "LC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3039-8895"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tiao G",
+              "lastName": "Tiao",
+              "firstName": "Grace",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cummings BB",
+              "lastName": "Cummings",
+              "firstName": "Beryl B",
+              "initials": "BB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Program in Biological and Biomedical Sciences, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Alföldi J",
+              "lastName": "Alföldi",
+              "firstName": "Jessica",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9713-6200"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang Q",
+              "lastName": "Wang",
+              "firstName": "Qingbo",
+              "initials": "Q",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9110-5830"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Program in Bioinformatics and Integrative Genomics, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Collins RL",
+              "lastName": "Collins",
+              "firstName": "Ryan L",
+              "initials": "RL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1268-9995"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Program in Bioinformatics and Integrative Genomics, Harvard Medical School, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Laricchia KM",
+              "lastName": "Laricchia",
+              "firstName": "Kristen M",
+              "initials": "KM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ganna A",
+              "lastName": "Ganna",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8147-240X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Institute for Molecular Medicine Finland, Helsinki, Finland."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Birnbaum DP",
+              "lastName": "Birnbaum",
+              "firstName": "Daniel P",
+              "initials": "DP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gauthier LD",
+              "lastName": "Gauthier",
+              "firstName": "Laura D",
+              "initials": "LD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brand H",
+              "lastName": "Brand",
+              "firstName": "Harrison",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Solomonson M",
+              "lastName": "Solomonson",
+              "firstName": "Matthew",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5344-9026"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Watts NA",
+              "lastName": "Watts",
+              "firstName": "Nicholas A",
+              "initials": "NA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rhodes D",
+              "lastName": "Rhodes",
+              "firstName": "Daniel",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2021-4773"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Translational Bioinformatics, William Harvey Research Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London and Barts Health NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Singer-Berk M",
+              "lastName": "Singer-Berk",
+              "firstName": "Moriel",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "England EM",
+              "lastName": "England",
+              "firstName": "Eleina M",
+              "initials": "EM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Seaby EG",
+              "lastName": "Seaby",
+              "firstName": "Eleanor G",
+              "initials": "EG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6814-8648"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kosmicki JA",
+              "lastName": "Kosmicki",
+              "firstName": "Jack A",
+              "initials": "JA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Program in Bioinformatics and Integrative Genomics, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walters RK",
+              "lastName": "Walters",
+              "firstName": "Raymond K",
+              "initials": "RK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8422-6530"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tashman K",
+              "lastName": "Tashman",
+              "firstName": "Katherine",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Farjoun Y",
+              "lastName": "Farjoun",
+              "firstName": "Yossi",
+              "initials": "Y",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7002-2868"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Banks E",
+              "lastName": "Banks",
+              "firstName": "Eric",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Poterba T",
+              "lastName": "Poterba",
+              "firstName": "Timothy",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wang A",
+              "lastName": "Wang",
+              "firstName": "Arcturus",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Seed C",
+              "lastName": "Seed",
+              "firstName": "Cotton",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Whiffin N",
+              "lastName": "Whiffin",
+              "firstName": "Nicola",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1554-6594"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "National Heart & Lung Institute and MRC London Institute of Medical Sciences, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton & Harefield Hospitals NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chong JX",
+              "lastName": "Chong",
+              "firstName": "Jessica X",
+              "initials": "JX",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics, University of Washington, Seattle, WA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Samocha KE",
+              "lastName": "Samocha",
+              "firstName": "Kaitlin E",
+              "initials": "KE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1704-3352"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Wellcome Sanger Institute, Wellcome Genome Campus, Hinxton, Cambridge, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pierce-Hoffman E",
+              "lastName": "Pierce-Hoffman",
+              "firstName": "Emma",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zappala Z",
+              "lastName": "Zappala",
+              "firstName": "Zachary",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Vertex Pharmaceuticals Inc, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "O'Donnell-Luria AH",
+              "lastName": "O'Donnell-Luria",
+              "firstName": "Anne H",
+              "initials": "AH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6418-9592"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Division of Genetics and Genomics, Boston Children's Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pediatrics, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Minikel EV",
+              "lastName": "Minikel",
+              "firstName": "Eric Vallabh",
+              "initials": "EV",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Weisburd B",
+              "lastName": "Weisburd",
+              "firstName": "Ben",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lek M",
+              "lastName": "Lek",
+              "firstName": "Monkol",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, Yale School of Medicine, New Haven, CT, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "National Heart & Lung Institute and MRC London Institute of Medical Sciences, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Cardiovascular Research Centre, Royal Brompton & Harefield Hospitals NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vittal C",
+              "lastName": "Vittal",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Armean IM",
+              "lastName": "Armean",
+              "firstName": "Irina M",
+              "initials": "IM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1043-4756"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bergelson L",
+              "lastName": "Bergelson",
+              "firstName": "Louis",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cibulskis K",
+              "lastName": "Cibulskis",
+              "firstName": "Kristian",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1343-1582"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Connolly KM",
+              "lastName": "Connolly",
+              "firstName": "Kristen M",
+              "initials": "KM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Broad Genomics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Covarrubias M",
+              "lastName": "Covarrubias",
+              "firstName": "Miguel",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Donnelly S",
+              "lastName": "Donnelly",
+              "firstName": "Stacey",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ferriera S",
+              "lastName": "Ferriera",
+              "firstName": "Steven",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Broad Genomics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gabriel S",
+              "lastName": "Gabriel",
+              "firstName": "Stacey",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Broad Genomics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gentry J",
+              "lastName": "Gentry",
+              "firstName": "Jeff",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gupta N",
+              "lastName": "Gupta",
+              "firstName": "Namrata",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Broad Genomics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jeandet T",
+              "lastName": "Jeandet",
+              "firstName": "Thibault",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaplan D",
+              "lastName": "Kaplan",
+              "firstName": "Diane",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Llanwarne C",
+              "lastName": "Llanwarne",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Munshi R",
+              "lastName": "Munshi",
+              "firstName": "Ruchi",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Novod S",
+              "lastName": "Novod",
+              "firstName": "Sam",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Petrillo N",
+              "lastName": "Petrillo",
+              "firstName": "Nikelle",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roazen D",
+              "lastName": "Roazen",
+              "firstName": "David",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ruano-Rubio V",
+              "lastName": "Ruano-Rubio",
+              "firstName": "Valentin",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Saltzman A",
+              "lastName": "Saltzman",
+              "firstName": "Andrea",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Schleicher M",
+              "lastName": "Schleicher",
+              "firstName": "Molly",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Soto J",
+              "lastName": "Soto",
+              "firstName": "Jose",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tibbetts K",
+              "lastName": "Tibbetts",
+              "firstName": "Kathleen",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tolonen C",
+              "lastName": "Tolonen",
+              "firstName": "Charlotte",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-8192-7390"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wade G",
+              "lastName": "Wade",
+              "firstName": "Gordon",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Talkowski ME",
+              "lastName": "Talkowski",
+              "firstName": "Michael E",
+              "initials": "ME",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2889-0992"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Neurology, Harvard Medical School, Boston, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "collectiveName": "Genome Aggregation Database Consortium"
+            },
+            {
+              "fullName": "Neale BM",
+              "lastName": "Neale",
+              "firstName": "Benjamin M",
+              "initials": "BM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1513-6077"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Daly MJ",
+              "lastName": "Daly",
+              "firstName": "Mark J",
+              "initials": "MJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA."
+                  },
+                  {
+                    "affiliation": "Institute for Molecular Medicine Finland, Helsinki, Finland."
+                  },
+                  {
+                    "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "MacArthur DG",
+              "lastName": "MacArthur",
+              "firstName": "Daniel G",
+              "initials": "DG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5771-2290"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA. d.macarthur@garvan.org.au."
+                  },
+                  {
+                    "affiliation": "Analytic and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA, USA. d.macarthur@garvan.org.au."
+                  },
+                  {
+                    "affiliation": "Centre for Population Genomics, Garvan Institute of Medical Research, and UNSW Sydney, Sydney, New South Wales, Australia. d.macarthur@garvan.org.au."
+                  },
+                  {
+                    "affiliation": "Centre for Population Genomics, Murdoch Children's Research Institute, Melbourne, Victoria, Australia. d.macarthur@garvan.org.au."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "investigatorList": {
+          "investigator": [
+            {
+              "fullName": "Aguilar Salinas CA",
+              "lastName": "Aguilar Salinas",
+              "firstName": "Carlos A",
+              "initials": "CA"
+            },
+            {
+              "fullName": "Ahmad T",
+              "lastName": "Ahmad",
+              "firstName": "Tariq",
+              "initials": "T"
+            },
+            {
+              "fullName": "Albert CM",
+              "lastName": "Albert",
+              "firstName": "Christine M",
+              "initials": "CM"
+            },
+            {
+              "fullName": "Ardissino D",
+              "lastName": "Ardissino",
+              "firstName": "Diego",
+              "initials": "D"
+            },
+            {
+              "fullName": "Atzmon G",
+              "lastName": "Atzmon",
+              "firstName": "Gil",
+              "initials": "G"
+            },
+            {
+              "fullName": "Barnard J",
+              "lastName": "Barnard",
+              "firstName": "John",
+              "initials": "J"
+            },
+            {
+              "fullName": "Beaugerie L",
+              "lastName": "Beaugerie",
+              "firstName": "Laurent",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-5012-4146"
+              }
+            },
+            {
+              "fullName": "Benjamin EJ",
+              "lastName": "Benjamin",
+              "firstName": "Emelia J",
+              "initials": "EJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4076-2336"
+              }
+            },
+            {
+              "fullName": "Boehnke M",
+              "lastName": "Boehnke",
+              "firstName": "Michael",
+              "initials": "M"
+            },
+            {
+              "fullName": "Bonnycastle LL",
+              "lastName": "Bonnycastle",
+              "firstName": "Lori L",
+              "initials": "LL"
+            },
+            {
+              "fullName": "Bottinger EP",
+              "lastName": "Bottinger",
+              "firstName": "Erwin P",
+              "initials": "EP"
+            },
+            {
+              "fullName": "Bowden DW",
+              "lastName": "Bowden",
+              "firstName": "Donald W",
+              "initials": "DW"
+            },
+            {
+              "fullName": "Bown MJ",
+              "lastName": "Bown",
+              "firstName": "Matthew J",
+              "initials": "MJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6180-3611"
+              }
+            },
+            {
+              "fullName": "Chambers JC",
+              "lastName": "Chambers",
+              "firstName": "John C",
+              "initials": "JC"
+            },
+            {
+              "fullName": "Chan JC",
+              "lastName": "Chan",
+              "firstName": "Juliana C",
+              "initials": "JC"
+            },
+            {
+              "fullName": "Chasman D",
+              "lastName": "Chasman",
+              "firstName": "Daniel",
+              "initials": "D"
+            },
+            {
+              "fullName": "Cho J",
+              "lastName": "Cho",
+              "firstName": "Judy",
+              "initials": "J"
+            },
+            {
+              "fullName": "Chung MK",
+              "lastName": "Chung",
+              "firstName": "Mina K",
+              "initials": "MK"
+            },
+            {
+              "fullName": "Cohen B",
+              "lastName": "Cohen",
+              "firstName": "Bruce",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8861-6285"
+              }
+            },
+            {
+              "fullName": "Correa A",
+              "lastName": "Correa",
+              "firstName": "Adolfo",
+              "initials": "A"
+            },
+            {
+              "fullName": "Dabelea D",
+              "lastName": "Dabelea",
+              "firstName": "Dana",
+              "initials": "D"
+            },
+            {
+              "fullName": "Daly MJ",
+              "lastName": "Daly",
+              "firstName": "Mark J",
+              "initials": "MJ"
+            },
+            {
+              "fullName": "Darbar D",
+              "lastName": "Darbar",
+              "firstName": "Dawood",
+              "initials": "D"
+            },
+            {
+              "fullName": "Duggirala R",
+              "lastName": "Duggirala",
+              "firstName": "Ravindranath",
+              "initials": "R"
+            },
+            {
+              "fullName": "Dupuis J",
+              "lastName": "Dupuis",
+              "firstName": "Josée",
+              "initials": "J"
+            },
+            {
+              "fullName": "Ellinor PT",
+              "lastName": "Ellinor",
+              "firstName": "Patrick T",
+              "initials": "PT"
+            },
+            {
+              "fullName": "Elosua R",
+              "lastName": "Elosua",
+              "firstName": "Roberto",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8235-0095"
+              }
+            },
+            {
+              "fullName": "Erdmann J",
+              "lastName": "Erdmann",
+              "firstName": "Jeanette",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4486-6231"
+              }
+            },
+            {
+              "fullName": "Esko T",
+              "lastName": "Esko",
+              "firstName": "Tõnu",
+              "initials": "T"
+            },
+            {
+              "fullName": "Färkkilä M",
+              "lastName": "Färkkilä",
+              "firstName": "Martti",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-0250-8559"
+              }
+            },
+            {
+              "fullName": "Florez J",
+              "lastName": "Florez",
+              "firstName": "Jose",
+              "initials": "J"
+            },
+            {
+              "fullName": "Franke A",
+              "lastName": "Franke",
+              "firstName": "Andre",
+              "initials": "A"
+            },
+            {
+              "fullName": "Getz G",
+              "lastName": "Getz",
+              "firstName": "Gad",
+              "initials": "G"
+            },
+            {
+              "fullName": "Glaser B",
+              "lastName": "Glaser",
+              "firstName": "Benjamin",
+              "initials": "B",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4711-5000"
+              }
+            },
+            {
+              "fullName": "Glatt SJ",
+              "lastName": "Glatt",
+              "firstName": "Stephen J",
+              "initials": "SJ"
+            },
+            {
+              "fullName": "Goldstein D",
+              "lastName": "Goldstein",
+              "firstName": "David",
+              "initials": "D"
+            },
+            {
+              "fullName": "Gonzalez C",
+              "lastName": "Gonzalez",
+              "firstName": "Clicerio",
+              "initials": "C"
+            },
+            {
+              "fullName": "Groop L",
+              "lastName": "Groop",
+              "firstName": "Leif",
+              "initials": "L"
+            },
+            {
+              "fullName": "Haiman C",
+              "lastName": "Haiman",
+              "firstName": "Christopher",
+              "initials": "C"
+            },
+            {
+              "fullName": "Hanis C",
+              "lastName": "Hanis",
+              "firstName": "Craig",
+              "initials": "C"
+            },
+            {
+              "fullName": "Harms M",
+              "lastName": "Harms",
+              "firstName": "Matthew",
+              "initials": "M"
+            },
+            {
+              "fullName": "Hiltunen M",
+              "lastName": "Hiltunen",
+              "firstName": "Mikko",
+              "initials": "M"
+            },
+            {
+              "fullName": "Holi MM",
+              "lastName": "Holi",
+              "firstName": "Matti M",
+              "initials": "MM"
+            },
+            {
+              "fullName": "Hultman CM",
+              "lastName": "Hultman",
+              "firstName": "Christina M",
+              "initials": "CM"
+            },
+            {
+              "fullName": "Kallela M",
+              "lastName": "Kallela",
+              "firstName": "Mikko",
+              "initials": "M"
+            },
+            {
+              "fullName": "Kaprio J",
+              "lastName": "Kaprio",
+              "firstName": "Jaakko",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3716-2455"
+              }
+            },
+            {
+              "fullName": "Kathiresan S",
+              "lastName": "Kathiresan",
+              "firstName": "Sekar",
+              "initials": "S"
+            },
+            {
+              "fullName": "Kim BJ",
+              "lastName": "Kim",
+              "firstName": "Bong-Jo",
+              "initials": "BJ"
+            },
+            {
+              "fullName": "Kim YJ",
+              "lastName": "Kim",
+              "firstName": "Young Jin",
+              "initials": "YJ"
+            },
+            {
+              "fullName": "Kirov G",
+              "lastName": "Kirov",
+              "firstName": "George",
+              "initials": "G"
+            },
+            {
+              "fullName": "Kooner J",
+              "lastName": "Kooner",
+              "firstName": "Jaspal",
+              "initials": "J"
+            },
+            {
+              "fullName": "Koskinen S",
+              "lastName": "Koskinen",
+              "firstName": "Seppo",
+              "initials": "S"
+            },
+            {
+              "fullName": "Krumholz HM",
+              "lastName": "Krumholz",
+              "firstName": "Harlan M",
+              "initials": "HM"
+            },
+            {
+              "fullName": "Kugathasan S",
+              "lastName": "Kugathasan",
+              "firstName": "Subra",
+              "initials": "S"
+            },
+            {
+              "fullName": "Kwak SH",
+              "lastName": "Kwak",
+              "firstName": "Soo Heon",
+              "initials": "SH",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1230-0919"
+              }
+            },
+            {
+              "fullName": "Laakso M",
+              "lastName": "Laakso",
+              "firstName": "Markku",
+              "initials": "M"
+            },
+            {
+              "fullName": "Lehtimäki T",
+              "lastName": "Lehtimäki",
+              "firstName": "Terho",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2555-4427"
+              }
+            },
+            {
+              "fullName": "Loos RJF",
+              "lastName": "Loos",
+              "firstName": "Ruth J F",
+              "initials": "RJF",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8532-5087"
+              }
+            },
+            {
+              "fullName": "Lubitz SA",
+              "lastName": "Lubitz",
+              "firstName": "Steven A",
+              "initials": "SA"
+            },
+            {
+              "fullName": "Ma RCW",
+              "lastName": "Ma",
+              "firstName": "Ronald C W",
+              "initials": "RCW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1227-803X"
+              }
+            },
+            {
+              "fullName": "MacArthur DG",
+              "lastName": "MacArthur",
+              "firstName": "Daniel G",
+              "initials": "DG"
+            },
+            {
+              "fullName": "Marrugat J",
+              "lastName": "Marrugat",
+              "firstName": "Jaume",
+              "initials": "J"
+            },
+            {
+              "fullName": "Mattila KM",
+              "lastName": "Mattila",
+              "firstName": "Kari M",
+              "initials": "KM"
+            },
+            {
+              "fullName": "McCarroll S",
+              "lastName": "McCarroll",
+              "firstName": "Steven",
+              "initials": "S"
+            },
+            {
+              "fullName": "McCarthy MI",
+              "lastName": "McCarthy",
+              "firstName": "Mark I",
+              "initials": "MI"
+            },
+            {
+              "fullName": "McGovern D",
+              "lastName": "McGovern",
+              "firstName": "Dermot",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5621-759X"
+              }
+            },
+            {
+              "fullName": "McPherson R",
+              "lastName": "McPherson",
+              "firstName": "Ruth",
+              "initials": "R"
+            },
+            {
+              "fullName": "Meigs JB",
+              "lastName": "Meigs",
+              "firstName": "James B",
+              "initials": "JB"
+            },
+            {
+              "fullName": "Melander O",
+              "lastName": "Melander",
+              "firstName": "Olle",
+              "initials": "O",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2581-484X"
+              }
+            },
+            {
+              "fullName": "Metspalu A",
+              "lastName": "Metspalu",
+              "firstName": "Andres",
+              "initials": "A"
+            },
+            {
+              "fullName": "Neale BM",
+              "lastName": "Neale",
+              "firstName": "Benjamin M",
+              "initials": "BM"
+            },
+            {
+              "fullName": "Nilsson PM",
+              "lastName": "Nilsson",
+              "firstName": "Peter M",
+              "initials": "PM"
+            },
+            {
+              "fullName": "O'Donovan MC",
+              "lastName": "O'Donovan",
+              "firstName": "Michael C",
+              "initials": "MC"
+            },
+            {
+              "fullName": "Ongur D",
+              "lastName": "Ongur",
+              "firstName": "Dost",
+              "initials": "D"
+            },
+            {
+              "fullName": "Orozco L",
+              "lastName": "Orozco",
+              "firstName": "Lorena",
+              "initials": "L"
+            },
+            {
+              "fullName": "Owen MJ",
+              "lastName": "Owen",
+              "firstName": "Michael J",
+              "initials": "MJ"
+            },
+            {
+              "fullName": "Palmer CNA",
+              "lastName": "Palmer",
+              "firstName": "Colin N A",
+              "initials": "CNA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6415-6560"
+              }
+            },
+            {
+              "fullName": "Palotie A",
+              "lastName": "Palotie",
+              "firstName": "Aarno",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2527-5874"
+              }
+            },
+            {
+              "fullName": "Park KS",
+              "lastName": "Park",
+              "firstName": "Kyong Soo",
+              "initials": "KS"
+            },
+            {
+              "fullName": "Pato C",
+              "lastName": "Pato",
+              "firstName": "Carlos",
+              "initials": "C"
+            },
+            {
+              "fullName": "Pulver AE",
+              "lastName": "Pulver",
+              "firstName": "Ann E",
+              "initials": "AE"
+            },
+            {
+              "fullName": "Rahman N",
+              "lastName": "Rahman",
+              "firstName": "Nazneen",
+              "initials": "N"
+            },
+            {
+              "fullName": "Remes AM",
+              "lastName": "Remes",
+              "firstName": "Anne M",
+              "initials": "AM"
+            },
+            {
+              "fullName": "Rioux JD",
+              "lastName": "Rioux",
+              "firstName": "John D",
+              "initials": "JD",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7560-8326"
+              }
+            },
+            {
+              "fullName": "Ripatti S",
+              "lastName": "Ripatti",
+              "firstName": "Samuli",
+              "initials": "S"
+            },
+            {
+              "fullName": "Roden DM",
+              "lastName": "Roden",
+              "firstName": "Dan M",
+              "initials": "DM"
+            },
+            {
+              "fullName": "Saleheen D",
+              "lastName": "Saleheen",
+              "firstName": "Danish",
+              "initials": "D"
+            },
+            {
+              "fullName": "Salomaa V",
+              "lastName": "Salomaa",
+              "firstName": "Veikko",
+              "initials": "V"
+            },
+            {
+              "fullName": "Samani NJ",
+              "lastName": "Samani",
+              "firstName": "Nilesh J",
+              "initials": "NJ"
+            },
+            {
+              "fullName": "Scharf J",
+              "lastName": "Scharf",
+              "firstName": "Jeremiah",
+              "initials": "J"
+            },
+            {
+              "fullName": "Schunkert H",
+              "lastName": "Schunkert",
+              "firstName": "Heribert",
+              "initials": "H"
+            },
+            {
+              "fullName": "Shoemaker MB",
+              "lastName": "Shoemaker",
+              "firstName": "Moore B",
+              "initials": "MB"
+            },
+            {
+              "fullName": "Sklar P",
+              "lastName": "Sklar",
+              "firstName": "Pamela",
+              "initials": "P"
+            },
+            {
+              "fullName": "Soininen H",
+              "lastName": "Soininen",
+              "firstName": "Hilkka",
+              "initials": "H"
+            },
+            {
+              "fullName": "Sokol H",
+              "lastName": "Sokol",
+              "firstName": "Harry",
+              "initials": "H",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-2914-1822"
+              }
+            },
+            {
+              "fullName": "Spector T",
+              "lastName": "Spector",
+              "firstName": "Tim",
+              "initials": "T"
+            },
+            {
+              "fullName": "Sullivan PF",
+              "lastName": "Sullivan",
+              "firstName": "Patrick F",
+              "initials": "PF"
+            },
+            {
+              "fullName": "Suvisaari J",
+              "lastName": "Suvisaari",
+              "firstName": "Jaana",
+              "initials": "J"
+            },
+            {
+              "fullName": "Tai ES",
+              "lastName": "Tai",
+              "firstName": "E Shyong",
+              "initials": "ES"
+            },
+            {
+              "fullName": "Teo YY",
+              "lastName": "Teo",
+              "firstName": "Yik Ying",
+              "initials": "YY"
+            },
+            {
+              "fullName": "Tiinamaija T",
+              "lastName": "Tiinamaija",
+              "firstName": "Tuomi",
+              "initials": "T"
+            },
+            {
+              "fullName": "Tsuang M",
+              "lastName": "Tsuang",
+              "firstName": "Ming",
+              "initials": "M"
+            },
+            {
+              "fullName": "Turner D",
+              "lastName": "Turner",
+              "firstName": "Dan",
+              "initials": "D"
+            },
+            {
+              "fullName": "Tusie-Luna T",
+              "lastName": "Tusie-Luna",
+              "firstName": "Teresa",
+              "initials": "T"
+            },
+            {
+              "fullName": "Vartiainen E",
+              "lastName": "Vartiainen",
+              "firstName": "Erkki",
+              "initials": "E"
+            },
+            {
+              "fullName": "Vawter MP",
+              "lastName": "Vawter",
+              "firstName": "Marquis P",
+              "initials": "MP"
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS"
+            },
+            {
+              "fullName": "Watkins H",
+              "lastName": "Watkins",
+              "firstName": "Hugh",
+              "initials": "H"
+            },
+            {
+              "fullName": "Weersma RK",
+              "lastName": "Weersma",
+              "firstName": "Rinse K",
+              "initials": "RK"
+            },
+            {
+              "fullName": "Wessman M",
+              "lastName": "Wessman",
+              "firstName": "Maija",
+              "initials": "M"
+            },
+            {
+              "fullName": "Wilson JG",
+              "lastName": "Wilson",
+              "firstName": "James G",
+              "initials": "JG"
+            },
+            {
+              "fullName": "Xavier RJ",
+              "lastName": "Xavier",
+              "firstName": "Ramnik J",
+              "initials": "RJ"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5621-759X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6418-9592"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7560-8326"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8235-0095"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8422-6530"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9713-6200"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0250-8559"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0654-387X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1043-4756"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1227-803X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1704-3352"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2021-4773"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2527-5874"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2555-4427"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2581-484X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2914-1822"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3039-8895"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3716-2455"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4486-6231"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5012-4146"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5344-9026"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-5771-2290"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6180-3611"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6415-6560"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6814-8648"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7002-2868"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8147-240X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8306-6202"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8532-5087"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8861-6285"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9110-5830"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1230-0919"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1268-9995"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1343-1582"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1513-6077"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1554-6594"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2878-4671"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2889-0992"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3532-1317"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4076-2336"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4711-5000"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-8192-7390"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "recommended_reviews"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7809",
+          "volume": "581",
+          "journalIssueId": 2957248,
+          "dateOfPublication": "2020 May",
+          "monthOfPublication": 5,
+          "yearOfPublication": 2020,
+          "journal": {
+            "medlineAbbreviation": "Nature",
+            "title": "Nature",
+            "essn": "1476-4687",
+            "issn": "0028-0836",
+            "isoabbreviation": "Nature",
+            "nlmid": "0410462"
+          },
+          "printPublicationDate": "2020-05-01"
+        },
+        "pubYear": "2020",
+        "pageInfo": "434-443",
+        "abstractText": "Genetic variants that inactivate protein-coding genes are a powerful source of information about the phenotypic consequences of gene disruption: genes that are crucial for the function of an organism will be depleted of such variants in natural populations, whereas non-essential genes will tolerate their accumulation. However, predicted loss-of-function variants are enriched for annotation errors, and tend to be found at extremely low frequencies, so their analysis requires careful variant annotation and very large sample sizes<sup>1</sup>. Here we describe the aggregation of 125,748 exomes and 15,708 genomes from human sequencing studies into the Genome Aggregation Database (gnomAD). We identify 443,769 high-confidence predicted loss-of-function variants in this cohort after filtering for artefacts caused by sequencing and annotation errors. Using an improved model of human mutation rates, we classify human protein-coding genes along a spectrum that represents tolerance to inactivation, validate this classification using data from model organisms and engineered human cells, and show that it can be used to improve the power of gene discovery for both common and rare diseases.",
+        "affiliation": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard, Cambridge, MA, USA. konradk@broadinstitute.org.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "MH115957",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "R01 MH085548",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "T32 HG002295",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "RG/18/10/33842",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Rosetrees",
+              "grantId": "M735",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "R01 GM104371",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIGMS NIH HHS",
+              "acronym": "GM",
+              "grantId": "F32 GM115208",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIMH NIH HHS",
+              "acronym": "MH",
+              "grantId": "R01 MH115957",
+              "orderIn": 0
+            },
+            {
+              "agency": "NICHD NIH HHS",
+              "acronym": "HD",
+              "grantId": "R01 HD081256",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDDK NIH HHS",
+              "acronym": "DK",
+              "grantId": "U54 DK105566",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "CS/14/2/30841",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "UM1 HG008900",
+              "orderIn": 0
+            },
+            {
+              "agency": "NICHD NIH HHS",
+              "acronym": "HD",
+              "grantId": "HD081256",
+              "orderIn": 0
+            },
+            {
+              "agency": "NCATS NIH HHS",
+              "acronym": "TR",
+              "grantId": "UL1 TR001863",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiovascular Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "RNA, Messenger",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cohort Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reproducibility of Results"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genes, Essential",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genome, Human",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Databases, Genetic"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genome-Wide Association Study"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mutation Rate"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Proprotein Convertase 9",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Whole Genome Sequencing"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Loss of Function Mutation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Exome Sequencing"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "PCSK9 protein, human",
+              "registryNumber": "EC 3.4.21.-"
+            },
+            {
+              "name": "RNA, Messenger",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Proprotein Convertase 9",
+              "registryNumber": "EC 3.4.21.-"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Unpaywall",
+              "url": "https://scholarbank.nus.edu.sg/handle/10635/233324"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41586-020-2308-7"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7334197"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7334197?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "32461645",
+              "reference": "Nature. 2020 May;581(7809):385-386. doi: 10.1038/d41586-020-01485-4.",
+              "type": "Comment in",
+              "orderIn": 1
+            },
+            {
+              "source": "MED",
+              "id": "32488197",
+              "reference": "Nat Rev Genet. 2020 Aug;21(8):448. doi: 10.1038/s41576-020-0255-7.",
+              "type": "Comment in",
+              "orderIn": 2
+            },
+            {
+              "source": "MED",
+              "id": "33536625",
+              "reference": "Nature. 2021 Feb;590(7846):E53. doi: 10.1038/s41586-020-03174-8.",
+              "type": "Erratum in",
+              "orderIn": 3
+            },
+            {
+              "source": "MED",
+              "id": "34373650",
+              "reference": "Nature. 2021 Sep;597(7874):E3-E4. doi: 10.1038/s41586-021-03758-y.",
+              "type": "Erratum in",
+              "orderIn": 4
+            },
+            {
+              "source": "PPR",
+              "id": "PPR68617",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 9243,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "dbgap"
+          ]
+        },
+        "dateOfCompletion": "2020-06-19",
+        "dateOfCreation": "2020-05-29",
+        "dateOfRevision": "2026-11-02",
+        "electronicPublicationDate": "2020-05-27",
+        "firstPublicationDate": "2020-05-27",
+        "firstIndexDate": "2020-05-29",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1038/gim.2017.218\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "29300372",
+        "source": "MED",
+        "pmid": "29300372",
+        "pmcid": "PMC5876064",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5876064"
+          ]
+        },
+        "doi": "10.1038/gim.2017.218",
+        "title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen's Inherited Cardiomyopathy Expert Panel.",
+        "authorString": "Kelly MA, Caleshu C, Morales A, Buchan J, Wolf Z, Harrison SM, Cook S, Dillon MW, Garcia J, Haverfield E, Jongbloed JDH, Macaya D, Manrai A, Orland K, Richard G, Spoonamore K, Thomas M, Thomson K, Vincent LM, Walsh R, Watkins H, Whiffin N, Ingles J, van Tintelen JP, Semsarian C, Ware JS, Hershberger R, Funke B.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Kelly MA",
+              "lastName": "Kelly",
+              "firstName": "Melissa A",
+              "initials": "MA",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Caleshu C",
+              "lastName": "Caleshu",
+              "firstName": "Colleen",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Stanford Center for Inherited Cardiovascular Disease, Stanford University, Stanford, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Morales A",
+              "lastName": "Morales",
+              "firstName": "Ana",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Department of Internal Medicine, Ohio State University, Columbus, Ohio, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Buchan J",
+              "lastName": "Buchan",
+              "firstName": "Jillian",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wolf Z",
+              "lastName": "Wolf",
+              "firstName": "Zena",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Harrison SM",
+              "lastName": "Harrison",
+              "firstName": "Steven M",
+              "initials": "SM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9614-9111"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cook S",
+              "lastName": "Cook",
+              "firstName": "Stuart",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dillon MW",
+              "lastName": "Dillon",
+              "firstName": "Mitchell W",
+              "initials": "MW",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6671-2252"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Garcia J",
+              "lastName": "Garcia",
+              "firstName": "John",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Invitae Inc., San Francisco, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Haverfield E",
+              "lastName": "Haverfield",
+              "firstName": "Eden",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Invitae Inc., San Francisco, California, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jongbloed JDH",
+              "lastName": "Jongbloed",
+              "firstName": "Jan D H",
+              "initials": "JDH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of Groningen, University Medical Center Groningen, Groningen, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Macaya D",
+              "lastName": "Macaya",
+              "firstName": "Daniela",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx Laboratories, Gaithersburg, Maryland, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Manrai A",
+              "lastName": "Manrai",
+              "firstName": "Arjun",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9657-9800"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Harvard School of Public Health, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Orland K",
+              "lastName": "Orland",
+              "firstName": "Kate",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Science Center, University of Wisconsin, Madison, Wisconsin, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Richard G",
+              "lastName": "Richard",
+              "firstName": "Gabriele",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx Laboratories, Gaithersburg, Maryland, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Spoonamore K",
+              "lastName": "Spoonamore",
+              "firstName": "Katherine",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Krannert Institute of Cardiology, Indiana University, Indianapolis, Indiana, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thomas M",
+              "lastName": "Thomas",
+              "firstName": "Matthew",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7819-7988"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genetics, Department of Pediatrics, University of Virginia, Charlottesville, Virginia, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thomson K",
+              "lastName": "Thomson",
+              "firstName": "Kate",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2807-3431"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Oxford Medical Genetics Laboratory, Oxford University Hospitals NHS Foundation Trust, The Churchill Hospital, Oxford, UK."
+                  },
+                  {
+                    "affiliation": "Radcliffe Department of Medicine, University of Oxford, Oxford, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Vincent LM",
+              "lastName": "Vincent",
+              "firstName": "Lisa M",
+              "initials": "LM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx Laboratories, Gaithersburg, Maryland, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walsh R",
+              "lastName": "Walsh",
+              "firstName": "Roddy",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5092-8825"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Royal Brompton & Harefield Hospitals NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Watkins H",
+              "lastName": "Watkins",
+              "firstName": "Hugh",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Radcliffe Department of Medicine, University of Oxford, Oxford, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Whiffin N",
+              "lastName": "Whiffin",
+              "firstName": "Nicola",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1554-6594"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Royal Brompton & Harefield Hospitals NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ingles J",
+              "lastName": "Ingles",
+              "firstName": "Jodie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4846-7676"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Agnes Ginges Centre for Molecular Cardiology, Centenary Institute and University of Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Tintelen JP",
+              "lastName": "van Tintelen",
+              "firstName": "J Peter",
+              "initials": "JP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3854-6749"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Genetics, Academic Medical Center, University of Amsterdam, Amsterdam, Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Semsarian C",
+              "lastName": "Semsarian",
+              "firstName": "Christopher",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Agnes Ginges Centre for Molecular Cardiology, Centenary Institute and University of Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Royal Brompton & Harefield Hospitals NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hershberger R",
+              "lastName": "Hershberger",
+              "firstName": "Ray",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5683-6526"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Human Genetics, Department of Internal Medicine, Ohio State University, Columbus, Ohio, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Funke B",
+              "lastName": "Funke",
+              "firstName": "Birgit",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Massachusetts General Hospital, Boston, Massachusetts, USA."
+                  },
+                  {
+                    "affiliation": "Harvard Medical School, Boston, Massachusetts, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5092-8825"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5683-6526"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6671-2252"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9657-9800"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0610-4770"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4846-7676"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4859-0826"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7819-7988"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8060-9013"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9614-9111"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1554-6594"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2807-3431"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3854-6749"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "20",
+          "journalIssueId": 2665652,
+          "dateOfPublication": "2018 Mar",
+          "monthOfPublication": 3,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Genet Med",
+            "title": "Genetics in medicine : official journal of the American College of Medical Genetics",
+            "essn": "1530-0366",
+            "issn": "1098-3600",
+            "isoabbreviation": "Genet Med",
+            "nlmid": "9815831"
+          },
+          "printPublicationDate": "2018-03-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "351-359",
+        "abstractText": "PurposeIntegrating genomic sequencing in clinical care requires standardization of variant interpretation practices. The Clinical Genome Resource has established expert panels to adapt the American College of Medical Genetics and Genomics/Association for Molecular Pathology classification framework for specific genes and diseases. The Cardiomyopathy Expert Panel selected MYH7, a key contributor to inherited cardiomyopathies, as a pilot gene to develop a broadly applicable approach.MethodsExpert revisions were tested with 60 variants using a structured double review by pairs of clinical and diagnostic laboratory experts. Final consensus rules were established via iterative discussions.ResultsAdjustments represented disease-/gene-informed specifications (12) or strength adjustments of existing rules (5). Nine rules were deemed not applicable. Key specifications included quantitative frameworks for minor allele frequency thresholds, the use of segregation data, and a semiquantitative approach to counting multiple independent variant occurrences where fully controlled case-control studies are lacking. Initial inter-expert classification concordance was 93%. Internal data from participating diagnostic laboratories changed the classification of 20% of the variants (n = 12), highlighting the critical importance of data sharing.ConclusionThese adapted rules provide increased specificity for use in MYH7-associated disorders in combination with expert review and clinical judgment and serve as a stepping stone for genes and disorders with similar genetic and clinical characteristics.",
+        "affiliation": "Laboratory for Molecular Medicine, Partners Healthcare Personalized Medicine, Boston, Massachusetts, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "RG/12/16/29939",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG009649",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute for Health Research (NIHR)",
+              "grantId": "NF-SI-0513-10087",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "SP/10/10/28431",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_U120085815",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Institute for Health Research (NIHR)",
+              "acronym": "DH_",
+              "grantId": "NIHR-HCS-D13-04-006",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U01 HG007437",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG006834",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U41 HG009650",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Diseases, Inborn",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiac Myosins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Myosin Heavy Chains",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reproducibility of Results"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gene Frequency"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phenotype"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Alleles"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ST",
+                    "qualifierName": "standards"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Clinical Decision-Making"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Cardiac Myosins",
+              "registryNumber": "EC 3.6.1.-"
+            },
+            {
+              "name": "MYH7 protein, human",
+              "registryNumber": "0"
+            },
+            {
+              "name": "Myosin Heavy Chains",
+              "registryNumber": "EC 3.6.4.1"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Unpaywall",
+              "url": "https://scholarbank.nus.edu.sg/handle/10635/179048"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/gim.2017.218"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5876064"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5876064?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 318,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS917178",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2018-09-26",
+        "dateOfCreation": "2018-01-05",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2018-01-04",
+        "firstPublicationDate": "2018-01-04",
+        "firstIndexDate": "2018-01-05",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2018-07-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

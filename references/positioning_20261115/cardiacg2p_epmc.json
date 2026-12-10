@@ -1,0 +1,888 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1186/s13073-023-01246-8\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "37872640",
+        "source": "MED",
+        "pmid": "37872640",
+        "pmcid": "PMC10594882",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10594882"
+          ]
+        },
+        "doi": "10.1186/s13073-023-01246-8",
+        "title": "Beyond gene-disease validity: capturing structured data on inheritance, allelic requirement, disease-relevant variant classes, and disease mechanism for inherited cardiac conditions.",
+        "authorString": "Josephs KS, Roberts AM, Theotokis P, Walsh R, Ostrowski PJ, Edwards M, Fleming A, Thaxton C, Roberts JD, Care M, Zareba W, Adler A, Sturm AC, Tadros R, Novelli V, Owens E, Bronicki L, Jarinova O, Callewaert B, Peters S, Lumbers T, Jordan E, Asatryan B, Krishnan N, Hershberger RE, Chahal CAA, Landstrom AP, James C, McNally EM, Judge DP, van Tintelen P, Wilde A, Gollob M, Ingles J, Ware JS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Josephs KS",
+              "lastName": "Josephs",
+              "firstName": "Katherine S",
+              "initials": "KS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7688-615X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, Du Cane Road, London, W12 0NN, UK."
+                  },
+                  {
+                    "affiliation": "Royal Brompton and Harefield Hospitals, Guy's and St Thomas' NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roberts AM",
+              "lastName": "Roberts",
+              "firstName": "Angharad M",
+              "initials": "AM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, Du Cane Road, London, W12 0NN, UK."
+                  },
+                  {
+                    "affiliation": "Great Ormond Street Hospital, NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Theotokis P",
+              "lastName": "Theotokis",
+              "firstName": "Pantazis",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, Du Cane Road, London, W12 0NN, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Walsh R",
+              "lastName": "Walsh",
+              "firstName": "Roddy",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5092-8825"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Amsterdam University Medical Centre, University of Amsterdam, Heart Center, Department of Experimental Cardiology, Amsterdam Cardiovascular Sciences, Amsterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ostrowski PJ",
+              "lastName": "Ostrowski",
+              "firstName": "Philip J",
+              "initials": "PJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Great Ormond Street Hospital, NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Edwards M",
+              "lastName": "Edwards",
+              "firstName": "Matthew",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Genetics & Genomics Lab, Royal Brompton and Harefield Hospitals, Guy's and St Thomas' NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Fleming A",
+              "lastName": "Fleming",
+              "firstName": "Andrew",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Genetics & Genomics Lab, Royal Brompton and Harefield Hospitals, Guy's and St Thomas' NHS Foundation Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thaxton C",
+              "lastName": "Thaxton",
+              "firstName": "Courtney",
+              "initials": "C",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6733-369X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Roberts JD",
+              "lastName": "Roberts",
+              "firstName": "Jason D",
+              "initials": "JD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Population Health Research Institute, McMaster University, and Hamilton Health Sciences, Hamilton, Ontario, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Care M",
+              "lastName": "Care",
+              "firstName": "Melanie",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Genetics, University of Toronto, Toronto, Canada."
+                  },
+                  {
+                    "affiliation": "Division of Cardiology, Toronto General Hospital, Toronto, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zareba W",
+              "lastName": "Zareba",
+              "firstName": "Wojciech",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4146-420X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Clinical Cardiovascular Research Center, University of Rochester, Rochester, NY, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Adler A",
+              "lastName": "Adler",
+              "firstName": "Arnon",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Cardiology, Peter Munk Cardiac Centre, University Health Network and Department of Medicine, University of Toronto, Toronto, Ontario, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sturm AC",
+              "lastName": "Sturm",
+              "firstName": "Amy C",
+              "initials": "AC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6839-7786"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "23andMe, Genomic Health, Sunnyvale, CA, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tadros R",
+              "lastName": "Tadros",
+              "firstName": "Rafik",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Cardiovascular Genetics Center, Montreal Heart Institute, and Faculty of Medicine, Université de Montréal, Montreal, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Novelli V",
+              "lastName": "Novelli",
+              "firstName": "Valeria",
+              "initials": "V",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Unit of Immunology and Functional Genomics, Centro Cardiologico Monzino IRCCS, Milano, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Owens E",
+              "lastName": "Owens",
+              "firstName": "Emma",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bronicki L",
+              "lastName": "Bronicki",
+              "firstName": "Lucas",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology and Laboratory Medicine, University of Ottawa, Ottawa, Ontario, Canada."
+                  },
+                  {
+                    "affiliation": "Department of Genetics, CHEO, Ottawa, Ontario, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jarinova O",
+              "lastName": "Jarinova",
+              "firstName": "Olga",
+              "initials": "O",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pathology and Laboratory Medicine, University of Ottawa, Ottawa, Ontario, Canada."
+                  },
+                  {
+                    "affiliation": "Department of Genetics, CHEO, Ottawa, Ontario, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Callewaert B",
+              "lastName": "Callewaert",
+              "firstName": "Bert",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Medical Genetics, Ghent University Hospital, Ghent, Belgium."
+                  },
+                  {
+                    "affiliation": "Department of Biomolecular Medicine, Ghent University, Ghent, Belgium."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Peters S",
+              "lastName": "Peters",
+              "firstName": "Stacey",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology and Genomic Medicine, Royal Melbourne Hospital, Melbourne, Australia."
+                  },
+                  {
+                    "affiliation": "University of Melbourne, Melbourne, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lumbers T",
+              "lastName": "Lumbers",
+              "firstName": "Tom",
+              "initials": "T",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9077-4741"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Barts Health & University College London Hospitals NHS Trusts, London, UK."
+                  },
+                  {
+                    "affiliation": "Institute of Health Informatics, University College London, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jordan E",
+              "lastName": "Jordan",
+              "firstName": "Elizabeth",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Divisions of Human Genetics and Cardiovascular Medicine, The Ohio State University, Columbus, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Asatryan B",
+              "lastName": "Asatryan",
+              "firstName": "Babken",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland."
+                  },
+                  {
+                    "affiliation": "Division of Cardiology, Department of Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Krishnan N",
+              "lastName": "Krishnan",
+              "firstName": "Neesha",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Population Genomics, Garvan Institute of Medical Research, and UNSW Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hershberger RE",
+              "lastName": "Hershberger",
+              "firstName": "Ray E",
+              "initials": "RE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5683-6526"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Divisions of Human Genetics and Cardiovascular Medicine, The Ohio State University, Columbus, OH, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chahal CAA",
+              "lastName": "Chahal",
+              "firstName": "C Anwar A",
+              "initials": "CAA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7825-8827"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Inherited Cardiovascular Diseases, WellSpan Health, Lancaster, PA, USA."
+                  },
+                  {
+                    "affiliation": "Cardiac Electrophysiology and Inherited Cardiovascular Diseases, Cardiovascular Division, Hospital of the University of Pennsylvania, Philadelphia, PA, USA."
+                  },
+                  {
+                    "affiliation": "Department of Cardiovascular Medicine, Mayo Clinic, Rochester, MN, USA."
+                  },
+                  {
+                    "affiliation": "Barts Heart Centre, St Bartholomew's Hospital, Barts Health NHS Trust, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Landstrom AP",
+              "lastName": "Landstrom",
+              "firstName": "Andrew P",
+              "initials": "AP",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1878-9631"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Pediatrics and Cell Biology, Duke University School of Medicine, Durham, NC, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "James C",
+              "lastName": "James",
+              "firstName": "Cynthia",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Johns Hopkins Center for Inherited Heart Diseases, Department of Medicine, Johns Hopkins University, Baltimore, MD, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McNally EM",
+              "lastName": "McNally",
+              "firstName": "Elizabeth M",
+              "initials": "EM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Center for Genetic Medicine, Dept of Medicine (Cardiology), Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Judge DP",
+              "lastName": "Judge",
+              "firstName": "Daniel P",
+              "initials": "DP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Medical University of South Carolina, Charleston, SC, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "van Tintelen P",
+              "lastName": "van Tintelen",
+              "firstName": "Peter",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3854-6749"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Genetics, University Medical Center Utrecht, Utrecht, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wilde A",
+              "lastName": "Wilde",
+              "firstName": "Arthur",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cardiology, Amsterdam UMC location University of Amsterdam, Meibergdreef 9, Amsterdam, the Netherlands."
+                  },
+                  {
+                    "affiliation": "Amsterdam Cardiovascular Sciences, Heart Failure and Arrhythmias, Amsterdam UMC location University of Amsterdam, Amsterdam, the Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gollob M",
+              "lastName": "Gollob",
+              "firstName": "Michael",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Inherited Arrhythmia and Cardiomyopathy Program, Division of Cardiology, University of Toronto, Toronto, ON, Canada."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ingles J",
+              "lastName": "Ingles",
+              "firstName": "Jodie",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-4846-7676"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Population Genomics, Garvan Institute of Medical Research, and UNSW Sydney, Sydney, Australia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ware JS",
+              "lastName": "Ware",
+              "firstName": "James S",
+              "initials": "JS",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6110-5880"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart and Lung Institute, Imperial College London, Du Cane Road, London, W12 0NN, UK. j.ware@imperial.ac.uk."
+                  },
+                  {
+                    "affiliation": "Royal Brompton and Harefield Hospitals, Guy's and St Thomas' NHS Foundation Trust, London, UK. j.ware@imperial.ac.uk."
+                  },
+                  {
+                    "affiliation": "MRC London Institute of Medical Sciences, Imperial College London, London, UK. j.ware@imperial.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5092-8825"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5145-3729"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5683-6526"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6839-7786"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7688-615X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7825-8827"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1878-9631"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-4846-7676"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6110-5880"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6733-369X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9077-4741"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3854-6749"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4146-420X"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "15",
+          "journalIssueId": 3641201,
+          "dateOfPublication": "2023 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2023,
+          "journal": {
+            "medlineAbbreviation": "Genome Med",
+            "title": "Genome medicine",
+            "essn": "1756-994X",
+            "issn": "1756-994X",
+            "isoabbreviation": "Genome Med",
+            "nlmid": "101475844"
+          },
+          "printPublicationDate": "2023-10-01"
+        },
+        "pubYear": "2023",
+        "pageInfo": "86",
+        "abstractText": "<h4>Background</h4>As the availability of genomic testing grows, variant interpretation will increasingly be performed by genomic generalists, rather than domain-specific experts. Demand is rising for laboratories to accurately classify variants in inherited cardiac condition (ICC) genes, including secondary findings.<h4>Methods</h4>We analyse evidence for inheritance patterns, allelic requirement, disease mechanism and disease-relevant variant classes for 65 ClinGen-curated ICC gene-disease pairs. We present this information for the first time in a structured dataset, CardiacG2P, and assess application in genomic variant filtering.<h4>Results</h4>For 36/65 gene-disease pairs, loss of function is not an established disease mechanism, and protein truncating variants are not known to be pathogenic. Using the CardiacG2P dataset as an initial variant filter allows for efficient variant prioritisation whilst maintaining a high sensitivity for retaining pathogenic variants compared with two other variant filtering approaches.<h4>Conclusions</h4>Access to evidence-based structured data representing disease mechanism and allelic requirement aids variant filtering and analysis and is a pre-requisite for scalable genomic testing.",
+        "affiliation": "National Heart and Lung Institute, Imperial College London, Du Cane Road, London, W12 0NN, UK.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Hartstichting",
+              "grantId": "PREDICT2 (2018-30)",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHLBI NIH HHS",
+              "acronym": "HL",
+              "grantId": "R01 HL128075",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "RE/18/4/34215",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "222883/Z/21/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIHR Imperial Biomedical Research Centre",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "200990/A/16/Z",
+              "orderIn": 0
+            },
+            {
+              "agency": "Sir Jules Thorn Charitable Trust",
+              "grantId": "21JTA",
+              "orderIn": 0
+            },
+            {
+              "agency": "American Heart Association",
+              "grantId": "HL128075",
+              "orderIn": 0
+            },
+            {
+              "agency": "NHGRI NIH HHS",
+              "acronym": "HG",
+              "grantId": "U24 HG009650",
+              "orderIn": 0
+            },
+            {
+              "agency": "National Human Genome Research Institute",
+              "grantId": "U24HG009650",
+              "orderIn": 0
+            },
+            {
+              "agency": "Canada Research Chairs",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/S003754/1",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "agency": "British Heart Foundation",
+              "acronym": "BHF_",
+              "grantId": "FS/CRLF/21/23011",
+              "orderIn": 0
+            },
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MC_UP_1102/20",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "107469/Z/15/Z",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genomics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Inheritance Patterns"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Databases, Genetic"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Inheritance",
+            "Disease Mechanism",
+            "Variant Classification",
+            "Inherited Cardiac Conditions",
+            "Variant Interpretation",
+            "Gene Curation",
+            "Allelic Requirement",
+            "Genomic Variant Filtering"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13073-023-01246-8"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10594882"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10594882?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "MED",
+              "id": "37066275",
+              "reference": "medRxiv. 2023 Apr 03:2023.04.03.23287612. doi: 10.1101/2023.04.03.23287612.",
+              "type": "Update of",
+              "orderIn": 1
+            },
+            {
+              "source": "PPR",
+              "id": "PPR640507",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 32,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2023-10-27",
+        "dateOfCreation": "2023-10-23",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2023-10-23",
+        "firstPublicationDate": "2023-10-23",
+        "firstIndexDate": "2023-10-24",
+        "fullTextReceivedDate": "2023-10-28",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

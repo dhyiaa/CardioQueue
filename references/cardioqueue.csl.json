@@ -1,0 +1,5642 @@
+[
+  {
+    "type": "article-journal",
+    "title": "2023 ESC Guidelines for the management of cardiomyopathies",
+    "author": [
+      {
+        "family": "Arbelo",
+        "given": "Elena"
+      },
+      {
+        "family": "Protonotarios",
+        "given": "Alexandros"
+      },
+      {
+        "family": "Gimeno",
+        "given": "Juan R"
+      },
+      {
+        "family": "Arbustini",
+        "given": "Eloisa"
+      },
+      {
+        "family": "Barriales-Villa",
+        "given": "Roberto"
+      },
+      {
+        "family": "Basso",
+        "given": "Cristina"
+      },
+      {
+        "family": "Bezzina",
+        "given": "Connie R"
+      },
+      {
+        "family": "Biagini",
+        "given": "Elena"
+      },
+      {
+        "family": "Blom",
+        "given": "Nico A"
+      },
+      {
+        "family": "de Boer",
+        "given": "Rudolf A"
+      },
+      {
+        "family": "De Winter",
+        "given": "Tim"
+      },
+      {
+        "family": "Elliott",
+        "given": "Perry M"
+      },
+      {
+        "family": "Flather",
+        "given": "Marcus"
+      },
+      {
+        "family": "Garcia-Pavia",
+        "given": "Pablo"
+      },
+      {
+        "family": "Haugaa",
+        "given": "Kristina H"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "Jurcut",
+        "given": "Ruxandra Oana"
+      },
+      {
+        "family": "Klaassen",
+        "given": "Sabine"
+      },
+      {
+        "family": "Limongelli",
+        "given": "Giuseppe"
+      },
+      {
+        "family": "Loeys",
+        "given": "Bart"
+      },
+      {
+        "family": "Mogensen",
+        "given": "Jens"
+      },
+      {
+        "family": "Olivotto",
+        "given": "Iacopo"
+      },
+      {
+        "family": "Pantazis",
+        "given": "Antonis"
+      },
+      {
+        "family": "Sharma",
+        "given": "Sanjay"
+      },
+      {
+        "family": "Van Tintelen",
+        "given": "J Peter"
+      },
+      {
+        "family": "Ware",
+        "given": "James S"
+      },
+      {
+        "family": "Kaski",
+        "given": "Juan Pablo"
+      },
+      {
+        "literal": "ESC Scientific Document Group"
+      },
+      {
+        "family": "Charron",
+        "given": "Philippe"
+      },
+      {
+        "family": "Imazio",
+        "given": "Massimo"
+      },
+      {
+        "family": "Abdelhamid",
+        "given": "Magdy"
+      },
+      {
+        "family": "Aboyans",
+        "given": "Victor"
+      },
+      {
+        "family": "Arad",
+        "given": "Michael"
+      },
+      {
+        "family": "Asselbergs",
+        "given": "Folkert W"
+      },
+      {
+        "family": "Asteggiano",
+        "given": "Riccardo"
+      },
+      {
+        "family": "Bilinska",
+        "given": "Zofia"
+      },
+      {
+        "family": "Bonnet",
+        "given": "Damien"
+      },
+      {
+        "family": "Bundgaard",
+        "given": "Henning"
+      },
+      {
+        "family": "Cardim",
+        "given": "Nuno Miguel"
+      },
+      {
+        "family": "Čelutkienė",
+        "given": "Jelena"
+      },
+      {
+        "family": "Cikes",
+        "given": "Maja"
+      },
+      {
+        "family": "De Ferrari",
+        "given": "Gaetano Maria"
+      },
+      {
+        "family": "Dusi",
+        "given": "Veronica"
+      },
+      {
+        "family": "Falk",
+        "given": "Volkmar"
+      },
+      {
+        "family": "Fauchier",
+        "given": "Laurent"
+      },
+      {
+        "family": "Gandjbakhch",
+        "given": "Estelle"
+      },
+      {
+        "family": "Heliö",
+        "given": "Tiina"
+      },
+      {
+        "family": "Koskinas",
+        "given": "Konstantinos"
+      },
+      {
+        "family": "Kotecha",
+        "given": "Dipak"
+      },
+      {
+        "family": "Landmesser",
+        "given": "Ulf"
+      },
+      {
+        "family": "Lazaros",
+        "given": "George"
+      },
+      {
+        "family": "Lewis",
+        "given": "Basil S"
+      },
+      {
+        "family": "Linhart",
+        "given": "Ales"
+      },
+      {
+        "family": "Løchen",
+        "given": "Maja-Lisa"
+      },
+      {
+        "family": "Meder",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Mindham",
+        "given": "Richard"
+      },
+      {
+        "family": "Moon",
+        "given": "James"
+      },
+      {
+        "family": "Nielsen",
+        "given": "Jens Cosedis"
+      },
+      {
+        "family": "Petersen",
+        "given": "Steffen"
+      },
+      {
+        "family": "Prescott",
+        "given": "Eva"
+      },
+      {
+        "family": "Sheppard",
+        "given": "Mary N"
+      },
+      {
+        "family": "Sinagra",
+        "given": "Gianfranco"
+      },
+      {
+        "family": "Sitges",
+        "given": "Marta"
+      },
+      {
+        "family": "Tfelt-Hansen",
+        "given": "Jacob"
+      },
+      {
+        "family": "Touyz",
+        "given": "Rhian"
+      },
+      {
+        "family": "Veltrop",
+        "given": "Rogier"
+      },
+      {
+        "family": "Veselka",
+        "given": "Josef"
+      },
+      {
+        "family": "Wahbi",
+        "given": "Karim"
+      },
+      {
+        "family": "Wilde",
+        "given": "Arthur"
+      },
+      {
+        "family": "Zeppenfeld",
+        "given": "Katja"
+      },
+      {
+        "family": "Kichou",
+        "given": "Brahim"
+      },
+      {
+        "family": "Sisakian",
+        "given": "Hamayak"
+      },
+      {
+        "family": "Scherr",
+        "given": "Daniel"
+      },
+      {
+        "family": "Gerber",
+        "given": "Bernhard"
+      },
+      {
+        "family": "Džubur",
+        "given": "Alen"
+      },
+      {
+        "family": "Gospodinova",
+        "given": "Mariana"
+      },
+      {
+        "family": "Planinc",
+        "given": "Ivo"
+      },
+      {
+        "family": "Moustra",
+        "given": "Hera Heracleous"
+      },
+      {
+        "family": "Zemánek",
+        "given": "David"
+      },
+      {
+        "family": "Jensen",
+        "given": "Morten Steen Kvistholm"
+      },
+      {
+        "family": "Samir",
+        "given": "Ahmad"
+      },
+      {
+        "family": "Palm",
+        "given": "Kairit"
+      },
+      {
+        "family": "Heliö",
+        "given": "Tiina"
+      },
+      {
+        "family": "Wahbi",
+        "given": "Karim"
+      },
+      {
+        "family": "Schulze-Bahr",
+        "given": "Eric"
+      },
+      {
+        "family": "Haralambos",
+        "given": "Vlachopoulos"
+      },
+      {
+        "family": "Sepp",
+        "given": "Róbert"
+      },
+      {
+        "family": "Aðalsteinsdóttir",
+        "given": "Berglind"
+      },
+      {
+        "family": "Ward",
+        "given": "Deirdre"
+      },
+      {
+        "family": "Blich",
+        "given": "Miry"
+      },
+      {
+        "family": "Sinagra",
+        "given": "Gianfranco"
+      },
+      {
+        "family": "Poniku",
+        "given": "Afrim"
+      },
+      {
+        "family": "Lunegova",
+        "given": "Olga"
+      },
+      {
+        "family": "Rudzitis",
+        "given": "Ainars"
+      },
+      {
+        "family": "Kassab",
+        "given": "Roland"
+      },
+      {
+        "family": "Barysienė",
+        "given": "Jūratė"
+      },
+      {
+        "family": "Huijnen",
+        "given": "Steve"
+      },
+      {
+        "family": "Felice",
+        "given": "Tiziana"
+      },
+      {
+        "family": "Vataman",
+        "given": "Eleonora"
+      },
+      {
+        "family": "Pavlovic",
+        "given": "Nikola"
+      },
+      {
+        "family": "Doghmi",
+        "given": "Nawal"
+      },
+      {
+        "family": "Asselbergs",
+        "given": "Folkert W"
+      },
+      {
+        "family": "Kostovska",
+        "given": "Elizabeta Srbinovska"
+      },
+      {
+        "family": "Almaas",
+        "given": "Vibeke Marie"
+      },
+      {
+        "family": "Biernacka",
+        "given": "Elżbieta Katarzyna"
+      },
+      {
+        "family": "Brito",
+        "given": "Dulce"
+      },
+      {
+        "family": "Rosca",
+        "given": "Monica"
+      },
+      {
+        "family": "Zavatta",
+        "given": "Marco"
+      },
+      {
+        "family": "Ristic",
+        "given": "Arsen"
+      },
+      {
+        "family": "Goncalvesová",
+        "given": "Eva"
+      },
+      {
+        "family": "Šinkovec",
+        "given": "Matjaž"
+      },
+      {
+        "family": "Cañadas-Godoy",
+        "given": "Victoria"
+      },
+      {
+        "family": "Platonov",
+        "given": "Pyotr G"
+      },
+      {
+        "family": "Saguner",
+        "given": "Ardan M"
+      },
+      {
+        "family": "Saadi",
+        "given": "Ahmad Rasheed Al"
+      },
+      {
+        "family": "Kammoun",
+        "given": "Ikram"
+      },
+      {
+        "family": "Celik",
+        "given": "Ahmet"
+      },
+      {
+        "family": "Nesukay",
+        "given": "Elena"
+      },
+      {
+        "family": "Abdullaev",
+        "given": "Timur"
+      },
+      {
+        "family": "Prescott",
+        "given": "Eva"
+      },
+      {
+        "family": "James",
+        "given": "Stefan"
+      },
+      {
+        "family": "Arbelo",
+        "given": "Elena"
+      },
+      {
+        "family": "Baigent",
+        "given": "Colin"
+      },
+      {
+        "family": "Borger",
+        "given": "Michael A"
+      },
+      {
+        "family": "Buccheri",
+        "given": "Sergio"
+      },
+      {
+        "family": "Ibanez",
+        "given": "Borja"
+      },
+      {
+        "family": "Køber",
+        "given": "Lars"
+      },
+      {
+        "family": "Koskinas",
+        "given": "Konstantinos C"
+      },
+      {
+        "family": "McEvoy",
+        "given": "John William"
+      },
+      {
+        "family": "Mihaylova",
+        "given": "Borislava"
+      },
+      {
+        "family": "Mindham",
+        "given": "Richard"
+      },
+      {
+        "family": "Neubeck",
+        "given": "Lis"
+      },
+      {
+        "family": "Nielsen",
+        "given": "Jens Cosedis"
+      },
+      {
+        "family": "Pasquet",
+        "given": "Agnes"
+      },
+      {
+        "family": "Rakisheva",
+        "given": "Amina"
+      },
+      {
+        "family": "Rocca",
+        "given": "Bianca"
+      },
+      {
+        "family": "Rossello",
+        "given": "Xavier"
+      },
+      {
+        "family": "Vaartjes",
+        "given": "Ilonca"
+      },
+      {
+        "family": "Vrints",
+        "given": "Christiaan"
+      },
+      {
+        "family": "Witkowski",
+        "given": "Adam"
+      },
+      {
+        "family": "Zeppenfeld",
+        "given": "Katja"
+      }
+    ],
+    "container-title": "European Heart Journal",
+    "container-title-short": "Eur Heart J",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "3503-3626",
+    "DOI": "10.1093/eurheartj/ehad194",
+    "URL": "https://doi.org/10.1093/eurheartj/ehad194",
+    "issue": "37",
+    "id": "arbelo2023"
+  },
+  {
+    "type": "article-journal",
+    "title": "European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the state of genetic testing for cardiac diseases",
+    "author": [
+      {
+        "family": "Wilde",
+        "given": "Arthur A M"
+      },
+      {
+        "family": "Semsarian",
+        "given": "Christopher"
+      },
+      {
+        "family": "Márquez",
+        "given": "Manlio F"
+      },
+      {
+        "family": "Shamloo",
+        "given": "Alireza Sepehri"
+      },
+      {
+        "family": "Ackerman",
+        "given": "Michael J"
+      },
+      {
+        "family": "Ashley",
+        "given": "Euan A"
+      },
+      {
+        "family": "Sternick",
+        "given": "Eduardo Back"
+      },
+      {
+        "family": "Barajas-Martinez",
+        "given": "Héctor"
+      },
+      {
+        "family": "Behr",
+        "given": "Elijah R"
+      },
+      {
+        "family": "Bezzina",
+        "given": "Connie R"
+      },
+      {
+        "family": "Breckpot",
+        "given": "Jeroen"
+      },
+      {
+        "family": "Charron",
+        "given": "Philippe"
+      },
+      {
+        "family": "Chockalingam",
+        "given": "Priya"
+      },
+      {
+        "family": "Crotti",
+        "given": "Lia"
+      },
+      {
+        "family": "Gollob",
+        "given": "Michael H"
+      },
+      {
+        "family": "Lubitz",
+        "given": "Steven"
+      },
+      {
+        "family": "Makita",
+        "given": "Naomasa"
+      },
+      {
+        "family": "Ohno",
+        "given": "Seiko"
+      },
+      {
+        "family": "Ortiz-Genga",
+        "given": "Martín"
+      },
+      {
+        "family": "Sacilotto",
+        "given": "Luciana"
+      },
+      {
+        "family": "Schulze-Bahr",
+        "given": "Eric"
+      },
+      {
+        "family": "Shimizu",
+        "given": "Wataru"
+      },
+      {
+        "family": "Sotoodehnia",
+        "given": "Nona"
+      },
+      {
+        "family": "Tadros",
+        "given": "Rafik"
+      },
+      {
+        "family": "Ware",
+        "given": "James S"
+      },
+      {
+        "family": "Winlaw",
+        "given": "David S"
+      },
+      {
+        "family": "Kaufman",
+        "given": "Elizabeth S"
+      },
+      {
+        "literal": "Document Reviewers"
+      },
+      {
+        "family": "Aiba",
+        "given": "Takeshi"
+      },
+      {
+        "family": "Bollmann",
+        "given": "Andreas"
+      },
+      {
+        "family": "Choi",
+        "given": "Jong Il"
+      },
+      {
+        "family": "Dalal",
+        "given": "Aarti"
+      },
+      {
+        "family": "Darrieux",
+        "given": "Francisco"
+      },
+      {
+        "family": "Giudicessi",
+        "given": "John"
+      },
+      {
+        "family": "Guerchicoff",
+        "given": "Mariana"
+      },
+      {
+        "family": "Hong",
+        "given": "Kui"
+      },
+      {
+        "family": "Krahn",
+        "given": "Andrew D"
+      },
+      {
+        "family": "MacIntyre",
+        "given": "Ciorsti"
+      },
+      {
+        "family": "Mackall",
+        "given": "Judith A"
+      },
+      {
+        "family": "Mont",
+        "given": "Lluís"
+      },
+      {
+        "family": "Napolitano",
+        "given": "Carlo"
+      },
+      {
+        "family": "Ochoa",
+        "given": "Juan Pablo"
+      },
+      {
+        "family": "Peichl",
+        "given": "Petr"
+      },
+      {
+        "family": "Pereira",
+        "given": "Alexandre C"
+      },
+      {
+        "family": "Schwartz",
+        "given": "Peter J"
+      },
+      {
+        "family": "Skinner",
+        "given": "Jon"
+      },
+      {
+        "family": "Stellbrink",
+        "given": "Christoph"
+      },
+      {
+        "family": "Tfelt-Hansen",
+        "given": "Jacob"
+      },
+      {
+        "family": "Deneke",
+        "given": "Thomas"
+      },
+      {
+        "literal": "Developed in partnership with and endorsed by the European Heart Rhythm Association (EHRA), a branch of the European Society of Cardiology (ESC), the Heart Rhythm Society (HRS), the Asia Pacific Heart Rhythm Society (APHRS), and the Latin American Heart Rhythm Society (LAHRS)."
+      }
+    ],
+    "container-title": "Europace",
+    "container-title-short": "Europace",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "1307-1367",
+    "DOI": "10.1093/europace/euac030",
+    "URL": "https://doi.org/10.1093/europace/euac030",
+    "issue": "8",
+    "id": "wilde2022"
+  },
+  {
+    "type": "article-journal",
+    "title": "Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics",
+    "author": [
+      {
+        "family": "Arbustini",
+        "given": "Eloisa"
+      },
+      {
+        "family": "Behr",
+        "given": "Elijah R"
+      },
+      {
+        "family": "Carrier",
+        "given": "Lucie"
+      },
+      {
+        "family": "van Duijn",
+        "given": "Cornelia"
+      },
+      {
+        "family": "Evans",
+        "given": "Paul"
+      },
+      {
+        "family": "Favalli",
+        "given": "Valentina"
+      },
+      {
+        "family": "van der Harst",
+        "given": "Pim"
+      },
+      {
+        "family": "Haugaa",
+        "given": "Kristina Hermann"
+      },
+      {
+        "family": "Jondeau",
+        "given": "Guillaume"
+      },
+      {
+        "family": "Kääb",
+        "given": "Stefan"
+      },
+      {
+        "family": "Kaski",
+        "given": "Juan Pablo"
+      },
+      {
+        "family": "Kavousi",
+        "given": "Maryam"
+      },
+      {
+        "family": "Loeys",
+        "given": "Bart"
+      },
+      {
+        "family": "Pantazis",
+        "given": "Antonis"
+      },
+      {
+        "family": "Pinto",
+        "given": "Yigal"
+      },
+      {
+        "family": "Schunkert",
+        "given": "Heribert"
+      },
+      {
+        "family": "Di Toro",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Thum",
+        "given": "Thomas"
+      },
+      {
+        "family": "Urtis",
+        "given": "Mario"
+      },
+      {
+        "family": "Waltenberger",
+        "given": "Johannes"
+      },
+      {
+        "family": "Elliott",
+        "given": "Perry"
+      }
+    ],
+    "container-title": "European Heart Journal",
+    "container-title-short": "Eur Heart J",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "1901-1916",
+    "DOI": "10.1093/eurheartj/ehab895",
+    "URL": "https://doi.org/10.1093/eurheartj/ehab895",
+    "issue": "20",
+    "id": "arbustini2022"
+  },
+  {
+    "type": "article-journal",
+    "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+    "author": [
+      {
+        "family": "Richards",
+        "given": "Sue"
+      },
+      {
+        "family": "Aziz",
+        "given": "Nazneen"
+      },
+      {
+        "family": "Bale",
+        "given": "Sherri"
+      },
+      {
+        "family": "Bick",
+        "given": "David"
+      },
+      {
+        "family": "Das",
+        "given": "Soma"
+      },
+      {
+        "family": "Gastier-Foster",
+        "given": "Julie"
+      },
+      {
+        "family": "Grody",
+        "given": "Wayne W."
+      },
+      {
+        "family": "Hegde",
+        "given": "Madhuri"
+      },
+      {
+        "family": "Lyon",
+        "given": "Elaine"
+      },
+      {
+        "family": "Spector",
+        "given": "Elaine"
+      },
+      {
+        "family": "Voelkerding",
+        "given": "Karl"
+      },
+      {
+        "family": "Rehm",
+        "given": "Heidi L."
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "405-424",
+    "DOI": "10.1038/gim.2015.30",
+    "URL": "https://doi.org/10.1038/gim.2015.30",
+    "issue": "5",
+    "id": "richards2015"
+  },
+  {
+    "type": "article-journal",
+    "title": "Calibration of computational tools for missense variant pathogenicity classification and ClinGen recommendations for PP3/BP4 criteria",
+    "author": [
+      {
+        "family": "Pejaver",
+        "given": "Vikas"
+      },
+      {
+        "family": "Byrne",
+        "given": "Alicia B."
+      },
+      {
+        "family": "Feng",
+        "given": "Bing-Jian"
+      },
+      {
+        "family": "Pagel",
+        "given": "Kymberleigh A."
+      },
+      {
+        "family": "Mooney",
+        "given": "Sean D."
+      },
+      {
+        "family": "Karchin",
+        "given": "Rachel"
+      },
+      {
+        "family": "O’Donnell-Luria",
+        "given": "Anne"
+      },
+      {
+        "family": "Harrison",
+        "given": "Steven M."
+      },
+      {
+        "family": "Tavtigian",
+        "given": "Sean V."
+      },
+      {
+        "family": "Greenblatt",
+        "given": "Marc S."
+      },
+      {
+        "family": "Biesecker",
+        "given": "Leslie G."
+      },
+      {
+        "family": "Radivojac",
+        "given": "Predrag"
+      },
+      {
+        "family": "Brenner",
+        "given": "Steven E."
+      },
+      {
+        "family": "Biesecker",
+        "given": "Leslie G."
+      },
+      {
+        "family": "Harrison",
+        "given": "Steven M."
+      },
+      {
+        "family": "Tayoun",
+        "given": "Ahmad A."
+      },
+      {
+        "family": "Berg",
+        "given": "Jonathan S."
+      },
+      {
+        "family": "Brenner",
+        "given": "Steven E."
+      },
+      {
+        "family": "Cutting",
+        "given": "Garry R."
+      },
+      {
+        "family": "Ellard",
+        "given": "Sian"
+      },
+      {
+        "family": "Greenblatt",
+        "given": "Marc S."
+      },
+      {
+        "family": "Kang",
+        "given": "Peter"
+      },
+      {
+        "family": "Karbassi",
+        "given": "Izabela"
+      },
+      {
+        "family": "Karchin",
+        "given": "Rachel"
+      },
+      {
+        "family": "Mester",
+        "given": "Jessica"
+      },
+      {
+        "family": "O’Donnell-Luria",
+        "given": "Anne"
+      },
+      {
+        "family": "Pesaran",
+        "given": "Tina"
+      },
+      {
+        "family": "Plon",
+        "given": "Sharon E."
+      },
+      {
+        "family": "Rehm",
+        "given": "Heidi L."
+      },
+      {
+        "family": "Strande",
+        "given": "Natasha T."
+      },
+      {
+        "family": "Tavtigian",
+        "given": "Sean V."
+      },
+      {
+        "family": "Topper",
+        "given": "Scott"
+      }
+    ],
+    "container-title": "The American Journal of Human Genetics",
+    "container-title-short": "Am J Hum Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "2163-2177",
+    "DOI": "10.1016/j.ajhg.2022.10.013",
+    "URL": "https://doi.org/10.1016/j.ajhg.2022.10.013",
+    "issue": "12",
+    "id": "pejaver2022"
+  },
+  {
+    "type": "article-journal",
+    "title": "The importance of variant reinterpretation in inherited cardiovascular diseases: Establishing the optimal timeframe",
+    "author": [
+      {
+        "family": "Fernandez-Falgueras",
+        "given": "Anna"
+      },
+      {
+        "family": "Coll",
+        "given": "Monica"
+      },
+      {
+        "family": "Iglesias",
+        "given": "Anna"
+      },
+      {
+        "family": "Tiron",
+        "given": "Coloma"
+      },
+      {
+        "family": "Campuzano",
+        "given": "Oscar"
+      },
+      {
+        "family": "Brugada",
+        "given": "Ramon"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "container-title-short": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "e0297914",
+    "DOI": "10.1371/journal.pone.0297914",
+    "URL": "https://doi.org/10.1371/journal.pone.0297914",
+    "issue": "5",
+    "id": "fernandezfalgueras2024"
+  },
+  {
+    "type": "article-journal",
+    "title": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case",
+    "author": [
+      {
+        "family": "Grosen",
+        "given": "Anne"
+      },
+      {
+        "family": "Lautrup",
+        "given": "Charlotte K."
+      },
+      {
+        "family": "Bahsen",
+        "given": "Emil"
+      },
+      {
+        "family": "Jensen",
+        "given": "Henrik K."
+      },
+      {
+        "family": "Lildballe",
+        "given": "Dorte L."
+      }
+    ],
+    "container-title": "European Journal of Medical Genetics",
+    "container-title-short": "Eur J Med Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "72",
+    "page": "104981",
+    "DOI": "10.1016/j.ejmg.2024.104981",
+    "URL": "https://doi.org/10.1016/j.ejmg.2024.104981",
+    "id": "grosen2024"
+  },
+  {
+    "type": "article-journal",
+    "title": "Arrhythmia Variant Associations and Reclassifications in the eMERGE-III Sequencing Study",
+    "author": [
+      {
+        "family": "Glazer",
+        "given": "Andrew M."
+      },
+      {
+        "family": "Davogustto",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Shaffer",
+        "given": "Christian M."
+      },
+      {
+        "family": "Vanoye",
+        "given": "Carlos G."
+      },
+      {
+        "family": "Desai",
+        "given": "Reshma R."
+      },
+      {
+        "family": "Farber-Eger",
+        "given": "Eric H."
+      },
+      {
+        "family": "Dikilitas",
+        "given": "Ozan"
+      },
+      {
+        "family": "Shang",
+        "given": "Ning"
+      },
+      {
+        "family": "Pacheco",
+        "given": "Jennifer A."
+      },
+      {
+        "family": "Yang",
+        "given": "Tao"
+      },
+      {
+        "family": "Muhammad",
+        "given": "Ayesha"
+      },
+      {
+        "family": "Mosley",
+        "given": "Jonathan D."
+      },
+      {
+        "family": "Van Driest",
+        "given": "Sara L."
+      },
+      {
+        "family": "Wells",
+        "given": "Quinn S."
+      },
+      {
+        "family": "Shaffer",
+        "given": "Lauren Lee"
+      },
+      {
+        "family": "Kalash",
+        "given": "Olivia R."
+      },
+      {
+        "family": "Wada",
+        "given": "Yuko"
+      },
+      {
+        "family": "Bland",
+        "given": "Harris T."
+      },
+      {
+        "family": "Yoneda",
+        "given": "Zachary T."
+      },
+      {
+        "family": "Mitchell",
+        "given": "Devyn W."
+      },
+      {
+        "family": "Kroncke",
+        "given": "Brett M."
+      },
+      {
+        "family": "Kullo",
+        "given": "Iftikhar J."
+      },
+      {
+        "family": "Jarvik",
+        "given": "Gail P."
+      },
+      {
+        "family": "Gordon",
+        "given": "Adam S."
+      },
+      {
+        "family": "Larson",
+        "given": "Eric B."
+      },
+      {
+        "family": "Manolio",
+        "given": "Teri A."
+      },
+      {
+        "family": "Mirshahi",
+        "given": "Tooraj"
+      },
+      {
+        "family": "Luo",
+        "given": "Jonathan Z."
+      },
+      {
+        "family": "Schaid",
+        "given": "Daniel"
+      },
+      {
+        "family": "Namjou",
+        "given": "Bahram"
+      },
+      {
+        "family": "Alsaied",
+        "given": "Tarek"
+      },
+      {
+        "family": "Singh",
+        "given": "Rajbir"
+      },
+      {
+        "family": "Singhal",
+        "given": "Ashutosh"
+      },
+      {
+        "family": "Liu",
+        "given": "Cong"
+      },
+      {
+        "family": "Weng",
+        "given": "Chunhua"
+      },
+      {
+        "family": "Hripcsak",
+        "given": "George"
+      },
+      {
+        "family": "Ralston",
+        "given": "James D."
+      },
+      {
+        "family": "McNally",
+        "given": "Elizabeth M."
+      },
+      {
+        "family": "Chung",
+        "given": "Wendy K."
+      },
+      {
+        "family": "Carrell",
+        "given": "David S."
+      },
+      {
+        "family": "Leppig",
+        "given": "Kathleen A."
+      },
+      {
+        "family": "Hakonarson",
+        "given": "Hakon"
+      },
+      {
+        "family": "Sleiman",
+        "given": "Patrick"
+      },
+      {
+        "family": "Sohn",
+        "given": "Sunghwan"
+      },
+      {
+        "family": "Glessner",
+        "given": "Joseph"
+      },
+      {
+        "literal": "the eMERGE Network"
+      },
+      {
+        "family": "Denny",
+        "given": "Joshua"
+      },
+      {
+        "family": "Wei",
+        "given": "Wei-Qi"
+      },
+      {
+        "family": "George",
+        "given": "Alfred L.",
+        "suffix": "Jr"
+      },
+      {
+        "family": "Shoemaker",
+        "given": "M. Benjamin"
+      },
+      {
+        "family": "Roden",
+        "given": "Dan M."
+      }
+    ],
+    "container-title": "Circulation",
+    "container-title-short": "Circulation",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "145",
+    "page": "877-891",
+    "DOI": "10.1161/CIRCULATIONAHA.121.055562",
+    "URL": "https://doi.org/10.1161/CIRCULATIONAHA.121.055562",
+    "issue": "12",
+    "id": "glazer2022"
+  },
+  {
+    "type": "article-journal",
+    "title": "Clinical Variant Reclassification in Hereditary Disease Genetic Testing",
+    "author": [
+      {
+        "family": "Kobayashi",
+        "given": "Yuya"
+      },
+      {
+        "family": "Chen",
+        "given": "Elaine"
+      },
+      {
+        "family": "Facio",
+        "given": "Flavia M."
+      },
+      {
+        "family": "Metz",
+        "given": "Hillery"
+      },
+      {
+        "family": "Poll",
+        "given": "Sarah R."
+      },
+      {
+        "family": "Swartzlander",
+        "given": "Dan"
+      },
+      {
+        "family": "Johnson",
+        "given": "Britt"
+      },
+      {
+        "family": "Aradhya",
+        "given": "Swaroop"
+      }
+    ],
+    "container-title": "JAMA Network Open",
+    "container-title-short": "JAMA Netw Open",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "e2444526",
+    "DOI": "10.1001/jamanetworkopen.2024.44526",
+    "URL": "https://doi.org/10.1001/jamanetworkopen.2024.44526",
+    "issue": "11",
+    "id": "kobayashi2024"
+  },
+  {
+    "type": "article-journal",
+    "title": "Cardiovascular Disease Pathogenicity Predictor (CVD-PP): A Tissue-Specific In Silico Tool for Discriminating Pathogenicity of Variants of Unknown Significance in Cardiovascular Disease Genes",
+    "author": [
+      {
+        "family": "Ramaker",
+        "given": "Megan E."
+      },
+      {
+        "family": "Abdulrahim",
+        "given": "Jawan W."
+      },
+      {
+        "family": "Corey",
+        "given": "Kristin M."
+      },
+      {
+        "family": "Ramaker",
+        "given": "Ryne C."
+      },
+      {
+        "family": "Kwee",
+        "given": "Lydia Coulter"
+      },
+      {
+        "family": "Kraus",
+        "given": "William E."
+      },
+      {
+        "family": "Shah",
+        "given": "Svati H."
+      }
+    ],
+    "container-title": "Circulation: Genomic and Precision Medicine",
+    "container-title-short": "Circ Genom Precis Med",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "e004464",
+    "DOI": "10.1161/CIRCGEN.123.004464",
+    "URL": "https://doi.org/10.1161/CIRCGEN.123.004464",
+    "issue": "6",
+    "id": "ramaker2024"
+  },
+  {
+    "type": "article-journal",
+    "title": "Disease-specific variant pathogenicity prediction significantly improves variant interpretation in inherited cardiac conditions",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Xiaolei"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Buchan",
+        "given": "Rachel"
+      },
+      {
+        "family": "Midwinter",
+        "given": "William"
+      },
+      {
+        "family": "Wilk",
+        "given": "Alicja"
+      },
+      {
+        "family": "Govind",
+        "given": "Risha"
+      },
+      {
+        "family": "Li",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Ahmad",
+        "given": "Mian"
+      },
+      {
+        "family": "Mazzarotto",
+        "given": "Francesco"
+      },
+      {
+        "family": "Roberts",
+        "given": "Angharad"
+      },
+      {
+        "family": "Theotokis",
+        "given": "Pantazis I."
+      },
+      {
+        "family": "Mazaika",
+        "given": "Erica"
+      },
+      {
+        "family": "Allouba",
+        "given": "Mona"
+      },
+      {
+        "family": "de Marvao",
+        "given": "Antonio"
+      },
+      {
+        "family": "Pua",
+        "given": "Chee Jian"
+      },
+      {
+        "family": "Day",
+        "given": "Sharlene M."
+      },
+      {
+        "family": "Ashley",
+        "given": "Euan"
+      },
+      {
+        "family": "Colan",
+        "given": "Steven D."
+      },
+      {
+        "family": "Michels",
+        "given": "Michelle"
+      },
+      {
+        "family": "Pereira",
+        "given": "Alexandre C."
+      },
+      {
+        "family": "Jacoby",
+        "given": "Daniel"
+      },
+      {
+        "family": "Ho",
+        "given": "Carolyn Y."
+      },
+      {
+        "family": "Olivotto",
+        "given": "Iacopo"
+      },
+      {
+        "family": "Gunnarsson",
+        "given": "Gunnar T."
+      },
+      {
+        "family": "Jefferies",
+        "given": "John L."
+      },
+      {
+        "family": "Semsarian",
+        "given": "Chris"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "O’Regan",
+        "given": "Declan P."
+      },
+      {
+        "family": "Aguib",
+        "given": "Yasmine"
+      },
+      {
+        "family": "Yacoub",
+        "given": "Magdi H."
+      },
+      {
+        "family": "Cook",
+        "given": "Stuart A."
+      },
+      {
+        "family": "Barton",
+        "given": "Paul J.R."
+      },
+      {
+        "family": "Bottolo",
+        "given": "Leonardo"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "69-79",
+    "DOI": "10.1038/s41436-020-00972-3",
+    "URL": "https://doi.org/10.1038/s41436-020-00972-3",
+    "issue": "1",
+    "id": "zhang2021"
+  },
+  {
+    "type": "article-journal",
+    "title": "CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants",
+    "author": [
+      {
+        "family": "Al-Mahrami",
+        "given": "Nabras"
+      },
+      {
+        "family": "Albalushi",
+        "given": "Aaisha"
+      },
+      {
+        "family": "Al Hattali",
+        "given": "Fahad"
+      },
+      {
+        "family": "Al Balushi",
+        "given": "Mashael"
+      },
+      {
+        "family": "Al Shamsi",
+        "given": "Bushra"
+      },
+      {
+        "family": "Al-Oraimi",
+        "given": "Musallam"
+      },
+      {
+        "family": "Al Lawati",
+        "given": "Tuqa"
+      },
+      {
+        "family": "Al-Rawahi",
+        "given": "Mohamed"
+      },
+      {
+        "family": "Alhashmi",
+        "given": "Nadia"
+      },
+      {
+        "family": "Al-Amri",
+        "given": "Ahmed"
+      }
+    ],
+    "container-title": "Bioinformatics Advances",
+    "container-title-short": "Bioinform Adv",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "vbag135",
+    "DOI": "10.1093/bioadv/vbag135",
+    "URL": "https://doi.org/10.1093/bioadv/vbag135",
+    "issue": "1",
+    "id": "almahrami2026"
+  },
+  {
+    "type": "article-journal",
+    "title": "Machine learning models for accurate prioritization of variants of uncertain significance",
+    "author": [
+      {
+        "family": "Mahecha",
+        "given": "Daniel"
+      },
+      {
+        "family": "Nuñez",
+        "given": "Haydemar"
+      },
+      {
+        "family": "Lattig",
+        "given": "Maria C."
+      },
+      {
+        "family": "Duitama",
+        "given": "Jorge"
+      }
+    ],
+    "container-title": "Human Mutation",
+    "container-title-short": "Hum Mutat",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "449-460",
+    "DOI": "10.1002/humu.24339",
+    "URL": "https://doi.org/10.1002/humu.24339",
+    "issue": "4",
+    "id": "mahecha2022"
+  },
+  {
+    "type": "article-journal",
+    "title": "From text to translation: using language models to prioritize variants for clinical review",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Weijiang"
+      },
+      {
+        "family": "Li",
+        "given": "Xiaomin"
+      },
+      {
+        "family": "Lavallee",
+        "given": "Ethan"
+      },
+      {
+        "family": "Saparov",
+        "given": "Alice"
+      },
+      {
+        "family": "Zitnik",
+        "given": "Marinka"
+      },
+      {
+        "family": "Cassa",
+        "given": "Christopher"
+      }
+    ],
+    "container-title": "Genome Medicine",
+    "container-title-short": "Genome Med",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "103",
+    "DOI": "10.1186/s13073-026-01661-7",
+    "URL": "https://doi.org/10.1186/s13073-026-01661-7",
+    "issue": "1",
+    "id": "li2026"
+  },
+  {
+    "type": "article-journal",
+    "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+    "author": [
+      {
+        "family": "Avsec",
+        "given": "Žiga"
+      },
+      {
+        "family": "Latysheva",
+        "given": "Natasha"
+      },
+      {
+        "family": "Cheng",
+        "given": "Jun"
+      },
+      {
+        "family": "Novati",
+        "given": "Guido"
+      },
+      {
+        "family": "Taylor",
+        "given": "Kyle R."
+      },
+      {
+        "family": "Ward",
+        "given": "Tom"
+      },
+      {
+        "family": "Bycroft",
+        "given": "Clare"
+      },
+      {
+        "family": "Nicolaisen",
+        "given": "Lauren"
+      },
+      {
+        "family": "Arvaniti",
+        "given": "Eirini"
+      },
+      {
+        "family": "Pan",
+        "given": "Joshua"
+      },
+      {
+        "family": "Thomas",
+        "given": "Raina"
+      },
+      {
+        "family": "Dutordoir",
+        "given": "Vincent"
+      },
+      {
+        "family": "Perino",
+        "given": "Matteo"
+      },
+      {
+        "family": "De",
+        "given": "Soham"
+      },
+      {
+        "family": "Karollus",
+        "given": "Alexander"
+      },
+      {
+        "family": "Gayoso",
+        "given": "Adam"
+      },
+      {
+        "family": "Sargeant",
+        "given": "Toby"
+      },
+      {
+        "family": "Mottram",
+        "given": "Anne"
+      },
+      {
+        "family": "Wong",
+        "given": "Lai Hong"
+      },
+      {
+        "family": "Drotár",
+        "given": "Pavol"
+      },
+      {
+        "family": "Kosiorek",
+        "given": "Adam"
+      },
+      {
+        "family": "Senior",
+        "given": "Andrew"
+      },
+      {
+        "family": "Tanburn",
+        "given": "Richard"
+      },
+      {
+        "family": "Applebaum",
+        "given": "Taylor"
+      },
+      {
+        "family": "Basu",
+        "given": "Souradeep"
+      },
+      {
+        "family": "Hassabis",
+        "given": "Demis"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      }
+    ],
+    "container-title": "Nature",
+    "container-title-short": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "649",
+    "page": "1206-1218",
+    "DOI": "10.1038/s41586-025-10014-0",
+    "URL": "https://doi.org/10.1038/s41586-025-10014-0",
+    "issue": "8099",
+    "id": "avsec2026"
+  },
+  {
+    "type": "article-journal",
+    "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+    "author": [
+      {
+        "family": "Landrum",
+        "given": "Melissa J"
+      },
+      {
+        "family": "Lee",
+        "given": "Jennifer M"
+      },
+      {
+        "family": "Benson",
+        "given": "Mark"
+      },
+      {
+        "family": "Brown",
+        "given": "Garth R"
+      },
+      {
+        "family": "Chao",
+        "given": "Chen"
+      },
+      {
+        "family": "Chitipiralla",
+        "given": "Shanmuga"
+      },
+      {
+        "family": "Gu",
+        "given": "Baoshan"
+      },
+      {
+        "family": "Hart",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Hoffman",
+        "given": "Douglas"
+      },
+      {
+        "family": "Jang",
+        "given": "Wonhee"
+      },
+      {
+        "family": "Karapetyan",
+        "given": "Karen"
+      },
+      {
+        "family": "Katz",
+        "given": "Kenneth"
+      },
+      {
+        "family": "Liu",
+        "given": "Chunlei"
+      },
+      {
+        "family": "Maddipatla",
+        "given": "Zenith"
+      },
+      {
+        "family": "Malheiro",
+        "given": "Adriana"
+      },
+      {
+        "family": "McDaniel",
+        "given": "Kurt"
+      },
+      {
+        "family": "Ovetsky",
+        "given": "Michael"
+      },
+      {
+        "family": "Riley",
+        "given": "George"
+      },
+      {
+        "family": "Zhou",
+        "given": "George"
+      },
+      {
+        "family": "Holmes",
+        "given": "J Bradley"
+      },
+      {
+        "family": "Kattman",
+        "given": "Brandi L"
+      },
+      {
+        "family": "Maglott",
+        "given": "Donna R"
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "container-title-short": "Nucleic Acids Res",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "D1062-D1067",
+    "DOI": "10.1093/nar/gkx1153",
+    "URL": "https://doi.org/10.1093/nar/gkx1153",
+    "issue": "D1",
+    "id": "landrum2018"
+  },
+  {
+    "type": "article-journal",
+    "title": "The Ensembl Variant Effect Predictor",
+    "author": [
+      {
+        "family": "McLaren",
+        "given": "William"
+      },
+      {
+        "family": "Gil",
+        "given": "Laurent"
+      },
+      {
+        "family": "Hunt",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Riat",
+        "given": "Harpreet Singh"
+      },
+      {
+        "family": "Ritchie",
+        "given": "Graham R. S."
+      },
+      {
+        "family": "Thormann",
+        "given": "Anja"
+      },
+      {
+        "family": "Flicek",
+        "given": "Paul"
+      },
+      {
+        "family": "Cunningham",
+        "given": "Fiona"
+      }
+    ],
+    "container-title": "Genome Biology",
+    "container-title-short": "Genome Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "122",
+    "DOI": "10.1186/s13059-016-0974-4",
+    "URL": "https://doi.org/10.1186/s13059-016-0974-4",
+    "issue": "1",
+    "id": "mclaren2016"
+  },
+  {
+    "type": "article-journal",
+    "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+    "author": [
+      {
+        "family": "Karczewski",
+        "given": "Konrad J."
+      },
+      {
+        "family": "Francioli",
+        "given": "Laurent C."
+      },
+      {
+        "family": "Tiao",
+        "given": "Grace"
+      },
+      {
+        "family": "Cummings",
+        "given": "Beryl B."
+      },
+      {
+        "family": "Alföldi",
+        "given": "Jessica"
+      },
+      {
+        "family": "Wang",
+        "given": "Qingbo"
+      },
+      {
+        "family": "Collins",
+        "given": "Ryan L."
+      },
+      {
+        "family": "Laricchia",
+        "given": "Kristen M."
+      },
+      {
+        "family": "Ganna",
+        "given": "Andrea"
+      },
+      {
+        "family": "Birnbaum",
+        "given": "Daniel P."
+      },
+      {
+        "family": "Gauthier",
+        "given": "Laura D."
+      },
+      {
+        "family": "Brand",
+        "given": "Harrison"
+      },
+      {
+        "family": "Solomonson",
+        "given": "Matthew"
+      },
+      {
+        "family": "Watts",
+        "given": "Nicholas A."
+      },
+      {
+        "family": "Rhodes",
+        "given": "Daniel"
+      },
+      {
+        "family": "Singer-Berk",
+        "given": "Moriel"
+      },
+      {
+        "family": "England",
+        "given": "Eleina M."
+      },
+      {
+        "family": "Seaby",
+        "given": "Eleanor G."
+      },
+      {
+        "family": "Kosmicki",
+        "given": "Jack A."
+      },
+      {
+        "family": "Walters",
+        "given": "Raymond K."
+      },
+      {
+        "family": "Tashman",
+        "given": "Katherine"
+      },
+      {
+        "family": "Farjoun",
+        "given": "Yossi"
+      },
+      {
+        "family": "Banks",
+        "given": "Eric"
+      },
+      {
+        "family": "Poterba",
+        "given": "Timothy"
+      },
+      {
+        "family": "Wang",
+        "given": "Arcturus"
+      },
+      {
+        "family": "Seed",
+        "given": "Cotton"
+      },
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Chong",
+        "given": "Jessica X."
+      },
+      {
+        "family": "Samocha",
+        "given": "Kaitlin E."
+      },
+      {
+        "family": "Pierce-Hoffman",
+        "given": "Emma"
+      },
+      {
+        "family": "Zappala",
+        "given": "Zachary"
+      },
+      {
+        "family": "O’Donnell-Luria",
+        "given": "Anne H."
+      },
+      {
+        "family": "Minikel",
+        "given": "Eric Vallabh"
+      },
+      {
+        "family": "Weisburd",
+        "given": "Ben"
+      },
+      {
+        "family": "Lek",
+        "given": "Monkol"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Vittal",
+        "given": "Christopher"
+      },
+      {
+        "family": "Armean",
+        "given": "Irina M."
+      },
+      {
+        "family": "Bergelson",
+        "given": "Louis"
+      },
+      {
+        "family": "Cibulskis",
+        "given": "Kristian"
+      },
+      {
+        "family": "Connolly",
+        "given": "Kristen M."
+      },
+      {
+        "family": "Covarrubias",
+        "given": "Miguel"
+      },
+      {
+        "family": "Donnelly",
+        "given": "Stacey"
+      },
+      {
+        "family": "Ferriera",
+        "given": "Steven"
+      },
+      {
+        "family": "Gabriel",
+        "given": "Stacey"
+      },
+      {
+        "family": "Gentry",
+        "given": "Jeff"
+      },
+      {
+        "family": "Gupta",
+        "given": "Namrata"
+      },
+      {
+        "family": "Jeandet",
+        "given": "Thibault"
+      },
+      {
+        "family": "Kaplan",
+        "given": "Diane"
+      },
+      {
+        "family": "Llanwarne",
+        "given": "Christopher"
+      },
+      {
+        "family": "Munshi",
+        "given": "Ruchi"
+      },
+      {
+        "family": "Novod",
+        "given": "Sam"
+      },
+      {
+        "family": "Petrillo",
+        "given": "Nikelle"
+      },
+      {
+        "family": "Roazen",
+        "given": "David"
+      },
+      {
+        "family": "Ruano-Rubio",
+        "given": "Valentin"
+      },
+      {
+        "family": "Saltzman",
+        "given": "Andrea"
+      },
+      {
+        "family": "Schleicher",
+        "given": "Molly"
+      },
+      {
+        "family": "Soto",
+        "given": "Jose"
+      },
+      {
+        "family": "Tibbetts",
+        "given": "Kathleen"
+      },
+      {
+        "family": "Tolonen",
+        "given": "Charlotte"
+      },
+      {
+        "family": "Wade",
+        "given": "Gordon"
+      },
+      {
+        "family": "Talkowski",
+        "given": "Michael E."
+      },
+      {
+        "literal": "Genome Aggregation Database Consortium"
+      },
+      {
+        "family": "Aguilar Salinas",
+        "given": "Carlos A."
+      },
+      {
+        "family": "Ahmad",
+        "given": "Tariq"
+      },
+      {
+        "family": "Albert",
+        "given": "Christine M."
+      },
+      {
+        "family": "Ardissino",
+        "given": "Diego"
+      },
+      {
+        "family": "Atzmon",
+        "given": "Gil"
+      },
+      {
+        "family": "Barnard",
+        "given": "John"
+      },
+      {
+        "family": "Beaugerie",
+        "given": "Laurent"
+      },
+      {
+        "family": "Benjamin",
+        "given": "Emelia J."
+      },
+      {
+        "family": "Boehnke",
+        "given": "Michael"
+      },
+      {
+        "family": "Bonnycastle",
+        "given": "Lori L."
+      },
+      {
+        "family": "Bottinger",
+        "given": "Erwin P."
+      },
+      {
+        "family": "Bowden",
+        "given": "Donald W."
+      },
+      {
+        "family": "Bown",
+        "given": "Matthew J."
+      },
+      {
+        "family": "Chambers",
+        "given": "John C."
+      },
+      {
+        "family": "Chan",
+        "given": "Juliana C."
+      },
+      {
+        "family": "Chasman",
+        "given": "Daniel"
+      },
+      {
+        "family": "Cho",
+        "given": "Judy"
+      },
+      {
+        "family": "Chung",
+        "given": "Mina K."
+      },
+      {
+        "family": "Cohen",
+        "given": "Bruce"
+      },
+      {
+        "family": "Correa",
+        "given": "Adolfo"
+      },
+      {
+        "family": "Dabelea",
+        "given": "Dana"
+      },
+      {
+        "family": "Daly",
+        "given": "Mark J."
+      },
+      {
+        "family": "Darbar",
+        "given": "Dawood"
+      },
+      {
+        "family": "Duggirala",
+        "given": "Ravindranath"
+      },
+      {
+        "family": "Dupuis",
+        "given": "Josée"
+      },
+      {
+        "family": "Ellinor",
+        "given": "Patrick T."
+      },
+      {
+        "family": "Elosua",
+        "given": "Roberto"
+      },
+      {
+        "family": "Erdmann",
+        "given": "Jeanette"
+      },
+      {
+        "family": "Esko",
+        "given": "Tõnu"
+      },
+      {
+        "family": "Färkkilä",
+        "given": "Martti"
+      },
+      {
+        "family": "Florez",
+        "given": "Jose"
+      },
+      {
+        "family": "Franke",
+        "given": "Andre"
+      },
+      {
+        "family": "Getz",
+        "given": "Gad"
+      },
+      {
+        "family": "Glaser",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Glatt",
+        "given": "Stephen J."
+      },
+      {
+        "family": "Goldstein",
+        "given": "David"
+      },
+      {
+        "family": "Gonzalez",
+        "given": "Clicerio"
+      },
+      {
+        "family": "Groop",
+        "given": "Leif"
+      },
+      {
+        "family": "Haiman",
+        "given": "Christopher"
+      },
+      {
+        "family": "Hanis",
+        "given": "Craig"
+      },
+      {
+        "family": "Harms",
+        "given": "Matthew"
+      },
+      {
+        "family": "Hiltunen",
+        "given": "Mikko"
+      },
+      {
+        "family": "Holi",
+        "given": "Matti M."
+      },
+      {
+        "family": "Hultman",
+        "given": "Christina M."
+      },
+      {
+        "family": "Kallela",
+        "given": "Mikko"
+      },
+      {
+        "family": "Kaprio",
+        "given": "Jaakko"
+      },
+      {
+        "family": "Kathiresan",
+        "given": "Sekar"
+      },
+      {
+        "family": "Kim",
+        "given": "Bong-Jo"
+      },
+      {
+        "family": "Kim",
+        "given": "Young Jin"
+      },
+      {
+        "family": "Kirov",
+        "given": "George"
+      },
+      {
+        "family": "Kooner",
+        "given": "Jaspal"
+      },
+      {
+        "family": "Koskinen",
+        "given": "Seppo"
+      },
+      {
+        "family": "Krumholz",
+        "given": "Harlan M."
+      },
+      {
+        "family": "Kugathasan",
+        "given": "Subra"
+      },
+      {
+        "family": "Kwak",
+        "given": "Soo Heon"
+      },
+      {
+        "family": "Laakso",
+        "given": "Markku"
+      },
+      {
+        "family": "Lehtimäki",
+        "given": "Terho"
+      },
+      {
+        "family": "Loos",
+        "given": "Ruth J. F."
+      },
+      {
+        "family": "Lubitz",
+        "given": "Steven A."
+      },
+      {
+        "family": "Ma",
+        "given": "Ronald C. W."
+      },
+      {
+        "family": "MacArthur",
+        "given": "Daniel G."
+      },
+      {
+        "family": "Marrugat",
+        "given": "Jaume"
+      },
+      {
+        "family": "Mattila",
+        "given": "Kari M."
+      },
+      {
+        "family": "McCarroll",
+        "given": "Steven"
+      },
+      {
+        "family": "McCarthy",
+        "given": "Mark I."
+      },
+      {
+        "family": "McGovern",
+        "given": "Dermot"
+      },
+      {
+        "family": "McPherson",
+        "given": "Ruth"
+      },
+      {
+        "family": "Meigs",
+        "given": "James B."
+      },
+      {
+        "family": "Melander",
+        "given": "Olle"
+      },
+      {
+        "family": "Metspalu",
+        "given": "Andres"
+      },
+      {
+        "family": "Neale",
+        "given": "Benjamin M."
+      },
+      {
+        "family": "Nilsson",
+        "given": "Peter M."
+      },
+      {
+        "family": "O’Donovan",
+        "given": "Michael C."
+      },
+      {
+        "family": "Ongur",
+        "given": "Dost"
+      },
+      {
+        "family": "Orozco",
+        "given": "Lorena"
+      },
+      {
+        "family": "Owen",
+        "given": "Michael J."
+      },
+      {
+        "family": "Palmer",
+        "given": "Colin N. A."
+      },
+      {
+        "family": "Palotie",
+        "given": "Aarno"
+      },
+      {
+        "family": "Park",
+        "given": "Kyong Soo"
+      },
+      {
+        "family": "Pato",
+        "given": "Carlos"
+      },
+      {
+        "family": "Pulver",
+        "given": "Ann E."
+      },
+      {
+        "family": "Rahman",
+        "given": "Nazneen"
+      },
+      {
+        "family": "Remes",
+        "given": "Anne M."
+      },
+      {
+        "family": "Rioux",
+        "given": "John D."
+      },
+      {
+        "family": "Ripatti",
+        "given": "Samuli"
+      },
+      {
+        "family": "Roden",
+        "given": "Dan M."
+      },
+      {
+        "family": "Saleheen",
+        "given": "Danish"
+      },
+      {
+        "family": "Salomaa",
+        "given": "Veikko"
+      },
+      {
+        "family": "Samani",
+        "given": "Nilesh J."
+      },
+      {
+        "family": "Scharf",
+        "given": "Jeremiah"
+      },
+      {
+        "family": "Schunkert",
+        "given": "Heribert"
+      },
+      {
+        "family": "Shoemaker",
+        "given": "Moore B."
+      },
+      {
+        "family": "Sklar",
+        "given": "Pamela"
+      },
+      {
+        "family": "Soininen",
+        "given": "Hilkka"
+      },
+      {
+        "family": "Sokol",
+        "given": "Harry"
+      },
+      {
+        "family": "Spector",
+        "given": "Tim"
+      },
+      {
+        "family": "Sullivan",
+        "given": "Patrick F."
+      },
+      {
+        "family": "Suvisaari",
+        "given": "Jaana"
+      },
+      {
+        "family": "Tai",
+        "given": "E. Shyong"
+      },
+      {
+        "family": "Teo",
+        "given": "Yik Ying"
+      },
+      {
+        "family": "Tiinamaija",
+        "given": "Tuomi"
+      },
+      {
+        "family": "Tsuang",
+        "given": "Ming"
+      },
+      {
+        "family": "Turner",
+        "given": "Dan"
+      },
+      {
+        "family": "Tusie-Luna",
+        "given": "Teresa"
+      },
+      {
+        "family": "Vartiainen",
+        "given": "Erkki"
+      },
+      {
+        "family": "Vawter",
+        "given": "Marquis P."
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Watkins",
+        "given": "Hugh"
+      },
+      {
+        "family": "Weersma",
+        "given": "Rinse K."
+      },
+      {
+        "family": "Wessman",
+        "given": "Maija"
+      },
+      {
+        "family": "Wilson",
+        "given": "James G."
+      },
+      {
+        "family": "Xavier",
+        "given": "Ramnik J."
+      },
+      {
+        "family": "Neale",
+        "given": "Benjamin M."
+      },
+      {
+        "family": "Daly",
+        "given": "Mark J."
+      },
+      {
+        "family": "MacArthur",
+        "given": "Daniel G."
+      }
+    ],
+    "container-title": "Nature",
+    "container-title-short": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "581",
+    "page": "434-443",
+    "DOI": "10.1038/s41586-020-2308-7",
+    "URL": "https://doi.org/10.1038/s41586-020-2308-7",
+    "issue": "7809",
+    "id": "karczewski2020"
+  },
+  {
+    "type": "article-journal",
+    "title": "dbNSFP v4: a comprehensive database of transcript-specific functional predictions and annotations for human nonsynonymous and splice-site SNVs",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Xiaoming"
+      },
+      {
+        "family": "Li",
+        "given": "Chang"
+      },
+      {
+        "family": "Mou",
+        "given": "Chengcheng"
+      },
+      {
+        "family": "Dong",
+        "given": "Yibo"
+      },
+      {
+        "family": "Tu",
+        "given": "Yicheng"
+      }
+    ],
+    "container-title": "Genome Medicine",
+    "container-title-short": "Genome Med",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "103",
+    "DOI": "10.1186/s13073-020-00803-9",
+    "URL": "https://doi.org/10.1186/s13073-020-00803-9",
+    "issue": "1",
+    "id": "liu2020"
+  },
+  {
+    "type": "article-journal",
+    "title": "UniProt: the Universal Protein Knowledgebase in 2025",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "container-title-short": "Nucleic Acids Res",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "D609-D617",
+    "DOI": "10.1093/nar/gkae1010",
+    "URL": "https://doi.org/10.1093/nar/gkae1010",
+    "issue": "D1",
+    "id": "uniprot2025"
+  },
+  {
+    "type": "article-journal",
+    "title": "ClinGen — The Clinical Genome Resource",
+    "author": [
+      {
+        "family": "Rehm",
+        "given": "Heidi L."
+      },
+      {
+        "family": "Berg",
+        "given": "Jonathan S."
+      },
+      {
+        "family": "Brooks",
+        "given": "Lisa D."
+      },
+      {
+        "family": "Bustamante",
+        "given": "Carlos D."
+      },
+      {
+        "family": "Evans",
+        "given": "James P."
+      },
+      {
+        "family": "Landrum",
+        "given": "Melissa J."
+      },
+      {
+        "family": "Ledbetter",
+        "given": "David H."
+      },
+      {
+        "family": "Maglott",
+        "given": "Donna R."
+      },
+      {
+        "family": "Martin",
+        "given": "Christa Lese"
+      },
+      {
+        "family": "Nussbaum",
+        "given": "Robert L."
+      },
+      {
+        "family": "Plon",
+        "given": "Sharon E."
+      },
+      {
+        "family": "Ramos",
+        "given": "Erin M."
+      },
+      {
+        "family": "Sherry",
+        "given": "Stephen T."
+      },
+      {
+        "family": "Watson",
+        "given": "Michael S."
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "container-title-short": "N Engl J Med",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "372",
+    "page": "2235-2242",
+    "DOI": "10.1056/NEJMsr1406261",
+    "URL": "https://doi.org/10.1056/NEJMsr1406261",
+    "issue": "23",
+    "id": "rehm2015"
+  },
+  {
+    "type": "paper-conference",
+    "title": "CatBoost: unbiased boosting with categorical features",
+    "author": [
+      {
+        "given": "Liudmila",
+        "family": "Prokhorenkova"
+      },
+      {
+        "given": "Gleb",
+        "family": "Gusev"
+      },
+      {
+        "given": "Aleksandr",
+        "family": "Vorobev"
+      },
+      {
+        "given": "Anna Veronika",
+        "family": "Dorogush"
+      },
+      {
+        "given": "Andrey",
+        "family": "Gulin"
+      }
+    ],
+    "container-title": "Advances in Neural Information Processing Systems 31",
+    "volume": "31",
+    "page": "6638-6648",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "Curran Associates, Inc.",
+    "editor": [
+      {
+        "given": "S.",
+        "family": "Bengio"
+      },
+      {
+        "given": "H.",
+        "family": "Wallach"
+      },
+      {
+        "given": "H.",
+        "family": "Larochelle"
+      },
+      {
+        "given": "K.",
+        "family": "Grauman"
+      },
+      {
+        "given": "N.",
+        "family": "Cesa-Bianchi"
+      },
+      {
+        "given": "R.",
+        "family": "Garnett"
+      }
+    ],
+    "URL": "https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html",
+    "id": "prokhorenkova2018"
+  },
+  {
+    "type": "article-journal",
+    "title": "Computational prediction of protein subdomain stability in MYBPC3 enables clinical risk stratification in hypertrophic cardiomyopathy and enhances variant interpretation",
+    "author": [
+      {
+        "family": "Thompson",
+        "given": "Andrea D."
+      },
+      {
+        "family": "Helms",
+        "given": "Adam S."
+      },
+      {
+        "family": "Kannan",
+        "given": "Anamika"
+      },
+      {
+        "family": "Yob",
+        "given": "Jaime"
+      },
+      {
+        "family": "Lakdawala",
+        "given": "Neal K."
+      },
+      {
+        "family": "Wittekind",
+        "given": "Samuel G."
+      },
+      {
+        "family": "Pereira",
+        "given": "Alexandre C."
+      },
+      {
+        "family": "Jacoby",
+        "given": "Daniel L."
+      },
+      {
+        "family": "Colan",
+        "given": "Steven D."
+      },
+      {
+        "family": "Ashley",
+        "given": "Euan A."
+      },
+      {
+        "family": "Saberi",
+        "given": "Sara"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "Semsarian",
+        "given": "Christopher"
+      },
+      {
+        "family": "Michels",
+        "given": "Michelle"
+      },
+      {
+        "family": "Mazzarotto",
+        "given": "Francesco"
+      },
+      {
+        "family": "Olivotto",
+        "given": "Iacopo"
+      },
+      {
+        "family": "Ho",
+        "given": "Carolyn Y."
+      },
+      {
+        "family": "Day",
+        "given": "Sharlene M."
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1281-1287",
+    "DOI": "10.1038/s41436-021-01134-9",
+    "URL": "https://doi.org/10.1038/s41436-021-01134-9",
+    "issue": "7",
+    "id": "thompson2021"
+  },
+  {
+    "type": "article-journal",
+    "title": "Predicting Splicing from Primary Sequence with Deep Learning",
+    "author": [
+      {
+        "family": "Jaganathan",
+        "given": "Kishore"
+      },
+      {
+        "family": "Kyriazopoulou Panagiotopoulou",
+        "given": "Sofia"
+      },
+      {
+        "family": "McRae",
+        "given": "Jeremy F."
+      },
+      {
+        "family": "Darbandi",
+        "given": "Siavash Fazel"
+      },
+      {
+        "family": "Knowles",
+        "given": "David"
+      },
+      {
+        "family": "Li",
+        "given": "Yang I."
+      },
+      {
+        "family": "Kosmicki",
+        "given": "Jack A."
+      },
+      {
+        "family": "Arbelaez",
+        "given": "Juan"
+      },
+      {
+        "family": "Cui",
+        "given": "Wenwu"
+      },
+      {
+        "family": "Schwartz",
+        "given": "Grace B."
+      },
+      {
+        "family": "Chow",
+        "given": "Eric D."
+      },
+      {
+        "family": "Kanterakis",
+        "given": "Efstathios"
+      },
+      {
+        "family": "Gao",
+        "given": "Hong"
+      },
+      {
+        "family": "Kia",
+        "given": "Amirali"
+      },
+      {
+        "family": "Batzoglou",
+        "given": "Serafim"
+      },
+      {
+        "family": "Sanders",
+        "given": "Stephan J."
+      },
+      {
+        "family": "Farh",
+        "given": "Kyle Kai-How"
+      }
+    ],
+    "container-title": "Cell",
+    "container-title-short": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "176",
+    "page": "535-548.e24",
+    "DOI": "10.1016/j.cell.2018.12.015",
+    "URL": "https://doi.org/10.1016/j.cell.2018.12.015",
+    "issue": "3",
+    "id": "jaganathan2019"
+  },
+  {
+    "type": "article-journal",
+    "title": "A general framework for estimating the relative pathogenicity of human genetic variants",
+    "author": [
+      {
+        "family": "Kircher",
+        "given": "Martin"
+      },
+      {
+        "family": "Witten",
+        "given": "Daniela M"
+      },
+      {
+        "family": "Jain",
+        "given": "Preti"
+      },
+      {
+        "family": "O'Roak",
+        "given": "Brian J"
+      },
+      {
+        "family": "Cooper",
+        "given": "Gregory M"
+      },
+      {
+        "family": "Shendure",
+        "given": "Jay"
+      }
+    ],
+    "container-title": "Nature Genetics",
+    "container-title-short": "Nat Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "310-315",
+    "DOI": "10.1038/ng.2892",
+    "URL": "https://doi.org/10.1038/ng.2892",
+    "issue": "3",
+    "id": "kircher2014"
+  },
+  {
+    "type": "article-journal",
+    "title": "REVEL: An Ensemble Method for Predicting the Pathogenicity of Rare Missense Variants",
+    "author": [
+      {
+        "family": "Ioannidis",
+        "given": "Nilah M."
+      },
+      {
+        "family": "Rothstein",
+        "given": "Joseph H."
+      },
+      {
+        "family": "Pejaver",
+        "given": "Vikas"
+      },
+      {
+        "family": "Middha",
+        "given": "Sumit"
+      },
+      {
+        "family": "McDonnell",
+        "given": "Shannon K."
+      },
+      {
+        "family": "Baheti",
+        "given": "Saurabh"
+      },
+      {
+        "family": "Musolf",
+        "given": "Anthony"
+      },
+      {
+        "family": "Li",
+        "given": "Qing"
+      },
+      {
+        "family": "Holzinger",
+        "given": "Emily"
+      },
+      {
+        "family": "Karyadi",
+        "given": "Danielle"
+      },
+      {
+        "family": "Cannon-Albright",
+        "given": "Lisa A."
+      },
+      {
+        "family": "Teerlink",
+        "given": "Craig C."
+      },
+      {
+        "family": "Stanford",
+        "given": "Janet L."
+      },
+      {
+        "family": "Isaacs",
+        "given": "William B."
+      },
+      {
+        "family": "Xu",
+        "given": "Jianfeng"
+      },
+      {
+        "family": "Cooney",
+        "given": "Kathleen A."
+      },
+      {
+        "family": "Lange",
+        "given": "Ethan M."
+      },
+      {
+        "family": "Schleutker",
+        "given": "Johanna"
+      },
+      {
+        "family": "Carpten",
+        "given": "John D."
+      },
+      {
+        "family": "Powell",
+        "given": "Isaac J."
+      },
+      {
+        "family": "Cussenot",
+        "given": "Olivier"
+      },
+      {
+        "family": "Cancel-Tassin",
+        "given": "Geraldine"
+      },
+      {
+        "family": "Giles",
+        "given": "Graham G."
+      },
+      {
+        "family": "MacInnis",
+        "given": "Robert J."
+      },
+      {
+        "family": "Maier",
+        "given": "Christiane"
+      },
+      {
+        "family": "Hsieh",
+        "given": "Chih-Lin"
+      },
+      {
+        "family": "Wiklund",
+        "given": "Fredrik"
+      },
+      {
+        "family": "Catalona",
+        "given": "William J."
+      },
+      {
+        "family": "Foulkes",
+        "given": "William D."
+      },
+      {
+        "family": "Mandal",
+        "given": "Diptasri"
+      },
+      {
+        "family": "Eeles",
+        "given": "Rosalind A."
+      },
+      {
+        "family": "Kote-Jarai",
+        "given": "Zsofia"
+      },
+      {
+        "family": "Bustamante",
+        "given": "Carlos D."
+      },
+      {
+        "family": "Schaid",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Hastie",
+        "given": "Trevor"
+      },
+      {
+        "family": "Ostrander",
+        "given": "Elaine A."
+      },
+      {
+        "family": "Bailey-Wilson",
+        "given": "Joan E."
+      },
+      {
+        "family": "Radivojac",
+        "given": "Predrag"
+      },
+      {
+        "family": "Thibodeau",
+        "given": "Stephen N."
+      },
+      {
+        "family": "Whittemore",
+        "given": "Alice S."
+      },
+      {
+        "family": "Sieh",
+        "given": "Weiva"
+      }
+    ],
+    "container-title": "The American Journal of Human Genetics",
+    "container-title-short": "Am J Hum Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "877-885",
+    "DOI": "10.1016/j.ajhg.2016.08.016",
+    "URL": "https://doi.org/10.1016/j.ajhg.2016.08.016",
+    "issue": "4",
+    "id": "ioannidis2016"
+  },
+  {
+    "type": "article-journal",
+    "title": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Jun"
+      },
+      {
+        "family": "Novati",
+        "given": "Guido"
+      },
+      {
+        "family": "Pan",
+        "given": "Joshua"
+      },
+      {
+        "family": "Bycroft",
+        "given": "Clare"
+      },
+      {
+        "family": "Žemgulytė",
+        "given": "Akvilė"
+      },
+      {
+        "family": "Applebaum",
+        "given": "Taylor"
+      },
+      {
+        "family": "Pritzel",
+        "given": "Alexander"
+      },
+      {
+        "family": "Wong",
+        "given": "Lai Hong"
+      },
+      {
+        "family": "Zielinski",
+        "given": "Michal"
+      },
+      {
+        "family": "Sargeant",
+        "given": "Tobias"
+      },
+      {
+        "family": "Schneider",
+        "given": "Rosalia G."
+      },
+      {
+        "family": "Senior",
+        "given": "Andrew W."
+      },
+      {
+        "family": "Jumper",
+        "given": "John"
+      },
+      {
+        "family": "Hassabis",
+        "given": "Demis"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      },
+      {
+        "family": "Avsec",
+        "given": "Žiga"
+      }
+    ],
+    "container-title": "Science",
+    "container-title-short": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "381",
+    "page": "eadg7492",
+    "DOI": "10.1126/science.adg7492",
+    "URL": "https://doi.org/10.1126/science.adg7492",
+    "issue": "6664",
+    "id": "cheng2023"
+  },
+  {
+    "type": "article-journal",
+    "title": "The Evaluation of Tools Used to Predict the Impact of Missense Variants Is Hindered by Two Types of Circularity",
+    "author": [
+      {
+        "family": "Grimm",
+        "given": "Dominik G."
+      },
+      {
+        "family": "Azencott",
+        "given": "Chloé-Agathe"
+      },
+      {
+        "family": "Aicheler",
+        "given": "Fabian"
+      },
+      {
+        "family": "Gieraths",
+        "given": "Udo"
+      },
+      {
+        "family": "MacArthur",
+        "given": "Daniel G."
+      },
+      {
+        "family": "Samocha",
+        "given": "Kaitlin E."
+      },
+      {
+        "family": "Cooper",
+        "given": "David N."
+      },
+      {
+        "family": "Stenson",
+        "given": "Peter D."
+      },
+      {
+        "family": "Daly",
+        "given": "Mark J."
+      },
+      {
+        "family": "Smoller",
+        "given": "Jordan W."
+      },
+      {
+        "family": "Duncan",
+        "given": "Laramie E."
+      },
+      {
+        "family": "Borgwardt",
+        "given": "Karsten M."
+      }
+    ],
+    "container-title": "Human Mutation",
+    "container-title-short": "Hum Mutat",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "513-523",
+    "DOI": "10.1002/humu.22768",
+    "URL": "https://doi.org/10.1002/humu.22768",
+    "issue": "5",
+    "id": "grimm2015"
+  },
+  {
+    "type": "article-journal",
+    "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+    "author": [
+      {
+        "family": "Collins",
+        "given": "Gary S"
+      },
+      {
+        "family": "Moons",
+        "given": "Karel G M"
+      },
+      {
+        "family": "Dhiman",
+        "given": "Paula"
+      },
+      {
+        "family": "Riley",
+        "given": "Richard D"
+      },
+      {
+        "family": "Beam",
+        "given": "Andrew L"
+      },
+      {
+        "family": "Van Calster",
+        "given": "Ben"
+      },
+      {
+        "family": "Ghassemi",
+        "given": "Marzyeh"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiaoxuan"
+      },
+      {
+        "family": "Reitsma",
+        "given": "Johannes B"
+      },
+      {
+        "family": "van Smeden",
+        "given": "Maarten"
+      },
+      {
+        "family": "Boulesteix",
+        "given": "Anne-Laure"
+      },
+      {
+        "family": "Camaradou",
+        "given": "Jennifer Catherine"
+      },
+      {
+        "family": "Celi",
+        "given": "Leo Anthony"
+      },
+      {
+        "family": "Denaxas",
+        "given": "Spiros"
+      },
+      {
+        "family": "Denniston",
+        "given": "Alastair K"
+      },
+      {
+        "family": "Glocker",
+        "given": "Ben"
+      },
+      {
+        "family": "Golub",
+        "given": "Robert M"
+      },
+      {
+        "family": "Harvey",
+        "given": "Hugh"
+      },
+      {
+        "family": "Heinze",
+        "given": "Georg"
+      },
+      {
+        "family": "Hoffman",
+        "given": "Michael M"
+      },
+      {
+        "family": "Kengne",
+        "given": "André Pascal"
+      },
+      {
+        "family": "Lam",
+        "given": "Emily"
+      },
+      {
+        "family": "Lee",
+        "given": "Naomi"
+      },
+      {
+        "family": "Loder",
+        "given": "Elizabeth W"
+      },
+      {
+        "family": "Maier-Hein",
+        "given": "Lena"
+      },
+      {
+        "family": "Mateen",
+        "given": "Bilal A"
+      },
+      {
+        "family": "McCradden",
+        "given": "Melissa D"
+      },
+      {
+        "family": "Oakden-Rayner",
+        "given": "Lauren"
+      },
+      {
+        "family": "Ordish",
+        "given": "Johan"
+      },
+      {
+        "family": "Parnell",
+        "given": "Richard"
+      },
+      {
+        "family": "Rose",
+        "given": "Sherri"
+      },
+      {
+        "family": "Singh",
+        "given": "Karandeep"
+      },
+      {
+        "family": "Wynants",
+        "given": "Laure"
+      },
+      {
+        "family": "Logullo",
+        "given": "Patricia"
+      }
+    ],
+    "container-title": "BMJ",
+    "container-title-short": "BMJ",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "385",
+    "page": "e078378",
+    "DOI": "10.1136/bmj-2023-078378",
+    "URL": "https://doi.org/10.1136/bmj-2023-078378",
+    "id": "collins2024"
+  },
+  {
+    "type": "article-journal",
+    "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+    "author": [
+      {
+        "family": "Moons",
+        "given": "Karel G M"
+      },
+      {
+        "family": "Damen",
+        "given": "Johanna A A"
+      },
+      {
+        "family": "Kaul",
+        "given": "Tabea"
+      },
+      {
+        "family": "Hooft",
+        "given": "Lotty"
+      },
+      {
+        "family": "Andaur Navarro",
+        "given": "Constanza"
+      },
+      {
+        "family": "Dhiman",
+        "given": "Paula"
+      },
+      {
+        "family": "Beam",
+        "given": "Andrew L"
+      },
+      {
+        "family": "Van Calster",
+        "given": "Ben"
+      },
+      {
+        "family": "Celi",
+        "given": "Leo Anthony"
+      },
+      {
+        "family": "Denaxas",
+        "given": "Spiros"
+      },
+      {
+        "family": "Denniston",
+        "given": "Alastair K"
+      },
+      {
+        "family": "Ghassemi",
+        "given": "Marzyeh"
+      },
+      {
+        "family": "Heinze",
+        "given": "Georg"
+      },
+      {
+        "family": "Kengne",
+        "given": "André Pascal"
+      },
+      {
+        "family": "Maier-Hein",
+        "given": "Lena"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiaoxuan"
+      },
+      {
+        "family": "Logullo",
+        "given": "Patricia"
+      },
+      {
+        "family": "McCradden",
+        "given": "Melissa D"
+      },
+      {
+        "family": "Liu",
+        "given": "Nan"
+      },
+      {
+        "family": "Oakden-Rayner",
+        "given": "Lauren"
+      },
+      {
+        "family": "Singh",
+        "given": "Karandeep"
+      },
+      {
+        "family": "Ting",
+        "given": "Daniel S"
+      },
+      {
+        "family": "Wynants",
+        "given": "Laure"
+      },
+      {
+        "family": "Yang",
+        "given": "Bada"
+      },
+      {
+        "family": "Reitsma",
+        "given": "Johannes B"
+      },
+      {
+        "family": "Riley",
+        "given": "Richard D"
+      },
+      {
+        "family": "Collins",
+        "given": "Gary S"
+      },
+      {
+        "family": "van Smeden",
+        "given": "Maarten"
+      }
+    ],
+    "container-title": "BMJ",
+    "container-title-short": "BMJ",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "388",
+    "page": "e082505",
+    "DOI": "10.1136/bmj-2024-082505",
+    "URL": "https://doi.org/10.1136/bmj-2024-082505",
+    "id": "moons2025"
+  },
+  {
+    "type": "article-journal",
+    "title": "Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes",
+    "author": [
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "Goldstein",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Thaxton",
+        "given": "Courtney"
+      },
+      {
+        "family": "Caleshu",
+        "given": "Colleen"
+      },
+      {
+        "family": "Corty",
+        "given": "Edward W."
+      },
+      {
+        "family": "Crowley",
+        "given": "Stephanie B."
+      },
+      {
+        "family": "Dougherty",
+        "given": "Kristen"
+      },
+      {
+        "family": "Harrison",
+        "given": "Steven M."
+      },
+      {
+        "family": "McGlaughon",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Milko",
+        "given": "Laura V."
+      },
+      {
+        "family": "Morales",
+        "given": "Ana"
+      },
+      {
+        "family": "Seifert",
+        "given": "Bryce A."
+      },
+      {
+        "family": "Strande",
+        "given": "Natasha"
+      },
+      {
+        "family": "Thomson",
+        "given": "Kate"
+      },
+      {
+        "family": "Peter van Tintelen",
+        "given": "J."
+      },
+      {
+        "family": "Wallace",
+        "given": "Kathleen"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Wells",
+        "given": "Quinn"
+      },
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Witkowski",
+        "given": "Leora"
+      },
+      {
+        "family": "Semsarian",
+        "given": "Christopher"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Hershberger",
+        "given": "Ray E."
+      },
+      {
+        "family": "Funke",
+        "given": "Birgit"
+      }
+    ],
+    "container-title": "Circulation: Genomic and Precision Medicine",
+    "container-title-short": "Circ Genom Precis Med",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "e002460",
+    "DOI": "10.1161/CIRCGEN.119.002460",
+    "URL": "https://doi.org/10.1161/CIRCGEN.119.002460",
+    "issue": "2",
+    "id": "ingles2019"
+  },
+  {
+    "type": "article-journal",
+    "title": "Evidence-Based Assessment of Genes in Dilated Cardiomyopathy",
+    "author": [
+      {
+        "family": "Jordan",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Peterson",
+        "given": "Laiken"
+      },
+      {
+        "family": "Ai",
+        "given": "Tomohiko"
+      },
+      {
+        "family": "Asatryan",
+        "given": "Babken"
+      },
+      {
+        "family": "Bronicki",
+        "given": "Lucas"
+      },
+      {
+        "family": "Brown",
+        "given": "Emily"
+      },
+      {
+        "family": "Celeghin",
+        "given": "Rudy"
+      },
+      {
+        "family": "Edwards",
+        "given": "Matthew"
+      },
+      {
+        "family": "Fan",
+        "given": "Judy"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "James",
+        "given": "Cynthia A."
+      },
+      {
+        "family": "Jarinova",
+        "given": "Olga"
+      },
+      {
+        "family": "Johnson",
+        "given": "Renee"
+      },
+      {
+        "family": "Judge",
+        "given": "Daniel P."
+      },
+      {
+        "family": "Lahrouchi",
+        "given": "Najim"
+      },
+      {
+        "family": "Lekanne Deprez",
+        "given": "Ronald H."
+      },
+      {
+        "family": "Lumbers",
+        "given": "R. Thomas"
+      },
+      {
+        "family": "Mazzarotto",
+        "given": "Francesco"
+      },
+      {
+        "family": "Medeiros Domingo",
+        "given": "Argelia"
+      },
+      {
+        "family": "Miller",
+        "given": "Rebecca L."
+      },
+      {
+        "family": "Morales",
+        "given": "Ana"
+      },
+      {
+        "family": "Murray",
+        "given": "Brittney"
+      },
+      {
+        "family": "Peters",
+        "given": "Stacey"
+      },
+      {
+        "family": "Pilichou",
+        "given": "Kalliopi"
+      },
+      {
+        "family": "Protonotarios",
+        "given": "Alexandros"
+      },
+      {
+        "family": "Semsarian",
+        "given": "Christopher"
+      },
+      {
+        "family": "Shah",
+        "given": "Palak"
+      },
+      {
+        "family": "Syrris",
+        "given": "Petros"
+      },
+      {
+        "family": "Thaxton",
+        "given": "Courtney"
+      },
+      {
+        "family": "van Tintelen",
+        "given": "J. Peter"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Wang",
+        "given": "Jessica"
+      },
+      {
+        "family": "Ware",
+        "given": "James"
+      },
+      {
+        "family": "Hershberger",
+        "given": "Ray E."
+      }
+    ],
+    "container-title": "Circulation",
+    "container-title-short": "Circulation",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "144",
+    "page": "7-19",
+    "DOI": "10.1161/CIRCULATIONAHA.120.053033",
+    "URL": "https://doi.org/10.1161/CIRCULATIONAHA.120.053033",
+    "issue": "1",
+    "id": "jordan2021"
+  },
+  {
+    "type": "article-journal",
+    "title": "Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department",
+    "author": [
+      {
+        "family": "Horgan",
+        "given": "Sinead"
+      },
+      {
+        "family": "Kotwal",
+        "given": "Huafrin"
+      },
+      {
+        "family": "Malan",
+        "given": "Antonetta"
+      },
+      {
+        "family": "Sekhri",
+        "given": "Neha"
+      },
+      {
+        "family": "Lopes",
+        "given": "Luis R"
+      }
+    ],
+    "container-title": "Journal of Medical Genetics",
+    "container-title-short": "J Med Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "62",
+    "page": "185-190",
+    "DOI": "10.1136/jmg-2024-110208",
+    "URL": "https://doi.org/10.1136/jmg-2024-110208",
+    "issue": "3",
+    "id": "horgan2025"
+  },
+  {
+    "type": "article-journal",
+    "title": "Adaptation and validation of the ACMG/AMP variant classification framework for MYH7-associated inherited cardiomyopathies: recommendations by ClinGen’s Inherited Cardiomyopathy Expert Panel",
+    "author": [
+      {
+        "family": "Kelly",
+        "given": "Melissa A."
+      },
+      {
+        "family": "Caleshu",
+        "given": "Colleen"
+      },
+      {
+        "family": "Morales",
+        "given": "Ana"
+      },
+      {
+        "family": "Buchan",
+        "given": "Jillian"
+      },
+      {
+        "family": "Wolf",
+        "given": "Zena"
+      },
+      {
+        "family": "Harrison",
+        "given": "Steven M."
+      },
+      {
+        "family": "Cook",
+        "given": "Stuart"
+      },
+      {
+        "family": "Dillon",
+        "given": "Mitchell W."
+      },
+      {
+        "family": "Garcia",
+        "given": "John"
+      },
+      {
+        "family": "Haverfield",
+        "given": "Eden"
+      },
+      {
+        "family": "Jongbloed",
+        "given": "Jan D.H."
+      },
+      {
+        "family": "Macaya",
+        "given": "Daniela"
+      },
+      {
+        "family": "Manrai",
+        "given": "Arjun"
+      },
+      {
+        "family": "Orland",
+        "given": "Kate"
+      },
+      {
+        "family": "Richard",
+        "given": "Gabriele"
+      },
+      {
+        "family": "Spoonamore",
+        "given": "Katherine"
+      },
+      {
+        "family": "Thomas",
+        "given": "Matthew"
+      },
+      {
+        "family": "Thomson",
+        "given": "Kate"
+      },
+      {
+        "family": "Vincent",
+        "given": "Lisa M."
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Watkins",
+        "given": "Hugh"
+      },
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "van Tintelen",
+        "given": "J. Peter"
+      },
+      {
+        "family": "Semsarian",
+        "given": "Christopher"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Hershberger",
+        "given": "Ray"
+      },
+      {
+        "family": "Funke",
+        "given": "Birgit"
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "351-359",
+    "DOI": "10.1038/gim.2017.218",
+    "URL": "https://doi.org/10.1038/gim.2017.218",
+    "issue": "3",
+    "id": "kelly2018"
+  },
+  {
+    "id": "hespe2026",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "Reclassification of Genetic Variants in Patients with Hypertrophic Cardiomyopathy from the Sarcomeric Human Cardiomyopathy Registry (SHaRe)",
+    "author": [
+      {
+        "family": "Hespe",
+        "given": "Sophie"
+      },
+      {
+        "family": "Powell",
+        "given": "George"
+      },
+      {
+        "family": "Catto",
+        "given": "Laura"
+      },
+      {
+        "family": "Stewart",
+        "given": "Natalie"
+      },
+      {
+        "family": "Baker",
+        "given": "Amy"
+      },
+      {
+        "family": "Krishnan",
+        "given": "Neesha"
+      },
+      {
+        "family": "Mitchell",
+        "given": "Lucas A"
+      },
+      {
+        "family": "Henden",
+        "given": "Natasha"
+      },
+      {
+        "family": "Richardson",
+        "given": "Ebony"
+      },
+      {
+        "family": "Butters",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Theotokis",
+        "given": "Pantazis"
+      },
+      {
+        "family": "Buchan",
+        "given": "Rachel"
+      },
+      {
+        "family": "McGurk",
+        "given": "Kathryn A."
+      },
+      {
+        "family": "Claggett",
+        "given": "Brian"
+      },
+      {
+        "family": "Abrams",
+        "given": "Dominic"
+      },
+      {
+        "family": "Ashley",
+        "given": "Euan"
+      },
+      {
+        "family": "Parikh",
+        "given": "Victoria N"
+      },
+      {
+        "family": "Day",
+        "given": "Sharlene M"
+      },
+      {
+        "family": "Helms",
+        "given": "Adam S"
+      },
+      {
+        "family": "Lampert",
+        "given": "Rachel"
+      },
+      {
+        "family": "Lin",
+        "given": "Kim Y"
+      },
+      {
+        "family": "Rossano",
+        "given": "Joseph W."
+      },
+      {
+        "family": "Zwetsloot",
+        "given": "Peter Paul"
+      },
+      {
+        "family": "Michels",
+        "given": "Michelle"
+      },
+      {
+        "family": "Miller",
+        "given": "Erin M"
+      },
+      {
+        "family": "Girolami",
+        "given": "Francesca"
+      },
+      {
+        "family": "Olivotto",
+        "given": "Iacopo"
+      },
+      {
+        "family": "Owens",
+        "given": "Anjali"
+      },
+      {
+        "family": "Pereira",
+        "given": "Alexandre C"
+      },
+      {
+        "family": "Ryan",
+        "given": "Thomas D"
+      },
+      {
+        "family": "Saberi",
+        "given": "Sara"
+      },
+      {
+        "family": "Russell",
+        "given": "Mark W."
+      },
+      {
+        "family": "Stendahl",
+        "given": "John C"
+      },
+      {
+        "family": "Gray",
+        "given": "Belinda"
+      },
+      {
+        "family": "Argiro",
+        "given": "Alessia"
+      },
+      {
+        "family": "Maurizi",
+        "given": "Niccolo"
+      },
+      {
+        "family": "Crotti",
+        "given": "Lia"
+      },
+      {
+        "family": "Vissing",
+        "given": "Christoffer R"
+      },
+      {
+        "family": "Lakdawala",
+        "given": "Neal K"
+      },
+      {
+        "family": "Ho",
+        "given": "Carolyn Y"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      }
+    ],
+    "publisher": "medRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.08.05.26359735",
+    "URL": "https://doi.org/10.64898/2026.08.05.26359735"
+  },
+  {
+    "id": "sharebrowser2026",
+    "type": "webpage",
+    "title": "SHaRe Genomic Data Browser",
+    "URL": "https://github.com/ImperialCardioGenetics/share_browser",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cheng2026atlas",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Jun"
+      },
+      {
+        "family": "Taylor",
+        "given": "Kyle R"
+      },
+      {
+        "family": "Nicolaisen",
+        "given": "Lauren"
+      },
+      {
+        "family": "Pan",
+        "given": "Joshua"
+      },
+      {
+        "family": "Bycroft",
+        "given": "Clare"
+      },
+      {
+        "family": "Perino",
+        "given": "Matteo"
+      },
+      {
+        "family": "Ward",
+        "given": "Tom"
+      },
+      {
+        "family": "Hawkes",
+        "given": "Gareth"
+      },
+      {
+        "family": "Covill",
+        "given": "Laura E"
+      },
+      {
+        "family": "Weilert",
+        "given": "Melanie"
+      },
+      {
+        "family": "Thomas",
+        "given": "Raina W"
+      },
+      {
+        "family": "Latysheva",
+        "given": "Natasha"
+      },
+      {
+        "family": "Hirschmann",
+        "given": "Maile J"
+      },
+      {
+        "family": "Chen",
+        "given": "Xi Dawn"
+      },
+      {
+        "family": "Beaumont",
+        "given": "Robin N"
+      },
+      {
+        "family": "Chundru",
+        "given": "V Kartik"
+      },
+      {
+        "family": "Weedon",
+        "given": "Michael N"
+      },
+      {
+        "family": "Bourdareau",
+        "given": "Simon"
+      },
+      {
+        "family": "Chu",
+        "given": "Hoyin"
+      },
+      {
+        "family": "Hariharan",
+        "given": "Dhavanthi"
+      },
+      {
+        "family": "Kagohara",
+        "given": "Thais"
+      },
+      {
+        "family": "Tenório",
+        "given": "Lucas"
+      },
+      {
+        "family": "Ushigome",
+        "given": "Yosuke"
+      },
+      {
+        "family": "Shearer",
+        "given": "Courtney A"
+      },
+      {
+        "family": "Ikica",
+        "given": "Barbara"
+      },
+      {
+        "family": "Fang",
+        "given": "Ada"
+      },
+      {
+        "family": "Naciri",
+        "given": "Mouad"
+      },
+      {
+        "family": "Johnston",
+        "given": "Victoria"
+      },
+      {
+        "family": "Green",
+        "given": "Richard"
+      },
+      {
+        "family": "Wong",
+        "given": "Lai Hong"
+      },
+      {
+        "family": "Dutordoir",
+        "given": "Vincent"
+      },
+      {
+        "family": "Mottram",
+        "given": "Anne"
+      },
+      {
+        "family": "Gayoso",
+        "given": "Adam"
+      },
+      {
+        "family": "Arvaniti",
+        "given": "Eirini"
+      },
+      {
+        "family": "Novati",
+        "given": "Guido"
+      },
+      {
+        "family": "Rehm",
+        "given": "Heidi L"
+      },
+      {
+        "family": "Chen",
+        "given": "Fei"
+      },
+      {
+        "family": "Lareau",
+        "given": "Caleb A"
+      },
+      {
+        "family": "Wright",
+        "given": "Caroline F"
+      },
+      {
+        "family": "O’Donnell-Luria",
+        "given": "Anne"
+      },
+      {
+        "family": "Zeitlinger",
+        "given": "Julia"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      },
+      {
+        "family": "Avsec",
+        "given": "Žiga"
+      }
+    ],
+    "publisher": "medRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          20
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.09.16.26363192",
+    "URL": "https://doi.org/10.64898/2026.09.16.26363192"
+  },
+  {
+    "id": "miranda2026",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+    "author": [
+      {
+        "given": "José Patricio",
+        "family": "Miranda"
+      },
+      {
+        "given": "Lorena",
+        "family": "Carvajal"
+      },
+      {
+        "given": "Ignacio",
+        "family": "Aldana"
+      },
+      {
+        "given": "Pablo",
+        "family": "Alarcón"
+      },
+      {
+        "given": "Cristian",
+        "family": "Saavedra"
+      }
+    ],
+    "publisher": "bioRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.10.31.763309",
+    "URL": "https://doi.org/10.64898/2026.10.31.763309"
+  },
+  {
+    "id": "renberg2026",
+    "type": "report",
+    "genre": "Preprint",
+    "title": "Mapping and rewiring the MYBPC3 promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy",
+    "author": [
+      {
+        "given": "Aaron",
+        "family": "Renberg"
+      },
+      {
+        "given": "Savannah",
+        "family": "Coppersmith"
+      },
+      {
+        "given": "Owen",
+        "family": "Merritt"
+      },
+      {
+        "given": "Yao-Chang",
+        "family": "Tsan"
+      },
+      {
+        "given": "Esraa",
+        "family": "Ismail"
+      },
+      {
+        "given": "Jennasea",
+        "family": "Licata"
+      },
+      {
+        "given": "Maya",
+        "family": "Sheth"
+      },
+      {
+        "given": "Revant",
+        "family": "Gupta"
+      },
+      {
+        "given": "Anshul",
+        "family": "Kundaje"
+      },
+      {
+        "given": "Sabrina",
+        "family": "Friedline"
+      },
+      {
+        "given": "Hayden C.",
+        "family": "Helms"
+      },
+      {
+        "given": "Elizabeth D.",
+        "family": "Hughes"
+      },
+      {
+        "given": "Zachary T.",
+        "family": "Freeman"
+      },
+      {
+        "given": "George",
+        "family": "Powell"
+      },
+      {
+        "given": "James S.",
+        "family": "Ware"
+      },
+      {
+        "given": "Joshua",
+        "family": "Meisner"
+      },
+      {
+        "given": "Eric M.",
+        "family": "Smith"
+      },
+      {
+        "given": "Adelaide",
+        "family": "Tovar"
+      },
+      {
+        "given": "Jesse M.",
+        "family": "Engreitz"
+      },
+      {
+        "given": "Jacob",
+        "family": "Kitzman"
+      },
+      {
+        "given": "Adam S.",
+        "family": "Helms"
+      }
+    ],
+    "publisher": "bioRxiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.09.20.752987",
+    "URL": "https://doi.org/10.64898/2026.09.20.752987"
+  },
+  {
+    "id": "whiffin2018",
+    "type": "article-journal",
+    "title": "CardioClassifier: disease- and gene-specific computational decision support for clinical genome interpretation",
+    "author": [
+      {
+        "family": "Whiffin",
+        "given": "Nicola"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Govind",
+        "given": "Risha"
+      },
+      {
+        "family": "Edwards",
+        "given": "Matthew"
+      },
+      {
+        "family": "Ahmad",
+        "given": "Mian"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xiaolei"
+      },
+      {
+        "family": "Tayal",
+        "given": "Upasana"
+      },
+      {
+        "family": "Buchan",
+        "given": "Rachel"
+      },
+      {
+        "family": "Midwinter",
+        "given": "William"
+      },
+      {
+        "family": "Wilk",
+        "given": "Alicja E."
+      },
+      {
+        "family": "Najgebauer",
+        "given": "Hanna"
+      },
+      {
+        "family": "Francis",
+        "given": "Catherine"
+      },
+      {
+        "family": "Wilkinson",
+        "given": "Sam"
+      },
+      {
+        "family": "Monk",
+        "given": "Thomas"
+      },
+      {
+        "family": "Brett",
+        "given": "Laura"
+      },
+      {
+        "family": "O’Regan",
+        "given": "Declan P."
+      },
+      {
+        "family": "Prasad",
+        "given": "Sanjay K."
+      },
+      {
+        "family": "Morris-Rosendahl",
+        "given": "Deborah J."
+      },
+      {
+        "family": "Barton",
+        "given": "Paul J.R."
+      },
+      {
+        "family": "Edwards",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      },
+      {
+        "family": "Cook",
+        "given": "Stuart A."
+      }
+    ],
+    "container-title": "Genetics in Medicine",
+    "container-title-short": "Genet Med",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "1246-1254",
+    "DOI": "10.1038/gim.2017.258",
+    "URL": "https://doi.org/10.1038/gim.2017.258",
+    "issue": "10"
+  },
+  {
+    "id": "nicora2018",
+    "type": "article-journal",
+    "title": "CardioVAI: An automatic implementation of ACMG-AMP variant interpretation guidelines in the diagnosis of cardiovascular diseases",
+    "author": [
+      {
+        "family": "Nicora",
+        "given": "Giovanna"
+      },
+      {
+        "family": "Limongelli",
+        "given": "Ivan"
+      },
+      {
+        "family": "Gambelli",
+        "given": "Patrick"
+      },
+      {
+        "family": "Memmi",
+        "given": "Mirella"
+      },
+      {
+        "family": "Malovini",
+        "given": "Alberto"
+      },
+      {
+        "family": "Mazzanti",
+        "given": "Andrea"
+      },
+      {
+        "family": "Napolitano",
+        "given": "Carlo"
+      },
+      {
+        "family": "Priori",
+        "given": "Silvia"
+      },
+      {
+        "family": "Bellazzi",
+        "given": "Riccardo"
+      }
+    ],
+    "container-title": "Human Mutation",
+    "container-title-short": "Hum Mutat",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "1835-1846",
+    "DOI": "10.1002/humu.23665",
+    "URL": "https://doi.org/10.1002/humu.23665",
+    "issue": "12"
+  },
+  {
+    "id": "evans2019",
+    "type": "article-journal",
+    "title": "Genetic variant pathogenicity prediction trained using disease-specific clinical sequencing data sets",
+    "author": [
+      {
+        "family": "Evans",
+        "given": "Perry"
+      },
+      {
+        "family": "Wu",
+        "given": "Chao"
+      },
+      {
+        "family": "Lindy",
+        "given": "Amanda"
+      },
+      {
+        "family": "McKnight",
+        "given": "Dianalee A."
+      },
+      {
+        "family": "Lebo",
+        "given": "Matthew"
+      },
+      {
+        "family": "Sarmady",
+        "given": "Mahdi"
+      },
+      {
+        "family": "Abou Tayoun",
+        "given": "Ahmad N."
+      }
+    ],
+    "container-title": "Genome Research",
+    "container-title-short": "Genome Res",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "1144-1151",
+    "DOI": "10.1101/gr.240994.118",
+    "URL": "https://doi.org/10.1101/gr.240994.118",
+    "issue": "7"
+  },
+  {
+    "id": "josephs2023",
+    "type": "article-journal",
+    "title": "Beyond gene-disease validity: capturing structured data on inheritance, allelic requirement, disease-relevant variant classes, and disease mechanism for inherited cardiac conditions",
+    "author": [
+      {
+        "family": "Josephs",
+        "given": "Katherine S."
+      },
+      {
+        "family": "Roberts",
+        "given": "Angharad M."
+      },
+      {
+        "family": "Theotokis",
+        "given": "Pantazis"
+      },
+      {
+        "family": "Walsh",
+        "given": "Roddy"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "Philip J."
+      },
+      {
+        "family": "Edwards",
+        "given": "Matthew"
+      },
+      {
+        "family": "Fleming",
+        "given": "Andrew"
+      },
+      {
+        "family": "Thaxton",
+        "given": "Courtney"
+      },
+      {
+        "family": "Roberts",
+        "given": "Jason D."
+      },
+      {
+        "family": "Care",
+        "given": "Melanie"
+      },
+      {
+        "family": "Zareba",
+        "given": "Wojciech"
+      },
+      {
+        "family": "Adler",
+        "given": "Arnon"
+      },
+      {
+        "family": "Sturm",
+        "given": "Amy C."
+      },
+      {
+        "family": "Tadros",
+        "given": "Rafik"
+      },
+      {
+        "family": "Novelli",
+        "given": "Valeria"
+      },
+      {
+        "family": "Owens",
+        "given": "Emma"
+      },
+      {
+        "family": "Bronicki",
+        "given": "Lucas"
+      },
+      {
+        "family": "Jarinova",
+        "given": "Olga"
+      },
+      {
+        "family": "Callewaert",
+        "given": "Bert"
+      },
+      {
+        "family": "Peters",
+        "given": "Stacey"
+      },
+      {
+        "family": "Lumbers",
+        "given": "Tom"
+      },
+      {
+        "family": "Jordan",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Asatryan",
+        "given": "Babken"
+      },
+      {
+        "family": "Krishnan",
+        "given": "Neesha"
+      },
+      {
+        "family": "Hershberger",
+        "given": "Ray E."
+      },
+      {
+        "family": "Chahal",
+        "given": "C. Anwar A."
+      },
+      {
+        "family": "Landstrom",
+        "given": "Andrew P."
+      },
+      {
+        "family": "James",
+        "given": "Cynthia"
+      },
+      {
+        "family": "McNally",
+        "given": "Elizabeth M."
+      },
+      {
+        "family": "Judge",
+        "given": "Daniel P."
+      },
+      {
+        "family": "van Tintelen",
+        "given": "Peter"
+      },
+      {
+        "family": "Wilde",
+        "given": "Arthur"
+      },
+      {
+        "family": "Gollob",
+        "given": "Michael"
+      },
+      {
+        "family": "Ingles",
+        "given": "Jodie"
+      },
+      {
+        "family": "Ware",
+        "given": "James S."
+      }
+    ],
+    "container-title": "Genome Medicine",
+    "container-title-short": "Genome Med",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "86",
+    "DOI": "10.1186/s13073-023-01246-8",
+    "URL": "https://doi.org/10.1186/s13073-023-01246-8",
+    "issue": "1"
+  },
+  {
+    "id": "bonetti2024",
+    "type": "article-journal",
+    "title": "Accuracy of renovo predictions on variants reclassified over time",
+    "author": [
+      {
+        "given": "Emanuele",
+        "family": "Bonetti"
+      },
+      {
+        "given": "Giulia",
+        "family": "Tini"
+      },
+      {
+        "given": "Luca",
+        "family": "Mazzarella"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          31
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12967-024-05508-w",
+    "URL": "https://doi.org/10.1186/s12967-024-05508-w",
+    "container-title": "Journal of Translational Medicine",
+    "volume": "22",
+    "page": "713",
+    "issue": "1"
+  },
+  {
+    "id": "whiffin2017",
+    "type": "article-journal",
+    "title": "Using high-resolution variant frequencies to empower clinical genome interpretation",
+    "author": [
+      {
+        "given": "Nicola",
+        "family": "Whiffin"
+      },
+      {
+        "given": "Eric",
+        "family": "Minikel"
+      },
+      {
+        "given": "Roddy",
+        "family": "Walsh"
+      },
+      {
+        "given": "Anne H",
+        "family": "O’Donnell-Luria"
+      },
+      {
+        "given": "Konrad",
+        "family": "Karczewski"
+      },
+      {
+        "given": "Alexander Y",
+        "family": "Ing"
+      },
+      {
+        "given": "Paul J R",
+        "family": "Barton"
+      },
+      {
+        "given": "Birgit",
+        "family": "Funke"
+      },
+      {
+        "given": "Stuart A",
+        "family": "Cook"
+      },
+      {
+        "given": "Daniel",
+        "family": "MacArthur"
+      },
+      {
+        "given": "James S",
+        "family": "Ware"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1038/gim.2017.26",
+    "URL": "https://doi.org/10.1038/gim.2017.26",
+    "container-title": "Genetics in Medicine",
+    "volume": "19",
+    "page": "1151-1158",
+    "issue": "10"
+  },
+  {
+    "id": "li2026evidence",
+    "type": "report",
+    "title": "Language models reveal evidence gaps in variants of uncertain significance",
+    "author": [
+      {
+        "given": "Weijiang",
+        "family": "Li"
+      },
+      {
+        "given": "Vineel",
+        "family": "Bhat"
+      },
+      {
+        "given": "Tian",
+        "family": "Yu"
+      },
+      {
+        "given": "Matthew",
+        "family": "Lebo"
+      },
+      {
+        "given": "Marinka",
+        "family": "Zitnik"
+      },
+      {
+        "given": "Christopher",
+        "family": "Cassa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.02.28.26347206",
+    "URL": "https://doi.org/10.64898/2026.02.28.26347206",
+    "genre": "Preprint",
+    "publisher": "medRxiv"
+  },
+  {
+    "id": "hochstadt2024",
+    "type": "article-journal",
+    "title": "Performance of a Protein Language Model for Variant Annotation in Cardiac Disease",
+    "author": [
+      {
+        "given": "Aviram",
+        "family": "Hochstadt"
+      },
+      {
+        "given": "Chirag",
+        "family": "Barbhaiya"
+      },
+      {
+        "given": "Anthony",
+        "family": "Aizer"
+      },
+      {
+        "given": "Scott",
+        "family": "Bernstein"
+      },
+      {
+        "given": "Marina",
+        "family": "Cerrone"
+      },
+      {
+        "given": "Leonid",
+        "family": "Garber"
+      },
+      {
+        "given": "Douglas",
+        "family": "Holmes"
+      },
+      {
+        "given": "Robert J.",
+        "family": "Knotts"
+      },
+      {
+        "given": "Alex",
+        "family": "Kushnir"
+      },
+      {
+        "given": "Jacob",
+        "family": "Martin"
+      },
+      {
+        "given": "David",
+        "family": "Park"
+      },
+      {
+        "given": "Michael",
+        "family": "Spinelli"
+      },
+      {
+        "given": "Felix",
+        "family": "Yang"
+      },
+      {
+        "given": "Larry A.",
+        "family": "Chinitz"
+      },
+      {
+        "given": "Lior",
+        "family": "Jankelson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ]
+    },
+    "DOI": "10.1161/jaha.124.036921",
+    "URL": "https://doi.org/10.1161/jaha.124.036921",
+    "container-title": "Journal of the American Heart Association",
+    "volume": "13",
+    "page": "e036921",
+    "issue": "20"
+  },
+  {
+    "id": "tao2026",
+    "type": "report",
+    "title": "Variant effect predictors are shaping the ClinVar classifications used to train and evaluate them",
+    "author": [
+      {
+        "given": "Minyu",
+        "family": "Tao"
+      },
+      {
+        "given": "Joseph A.",
+        "family": "Marsh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          27
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.10.24.761512",
+    "URL": "https://doi.org/10.64898/2026.10.24.761512",
+    "genre": "Preprint",
+    "publisher": "bioRxiv"
+  },
+  {
+    "id": "harrizi2026",
+    "type": "report",
+    "title": "Gene identity, not variant effect, dominates ClinVar benchmarks of missense pathogenicity predictors",
+    "author": [
+      {
+        "given": "Saad",
+        "family": "Harrizi"
+      },
+      {
+        "given": "Imane",
+        "family": "Nait Irahal"
+      },
+      {
+        "given": "Kabine",
+        "family": "Mostafa"
+      },
+      {
+        "given": "Damien",
+        "family": "Arnoult"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ]
+    },
+    "DOI": "10.64898/2026.08.21.746180",
+    "URL": "https://doi.org/10.64898/2026.08.21.746180",
+    "genre": "Preprint",
+    "publisher": "bioRxiv"
+  },
+  {
+    "id": "livesey2025",
+    "type": "article-journal",
+    "title": "Variant effect predictor correlation with functional assays is reflective of clinical classification performance",
+    "author": [
+      {
+        "given": "Benjamin J.",
+        "family": "Livesey"
+      },
+      {
+        "given": "Joseph A.",
+        "family": "Marsh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1186/s13059-025-03575-w",
+    "URL": "https://doi.org/10.1186/s13059-025-03575-w",
+    "container-title": "Genome Biology",
+    "volume": "26",
+    "page": "104",
+    "issue": "1"
+  },
+  {
+    "id": "clingen2021",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "ClinGen"
+      }
+    ],
+    "title": "ClinGen Variant Curation Expert Panel (VCEP) Protocol. Version 9.2",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8
+        ]
+      ]
+    },
+    "URL": "https://www.clinicalgenome.org/site/assets/files/3635/variant_curation_expert_panel_vcep_protocol_version_9-2_3.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  }
+]

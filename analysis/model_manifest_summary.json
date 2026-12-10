@@ -1,0 +1,8 @@
+{
+  "ordinary_model_sha256": "f3d5568c4e2632c6507939684e0468c2cf9cbb56632d6ca09b4553392922341d",
+  "ordinary_best_iteration": 864,
+  "shap_logit_additivity_max_error": 3.907985046680551e-14,
+  "shap_evaluation_rows": 775,
+  "feature_count": 226,
+  "alpha_genome_fields": 16
+}

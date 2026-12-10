@@ -1,0 +1,1279 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        20
+      ]
+    ],
+    "date-time": "2026-10-20T18:44:04Z",
+    "timestamp": 1792521844941,
+    "version": "4.5.0"
+  },
+  "reference-count": 49,
+  "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+  "issue": "12",
+  "content-domain": {
+    "domain": [
+      "www.ahajournals.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        22
+      ]
+    ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Background:</jats:title>\n                    <jats:p>Sequencing Mendelian arrhythmia genes in individuals without an indication for arrhythmia genetic testing can identify carriers of pathogenic or likely pathogenic (P/LP) variants. However, the extent to which these variants are associated with clinically meaningful phenotypes before or after return of variant results is unclear. In addition, the majority of discovered variants are currently classified as variants of uncertain significance, limiting clinical actionability.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods:</jats:title>\n                    <jats:p>The eMERGE-III study (Electronic Medical Records and Genomics Phase III) is a multicenter prospective cohort that included 21 846 participants without previous indication for cardiac genetic testing. Participants were sequenced for 109 Mendelian disease genes, including 10 linked to arrhythmia syndromes. Variant carriers were assessed with electronic health record–derived phenotypes and follow-up clinical examination. Selected variants of uncertain significance (n=50) were characterized in vitro with automated electrophysiology experiments in HEK293 cells.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results:</jats:title>\n                    <jats:p>As previously reported, 3.0% of participants had P/LP variants in the 109 genes. Herein, we report 120 participants (0.6%) with P/LP arrhythmia variants. Compared with noncarriers, arrhythmia P/LP carriers had a significantly higher burden of arrhythmia phenotypes in their electronic health records. Fifty-four participants had variant results returned. Nineteen of these 54 participants had inherited arrhythmia syndrome diagnoses (primarily long-QT syndrome), and 12 of these 19 diagnoses were made only after variant results were returned (0.05%). After in vitro functional evaluation of 50 variants of uncertain significance, we reclassified 11 variants: 3 to likely benign and 8 to P/LP.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions:</jats:title>\n                    <jats:p>Genome sequencing in a large population without indication for arrhythmia genetic testing identified phenotype-positive carriers of variants in congenital arrhythmia syndrome disease genes. As the genomes of large numbers of people are sequenced, the disease risk from rare variants in arrhythmia genes can be assessed by integrating genomic screening, electronic health record phenotypes, and in vitro functional studies.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Registration:</jats:title>\n                    <jats:p>\n                      URL:\n                      <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://www.clinicaltrials.gov\">https://www.clinicaltrials.gov</jats:ext-link>\n                      ; Unique identifier; NCT03394859.\n                    </jats:p>\n                  </jats:sec>",
+  "DOI": "10.1161/circulationaha.121.055562",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        12,
+        21
+      ]
+    ],
+    "date-time": "2021-12-21T05:00:14Z",
+    "timestamp": 1640062814000
+  },
+  "page": "877-891",
+  "update-policy": "https://doi.org/10.1161/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 41,
+  "title": "Arrhythmia Variant Associations and Reclassifications in the eMERGE-III Sequencing Study",
+  "prefix": "10.1161",
+  "volume": "145",
+  "clinical-trial-number": [
+    {
+      "clinical-trial-number": "nct03394859",
+      "registry": "10.18810/clinical-trials-gov"
+    }
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3938-4713",
+      "authenticated-orcid": true,
+      "given": "Andrew M.",
+      "family": "Glazer",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Giovanni",
+      "family": "Davogustto",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christian M.",
+      "family": "Shaffer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos G.",
+      "family": "Vanoye",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Reshma R.",
+      "family": "Desai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0281-3796",
+      "authenticated-orcid": true,
+      "given": "Eric H.",
+      "family": "Farber-Eger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9906-8608",
+      "authenticated-orcid": true,
+      "given": "Ozan",
+      "family": "Dikilitas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ning",
+      "family": "Shang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jennifer A.",
+      "family": "Pacheco",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tao",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ayesha",
+      "family": "Muhammad",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6421-2887",
+      "authenticated-orcid": true,
+      "given": "Jonathan D.",
+      "family": "Mosley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2580-1405",
+      "authenticated-orcid": true,
+      "given": "Sara L.",
+      "family": "Van Driest",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3899-0313",
+      "authenticated-orcid": true,
+      "given": "Quinn S.",
+      "family": "Wells",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lauren Lee",
+      "family": "Shaffer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olivia R.",
+      "family": "Kalash",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8533-8040",
+      "authenticated-orcid": true,
+      "given": "Yuko",
+      "family": "Wada",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Harris T.",
+      "family": "Bland",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2055-732X",
+      "authenticated-orcid": true,
+      "given": "Zachary T.",
+      "family": "Yoneda",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Devyn W.",
+      "family": "Mitchell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6215-0803",
+      "authenticated-orcid": true,
+      "given": "Brett M.",
+      "family": "Kroncke",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6524-3471",
+      "authenticated-orcid": true,
+      "given": "Iftikhar J.",
+      "family": "Kullo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6710-8708",
+      "authenticated-orcid": true,
+      "given": "Gail P.",
+      "family": "Jarvik",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Departments of Medicine (Medical Genetics) and Genome Sciences, University of Washington School of Medicine, Seattle (G.P.J., J.D.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2058-7289",
+      "authenticated-orcid": true,
+      "given": "Adam S.",
+      "family": "Gordon",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eric B.",
+      "family": "Larson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5844-4382",
+      "authenticated-orcid": true,
+      "given": "Teri A.",
+      "family": "Manolio",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Human Genome Research Institute, NIH, Bethesda, MD (T.A.M.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0754-3820",
+      "authenticated-orcid": true,
+      "given": "Tooraj",
+      "family": "Mirshahi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Geisinger Health System, Danville, PA (T.M., J.Z.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jonathan Z.",
+      "family": "Luo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Geisinger Health System, Danville, PA (T.M., J.Z.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel",
+      "family": "Schaid",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bahram",
+      "family": "Namjou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cincinnati Children’s Hospital Medical Center, OH (B.N., T.A.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3777-4822",
+      "authenticated-orcid": true,
+      "given": "Tarek",
+      "family": "Alsaied",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cincinnati Children’s Hospital Medical Center, OH (B.N., T.A.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rajbir",
+      "family": "Singh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Meharry Medical College, Nashville, TN (R.S., A.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ashutosh",
+      "family": "Singhal",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Meharry Medical College, Nashville, TN (R.S., A.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cong",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chunhua",
+      "family": "Weng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2664-7614",
+      "authenticated-orcid": true,
+      "given": "George",
+      "family": "Hripcsak",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James D.",
+      "family": "Ralston",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Departments of Medicine (Medical Genetics) and Genome Sciences, University of Washington School of Medicine, Seattle (G.P.J., J.D.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1221-719X",
+      "authenticated-orcid": true,
+      "given": "Elizabeth M.",
+      "family": "McNally",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wendy K.",
+      "family": "Chung",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Columbia University Irving Medical Center, New York (N.S., C.L., C.W., G.H., W.K.C.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David S.",
+      "family": "Carrell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kathleen A.",
+      "family": "Leppig",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Kaiser Permanente of Washington, Seattle (E.B.L., D.S.C., K.A.L.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hakon",
+      "family": "Hakonarson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Children’s Hospital of Philadelphia, PA (H.H., P.S., J.G.)"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick",
+      "family": "Sleiman",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Children’s Hospital of Philadelphia, PA (H.H., P.S., J.G.)"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8256-2602",
+      "authenticated-orcid": true,
+      "given": "Sunghwan",
+      "family": "Sohn",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Mayo Clinic, Rochester MN (O.D., I.J.K., D.S., S.S.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5131-2811",
+      "authenticated-orcid": true,
+      "given": "Joseph",
+      "family": "Glessner",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Children’s Hospital of Philadelphia, PA (H.H., P.S., J.G.)"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "name": "the eMERGE Network",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joshua",
+      "family": "Denny",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "All of Us Research Program, NIH, Bethesda MD (J.D.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4985-056X",
+      "authenticated-orcid": true,
+      "given": "Wei-Qi",
+      "family": "Wei",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3993-966X",
+      "authenticated-orcid": true,
+      "suffix": "Jr",
+      "given": "Alfred L.",
+      "family": "George",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Northwestern University, Chicago IL (C.G.V., R.R.D., J.A.P., A.S.G., E.M.M., A.L.G.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6824-7155",
+      "authenticated-orcid": true,
+      "given": "M. Benjamin",
+      "family": "Shoemaker",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6302-0389",
+      "authenticated-orcid": true,
+      "given": "Dan M.",
+      "family": "Roden",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Vanderbilt University Medical Center, Nashville TN (A.M.G., G.D., C.M.S., E.H.F.-E., T.Y., A.M., J.D.M., S.L.V.D., Q.S.W., L.L.S., O.R.K., Y.W., H.T.B., Z.T.Y., D.W.M., B.M.K., W.-Q.W., M.B.S., D.M.R.)."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "276",
+  "reference": [
+    {
+      "key": "e_1_3_3_2_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41436-021-01172-3"
+    },
+    {
+      "key": "e_1_3_3_3_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-020-17374-3"
+    },
+    {
+      "key": "e_1_3_3_4_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.trsl.2012.08.005"
+    },
+    {
+      "key": "e_1_3_3_5_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2015.07.002"
+    },
+    {
+      "key": "e_1_3_3_6_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2017.07.014"
+    },
+    {
+      "key": "e_1_3_3_7_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2020.05.015"
+    },
+    {
+      "key": "e_1_3_3_8_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jama.2018.13152"
+    },
+    {
+      "key": "e_1_3_3_9_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/JAHA.119.013808"
+    },
+    {
+      "key": "e_1_3_3_10_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.118.002345"
+    },
+    {
+      "key": "e_1_3_3_11_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2018.06.037"
+    },
+    {
+      "key": "e_1_3_3_12_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJM199912023412302"
+    },
+    {
+      "key": "e_1_3_3_13_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1253/circj.CJ-16-0326"
+    },
+    {
+      "key": "e_1_3_3_14_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1056/NEJMcp0706513"
+    },
+    {
+      "key": "e_1_3_3_15_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCRESAHA.116.304030"
+    },
+    {
+      "key": "e_1_3_3_16_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/HCG.0000000000000067"
+    },
+    {
+      "key": "e_1_3_3_17_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2019.07.018"
+    },
+    {
+      "key": "e_1_3_3_18_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41436-020-0810-9"
+    },
+    {
+      "key": "e_1_3_3_19_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "e_1_3_3_20_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkx1153"
+    },
+    {
+      "key": "e_1_3_3_21_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/scitranslmed.aba7287"
+    },
+    {
+      "key": "e_1_3_3_22_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-020-2308-7"
+    },
+    {
+      "key": "e_1_3_3_23_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/gepi.22167"
+    },
+    {
+      "key": "e_1_3_3_24_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2013.73"
+    },
+    {
+      "key": "e_1_3_3_25_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.119.043132"
+    },
+    {
+      "key": "e_1_3_3_26_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.26"
+    },
+    {
+      "key": "e_1_3_3_27_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkz910"
+    },
+    {
+      "key": "e_1_3_3_28_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2019.01.018"
+    },
+    {
+      "key": "e_1_3_3_29_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2012.06.007"
+    },
+    {
+      "key": "e_1_3_3_30_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btw079"
+    },
+    {
+      "key": "e_1_3_3_31_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41436-020-00946-5"
+    },
+    {
+      "key": "e_1_3_3_32_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jama.2015.17701"
+    },
+    {
+      "key": "e_1_3_3_33_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2020.09.011"
+    },
+    {
+      "key": "e_1_3_3_34_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/00365510701765643"
+    },
+    {
+      "key": "e_1_3_3_35_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/01.cir.99.4.529"
+    },
+    {
+      "key": "e_1_3_3_36_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.109.853374"
+    },
+    {
+      "key": "e_1_3_3_37_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/europace/eur421"
+    },
+    {
+      "key": "e_1_3_3_38_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGENETICS.116.001603"
+    },
+    {
+      "key": "e_1_3_3_39_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2011.03.049"
+    },
+    {
+      "key": "e_1_3_3_40_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.108.772533"
+    },
+    {
+      "key": "e_1_3_3_41_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.120.002911"
+    },
+    {
+      "key": "e_1_3_3_42_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.96"
+    },
+    {
+      "key": "e_1_3_3_43_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2019.09.020"
+    },
+    {
+      "key": "e_1_3_3_44_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2020.05.041"
+    },
+    {
+      "key": "e_1_3_3_45_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jama.2019.18640"
+    },
+    {
+      "key": "e_1_3_3_46_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2016.190"
+    },
+    {
+      "key": "e_1_3_3_47_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.119.043114"
+    },
+    {
+      "key": "e_1_3_3_48_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCGEN.118.002095"
+    },
+    {
+      "key": "e_1_3_3_49_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2017.258"
+    },
+    {
+      "key": "e_1_3_3_50_2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.118.035070"
+    }
+  ],
+  "container-title": "Circulation",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.ahajournals.org/doi/full/10.1161/CIRCULATIONAHA.121.055562",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        13
+      ]
+    ],
+    "date-time": "2024-05-13T03:52:06Z",
+    "timestamp": 1715572326000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.121.055562"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        22
+      ]
+    ]
+  },
+  "references-count": 49,
+  "journal-issue": {
+    "issue": "12",
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          22
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1161/CIRCULATIONAHA.121.055562"
+  ],
+  "URL": "http://dx.doi.org/10.1161/CIRCULATIONAHA.121.055562",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2021.03.30.21254549",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0009-7322",
+    "1524-4539"
+  ],
+  "subject": [],
+  "container-title-short": "Circulation",
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        22
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2021-05-04",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2021-11-09",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    },
+    {
+      "value": "2021-12-21",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

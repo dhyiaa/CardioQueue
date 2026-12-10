@@ -1,0 +1,256 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1016/j.ejmg.2024.104981\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39481677",
+        "source": "MED",
+        "pmid": "39481677",
+        "doi": "10.1016/j.ejmg.2024.104981",
+        "title": "Automated variant re-evaluation is labor-balanced and gives clinically relevant results: Hereditary cardiac disease as a use case.",
+        "authorString": "Grosen A, Lautrup CK, Bahsen E, Jensen HK, Lildballe DL.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Grosen A",
+              "lastName": "Grosen",
+              "firstName": "Anne",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5158-4112"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Medicine, Aarhus University Hospital, Aarhus, Denmark; Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark; Department of Clinical Genetics, Aarhus University Hospital, Aarhus, Denmark."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lautrup CK",
+              "lastName": "Lautrup",
+              "firstName": "Charlotte K",
+              "initials": "CK",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7549-885X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Medicine, Aarhus University Hospital, Aarhus, Denmark; Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark; Department of Clinical Genetics, Aarhus University Hospital, Aarhus, Denmark."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bahsen E",
+              "lastName": "Bahsen",
+              "firstName": "Emil",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Medicine, Aarhus University Hospital, Aarhus, Denmark."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jensen HK",
+              "lastName": "Jensen",
+              "firstName": "Henrik K",
+              "initials": "HK",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark; Department of Cardiology, Aarhus University Hospital, Aarhus, Denmark."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lildballe DL",
+              "lastName": "Lildballe",
+              "firstName": "Dorte L",
+              "initials": "DL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Molecular Medicine, Aarhus University Hospital, Aarhus, Denmark; Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark. Electronic address: dorte.launholt.lildballe@clin.au.dk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5158-4112"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7549-885X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1802-4302"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "72",
+          "journalIssueId": 3873326,
+          "dateOfPublication": "2024 Dec",
+          "monthOfPublication": 12,
+          "yearOfPublication": 2024,
+          "journal": {
+            "medlineAbbreviation": "Eur J Med Genet",
+            "title": "European journal of medical genetics",
+            "essn": "1878-0849",
+            "issn": "1769-7212",
+            "isoabbreviation": "Eur J Med Genet",
+            "nlmid": "101247089"
+          },
+          "printPublicationDate": "2024-12-01"
+        },
+        "pubYear": "2024",
+        "pageInfo": "104981",
+        "abstractText": "<h4>Background</h4>Genetic findings influence clinical care of patients suspected of hereditary cardiac diseases. As additional knowledge arises over time, the classification of genetic variants may change. The labor cost associated with systematic manual reevaluation for reported variants is substantial. We applied an automated variant classifier for reevaluation of previous reported variants to assess how such tools may assist in manual reevaluation.<h4>Methods</h4>Historically (2010-2022), patients (N = 2987) suspected of inherited cardiomyopathies or ion-channel disorders were screened for genetic variants in at least one of up to 114 genes. We had reported 1455 unique variants, of which 742 were among the 14 most relevant genes. In the 14-gene-group, we compared our reported classification to that of an autoclassifier and manually reevaluated variant classification of all variants. Among the remaining genes (N = 100), only variants where the autoclassifier predicted change of clinical impact, such as variant of uncertain significance to likely pathogenic or oppositely, were manually reevaluated.<h4>Results</h4>We identified 9% (66/742) of variants with clinical impact in the 14-gene-group. Of these, 91% could have been identified solely evaluating the 120 variants where the autoclassifier had predicted a change of clinical impact. In the 100 remaining genes, a change of clinical impact was identified in 3% (22/713) after manual reevaluation.<h4>Conclusion</h4>Using an autoclassifier reduces the workload to identify variants likely to have a change in variant class with clinical impact. Hence, we recommend using such tools to identify the variants most relevant to manually reevaluate to improve patient care.",
+        "affiliation": "Department of Molecular Medicine, Aarhus University Hospital, Aarhus, Denmark; Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark; Department of Clinical Genetics, Aarhus University Hospital, Aarhus, Denmark.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Heart Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Testing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "ST",
+                    "qualifierName": "standards"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Inherited Cardiomyopathy",
+            "Genetic Variant Classification",
+            "Inherited Ion-channel Disease"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.ejmg.2024.104981"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 2,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "license": "cc by-nc-nd",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-12-19",
+        "dateOfCreation": "2024-10-31",
+        "dateOfRevision": "2024-12-19",
+        "electronicPublicationDate": "2024-10-29",
+        "firstPublicationDate": "2024-10-29",
+        "firstIndexDate": "2024-11-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

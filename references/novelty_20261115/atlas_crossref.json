@@ -1,0 +1,1783 @@
+{
+  "institution": [
+    {
+      "name": "medRxiv"
+    }
+  ],
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        14
+      ]
+    ],
+    "date-time": "2026-11-14T12:38:31Z",
+    "timestamp": 1794659911457,
+    "version": "4.9.1"
+  },
+  "posted": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        20
+      ]
+    ]
+  },
+  "group-title": "Genetic and Genomic Medicine",
+  "reference-count": 110,
+  "publisher": "openRxiv",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            20
+          ]
+        ],
+        "date-time": "2026-09-20T00:00:00Z",
+        "timestamp": 1789862400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Stowers Institute for Medical Research",
+      "id": [
+        {
+          "id": "https://ror.org/04bgfm609",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "National Human Genome Research Institute",
+      "award": [
+        "U01HG011755"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U01HG011755"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/00baak391",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "Manton Centre for Orphan Disease Research",
+      "id": [
+        {
+          "id": "https://ror.org/03drre408",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "National Institutes of Health",
+      "award": [
+        "P30CA008748"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "P30CA008748"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "National Institutes of Health",
+      "award": [
+        "R00HG012579"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "R00HG012579"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Searle Scholars Program",
+      "award": [
+        "Searle Scholars Award"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Searle Scholars Award"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burroughs Wellcome Fund",
+      "award": [
+        "CASI Award"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "CASI Award"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/01d35cw23",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "New York Stem Cell Foundation",
+      "award": [
+        "Robertson Investigator Award"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Robertson Investigator Award"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/03n2a3p06",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "Merkin Institute for Translational Research"
+    },
+    {
+      "name": "Medical Research Council",
+      "award": [
+        "UKRI327"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "UKRI327"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Medical Research Council",
+      "award": [
+        "MR/Y003748/1"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "MR/Y003748/1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wellcome Trust",
+      "award": [
+        "226083/Z/22/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "226083/Z/22/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/029chgv08",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "National Institute for Health and Care Research",
+      "award": [
+        "Exeter Biomedical Research Centre"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "Exeter Biomedical Research Centre"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/0187kwz08",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        20
+      ]
+    ]
+  },
+  "abstract": "<jats:p>A major challenge in genomics is deciphering the functional consequences of non-coding genetic variation. Here we present AlphaGenome Atlas, a comprehensive resource that enables the joint interpretation and prioritization of variant effects across the entire human genome. Using AlphaGenome, we predicted the regulatory effects across thousands of molecular phenotypes for every possible human single nucleotide variant and many observed indels. These predictions were then used to derive a unified and interpretable AlphaGenome Variant Impact (AVI) score and to map cis-regulatory motifs across the genome. AVI achieved state-of-the-art performance across diverse benchmarks with improved prioritization of deleterious non-coding variants. Application of the combined Atlas resource helped solve an epileptic encephalopathy rare disease case, increased the statistical power to detect rare non-coding variants driving population-level phenotypes, and enhanced the mechanistic interpretation of these variants. Thus, AlphaGenome Atlas improves the prioritization and molecular interpretation of non-coding variants with genetic and clinical significance.</jats:p>",
+  "DOI": "10.64898/2026.09.16.26363192",
+  "type": "posted-content",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        20
+      ]
+    ],
+    "date-time": "2026-09-20T22:30:14Z",
+    "timestamp": 1789943414000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 12,
+  "title": "AlphaGenome Atlas:\n                  <i>in silico</i>\n                  mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants",
+  "prefix": "10.64898",
+  "author": [
+    {
+      "name": "Lead authors:",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5573-9791",
+      "authenticated-orcid": false,
+      "given": "Jun",
+      "family": "Cheng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4586-8300",
+      "authenticated-orcid": false,
+      "given": "Kyle R.",
+      "family": "Taylor",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0008-2974-9222",
+      "authenticated-orcid": false,
+      "given": "Lauren",
+      "family": "Nicolaisen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7745-1497",
+      "authenticated-orcid": false,
+      "given": "Joshua",
+      "family": "Pan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1139-0732",
+      "authenticated-orcid": false,
+      "given": "Clare",
+      "family": "Bycroft",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7173-0252",
+      "authenticated-orcid": false,
+      "given": "Matteo",
+      "family": "Perino",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0004-6318-7279",
+      "authenticated-orcid": false,
+      "given": "Tom",
+      "family": "Ward",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3367-789X",
+      "authenticated-orcid": false,
+      "given": "Gareth",
+      "family": "Hawkes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Biomedical Sciences, University of Exeter Medical School; Exeter, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5086-9877",
+      "authenticated-orcid": false,
+      "given": "Laura E.",
+      "family": "Covill",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "The Manton Center for Orphan Disease Research, Division of Genetics and Genomics, Boston Children’s Hospital, Harvard Medical School; Boston, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8683-4580",
+      "authenticated-orcid": false,
+      "given": "Melanie",
+      "family": "Weilert",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Stowers Institute for Medical Research; Kansas City, MO, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8027-3460",
+      "authenticated-orcid": false,
+      "given": "Raina W.",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3119-0567",
+      "authenticated-orcid": false,
+      "given": "Natasha",
+      "family": "Latysheva",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "name": "Contributing authors:",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0004-2972-6582",
+      "authenticated-orcid": false,
+      "given": "Maile J.",
+      "family": "Hirschmann",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "Department of Stem Cell and Regenerative Biology, Harvard University; Cambridge, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8127-6014",
+      "authenticated-orcid": false,
+      "given": "Xi Dawn",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "Department of Stem Cell and Regenerative Biology, Harvard University; Cambridge, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0750-8248",
+      "authenticated-orcid": false,
+      "given": "Robin N",
+      "family": "Beaumont",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Biomedical Sciences, University of Exeter Medical School; Exeter, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6348-5565",
+      "authenticated-orcid": false,
+      "given": "V Kartik",
+      "family": "Chundru",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Biomedical Sciences, University of Exeter Medical School; Exeter, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6174-6135",
+      "authenticated-orcid": false,
+      "given": "Michael N",
+      "family": "Weedon",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Biomedical Sciences, University of Exeter Medical School; Exeter, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9150-5327",
+      "authenticated-orcid": false,
+      "given": "Simon",
+      "family": "Bourdareau",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Stowers Institute for Medical Research; Kansas City, MO, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8630-3667",
+      "authenticated-orcid": false,
+      "given": "Hoyin",
+      "family": "Chu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Computational and Systems Biology Program, Memorial Sloan Kettering Cancer Center; New York, NY, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-8087-4430",
+      "authenticated-orcid": false,
+      "given": "Dhavanthi",
+      "family": "Hariharan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-2151-5285",
+      "authenticated-orcid": false,
+      "given": "Thais",
+      "family": "Kagohara",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-4706-577X",
+      "authenticated-orcid": false,
+      "given": "Lucas",
+      "family": "Tenório",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-9182-7816",
+      "authenticated-orcid": false,
+      "given": "Yosuke",
+      "family": "Ushigome",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0006-8489-7434",
+      "authenticated-orcid": false,
+      "given": "Courtney A.",
+      "family": "Shearer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2367-8610",
+      "authenticated-orcid": false,
+      "given": "Barbara",
+      "family": "Ikica",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google Research; Zürich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0003-7957-1905",
+      "authenticated-orcid": false,
+      "given": "Ada",
+      "family": "Fang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8066-3298",
+      "authenticated-orcid": false,
+      "given": "Mouad",
+      "family": "Naciri",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-3883-4308",
+      "authenticated-orcid": false,
+      "given": "Victoria",
+      "family": "Johnston",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-0760-864X",
+      "authenticated-orcid": false,
+      "given": "Richard",
+      "family": "Green",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8653-2734",
+      "authenticated-orcid": false,
+      "given": "Lai Hong",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0001-1252-5723",
+      "authenticated-orcid": false,
+      "given": "Vincent",
+      "family": "Dutordoir",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0007-3016-3053",
+      "authenticated-orcid": false,
+      "given": "Anne",
+      "family": "Mottram",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9537-0845",
+      "authenticated-orcid": false,
+      "given": "Adam",
+      "family": "Gayoso",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3045-9309",
+      "authenticated-orcid": false,
+      "given": "Eirini",
+      "family": "Arvaniti",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0681-4892",
+      "authenticated-orcid": false,
+      "given": "Guido",
+      "family": "Novati",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "name": "Supervising authors:",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6025-0015",
+      "authenticated-orcid": false,
+      "given": "Heidi L.",
+      "family": "Rehm",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Program in Medical and Population Genetics, Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "Center for Genomic Medicine, Massachusetts General Hospital; Boston, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2308-3649",
+      "authenticated-orcid": false,
+      "given": "Fei",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "Department of Stem Cell and Regenerative Biology, Harvard University; Cambridge, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4179-4807",
+      "authenticated-orcid": false,
+      "given": "Caleb A.",
+      "family": "Lareau",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Computational and Systems Biology Program, Memorial Sloan Kettering Cancer Center; New York, NY, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2958-5076",
+      "authenticated-orcid": false,
+      "given": "Caroline F",
+      "family": "Wright",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Clinical and Biomedical Sciences, University of Exeter Medical School; Exeter, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6418-9592",
+      "authenticated-orcid": false,
+      "given": "Anne",
+      "family": "O’Donnell-Luria",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Manton Center for Orphan Disease Research, Division of Genetics and Genomics, Boston Children’s Hospital, Harvard Medical School; Boston, MA, USA"
+        },
+        {
+          "name": "Broad Institute of MIT and Harvard; Cambridge, MA, USA"
+        },
+        {
+          "name": "Center for Genomic Medicine, Massachusetts General Hospital; Boston, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5172-3335",
+      "authenticated-orcid": false,
+      "given": "Julia",
+      "family": "Zeitlinger",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Stowers Institute for Medical Research; Kansas City, MO, USA"
+        },
+        {
+          "name": "Department of Pathology & Laboratory Medicine, The University of Kansas Medical Center; Kansas City, KS, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7466-7997",
+      "authenticated-orcid": false,
+      "given": "Pushmeet",
+      "family": "Kohli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7790-8936",
+      "authenticated-orcid": false,
+      "given": "Žiga",
+      "family": "Avsec",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google DeepMind; London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "54368",
+  "reference": [
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.1",
+      "unstructured": "T. Lappalainen , D. G. MacArthur , From variant to function in human disease genetics. Science (Sept. 2021). Cited on pages 1, 17."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.molmed.2016.09.007"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.3",
+      "doi-asserted-by": "crossref",
+      "unstructured": "W. McLaren , L. Gil , S. E. Hunt , H. S. Riat , G. R. Ritchie , A. Thormann , P. Flicek , F. Cunningham , The Ensembl Variant Effect Predictor. Genome biology 17 (June 2016). Cited on pages 2, 3.",
+      "DOI": "10.1186/s13059-016-0974-4"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.4",
+      "unstructured": "J. E. Moore et al., An expanded registry of candidate cis-regulatory elements. Nature, 1–10 (Jan. 2026). Cited on pages 2, 5, 37."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.5",
+      "doi-asserted-by": "crossref",
+      "unstructured": "C. Ye , G. Benegas , C. Albors , J. C. Li , S. Prillo , P. D. Fields , B. Clarke , Y. S. Song , Predicting functional constraints across evolutionary timescales with phylogeny-informed genomic language models. BioRxiv (2025). Cited on pages 2, 26.",
+      "DOI": "10.1101/2025.09.21.677619"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ng.2892"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkad989"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.8",
+      "unstructured": "M. Nagai , A. E. Murphy , K. Rizzo , P. K. Koo , Toward generalizable and interpretable AI in regulatory genomics. Nature Genetics, 1–16 (July 2026). Cited on page 2."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.9",
+      "unstructured": "Ž. Avsec et al., Advancing regulatory variant effect prediction with AlphaGenome. Nature (2026). Cited on pages 2, 3, 18, 19, 69."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.10",
+      "unstructured": "S. M. Lundberg , S.-I. Lee , A unified approach to interpreting model predictions. Advances in neural information processing systems 30 (2017). Cited on pages 2, 25."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Korsakova , D. Srivastava , D. Kelley , “Shift augmentation improves DNA convolutional neural network indel effect predictions”, 2025. Cited on pages 3, 19, 20.",
+      "DOI": "10.1101/2025.04.07.647656"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkad987"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-020-2876-6"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "L. Nazaretyan , P. Rentzsch , M. Kircher , varCADD: large sets of standing genetic variation enable genome-wide pathogenicity prediction. Genome Med. 17, 84 (Aug. 2025). Cited on page 3.",
+      "DOI": "10.1186/s13073-025-01517-6"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.15",
+      "unstructured": "A. Shrikumar , K. Tian , Ž. Avsec , A. Shcherbina , A. Banerjee , M. Sharmin , S. Nair , A. Kundaje , Technical Note on Transcription Factor Motif Discovery from Importance Scores (TF-MoDISco) version 0.5.6.5. eprint: 1811.00416 (Oct. 2018). Cited on pages 3, 5, 36."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.16",
+      "unstructured": "C. M. Yun , S. Deshpande , V. Ramalingam , V. Hecht , A. Patel , A. Pampari , S. Jessa , R. Zhao , A. Wang , A. Kundaje , A unified lexicon of predictive DNA sequence motifs from ENCODE transcription factor binding and chromatin accessibility assays, 2026. Cited on pages 3, 18."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/S41588-021-00782-6"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.18",
+      "doi-asserted-by": "crossref",
+      "first-page": "1240",
+      "DOI": "10.1038/s41586-026-10326-9",
+      "article-title": "Multiomics and deep learning dissect regulatory syntax in human development",
+      "volume": "653",
+      "year": "2026",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.19",
+      "unstructured": "ENCODE Project Consortium, The Encyclopedia of DNA Elements. bioRxiv (July 2026). Cited on pages 3, 18."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.20",
+      "unstructured": "A. Wang , finemo_gpu, version commit 5c6f521, 2026, (https://github.com/austintwang/finemo_gpu). Cited on page 3."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.21",
+      "doi-asserted-by": "crossref",
+      "unstructured": "C. E. McAnany , M. Weilert , G. Mehta , F. Kamulegeya , J. M. Gardner , J. Schreiber , A. Kundaje , J. Zeitlinger , Positional interpretation of cis-regulatory code and nucleosome organization with deep learning models. Nature Communications, 1–17 (July 2026). Cited on pages 5, 36.",
+      "DOI": "10.1038/s41467-026-74807-1"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.22",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Pampari , A. Shcherbina , E. Z. Kvon , M. Kosicki , S. Nair , S. Kundu , A. S. Kathiria , V. I. Risca , K. Kuningas , K. Alasoo , et al., ChromBPNet: bias factorized, base-resolution deep learning models of chromatin accessibility reveal cis-regulatory sequence syntax, transcription factor footprints and regulatory variants. BioRxiv, 2024–12 (2025). Cited on pages 5, 36.",
+      "DOI": "10.1101/2024.12.25.630221"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-020-2528-x"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "R. R. Puig , P. Boddie , A. Khan , J. A. Castro-Mondragon , A. Mathelier , UniBind: maps of high-confidence direct TF-DNA interactions across nine species. BMC Genomics 22, 482 (June 2021). Cited on pages 5, 36.",
+      "DOI": "10.1186/s12864-021-07760-6"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nbt.3121"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/bioinformatics/btr064"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.0912087107"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cell.2006.12.048"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/nar/gkt1113"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "G. Benegas , G. Eraslan , Y. S. Song , “Benchmarking DNA Sequence Models for Causal Regulatory Variant Prediction in Human Genetics”, Mar. 2025. Cited on pages 5, 28, 37.",
+      "DOI": "10.1101/2025.02.11.637758"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.31",
+      "unstructured": "P. Dace , N. Forrester , M. Zanti , L. Cubitt , C. Terwagne , M. Buckley , E. van Veen , T. S. Wilson , P. Scaffidi , K. Michailidou , G. Findlay , “Saturation genome editing of BRCA1 across cell types accurately resolves cancer risk”, Aug. 2025. Cited on pages 5, 7, 28."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1074/jbc.275.6.4532"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-025-09613-8"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nature15393"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-022-04558-8"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.36",
+      "doi-asserted-by": "crossref",
+      "first-page": "6096758",
+      "DOI": "10.1155/humu/6096758",
+      "article-title": "Genome sequencing of rare disease patients through the Korean Regional Rare Disease Diagnostic Support Program",
+      "volume": "2025",
+      "year": "2025",
+      "journal-title": "Hum. Mutat"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.37",
+      "doi-asserted-by": "crossref",
+      "first-page": "e214645",
+      "DOI": "10.1212/WNL.0000000000214645",
+      "article-title": "Diagnostic yield of comprehensive reanalysis after nondiagnostic short-read genome sequencing in infants with unexplained epilepsy",
+      "volume": "106",
+      "year": "2026",
+      "journal-title": "Neurology"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10048-023-00716-w"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2022.11.002"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "X. D. Chen , M. Jim , M. Vallurupalli , K. Cao , A. N. Torres , J. W. Leong , Y. Zhang , D. Wollensak , Q. Gong , J. Sun , et al., Generative Design of Cell Type-Specific RNA Splicing Elements for Programmable Gene Regulation. bioRxiv (2025). Cited on pages 8, 43.",
+      "DOI": "10.1101/2025.11.05.686847"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/J.CELL.2018.12.015"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.42",
+      "doi-asserted-by": "crossref",
+      "unstructured": "T. Zeng , Y. I. Li , Predicting RNA splicing from DNA sequence using Pangolin. Genome Biol 23, 103 (Apr. 2022). Cited on page 8.",
+      "DOI": "10.1186/s13059-022-02664-4"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.43",
+      "doi-asserted-by": "crossref",
+      "unstructured": "G. Yigit , R. Sheffer , M. Daana , Y. Li , E. Kaygusuz , H. Mor-Shakad , J. Altmüller , P. Nürnberg , L. Douiev , S. Kaulfuss , P. Burfeind , B. Wollnik , K. Brockmann , Loss-of-function variants in DNM1 cause a specific form of developmental and epileptic encephalopathy only in biallelic state. Journal of medical genetics 59 (June 2022). Cited on page 8.",
+      "DOI": "10.1136/jmedgenet-2021-107769"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.44",
+      "unstructured": "P. Akbari et al., Sequencing of 640,000 exomes identifies GPR75 variants associated with protection from obesity. Science (July 2021). Cited on page 8."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/S41586-021-04103-Z"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.46",
+      "doi-asserted-by": "crossref",
+      "unstructured": "K. J. Karczewski et al., Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes. Cell Genomics 2, 100168 (Sept. 2022). Cited on page 8.",
+      "DOI": "10.1016/j.xgen.2022.100168"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-024-07556-0"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2019.01.002"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.49",
+      "doi-asserted-by": "crossref",
+      "first-page": "626",
+      "DOI": "10.1038/s41588-025-02095-4",
+      "article-title": "Whole-genome sequencing analysis identifies rare, large-effect noncoding variants and regulatory regions associated with circulating protein levels",
+      "volume": "57",
+      "year": "2025",
+      "journal-title": "Nat. Genet"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.abg7292"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.51",
+      "doi-asserted-by": "crossref",
+      "first-page": "1504",
+      "DOI": "10.1038/s41467-021-21790-4",
+      "article-title": "Prioritizing non-coding regions based on human genomic constraint and sequence context with deep learning",
+      "volume": "12",
+      "year": "2021",
+      "journal-title": "Nature Communications"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.52",
+      "doi-asserted-by": "crossref",
+      "unstructured": "S. P. Nuccio , M. Stasi , E. Cadoni , M. Di Antonio , Function through shape: An overview of DNA G-quadruplexes in transcriptional regulation. Curr Opin Chem Biol 93, 102718 (Aug. 2026). Cited on page 12.",
+      "DOI": "10.1016/j.cbpa.2026.102718"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.53",
+      "doi-asserted-by": "crossref",
+      "first-page": "2432",
+      "DOI": "10.1038/s41467-026-69208-3",
+      "article-title": "Whole-genome sequencing analysis of anthropometric traits in 672,976 individuals reveals convergence between rare and common genetic associations",
+      "volume": "17",
+      "year": "2026",
+      "journal-title": "Nature Communications"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.54",
+      "doi-asserted-by": "crossref",
+      "first-page": "411",
+      "DOI": "10.1038/s41586-025-09584-w",
+      "article-title": "Somatic mutation and selection at population scale",
+      "volume": "647",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.55",
+      "first-page": "vbaf106",
+      "article-title": "Perspective on recent developments and challenges in regulatory and systems genomics",
+      "volume": "5",
+      "year": "2025",
+      "journal-title": "Bioinform. Adv"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/hmg/ddt664"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.57",
+      "doi-asserted-by": "crossref",
+      "unstructured": "E. W. Hollingsworth , T. A. Liu , J. A. Alcantara , C. X. Chen , S. H. Jacinto , E. Z. Kvon , Rapid and quantitative functional interrogation of human enhancer variant activity in live mice. Nature Communications 16, 409 (Jan. 2025). Cited on pages 15, 16.",
+      "DOI": "10.1038/s41467-024-55500-7"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1172/JCI40266"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.59",
+      "doi-asserted-by": "crossref",
+      "unstructured": "D. Li , P. Cheng , J. Wang , X. Qiu , X. Zhang , L. Xu , Y. Liu , S. Qin , IRF6 is directly regulated by ZEB1 and ELF3, and predicts a favorable prognosis in gastric cancer. Front. Oncol. 9, 220 (Apr. 2019). Cited on page 15.",
+      "DOI": "10.3389/fonc.2019.00220"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.60",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-024-08430-9"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.61",
+      "doi-asserted-by": "crossref",
+      "unstructured": "J. L. Hansen , B. A. Cohen , A quantitative metric of pioneer activity reveals that HNF4A has stronger in vivo pioneer activity than FOXA1. Genome Biol 23, 221 (Oct. 2022). Cited on page 15.",
+      "DOI": "10.1186/s13059-022-02792-x"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.62",
+      "doi-asserted-by": "crossref",
+      "unstructured": "A. Katznelson , J. Zhang , G. Donahue , K. S. Zaret , Basis for lineage-determining pioneer factors targeting distinct repressed chromatin states. Science Advances (Jan. 2026). Cited on page 15.",
+      "DOI": "10.1126/sciadv.adz7409"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.63",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.molcel.2011.06.016"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.64",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-13960-2"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.65",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.molcel.2017.11.026"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.66",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gad.269303"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.67",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1228309"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.68",
+      "doi-asserted-by": "crossref",
+      "unstructured": "K. Dalal , C. McAnany , M. Weilert , M. C. McKinney , S. Krueger , J. Zeitlinger , Interpreting regulatory mechanisms of Hippo signaling through a deep learning sequence model. Cell Genom 5, 100821 (Apr. 2025). Cited on page 17.",
+      "DOI": "10.1016/j.xgen.2025.100821"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.69",
+      "doi-asserted-by": "crossref",
+      "unstructured": "M. Weilert , K. J. Brennan , K. Dalal , S. Krueger , H. Jiang , R. Martinez-Corral , J. Zeitlinger , Cooperativity enables widespread role of low-affinity motifs in chromatin accessibility and increases regulatory potential. Cell Genom, 101339 (Aug. 2026). Cited on page 17.",
+      "DOI": "10.1016/j.xgen.2026.101339"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.70",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00018-008-8465-8"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.71",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0015082"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.72",
+      "first-page": "399",
+      "article-title": "Causal modelling of gene effects from regulators to programs to traits",
+      "volume": "650",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.73",
+      "doi-asserted-by": "crossref",
+      "first-page": "101402",
+      "DOI": "10.1016/j.gim.2025.101402",
+      "article-title": "ClinGen Sequence Variant Interpretation Working Group, Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria",
+      "volume": "27",
+      "year": "2025",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.74",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-024-01919-z"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.75",
+      "doi-asserted-by": "crossref",
+      "unstructured": "H. Chen , S. Lundberg , S.-I. Lee , in Explainable AI in healthcare and medicine: building a culture of transparency and accountability (Springer, 2020), pp. 261–270. Cited on page 18.",
+      "DOI": "10.1007/978-3-030-53352-6_24"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.76",
+      "unstructured": "A. Shrikumar , P. Greenside , A. Kundaje , presented at the International conference on machine learning, pp. 3145–3153. Cited on page 18."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.77",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/NAR/GKAF1209"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.78",
+      "doi-asserted-by": "crossref",
+      "unstructured": "K. J. Karczewski et al., The mutational constraint spectrum quantified from variation in 141,456 humans. Nature 581, 434 (May 2020). Cited on pages 19, 40.",
+      "DOI": "10.1530/ey.17.14.3"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.79",
+      "doi-asserted-by": "crossref",
+      "first-page": "692",
+      "DOI": "10.1038/s41586-025-09272-9",
+      "article-title": "Whole-genome sequencing of 490,640 UK Biobank participants",
+      "volume": "645",
+      "author": "UK Biobank Whole-Genome Sequencing Consortium",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.80",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-023-06957-x"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.81",
+      "unstructured": "D. Ha , A. Dai , Q. V. Le , HyperNetworks, 2016, arXiv: 1609.09106 (cs.LG), (https://arxiv.org/abs/1609.09106). Cited on page 24."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.82",
+      "unstructured": "D. Hendrycks , K. Gimpel , Gaussian error linear units (gelus). arXiv preprint arXiv:1606.08415 (2016). Cited on page 24."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.83",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-025-03476-y"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.84",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586-018-0461-z"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.85",
+      "doi-asserted-by": "crossref",
+      "first-page": "528",
+      "DOI": "10.1038/s41586-024-08388-8",
+      "article-title": "Functional evaluation and clinical classification of BRCA2 variants",
+      "volume": "638",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.86",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-024-01799-3"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.87",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cell.2024.08.039"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.88",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41588-024-01800-z"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.89",
+      "doi-asserted-by": "crossref",
+      "first-page": "7702",
+      "DOI": "10.1038/s41467-023-43041-4",
+      "article-title": "Saturation genome editing of DDX3X clarifies pathogenicity of germline and somatic variation",
+      "volume": "14",
+      "year": "2023",
+      "journal-title": "Nature Communications"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.90",
+      "doi-asserted-by": "crossref",
+      "first-page": "429",
+      "DOI": "10.1038/s41586-026-10334-9",
+      "article-title": "Saturation editing of RNU4-2 reveals distinct dominant and recessive disorders",
+      "volume": "654",
+      "year": "2026",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.91",
+      "unstructured": "K. S. Lee , J.-G. Min , Y. Cheong , H.-C. Oh , S.-Y. Jung , J.-I. Park , M. Song , J. H. Seo , S.-R. Cho , H. H. Kim , Functional assessment of all ATM SNVs using prime editing and deep learning. Cell 0 (June 2025). Cited on page 28."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.92",
+      "unstructured": "I. Woo et al., “Saturation genome editing of resolves VUS and provides insight into BRCA1-BARD1 tumor suppression”, Nov. 2025. Cited on page 28."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.93",
+      "unstructured": "M. Tejura , Y. Chen , A. E. McEwen , R. Stewart , Y. Sverchkov , F. Laval , I. Woo , D. Zeiberg , R. Shen , S. Fayer , et al., A scalable approach to resolving variants of uncertain significance. bioRxiv (2026). Cited on page 28."
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.94",
+      "doi-asserted-by": "crossref",
+      "unstructured": "H. Biggs , P. Parthasarathy , A. Gavryushkina , P. P. Gardner , ncVarDB: a manually curated database for pathogenic non-coding variants and benign controls. Database (Oxford)2020 (Dec. 2020). Cited on page 29.",
+      "DOI": "10.1093/database/baaa105"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.95",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.96",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1158/2159-8290.CD-23-0467"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.97",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.tig.2015.11.001"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.98",
+      "doi-asserted-by": "crossref",
+      "unstructured": "V. K. Chundru , H. I. W. Wright , T. M. Frayling , A. R. Wood , M. N. Weedon , C. F. Wright , R. N. Beaumont , G. Hawkes , Genotype-level quality control substantially reduces error rates in population-scale whole-genome sequencing. bioRxiv (2025). Cited on pages 40, 43.",
+      "DOI": "10.1101/2025.11.06.686913"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.99",
+      "doi-asserted-by": "crossref",
+      "unstructured": "P. Danecek , J. K. Bonfield , J. Liddle , J. Marshall , V. Ohan , M. O. Pollard , A. Whitwham , T. Keane , S. A. McCarthy , R. M. Davies , H. Li , Twelve years of SAMtools and BCFtools. Gigascience 10 (Feb. 2021). Cited on page 40.",
+      "DOI": "10.1093/gigascience/giab008"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.100",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1086/519795"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.101",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/BIOINFORMATICS/BTAA783"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.102",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pcbi.1001025"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.103",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/gr.3715005"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.104",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41586023-06592-6"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.105",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/S41588-021-00870-7"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.106",
+      "doi-asserted-by": "crossref",
+      "unstructured": "T. Poterba , C. Vittal , D. King , D. Goldstein , J. I. Goldstein , P. Schultz , K. J. Karczewski , C. Seed , B. M. Neale , The scalable variant call representation: enabling genetic analysis beyond one million genomes. Bioinformatics 41 (Dec. 2024). Cited on page 43.",
+      "DOI": "10.1093/bioinformatics/btae746"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.107",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18637/jss.v036.i11"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.108",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14806/ej.17.1.200"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.109",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/nmeth.1923"
+    },
+    {
+      "key": "2026092315400705000_2026.09.16.26363192v1.110",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.devcel.2023.07.007"
+    }
+  ],
+  "container-title": [],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.09.16.26363192",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        23
+      ]
+    ],
+    "date-time": "2026-09-23T22:40:23Z",
+    "timestamp": 1790203223000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://medrxiv.org/lookup/doi/10.64898/2026.09.16.26363192"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        20
+      ]
+    ]
+  },
+  "references-count": 110,
+  "URL": "http://dx.doi.org/10.64898/2026.09.16.26363192",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        20
+      ]
+    ]
+  },
+  "subtype": "preprint"
+}

@@ -1,0 +1,458 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/nar/gkx1153\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "29165669",
+        "source": "MED",
+        "pmid": "29165669",
+        "pmcid": "PMC5753237",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5753237"
+          ]
+        },
+        "doi": "10.1093/nar/gkx1153",
+        "title": "ClinVar: improving access to variant interpretations and supporting evidence.",
+        "authorString": "Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K, Katz K, Liu C, Maddipatla Z, Malheiro A, McDaniel K, Ovetsky M, Riley G, Zhou G, Holmes JB, Kattman BL, Maglott DR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Landrum MJ",
+              "lastName": "Landrum",
+              "firstName": "Melissa J",
+              "initials": "MJ",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee JM",
+              "lastName": "Lee",
+              "firstName": "Jennifer M",
+              "initials": "JM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Benson M",
+              "lastName": "Benson",
+              "firstName": "Mark",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Brown GR",
+              "lastName": "Brown",
+              "firstName": "Garth R",
+              "initials": "GR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chao C",
+              "lastName": "Chao",
+              "firstName": "Chen",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chitipiralla S",
+              "lastName": "Chitipiralla",
+              "firstName": "Shanmuga",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gu B",
+              "lastName": "Gu",
+              "firstName": "Baoshan",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hart J",
+              "lastName": "Hart",
+              "firstName": "Jennifer",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hoffman D",
+              "lastName": "Hoffman",
+              "firstName": "Douglas",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Jang W",
+              "lastName": "Jang",
+              "firstName": "Wonhee",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Karapetyan K",
+              "lastName": "Karapetyan",
+              "firstName": "Karen",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2052-5034"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Katz K",
+              "lastName": "Katz",
+              "firstName": "Kenneth",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Liu C",
+              "lastName": "Liu",
+              "firstName": "Chunlei",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maddipatla Z",
+              "lastName": "Maddipatla",
+              "firstName": "Zenith",
+              "initials": "Z",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Malheiro A",
+              "lastName": "Malheiro",
+              "firstName": "Adriana",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McDaniel K",
+              "lastName": "McDaniel",
+              "firstName": "Kurt",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ovetsky M",
+              "lastName": "Ovetsky",
+              "firstName": "Michael",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Riley G",
+              "lastName": "Riley",
+              "firstName": "George",
+              "initials": "G",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5054-4573"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou G",
+              "lastName": "Zhou",
+              "firstName": "George",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Holmes JB",
+              "lastName": "Holmes",
+              "firstName": "J Bradley",
+              "initials": "JB",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kattman BL",
+              "lastName": "Kattman",
+              "firstName": "Brandi L",
+              "initials": "BL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maglott DR",
+              "lastName": "Maglott",
+              "firstName": "Donna R",
+              "initials": "DR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5054-4573"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2052-5034"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "related_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "D1",
+          "volume": "46",
+          "journalIssueId": 2637429,
+          "dateOfPublication": "2018 Jan",
+          "monthOfPublication": 1,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Nucleic Acids Res",
+            "title": "Nucleic acids research",
+            "essn": "1362-4962",
+            "issn": "0305-1048",
+            "isoabbreviation": "Nucleic Acids Res",
+            "nlmid": "0411011"
+          },
+          "printPublicationDate": "2018-01-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "D1062-D1067",
+        "abstractText": "ClinVar (https://www.ncbi.nlm.nih.gov/clinvar/) is a freely available, public archive of human genetic variants and interpretations of their significance to disease, maintained at the National Institutes of Health. Interpretations of the clinical significance of variants are submitted by clinical testing laboratories, research laboratories, expert panels and other groups. ClinVar aggregates data by variant-disease pairs, and by variant (or set of variants). Data aggregated by variant are accessible on the website, in an improved set of variant call format files and as a new comprehensive XML report. ClinVar recently started accepting submissions that are focused primarily on providing phenotypic information for individuals who have had genetic testing. Submissions may come from clinical providers providing their own interpretation of the variant ('provider interpretation') or from groups such as patient registries that primarily provide phenotypic information from patients ('phenotyping only'). ClinVar continues to make improvements to its search and retrieval functions. Several new fields are now indexed for more precise searching, and filters allow the user to narrow down a large set of search results.",
+        "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, MD 20894, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, N.I.H., Intramural",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Phenotype"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Databases, Nucleic Acid"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/nar/gkx1153"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5753237"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5753237?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 3816,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2019-07-31",
+        "dateOfCreation": "2017-11-23",
+        "dateOfRevision": "2022-04-09",
+        "firstPublicationDate": "2018-01-01",
+        "firstIndexDate": "2017-11-22",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

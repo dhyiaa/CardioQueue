@@ -1,0 +1,1253 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T10:46:35Z",
+    "timestamp": 1794739595396,
+    "version": "4.9.1"
+  },
+  "reference-count": 67,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "8099",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ],
+        "date-time": "2026-01-28T00:00:00Z",
+        "timestamp": 1769558400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ],
+        "date-time": "2026-01-28T00:00:00Z",
+        "timestamp": 1769558400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        29
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Deep learning models that predict functional genomic measurements from DNA sequences are powerful tools for deciphering the genetic regulatory code. Existing methods involve a trade-off between input sequence length and prediction resolution, thereby limiting their modality scope and performance\n                    <jats:sup>1–5</jats:sup>\n                    . We present AlphaGenome, a unified DNA sequence model, which takes as input 1 Mb of DNA sequence and predicts thousands of functional genomic tracks up to single-base-pair resolution across diverse modalities. The modalities include gene expression, transcription initiation, chromatin accessibility, histone modifications, transcription factor binding, chromatin contact maps, splice site usage and splice junction coordinates and strength. Trained on human and mouse genomes, AlphaGenome matches or exceeds the strongest available external models in 25 of 26 evaluations of variant effect prediction. The ability of AlphaGenome to simultaneously score variant effects across all modalities accurately recapitulates the mechanisms of clinically relevant variants near the\n                    <jats:italic>TAL1</jats:italic>\n                    oncogene\n                    <jats:sup>6</jats:sup>\n                    . To facilitate broader use, we provide tools for making genome track and variant effect predictions from sequence.\n                  </jats:p>",
+  "DOI": "10.1038/s41586-025-10014-0",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        28
+      ]
+    ],
+    "date-time": "2026-01-28T16:02:23Z",
+    "timestamp": 1769616143000
+  },
+  "page": "1206-1218",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 465,
+  "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+  "prefix": "10.1038",
+  "volume": "649",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-3119-0567",
+      "authenticated-orcid": false,
+      "given": "Žiga",
+      "family": "Avsec",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Natasha",
+      "family": "Latysheva",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jun",
+      "family": "Cheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0681-4892",
+      "authenticated-orcid": false,
+      "given": "Guido",
+      "family": "Novati",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kyle R.",
+      "family": "Taylor",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tom",
+      "family": "Ward",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1139-0732",
+      "authenticated-orcid": false,
+      "given": "Clare",
+      "family": "Bycroft",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lauren",
+      "family": "Nicolaisen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eirini",
+      "family": "Arvaniti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joshua",
+      "family": "Pan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8027-3460",
+      "authenticated-orcid": false,
+      "given": "Raina",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vincent",
+      "family": "Dutordoir",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matteo",
+      "family": "Perino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Soham",
+      "family": "De",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alexander",
+      "family": "Karollus",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Adam",
+      "family": "Gayoso",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Toby",
+      "family": "Sargeant",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anne",
+      "family": "Mottram",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lai Hong",
+      "family": "Wong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pavol",
+      "family": "Drotár",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Adam",
+      "family": "Kosiorek",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2401-5691",
+      "authenticated-orcid": false,
+      "given": "Andrew",
+      "family": "Senior",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Richard",
+      "family": "Tanburn",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Taylor",
+      "family": "Applebaum",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Souradeep",
+      "family": "Basu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Demis",
+      "family": "Hassabis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7466-7997",
+      "authenticated-orcid": false,
+      "given": "Pushmeet",
+      "family": "Kohli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        28
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "10014_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "1196",
+      "DOI": "10.1038/s41592-021-01252-x",
+      "volume": "18",
+      "author": "Ž Avsec",
+      "year": "2021",
+      "unstructured": "Avsec, Ž. et al. Effective gene expression prediction from sequence by integrating long-range interactions. Nat. Methods 18, 1196–1203 (2021).",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10014_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "949",
+      "DOI": "10.1038/s41588-024-02053-6",
+      "volume": "57",
+      "author": "J Linder",
+      "year": "2025",
+      "unstructured": "Linder, J., Srivastava, D. & Yuan, H. Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation. Nat. Genet. 57, 949–961 (2025).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "725",
+      "DOI": "10.1038/s41588-022-01065-4",
+      "volume": "54",
+      "author": "J Zhou",
+      "year": "2022",
+      "unstructured": "Zhou, J. Sequence-based modeling of three-dimensional genome architecture from kilobase to chromosome scale. Nat. Genet. 54, 725–734 (2022).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "535",
+      "DOI": "10.1016/j.cell.2018.12.015",
+      "volume": "176",
+      "author": "K Jaganathan",
+      "year": "2019",
+      "unstructured": "Jaganathan, K. et al. Predicting splicing from primary sequence with deep learning. Cell 176, 535–548 (2019).",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10014_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "990",
+      "DOI": "10.1101/gr.200535.115",
+      "volume": "26",
+      "author": "DR Kelley",
+      "year": "2016",
+      "unstructured": "Kelley, D. R., Snoek, J. & Rinn, J. L. Basset: learning the regulatory code of the accessible genome with deep convolutional neural networks. Genome Res. 26, 990–999 (2016).",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10014_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "1373",
+      "DOI": "10.1126/science.1259037",
+      "volume": "346",
+      "author": "MR Mansour",
+      "year": "2014",
+      "unstructured": "Mansour, M. R. et al. Oncogene regulation. An oncogenic super-enhancer formed through somatic mutation of a noncoding intergenic element. Science 346, 1373–1377 (2014).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "732",
+      "DOI": "10.1038/s41586-022-04965-x",
+      "volume": "607",
+      "author": "BV Halldorsson",
+      "year": "2022",
+      "unstructured": "Halldorsson, B. V. et al. The sequences of 150,119 genomes in the UK Biobank. Nature 607, 732–740 (2022).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "354",
+      "DOI": "10.1038/s41588-021-00782-6",
+      "volume": "53",
+      "author": "Ž Avsec",
+      "year": "2021",
+      "unstructured": "Avsec, Ž. et al. Base-resolution models of transcription-factor binding reveal soft motif syntax. Nat. Genet. 53, 354–366 (2021).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR9",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Cochran, K. et al. Dissecting the cis-regulatory syntax of transcription initiation with deep learning. Preprint at bioRxiv https://doi.org/10.1101/2024.05.28.596138 (2024).",
+      "DOI": "10.1101/2024.05.28.596138"
+    },
+    {
+      "key": "10014_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "5053",
+      "DOI": "10.1016/j.cell.2021.07.039",
+      "volume": "184",
+      "author": "AE Trevino",
+      "year": "2021",
+      "unstructured": "Trevino, A. E. et al. Chromatin and gene-regulatory dynamics of the developing human cerebral cortex at single-cell resolution. Cell 184, 5053–5069 (2021).",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10014_CR11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-022-02664-4",
+      "volume": "23",
+      "author": "T Zeng",
+      "year": "2022",
+      "unstructured": "Zeng, T. & Li, Y. I. Predicting RNA splicing from DNA sequence using Pangolin. Genome Biol. 23, 103 (2022).",
+      "journal-title": "Genome Biol."
+    },
+    {
+      "key": "10014_CR12",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Gschwind, A. R. et al. An encyclopedia of enhancer-gene regulatory interactions in the human genome. Preprint at bioRxiv https://doi.org/10.1101/2023.11.09.563812 (2023).",
+      "DOI": "10.1101/2023.11.09.563812"
+    },
+    {
+      "key": "10014_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ronneberger, O., Fischer, P. & Brox, T. U-Net: Convolutional networks for biomedical image segmentation. In Proc. International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI 2015) 234–241 (Springer, 2015).",
+      "DOI": "10.1007/978-3-319-24574-4_28"
+    },
+    {
+      "key": "10014_CR14",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Zhou, J., Rizzo, K., Tang, Z. & Koo, P. K. Uncertainty-aware genomic deep learning with knowledge distillation. Preprint at bioRxiv https://doi.org/10.1101/2024.11.13.623485 (2024).",
+      "DOI": "10.1101/2024.11.13.623485"
+    },
+    {
+      "key": "10014_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "1900",
+      "DOI": "10.1016/j.febslet.2005.02.047",
+      "volume": "579",
+      "author": "N López-Bigas",
+      "year": "2005",
+      "unstructured": "López-Bigas, N., Audit, B., Ouzounis, C., Parra, G. & Guigó, R. Are splicing mutations the most frequent cause of hereditary disease? FEBS Lett. 579, 1900–1903 (2005).",
+      "journal-title": "FEBS Lett."
+    },
+    {
+      "key": "10014_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "1052",
+      "DOI": "10.1101/gr.279044.124",
+      "volume": "34",
+      "author": "C Xu",
+      "year": "2024",
+      "unstructured": "Xu, C. et al. Reference-informed prediction of alternative splicing and splicing-altering mutations from sequences. Genome Res. 34, 1052–1065 (2024).",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10014_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "1318",
+      "DOI": "10.1126/science.aaz1776",
+      "volume": "369",
+      "author": "GTEx Consortium",
+      "year": "2020",
+      "unstructured": "GTEx Consortium The GTEx Consortium atlas of genetic regulatory effects across human tissues. Science 369, 1318–1330 (2020).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "802",
+      "DOI": "10.1261/rna.876308",
+      "volume": "14",
+      "author": "Z Wang",
+      "year": "2008",
+      "unstructured": "Wang, Z. & Burge, C. B. Splicing regulation: from a parts list of regulatory elements to an integrated splicing code. RNA 14, 802–813 (2008).",
+      "journal-title": "RNA"
+    },
+    {
+      "key": "10014_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "1007",
+      "DOI": "10.1126/science.1073774",
+      "volume": "297",
+      "author": "WG Fairbrother",
+      "year": "2002",
+      "unstructured": "Fairbrother, W. G., Yeh, R.-F., Sharp, P. A. & Burge, C. B. Predictive identification of exonic splicing enhancers in human genes. Science 297, 1007–1013 (2002).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "e41673",
+      "DOI": "10.7554/eLife.41673",
+      "volume": "8",
+      "author": "K Alasoo",
+      "year": "2019",
+      "unstructured": "Alasoo, K. et al. Genetic effects on promoter usage are highly context-specific and contribute to complex traits. eLife 8, e41673 (2019).",
+      "journal-title": "eLife"
+    },
+    {
+      "key": "10014_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "D1062",
+      "DOI": "10.1093/nar/gkx1153",
+      "volume": "46",
+      "author": "MJ Landrum",
+      "year": "2018",
+      "unstructured": "Landrum, M. J. et al. ClinVar: improving access to variant interpretations and supporting evidence. Nucleic Acids Res. 46, D1062–D1067 (2018).",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10014_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "183",
+      "DOI": "10.1016/j.molcel.2018.10.037",
+      "volume": "73",
+      "author": "R Chong",
+      "year": "2019",
+      "unstructured": "Chong, R. et al. A multiplexed assay for exon recognition reveals that an unappreciated fraction of rare genetic variants cause large-effect splicing disruptions. Mol. Cell 73, 183–194 (2019).",
+      "journal-title": "Mol. Cell"
+    },
+    {
+      "key": "10014_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "197",
+      "DOI": "10.1038/nrg3891",
+      "volume": "16",
+      "author": "FW Albert",
+      "year": "2015",
+      "unstructured": "Albert, F. W. & Kruglyak, L. The role of regulatory variation in complex traits and disease. Nat. Rev. Genet. 16, 197–212 (2015).",
+      "journal-title": "Nat. Rev. Genet."
+    },
+    {
+      "key": "10014_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "1190",
+      "DOI": "10.1126/science.1222794",
+      "volume": "337",
+      "author": "MT Maurano",
+      "year": "2012",
+      "unstructured": "Maurano, M. T. et al. Systematic localization of common disease-associated variation in regulatory DNA. Science 337, 1190–1195 (2012).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "1273",
+      "DOI": "10.1111/rssb.12388",
+      "volume": "82",
+      "author": "G Wang",
+      "year": "2020",
+      "unstructured": "Wang, G., Sarkar, A., Carbonetto, P. & Stephens, M. A simple new approach to variable selection in regression, with application to genetic fine mapping. J. R. Stat. Soc. B 82, 1273–1300 (2020).",
+      "journal-title": "J. R. Stat. Soc. B"
+    },
+    {
+      "key": "10014_CR26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-023-02899-9",
+      "volume": "24",
+      "author": "A Karollus",
+      "year": "2023",
+      "unstructured": "Karollus, A., Mauermeier, T. & Gagneur, J. Current sequence-based models capture gene expression determinants in promoters but mostly ignore distal enhancers. Genome Biol. 24, 56 (2023).",
+      "journal-title": "Genome Biol."
+    },
+    {
+      "key": "10014_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1004383",
+      "DOI": "10.1371/journal.pgen.1004383",
+      "volume": "10",
+      "author": "C Giambartolomei",
+      "year": "2014",
+      "unstructured": "Giambartolomei, C. et al. Bayesian test for colocalisation between pairs of genetic association studies using summary statistics. PLoS Genet. 10, e1004383 (2014).",
+      "journal-title": "PLoS Genet."
+    },
+    {
+      "key": "10014_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "18",
+      "DOI": "10.1038/nrm.2016.116",
+      "volume": "18",
+      "author": "B Tian",
+      "year": "2017",
+      "unstructured": "Tian, B. & Manley, J. L. Alternative polyadenylation of mRNA precursors. Nat. Rev. Mol. Cell Biol. 18, 18–30 (2017).",
+      "journal-title": "Nat. Rev. Mol. Cell Biol."
+    },
+    {
+      "key": "10014_CR29",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Pampari, A. et al. ChromBPNet: bias factorized, base-resolution deep learning models of chromatin accessibility reveal cis-regulatory sequence syntax, transcription factor footprints and regulatory variants. Preprint at bioRxiv https://doi.org/10.1101/2024.12.25.630221 (2025).",
+      "DOI": "10.1101/2024.12.25.630221"
+    },
+    {
+      "key": "10014_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "730",
+      "DOI": "10.1016/j.cell.2016.03.041",
+      "volume": "165",
+      "author": "AK Tehranchi",
+      "year": "2016",
+      "unstructured": "Tehranchi, A. K. et al. Pooled ChIP-seq links variation in transcription factor binding to complex disease risk. Cell 165, 730–741 (2016).",
+      "journal-title": "Cell"
+    },
+    {
+      "key": "10014_CR31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-11526-w",
+      "volume": "10",
+      "author": "M Kircher",
+      "year": "2019",
+      "unstructured": "Kircher, M. et al. Saturation mutagenesis of twenty disease-associated regulatory elements at single base-pair resolution. Nat. Commun. 10, 3583 (2019).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10014_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "1280",
+      "DOI": "10.1002/humu.23797",
+      "volume": "40",
+      "author": "D Shigaki",
+      "year": "2019",
+      "unstructured": "Shigaki, D. et al. Integration of multiple epigenomic marks improves prediction of variant impact in saturation mutagenesis reporter assay. Hum. Mutat. 40, 1280–1291 (2019).",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10014_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "1211",
+      "DOI": "10.1038/ng.3909",
+      "volume": "49",
+      "author": "Y Liu",
+      "year": "2017",
+      "unstructured": "Liu, Y. et al. The genomic landscape of pediatric and young adult T-lineage acute lymphoblastic leukemia. Nat. Genet. 49, 1211–1218 (2017).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "811",
+      "DOI": "10.1038/s41588-020-0659-5",
+      "volume": "52",
+      "author": "Y Liu",
+      "year": "2020",
+      "unstructured": "Liu, Y. et al. Discovery of regulatory noncoding variants in individual cancer genomes by using cis-X. Nat. Genet. 52, 811–818 (2020).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "1259",
+      "DOI": "10.3324/haematol.2022.281583",
+      "volume": "108",
+      "author": "C Smith",
+      "year": "2023",
+      "unstructured": "Smith, C. et al. TAL1 activation in T-cell acute lymphoblastic leukemia: a novel oncogenic 3′ neo-enhancer. Haematologica 108, 1259–1271 (2023).",
+      "journal-title": "Haematologica"
+    },
+    {
+      "key": "10014_CR36",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Celaj, A. et al. An RNA foundation model enables discovery of disease mechanisms and candidate therapeutics. Preprint at bioRxiv https://doi.org/10.1101/2023.09.20.558508 (2023).",
+      "DOI": "10.1101/2023.09.20.558508"
+    },
+    {
+      "key": "10014_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "207",
+      "DOI": "10.1038/s41586-023-06905-9",
+      "volume": "626",
+      "author": "BP de Almeida",
+      "year": "2023",
+      "unstructured": "de Almeida, B. P. et al. Targeted design of synthetic enhancers for selected tissues in the Drosophila embryo. Nature 626, 207–211 (2023).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "212",
+      "DOI": "10.1038/s41586-023-06936-2",
+      "volume": "626",
+      "author": "II Taskiran",
+      "year": "2023",
+      "unstructured": "Taskiran, I. I. et al. Cell-type-directed design of synthetic enhancers. Nature 626, 212–220 (2023).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR39",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Brixi, G. et al. Genome modeling and design across all domains of life with Evo 2. Preprint at bioRxiv https://doi.org/10.1101/2025.02.18.638918 (2025).",
+      "DOI": "10.1101/2025.02.18.638918"
+    },
+    {
+      "key": "10014_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "2060",
+      "DOI": "10.1038/s41588-023-01524-6",
+      "volume": "55",
+      "author": "A Sasse",
+      "year": "2023",
+      "unstructured": "Sasse, A. et al. Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings. Nat. Genet. 55, 2060–2064 (2023).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "2056",
+      "DOI": "10.1038/s41588-023-01574-w",
+      "volume": "55",
+      "author": "C Huang",
+      "year": "2023",
+      "unstructured": "Huang, C. et al. Personal transcriptome variation is poorly explained by current genomic deep learning models. Nat. Genet. 55, 2056–2059 (2023).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR42",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Finucane, H. K. et al. Variant scoring performance across selection regimes depends on variant-to-gene and gene-to-disease components. Preprint at bioRxiv https://doi.org/10.1101/2024.09.17.613327 (2024).",
+      "DOI": "10.1101/2024.09.17.613327"
+    },
+    {
+      "key": "10014_CR43",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Hingerl, J. C. et al. Scooby: modeling multimodal genomic profiles from DNA sequence at single-cell resolution. Nat. Methods 22, 2275–2285 (2025).",
+      "DOI": "10.1038/s41592-025-02854-5"
+    },
+    {
+      "key": "10014_CR44",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Lal, A. et al. Decoding sequence determinants of gene expression in diverse cellular and disease states. Preprint at bioRxiv https://doi.org/10.1101/2024.10.09.617507 (2025).",
+      "DOI": "10.1101/2024.10.09.617507"
+    },
+    {
+      "key": "10014_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "287",
+      "DOI": "10.1038/s41592-024-02523-z",
+      "volume": "22",
+      "author": "H Dalla-Torre",
+      "year": "2025",
+      "unstructured": "Dalla-Torre, H. et al. Nucleotide transformer: building and evaluating robust foundation models for human genomics. Nat. Methods 22, 287–297 (2025).",
+      "journal-title": "Nat. Methods"
+    },
+    {
+      "key": "10014_CR46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s13059-024-03221-x",
+      "volume": "25",
+      "author": "A Karollus",
+      "year": "2024",
+      "unstructured": "Karollus, A. et al. Species-aware DNA language models capture regulatory elements and their evolution. Genome Biol. 25, 83 (2024).",
+      "journal-title": "Genome Biol."
+    },
+    {
+      "key": "10014_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "e2311219120",
+      "DOI": "10.1073/pnas.2311219120",
+      "volume": "120",
+      "author": "G Benegas",
+      "year": "2023",
+      "unstructured": "Benegas, G., Batra, S. S. & Song, Y. S. DNA language models are powerful predictors of genome-wide variant effects. Proc. Natl Acad. Sci. USA 120, e2311219120 (2023).",
+      "journal-title": "Proc. Natl Acad. Sci. USA"
+    },
+    {
+      "key": "10014_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "779",
+      "DOI": "10.1038/s41586-024-08443-4",
+      "volume": "638",
+      "author": "Y Hu",
+      "year": "2025",
+      "unstructured": "Hu, Y. et al. Multiscale footprints reveal the organization of cis-regulatory elements. Nature 638, 779–786 (2025).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-019-14020-5",
+      "volume": "11",
+      "author": "JP Ling",
+      "year": "2020",
+      "unstructured": "Ling, J. P. et al. ASCOT identifies key regulators of neuronal subtype-specific splicing. Nat. Commun. 11, 137 (2020).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10014_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "861",
+      "DOI": "10.1038/s41588-023-01373-3",
+      "volume": "55",
+      "author": "N Wagner",
+      "year": "2023",
+      "unstructured": "Wagner, N. et al. Aberrant splicing prediction across human tissues. Nat. Genet. 55, 861–870 (2023).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.adg7492",
+      "volume": "381",
+      "author": "J Cheng",
+      "year": "2023",
+      "unstructured": "Cheng, J. et al. Accurate proteome-wide missense variant effect prediction with AlphaMissense. Science 381, eadg7492 (2023).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "1527",
+      "DOI": "10.1038/s41588-021-00945-5",
+      "volume": "53",
+      "author": "E Mountjoy",
+      "year": "2021",
+      "unstructured": "Mountjoy, E. et al. An open approach to systematically prioritize causal variants and genes at all published human GWAS trait-associated loci. Nat. Genet. 53, 1527–1533 (2021).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "D174",
+      "DOI": "10.1093/nar/gkad1059",
+      "volume": "52",
+      "author": "I Rauluseviciute",
+      "year": "2024",
+      "unstructured": "Rauluseviciute, I. et al. JASPAR 2024: 20th anniversary of the open-access database of transcription factor binding profiles. Nucleic Acids Res. 52, D174–D182 (2024).",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10014_CR54",
+      "doi-asserted-by": "publisher",
+      "first-page": "D77",
+      "DOI": "10.1093/nar/gkn660",
+      "volume": "37",
+      "author": "DE Newburger",
+      "year": "2009",
+      "unstructured": "Newburger, D. E. & Bulyk, M. L. UniPROBE: an online database of protein binding microarray data on protein–DNA interactions. Nucleic Acids Res. 37, D77–D82 (2009).",
+      "journal-title": "Nucleic Acids Res."
+    },
+    {
+      "key": "10014_CR55",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Benegas, G., Eraslan, G. & Song, Y. S. Benchmarking DNA sequence models for causal regulatory variant prediction in human genetics. Preprint at bioRxiv https://doi.org/10.1101/2025.02.11.637758 (2025).",
+      "DOI": "10.1101/2025.02.11.637758"
+    },
+    {
+      "key": "10014_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "1872",
+      "DOI": "10.1101/gr.216747.116",
+      "volume": "27",
+      "author": "P Mohammadi",
+      "year": "2017",
+      "unstructured": "Mohammadi, P., Castel, S. E., Brown, A. A. & Lappalainen, T. Quantifying the regulatory effect size of cis-acting genetic variation using allelic fold change. Genome Res. 27, 1872–1884 (2017).",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10014_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "348",
+      "DOI": "10.1161/01.ATV.19.2.348",
+      "volume": "19",
+      "author": "A Matsunaga",
+      "year": "1999",
+      "unstructured": "Matsunaga, A. et al. Compound heterozygosity for an apolipoprotein A1 gene promoter mutation and a structural nonsense mutation with apolipoprotein A1 deficiency. Arterioscler. Thromb. Vasc. Biol. 19, 348–355 (1999).",
+      "journal-title": "Arterioscler. Thromb. Vasc. Biol."
+    },
+    {
+      "key": "10014_CR58",
+      "doi-asserted-by": "publisher",
+      "first-page": "527",
+      "DOI": "10.1111/j.1365-2141.1992.tb04568.x",
+      "volume": "80",
+      "author": "GT Yüregir",
+      "year": "1992",
+      "unstructured": "Yüregir, G. T. et al. Hb H disease in a Turkish family resulting from the interaction of a deletional α-thalassaemia-1 and a newly discovered poly A mutation. Br. J. Haematol. 80, 527–532 (1992).",
+      "journal-title": "Br. J. Haematol."
+    },
+    {
+      "key": "10014_CR59",
+      "doi-asserted-by": "publisher",
+      "first-page": "1153",
+      "DOI": "10.1002/humu.21553",
+      "volume": "32",
+      "author": "SK Heibel",
+      "year": "2011",
+      "unstructured": "Heibel, S. K. et al. N-carbamylglutamate enhancement of ureagenesis leads to discovery of a novel deleterious mutation in a newly defined enhancer of the NAGS gene and to effective therapy. Hum. Mutat. 32, 1153–1160 (2011).",
+      "journal-title": "Hum. Mutat."
+    },
+    {
+      "key": "10014_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "252",
+      "DOI": "10.3324/haematol.2013.085449",
+      "volume": "99",
+      "author": "K Kaneko",
+      "year": "2014",
+      "unstructured": "Kaneko, K. et al. Identification of a novel erythroid-specific enhancer for the ALAS2 gene and its loss-of-function mutation which is associated with congenital sideroblastic anemia. Haematologica 99, 252–261 (2014).",
+      "journal-title": "Haematologica"
+    },
+    {
+      "key": "10014_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "959",
+      "DOI": "10.1126/science.1230062",
+      "volume": "339",
+      "author": "S Horn",
+      "year": "2013",
+      "unstructured": "Horn, S. et al. TERT promoter mutations in familial and sporadic melanoma. Science 339, 959–961 (2013).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10014_CR62",
+      "doi-asserted-by": "publisher",
+      "first-page": "110",
+      "DOI": "10.1101/gr.097857.109",
+      "volume": "20",
+      "author": "KS Pollard",
+      "year": "2010",
+      "unstructured": "Pollard, K. S., Hubisz, M. J., Rosenbloom, K. R. & Siepel, A. Detection of nonneutral substitution rates on mammalian phylogenies. Genome Res. 20, 110–121 (2010).",
+      "journal-title": "Genome Res."
+    },
+    {
+      "key": "10014_CR63",
+      "doi-asserted-by": "publisher",
+      "first-page": "1292",
+      "DOI": "10.1182/blood.V64.6.1292.1292",
+      "volume": "64",
+      "author": "FS Collins",
+      "year": "1984",
+      "unstructured": "Collins, F. S. et al. Concordance of a point mutation 5′ to the Gγ globin gene with Gγβ+ hereditary persistence of fetal hemoglobin in the black population. Blood 64, 1292–1296 (1984).",
+      "journal-title": "Blood"
+    },
+    {
+      "key": "10014_CR64",
+      "doi-asserted-by": "publisher",
+      "first-page": "675",
+      "DOI": "10.1038/s41586-021-04064-3",
+      "volume": "600",
+      "author": "SE Graham",
+      "year": "2021",
+      "unstructured": "Graham, S. E. et al. The power of genetic diversity in genome-wide association studies of lipids. Nature 600, 675–679 (2021).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR65",
+      "doi-asserted-by": "publisher",
+      "first-page": "329",
+      "DOI": "10.1038/s41586-023-06592-6",
+      "volume": "622",
+      "author": "BB Sun",
+      "year": "2023",
+      "unstructured": "Sun, B. B. et al. Plasma proteomic associations with genetics and health in the UK Biobank. Nature 622, 329–338 (2023).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10014_CR66",
+      "doi-asserted-by": "publisher",
+      "first-page": "1097",
+      "DOI": "10.1038/s41588-021-00870-7",
+      "volume": "53",
+      "author": "J Mbatchou",
+      "year": "2021",
+      "unstructured": "Mbatchou, J. et al. Computationally efficient whole-genome regression for quantitative and binary traits. Nat. Genet. 53, 1097–1103 (2021).",
+      "journal-title": "Nat. Genet."
+    },
+    {
+      "key": "10014_CR67",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1004145",
+      "DOI": "10.1371/journal.pgen.1004145",
+      "volume": "10",
+      "author": "J Chen",
+      "year": "2014",
+      "unstructured": "Chen, J. et al. WNT7B promotes bone formation in part through mTORC1. PLoS Genet. 10, e1004145 (2014).",
+      "journal-title": "PLoS Genet."
+    }
+  ],
+  "container-title": "Nature",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41586-025-10014-0.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41586-025-10014-0",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41586-025-10014-0.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        18
+      ]
+    ],
+    "date-time": "2026-02-18T14:02:36Z",
+    "timestamp": 1771423356000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s41586-025-10014-0"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        28
+      ]
+    ]
+  },
+  "references-count": 67,
+  "journal-issue": {
+    "issue": "8099",
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          29
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10014"
+  ],
+  "URL": "http://dx.doi.org/10.1038/s41586-025-10014-0",
+  "relation": {
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.21428/36973002.e94a02c6",
+        "asserted-by": "object"
+      }
+    ],
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2025.06.25.661532",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "0028-0836",
+    "1476-4687"
+  ],
+  "subject": [],
+  "container-title-short": "Nature",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        28
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "16 May 2025",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "4 December 2025",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "28 January 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "This study was conducted in the course of employment at Google DeepMind, with no competing financial interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ]
+}

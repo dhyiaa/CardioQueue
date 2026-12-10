@@ -1,0 +1,415 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1186/s13059-016-0974-4\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "27268795",
+        "source": "MED",
+        "pmid": "27268795",
+        "pmcid": "PMC4893825",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC4893825"
+          ]
+        },
+        "doi": "10.1186/s13059-016-0974-4",
+        "title": "The Ensembl Variant Effect Predictor.",
+        "authorString": "McLaren W, Gil L, Hunt SE, Riat HS, Ritchie GR, Thormann A, Flicek P, Cunningham F.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "McLaren W",
+              "lastName": "McLaren",
+              "firstName": "William",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6218-1116"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK. wm2@ebi.ac.uk.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gil L",
+              "lastName": "Gil",
+              "firstName": "Laurent",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9475-4502"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hunt SE",
+              "lastName": "Hunt",
+              "firstName": "Sarah E",
+              "initials": "SE",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-8350-1235"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Riat HS",
+              "lastName": "Riat",
+              "firstName": "Harpreet Singh",
+              "initials": "HS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ritchie GR",
+              "lastName": "Ritchie",
+              "firstName": "Graham R S",
+              "initials": "GR",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thormann A",
+              "lastName": "Thormann",
+              "firstName": "Anja",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-8858-5506"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Flicek P",
+              "lastName": "Flicek",
+              "firstName": "Paul",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-3897-7955"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cunningham F",
+              "lastName": "Cunningham",
+              "firstName": "Fiona",
+              "initials": "F",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7445-2419"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK. fiona@ebi.ac.uk.",
+                    "affiliationOrgId": "ror.org/02catss52"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6218-1116"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-8858-5506"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0654-387X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-3897-7955"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7445-2419"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-8350-1235"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9475-4502"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "recommended_reviews",
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "17",
+          "journalIssueId": 2477710,
+          "dateOfPublication": "2016 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2016,
+          "journal": {
+            "medlineAbbreviation": "Genome Biol",
+            "title": "Genome biology",
+            "essn": "1474-760X",
+            "issn": "1474-7596",
+            "nlmid": "100960660",
+            "isoabbreviation": "Genome Biol"
+          },
+          "printPublicationDate": "2016-06-01"
+        },
+        "pubYear": "2016",
+        "pageInfo": "122",
+        "abstractText": "The Ensembl Variant Effect Predictor is a powerful toolset for the analysis, annotation, and prioritization of genomic variants in coding and non-coding regions. It provides access to an extensive collection of genomic annotation, with a variety of interfaces to suit different requirements, and simple options for configuring and extending analysis. It is open source, free to use, and supports full reproducibility of results. The Ensembl Variant Effect Predictor can simplify and accelerate variant interpretation in a wide range of study designs.",
+        "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK. wm2@ebi.ac.uk.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "WT098051",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Molecular Biology Laboratory",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "agency": "Seventh Framework Programme (BE)",
+              "grantId": "222664 (Quantomics)",
+              "orderIn": 0
+            },
+            {
+              "agency": "European Union’s Horizon 2020 research and innovation programme",
+              "grantId": "634143 (MedBioinformatics)",
+              "orderIn": 0
+            },
+            {
+              "agency": "Seventh Framework Programme (BE)",
+              "grantId": "200754 (GEN2PHEN)",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "grantId": "WT095908",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "grantId": "WT095908 and WT098051",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Computational Biology"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genomics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Internet"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Databases, Nucleic Acid"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Molecular Sequence Annotation",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Genome",
+            "SNP",
+            "Ngs",
+            "Variant Annotation"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s13059-016-0974-4"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4893825"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4893825?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR20351",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 7109,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "ensembl",
+            "refseq",
+            "uniprot"
+          ]
+        },
+        "dateOfCompletion": "2017-06-21",
+        "dateOfCreation": "2016-06-09",
+        "dateOfRevision": "2023-11-13",
+        "electronicPublicationDate": "2016-06-06",
+        "firstPublicationDate": "2016-06-06",
+        "firstIndexDate": "2016-06-09",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+method	n	plp	blb	auc
+gene_prior	449	170	279	0.6577377187434114
+AF_only_known	371	93	278	0.8477411619091824
+consequence_frequency	449	170	279	0.9667404596247102
+gene_consequence_frequency	449	170	279	0.977461522243306
+AF_only_training_imputed_449	449	170	279	0.7341555977229601

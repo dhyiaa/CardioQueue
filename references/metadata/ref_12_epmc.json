@@ -1,0 +1,267 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1093/bioadv/vbag135\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42211343",
+        "source": "MED",
+        "pmid": "42211343",
+        "pmcid": "PMC13215092",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13215092"
+          ]
+        },
+        "doi": "10.1093/bioadv/vbag135",
+        "title": "CardioVar: a machine learning framework for pathogenicity prediction of cardiomyopathy genetic variants.",
+        "authorString": "Al-Mahrami N, Albalushi A, Al Hattali F, Al Balushi M, Al Shamsi B, Al-Oraimi M, Al Lawati T, Al-Rawahi M, Alhashmi N, Al-Amri A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Al-Mahrami N",
+              "lastName": "Al-Mahrami",
+              "firstName": "Nabras",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0003-0328-2883"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Medical Laboratory Sciences Program, Oman College of Health Sciences, Muscat, PO 112 , Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Albalushi A",
+              "lastName": "Albalushi",
+              "firstName": "Aaisha",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al Hattali F",
+              "lastName": "Al Hattali",
+              "firstName": "Fahad",
+              "initials": "F",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al Balushi M",
+              "lastName": "Al Balushi",
+              "firstName": "Mashael",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al Shamsi B",
+              "lastName": "Al Shamsi",
+              "firstName": "Bushra",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al-Oraimi M",
+              "lastName": "Al-Oraimi",
+              "firstName": "Musallam",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al Lawati T",
+              "lastName": "Al Lawati",
+              "firstName": "Tuqa",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al-Rawahi M",
+              "lastName": "Al-Rawahi",
+              "firstName": "Mohamed",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Heart Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Alhashmi N",
+              "lastName": "Alhashmi",
+              "firstName": "Nadia",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Al-Amri A",
+              "lastName": "Al-Amri",
+              "firstName": "Ahmed",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "National Genetic Center, Royal Hospital, Muscat, PO 111, Oman."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0009-0003-0328-2883"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "6",
+          "journalIssueId": 4089156,
+          "dateOfPublication": "2026 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2026,
+          "journal": {
+            "medlineAbbreviation": "Bioinform Adv",
+            "title": "Bioinformatics advances",
+            "essn": "2635-0041",
+            "issn": "2635-0041",
+            "isoabbreviation": "Bioinform Adv",
+            "nlmid": "9918282081306676"
+          },
+          "printPublicationDate": "2026-01-01"
+        },
+        "pubYear": "2026",
+        "pageInfo": "vbag135",
+        "abstractText": "<h4>Motivation</h4>CardioVar is a machine learning framework developed to predict the pathogenicity of cardiomyopathy-associated genetic variants, providing a rapid and disease-focused classification score to support variant interpretation in cardiogenetic workflows.<h4>Results</h4>This approach supports variant interpretation within cardiac-related genes and may complement existing pan-disease models within a cardiomyopathy-specific context. In prospective case study settings, CardioVar demonstrated an 85% concordance with conventional tertiary analysis results.<h4>Availability and implementation</h4>https://github.com/nibrasissa/CardioVar.",
+        "affiliation": "Medical Laboratory Sciences Program, Oman College of Health Sciences, Muscat, PO 112 , Oman.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/bioadv/vbag135"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13215092"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13215092?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 0,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-05-29",
+        "dateOfCreation": "2026-05-29",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-05-12",
+        "firstPublicationDate": "2026-05-12",
+        "firstIndexDate": "2026-05-31",
+        "fullTextReceivedDate": "2026-06-02",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

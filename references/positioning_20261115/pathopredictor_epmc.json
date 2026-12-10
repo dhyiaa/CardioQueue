@@ -1,0 +1,346 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1101/gr.240994.118\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "31235655",
+        "source": "MED",
+        "pmid": "31235655",
+        "pmcid": "PMC6633260",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6633260"
+          ]
+        },
+        "doi": "10.1101/gr.240994.118",
+        "title": "Genetic variant pathogenicity prediction trained using disease-specific clinical sequencing data sets.",
+        "authorString": "Evans P, Wu C, Lindy A, McKnight DA, Lebo M, Sarmady M, Abou Tayoun AN.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Evans P",
+              "lastName": "Evans",
+              "firstName": "Perry",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Biomedical and Health Informatics, Children's Hospital of Philadelphia, Philadelphia, Pennsylvania 19104, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wu C",
+              "lastName": "Wu",
+              "firstName": "Chao",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genomic Diagnostics, Children's Hospital of Philadelphia, Philadelphia, Pennsylvania 19104, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lindy A",
+              "lastName": "Lindy",
+              "firstName": "Amanda",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx, Gaithersburg, Maryland 20877, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "McKnight DA",
+              "lastName": "McKnight",
+              "firstName": "Dianalee A",
+              "initials": "DA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7462-6300"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "GeneDx, Gaithersburg, Maryland 20877, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lebo M",
+              "lastName": "Lebo",
+              "firstName": "Matthew",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9733-5207"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Laboratory for Molecular Medicine, Partners HealthCare Personalized Medicine, Cambridge, Massachusetts 02139, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts 02115, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sarmady M",
+              "lastName": "Sarmady",
+              "firstName": "Mahdi",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genomic Diagnostics, Children's Hospital of Philadelphia, Philadelphia, Pennsylvania 19104, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology and Laboratory Medicine, University of Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania 19104, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Abou Tayoun AN",
+              "lastName": "Abou Tayoun",
+              "firstName": "Ahmad N",
+              "initials": "AN",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9134-1673"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Division of Genomic Diagnostics, Children's Hospital of Philadelphia, Philadelphia, Pennsylvania 19104, USA."
+                  },
+                  {
+                    "affiliation": "Department of Pathology and Laboratory Medicine, University of Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania 19104, USA."
+                  },
+                  {
+                    "affiliation": "Al Jalila Children's Specialty Hospital, Dubai, United Arab Emirates."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7462-6300"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9134-1673"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9733-5207"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "7",
+          "volume": "29",
+          "journalIssueId": 2834811,
+          "dateOfPublication": "2019 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2019,
+          "journal": {
+            "medlineAbbreviation": "Genome Res",
+            "title": "Genome research",
+            "essn": "1549-5469",
+            "issn": "1088-9051",
+            "nlmid": "9518021",
+            "isoabbreviation": "Genome Res"
+          },
+          "printPublicationDate": "2019-07-01"
+        },
+        "pubYear": "2019",
+        "pageInfo": "1144-1151",
+        "abstractText": "Recent advances in DNA sequencing have expanded our understanding of the molecular basis of genetic disorders and increased the utilization of clinical genomic tests. Given the paucity of evidence to accurately classify each variant and the difficulty of experimentally evaluating its clinical significance, a large number of variants generated by clinical tests are reported as variants of unknown clinical significance. Population-scale variant databases can improve clinical interpretation. Specifically, pathogenicity prediction for novel missense variants can use features describing regional variant constraint. Constrained genomic regions are those that have an unusually low variant count in the general population. Computational methods have been introduced to capture these regions and incorporate them into pathogenicity classifiers, but these methods have yet to be compared on an independent clinical variant data set. Here, we introduce one variant data set derived from clinical sequencing panels and use it to compare the ability of different genomic constraint metrics to determine missense variant pathogenicity. This data set is compiled from 17,071 patients surveyed with clinical genomic sequencing for cardiomyopathy, epilepsy, or RASopathies. We further use this data set to demonstrate the necessity of disease-specific classifiers and to train PathoPredictor, a disease-specific ensemble classifier of pathogenicity based on regional constraint and variant-level features. PathoPredictor achieves an average precision >90% for variants from all 99 tested disease genes while approaching 100% accuracy for some genes. The accumulation of larger clinical variant training data sets can significantly enhance their performance in a disease- and gene-specific manner.",
+        "affiliation": "Department of Biomedical and Health Informatics, Children's Hospital of Philadelphia, Philadelphia, Pennsylvania 19104, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Evaluation Study",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Epilepsy",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "ras Proteins",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Mutation, Missense"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Datasets as Topic"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "ras Proteins",
+              "registryNumber": "EC 3.6.5.2"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Unpaywall",
+              "url": "http://genome.cshlp.org/content/29/7/1144.full.pdf"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1101/gr.240994.118"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6633260"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6633260?pdf=render"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR10880",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 23,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by-nc",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2020-01-08",
+        "dateOfCreation": "2019-06-26",
+        "dateOfRevision": "2020-03-09",
+        "electronicPublicationDate": "2019-06-24",
+        "firstPublicationDate": "2019-06-24",
+        "firstIndexDate": "2019-06-27",
+        "fullTextReceivedDate": "2025-02-03",
+        "embargoDate": "2020-01-01",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

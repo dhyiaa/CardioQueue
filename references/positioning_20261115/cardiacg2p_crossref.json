@@ -1,0 +1,1512 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        19
+      ]
+    ],
+    "date-time": "2026-10-19T20:15:21Z",
+    "timestamp": 1792440921396,
+    "version": "4.5.0"
+  },
+  "reference-count": 53,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            23
+          ]
+        ],
+        "date-time": "2023-10-23T00:00:00Z",
+        "timestamp": 1698019200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            23
+          ]
+        ],
+        "date-time": "2023-10-23T00:00:00Z",
+        "timestamp": 1698019200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100000282",
+      "name": "Sir Jules Thorn Charitable Trust",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21JTA"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21JTA"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100000282",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100010269",
+      "name": "Wellcome Trust",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "107469/Z/15/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "107469/Z/15/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010269",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100010269",
+      "name": "Wellcome Trust",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "222883/Z/21/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "222883/Z/21/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010269",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100010269",
+      "name": "Wellcome Trust",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "200990/A/16/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "200990/A/16/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010269",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100010269",
+      "name": "Wellcome Trust",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "200990/A/16/Z"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "200990/A/16/Z"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100010269",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100000274",
+      "name": "British Heart Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "RE/18/4/34215"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "RE/18/4/34215"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100000274",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100000274",
+      "name": "British Heart Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "FS/CRLF/21/23011"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "FS/CRLF/21/23011"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100000274",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100000265",
+      "name": "Medical Research Council",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100000265",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100013342",
+      "name": "NIHR Imperial Biomedical Research Centre",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100013342",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000051",
+      "name": "National Human Genome Research Institute",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U24HG009650"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U24HG009650"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000051",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001804",
+      "name": "Canada Research Chairs",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100001804",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000968",
+      "name": "American Heart Association",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "HL128075"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "HL128075"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000968",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002996",
+      "name": "Hartstichting",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "PREDICT2 (2018-30)"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "PREDICT2 (2018-30)"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002996",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002996",
+      "name": "Hartstichting",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "PREDICT2 (2018-30)"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "PREDICT2 (2018-30)"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002996",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>As the availability of genomic testing grows, variant interpretation will increasingly be performed by genomic generalists, rather than domain-specific experts. Demand is rising for laboratories to accurately classify variants in inherited cardiac condition (ICC) genes, including secondary findings.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>We analyse evidence for inheritance patterns, allelic requirement, disease mechanism and disease-relevant variant classes for 65 ClinGen-curated ICC gene-disease pairs. We present this information for the first time in a structured dataset, CardiacG2P, and assess application in genomic variant filtering.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>For 36/65 gene-disease pairs, loss of function is not an established disease mechanism, and protein truncating variants are not known to be pathogenic. Using the CardiacG2P dataset as an initial variant filter allows for efficient variant prioritisation whilst maintaining a high sensitivity for retaining pathogenic variants compared with two other variant filtering approaches.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>Access to evidence-based structured data representing disease mechanism and allelic requirement aids variant filtering and analysis and is a pre-requisite for scalable genomic testing.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1186/s13073-023-01246-8",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        10,
+        23
+      ]
+    ],
+    "date-time": "2023-10-23T10:03:42Z",
+    "timestamp": 1698055422000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 36,
+  "title": "Beyond gene-disease validity: capturing structured data on inheritance, allelic requirement, disease-relevant variant classes, and disease mechanism for inherited cardiac conditions",
+  "prefix": "10.1186",
+  "volume": "15",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-7688-615X",
+      "authenticated-orcid": false,
+      "given": "Katherine S.",
+      "family": "Josephs",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Angharad M.",
+      "family": "Roberts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pantazis",
+      "family": "Theotokis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roddy",
+      "family": "Walsh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Philip J.",
+      "family": "Ostrowski",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew",
+      "family": "Edwards",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrew",
+      "family": "Fleming",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Courtney",
+      "family": "Thaxton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jason D.",
+      "family": "Roberts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Melanie",
+      "family": "Care",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wojciech",
+      "family": "Zareba",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Arnon",
+      "family": "Adler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Amy C.",
+      "family": "Sturm",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rafik",
+      "family": "Tadros",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Valeria",
+      "family": "Novelli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emma",
+      "family": "Owens",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lucas",
+      "family": "Bronicki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Olga",
+      "family": "Jarinova",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bert",
+      "family": "Callewaert",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Stacey",
+      "family": "Peters",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tom",
+      "family": "Lumbers",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elizabeth",
+      "family": "Jordan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Babken",
+      "family": "Asatryan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Neesha",
+      "family": "Krishnan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ray E.",
+      "family": "Hershberger",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "C. Anwar A.",
+      "family": "Chahal",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrew P.",
+      "family": "Landstrom",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cynthia",
+      "family": "James",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Elizabeth M.",
+      "family": "McNally",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel P.",
+      "family": "Judge",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Peter",
+      "family": "van Tintelen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Arthur",
+      "family": "Wilde",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michael",
+      "family": "Gollob",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jodie",
+      "family": "Ingles",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James S.",
+      "family": "Ware",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        10,
+        23
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1246_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "373",
+      "DOI": "10.1161/HCG.0000000000000067",
+      "volume": "13",
+      "author": "K Musunuru",
+      "year": "2020",
+      "unstructured": "Musunuru K, Hershberger RE, Day SM, Klinedinst NJ, Landstrom AP, Parikh VN, et al. Genetic testing for inherited cardiovascular diseases: a scientific statement from the american heart association. Circulation. 2020;13:373–85. https://doi.org/10.1161/HCG.0000000000000067.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "9",
+      "key": "1246_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "899",
+      "DOI": "10.1038/s41436-018-0039-z",
+      "volume": "20",
+      "author": "RE Hershberger",
+      "year": "2018",
+      "unstructured": "Hershberger RE, Givertz MM, Ho CY, Judge DP, Kantor PF, McBride KL, et al. Genetic evaluation of cardiomyopathy: a clinical practice resource of the American College of Medical Genetics and Genomics (ACMG). Genet Med. 2018;20(9):899–909. https://doi.org/10.1038/s41436-018-0039-z.",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "7",
+      "key": "1246_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "e1",
+      "DOI": "10.1016/J.HRTHM.2022.03.1225",
+      "volume": "19",
+      "author": "AAM Wilde",
+      "year": "2022",
+      "unstructured": "Wilde AAM, Semsarian C, Márquez MF, Sepehri Shamloo A, Ackerman MJ, Ashley EA, et al. European Heart Rhythm Association (EHRA)/Heart Rhythm Society (HRS)/Asia Pacific Heart Rhythm Society (APHRS)/Latin American Heart Rhythm Society (LAHRS) Expert Consensus Statement on the State of Genetic Testing for Cardiac Diseases. Heart Rhythm. 2022;19(7):e1–60. https://doi.org/10.1016/J.HRTHM.2022.03.1225.",
+      "journal-title": "Heart Rhythm"
+    },
+    {
+      "issue": "2",
+      "key": "1246_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "E000092",
+      "DOI": "10.1161/HCG.0000000000000092",
+      "volume": "16",
+      "author": "AP Landstrom",
+      "year": "2023",
+      "unstructured": "Landstrom AP, Chahal AA, Ackerman MJ, Cresci S, Milewicz DM, Morris AA, et al. Interpreting incidentally identified variants in genes associated with heritable cardiovascular disease: a scientific statement from the American Heart Association. Circulation. 2023;16(2):E000092. https://doi.org/10.1161/HCG.0000000000000092.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "7",
+      "key": "1246_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "1407",
+      "DOI": "10.1016/j.gim.2022.04.006",
+      "volume": "24",
+      "author": "DT Miller",
+      "year": "2022",
+      "unstructured": "Miller DT, Lee K, Abul-Husn NS, Amendola LM, Brothers K, Chung WK, et al. ACMG SF v3.1 list for reporting of secondary findings in clinical exome and genome sequencing: a policy statement of the American College of Medical Genetics and Genomics (ACMG). Genet Med. 2022;24(7):1407–14. https://doi.org/10.1016/j.gim.2022.04.006.",
+      "journal-title": "Genet Med."
+    },
+    {
+      "issue": "7",
+      "key": "1246_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "565",
+      "DOI": "10.1038/GIM.2013.73",
+      "volume": "15",
+      "author": "RC Green",
+      "year": "2013",
+      "unstructured": "Green RC, Berg JS, Grody WW, Kalia SS, Korf BR, Martin CL, et al. ACMG Recommendations for Reporting of Incidental Findings in Clinical Exome and Genome Sequencing. Genet Med. 2013;15(7):565. https://doi.org/10.1038/GIM.2013.73.",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "8",
+      "key": "1246_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "1732",
+      "DOI": "10.1016/J.GIM.2022.04.017",
+      "volume": "24",
+      "author": "MT DiStefano",
+      "year": "2022",
+      "unstructured": "DiStefano MT, Goehringer S, Babb L, Alkuraya FS, Amberger J, Amin M, et al. The Gene Curation Coalition: a global effort to harmonize gene-disease evidence resources. Genet Med. 2022;24(8):1732. https://doi.org/10.1016/J.GIM.2022.04.017.",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "1246_CR8",
+      "unstructured": "DiStefano MT, Goehringer S, Babb L, Alkuraya FS, Amberger J, Amin M, et al. The GenCC database. https://search.thegencc.org/ . Accessed 3rd April 2022."
+    },
+    {
+      "key": "1246_CR9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1101/2023.03.30.23287948",
+      "author": "AM Roberts",
+      "year": "2023",
+      "unstructured": "Roberts AM, DiStefano MT, Rooney Riggs E, Josephs KS, Alkuraya FS, Amberger J, et al. Towards robust clinical genome interpretation: developing a consistent terminology to characterize disease-gene relationships - allelic requirement, inheritance modes and disease mechanisms. MedRxiv. 2023. https://doi.org/10.1101/2023.03.30.23287948.",
+      "journal-title": "MedRxiv"
+    },
+    {
+      "issue": "1",
+      "key": "1246_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "2373",
+      "DOI": "10.1038/S41467-019-10016-3",
+      "volume": "10",
+      "author": "A Thormann",
+      "year": "2019",
+      "unstructured": "Thormann A, Halachev M, McLaren W, Moore DJ, Svinti V, Campbell A, et al. Flexible and scalable diagnostic filtering of genomic variants using G2P with Ensembl VEP. Nat Commun. 2019;10(1):2373–2373. https://doi.org/10.1038/S41467-019-10016-3.",
+      "journal-title": "Nat Commun"
+    },
+    {
+      "issue": "1",
+      "key": "1246_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1186/S13059-016-0974-4/TABLES/8",
+      "volume": "17",
+      "author": "W McLaren",
+      "year": "2016",
+      "unstructured": "McLaren W, Gil L, Hunt SE, Riat HS, Ritchie GRS, Thormann A, et al. The Ensembl Variant Effect Predictor. Genome Biol. 2016;17(1):1–14. https://doi.org/10.1186/S13059-016-0974-4/TABLES/8.",
+      "journal-title": "Genome Biol"
+    },
+    {
+      "key": "1246_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "0",
+      "DOI": "10.1136/jmedgenet-2022-108618",
+      "volume": "1",
+      "author": "E Lenassi",
+      "year": "2023",
+      "unstructured": "Lenassi E, Carvalho A, Thormann A, Abrahams L, Arno G, Fletcher T, et al. EyeG2P: an automated variant filtering approach improves efficiency of diagnostic genomic testing for inherited ophthalmic disorders Diagnostics. J Med Genet. 2023;1:0–9. https://doi.org/10.1136/jmedgenet-2022-108618.",
+      "journal-title": "J Med Genet"
+    },
+    {
+      "issue": "23",
+      "key": "1246_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "2235",
+      "DOI": "10.1056/NEJMsr1406261",
+      "volume": "372",
+      "author": "HL Rehm",
+      "year": "2015",
+      "unstructured": "Rehm HL, Berg JS, Brooks LD, Bustamante CD, Evans JP, Landrum MJ, et al. ClinGen — The Clinical Genome Resource. N Engl J Med. 2015;372(23):2235–42. https://doi.org/10.1056/NEJMsr1406261.",
+      "journal-title": "N Engl J Med"
+    },
+    {
+      "key": "1246_CR14",
+      "unstructured": "Clinical Genome Resource. Clinical Domain Working Groups. https://clinicalgenome.org/working-groups/clinical-domain/. Accessed 1 Nov 2020."
+    },
+    {
+      "issue": "6",
+      "key": "1246_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "418",
+      "DOI": "10.1161/CIRCULATIONAHA.119.043132",
+      "volume": "141",
+      "author": "Adler",
+      "year": "2020",
+      "unstructured": "Adler, Novelli V, Amin AS, Abiusi E, Care M, Nannenberg EA, et al. An international, multicentered, evidence-based reappraisal of genes reported to cause congenital long QT syndrome. Circulation. 2020;141(6):418–28. https://doi.org/10.1161.119.043132.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "12",
+      "key": "1246_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "1195",
+      "DOI": "10.1161/CIRCULATIONAHA.118.035070",
+      "volume": "138",
+      "author": "SM Hosseini",
+      "year": "2018",
+      "unstructured": "Hosseini SM, Kim R, Udupa S, Costain G, Jobling R, Liston E, et al. Reappraisal of reported genes for sudden arrhythmic death: evidence-based evaluation of gene validity for Brugada syndrome. Circulation. 2018;138(12):1195. https://doi.org/10.1161/CIRCULATIONAHA.118.035070.",
+      "journal-title": "Circulation"
+    },
+    {
+      "key": "1246_CR17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/EURHEARTJ/EHAB687",
+      "author": "R Walsh",
+      "year": "2021",
+      "unstructured": "Walsh R, Adler A, Amin AS, Abiusi E, Care M, Bikker H, et al. Evaluation of gene validity for CPVT and short QT syndrome in sudden arrhythmic death. Eur Heart J. 2021. https://doi.org/10.1093/EURHEARTJ/EHAB687.",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "key": "1246_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "273",
+      "DOI": "10.1161/CIRCGEN.120.003273",
+      "volume": "14",
+      "author": "CA James",
+      "year": "2021",
+      "unstructured": "James CA, Jongbloed JDH, Hershberger RE, Morales A, Judge DP, Syrris P, et al. International evidence based reappraisal of genes associated with arrhythmogenic right ventricular cardiomyopathy using the clinical genome resource framework. Circulation. 2021;14:273–84. https://doi.org/10.1161/CIRCGEN.120.003273.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "2",
+      "key": "1246_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "57",
+      "DOI": "10.1161/CIRCGEN.119.002460",
+      "volume": "12",
+      "author": "J Ingles",
+      "year": "2019",
+      "unstructured": "Ingles J, Goldstein J, Thaxton C, Caleshu C, Corty EW, Crowley SB, et al. Evaluating the clinical validity of hypertrophic cardiomyopathy genes. Circulation. 2019;12(2):57–64. https://doi.org/10.1161/CIRCGEN.119.002460.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "1",
+      "key": "1246_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "7",
+      "DOI": "10.1161/CIRCULATIONAHA.120.053033",
+      "volume": "144",
+      "author": "E Jordan",
+      "year": "2021",
+      "unstructured": "Jordan E, Peterson L, Ai T, Asatryan B, Bronicki L, Brown E, et al. Evidence-based assessment of genes in dilated cardiomyopathy. Circulation. 2021;144(1):7–19. https://doi.org/10.1161/CIRCULATIONAHA.120.053033.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1186/GB-2005-6-5-R44/FIGURES/4",
+      "volume": "6",
+      "author": "K Eilbeck",
+      "year": "2005",
+      "unstructured": "Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, et al. The Sequence Ontology: a tool for the unification of genome annotations. Genome Biol. 2005;6(5):1–12. https://doi.org/10.1186/GB-2005-6-5-R44/FIGURES/4.",
+      "journal-title": "Genome Biol"
+    },
+    {
+      "issue": "2",
+      "key": "1246_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "1207",
+      "DOI": "10.1093/nar/gkaa1043",
+      "volume": "49",
+      "author": "M Gargano",
+      "year": "2020",
+      "unstructured": "Gargano M, Matentzoglu N, Carmody LC, Lewis-Smith D, Vasilevsky NA, Danis D, et al. The Human Phenotype Ontology in 2021. Nucleic Acids Res. 2020;49(2):1207–17. https://doi.org/10.1093/nar/gkaa1043.",
+      "journal-title": "Nucleic Acids Res"
+    },
+    {
+      "key": "1246_CR23",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, et al. ClinVar: improving access to variant interpretations and supporting evidence. Nucleic Acids Res. 2018;46. https://doi.org/10.1093/nar/gkx1153.",
+      "DOI": "10.1093/nar/gkx1153"
+    },
+    {
+      "key": "1246_CR24",
+      "unstructured": "Clinical Genome Resource. Gene-Disease Validity Training Materials - ClinGen | Clinical Genome Resource. https://clinicalgenome.org/curation-activities/gene-disease-validity/training-materials. Accessed 3 April 2022."
+    },
+    {
+      "key": "1246_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "19",
+      "DOI": "10.1038/s41586-020-2308-7",
+      "volume": "581",
+      "author": "KJ Karczewski",
+      "year": "2020",
+      "unstructured": "Karczewski KJ, Francioli LC, Tiao G, Cummings BB, Alföldi J, Wang Q, et al. The mutational constraint spectrum quantified from variation in 141,456 humans Genome Aggregation Database Consortium. Nature. 2020;581:19. https://doi.org/10.1038/s41586-020-2308-7.",
+      "journal-title": "Nature"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "405",
+      "DOI": "10.1038/GIM.2015.30",
+      "volume": "17",
+      "author": "S Richards",
+      "year": "2015",
+      "unstructured": "Richards S, Aziz N, Bale S, Bick D, Das S, Gastier-Foster J, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology. Genet Med. 2015;17(5):405. https://doi.org/10.1038/GIM.2015.30.",
+      "journal-title": "Genet Med"
+    },
+    {
+      "key": "1246_CR27",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Ellard S, Baple EL, Callaway A, Berry I, Forrester N, Turnbull C, et al. ACGS Best Practice Guidelines for Variant Classification in Rare Disease 2020 Recommendations ratified by ACGS Quality Subcommittee on 4 th. 2020; https://doi.org/10.1101/531210.",
+      "DOI": "10.1101/531210"
+    },
+    {
+      "issue": "270",
+      "key": "1246_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "270ra6",
+      "DOI": "10.1126/SCITRANSLMED.3010134",
+      "volume": "7",
+      "author": "AM Roberts",
+      "year": "2015",
+      "unstructured": "Roberts AM, Ware JS, Herman DS, Schafer S, Baksi J, Bick AG, et al. Integrated allelic, transcriptional, and phenomic dissection of the cardiac effects of titin truncations in health and disease. Sci Transl Med. 2015;7(270):270ra6. https://doi.org/10.1126/SCITRANSLMED.3010134.",
+      "journal-title": "Sci Transl Med"
+    },
+    {
+      "key": "1246_CR29",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Walsh R, Buchan R, Wilk A, John S, Felkin LE, Thomson KL, et al. Defining the genetic architecture of hypertrophic cardiomyopathy: re-evaluating the role of non-sarcomeric genes. Eur Heart J. 2017; ehw603. https://doi.org/10.1093/eurheartj/ehw603.",
+      "DOI": "10.1093/eurheartj/ehw603"
+    },
+    {
+      "issue": "1",
+      "key": "1246_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "46",
+      "DOI": "10.1038/NG.3719",
+      "volume": "49",
+      "author": "S Schafer",
+      "year": "2017",
+      "unstructured": "Schafer S, de Marvao A, Adami E, Fiedler LR, Ng B, Khin E, et al. Titin truncating variants affect heart function in disease cohorts and the general population. Nat Genet. 2017;49(1):46. https://doi.org/10.1038/NG.3719.",
+      "journal-title": "Nat Genet"
+    },
+    {
+      "issue": "2",
+      "key": "1246_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "e002480",
+      "DOI": "10.1161/CIRCGEN.119.002480",
+      "volume": "13",
+      "author": "A Morales",
+      "year": "2020",
+      "unstructured": "Morales A, Kinnamon DD, Jordan E, Platt J, Vatta M, Dorschner MO, et al. Variant interpretation for dilated cardiomyopathy (DCM): refinement of the ACMG/ClinGen Guidelines for the DCM Precision Medicine Study Circulation. Genom Precis Med. 2020;13(2):e002480. https://doi.org/10.1161/CIRCGEN.119.002480.",
+      "journal-title": "Genom Precis Med"
+    },
+    {
+      "key": "1246_CR32",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Gerull B, Gramlich M, Atherton J, Mcnabb M, Trombitás K, Sasse-Klaassen S, et al. Mutations of TTN, encoding the giant muscle filament titin, cause familial dilated cardiomyopathy. Nat Genet. 2002;30. https://doi.org/10.1038/ng815.",
+      "DOI": "10.1038/ng815"
+    },
+    {
+      "key": "1246_CR33",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Herrero Galán E. Conserved cysteines in titin sustain the mechanical function of cardiomyocytes. https://doi.org/10.1101/2020.09.05.282913.",
+      "DOI": "10.1101/2020.09.05.282913"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "426",
+      "DOI": "10.1161/CIRCGENETICS.116.001431/-/DC1",
+      "volume": "9",
+      "author": "R Hastings",
+      "year": "2016",
+      "unstructured": "Hastings R, de Villiers CP, Hooper C, Ormondroyd L, Pagnamenta A, Lise S, et al. Combination of whole genome sequencing, linkage, and functional studies implicates a missense mutation in titin as a cause of autosomal dominant cardiomyopathy with features of left ventricular noncompaction. Circulation. 2016;9(5):426–35. https://doi.org/10.1161/CIRCGENETICS.116.001431/-/DC1.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "4",
+      "key": "1246_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "809",
+      "DOI": "10.1016/J.AJHG.2008.01.010",
+      "volume": "82",
+      "author": "ND Merner",
+      "year": "2008",
+      "unstructured": "Merner ND, Hodgkinson KA, Haywood AFM, Connors S, French VM, Drenckhahn JD, et al. Arrhythmogenic right ventricular cardiomyopathy type 5 is a fully penetrant, lethal arrhythmic disorder caused by a missense mutation in the TMEM43 gene. Am J Hum Genet. 2008;82(4):809. https://doi.org/10.1016/J.AJHG.2008.01.010.",
+      "journal-title": "Am J Hum Genet"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "780",
+      "DOI": "10.1007/S40846-017-0257-X",
+      "volume": "37",
+      "author": "HC Lee",
+      "year": "2017",
+      "unstructured": "Lee HC, Rudy Y, Liang H, Chen CC, Luo CH, Sheu SH, et al. Pro-arrhythmogenic effects of the V141M KCNQ1 mutation in short QT syndrome and its potential therapeutic targets: insights from modeling. J Med Biol Eng. 2017;37(5):780. https://doi.org/10.1007/S40846-017-0257-X.",
+      "journal-title": "J Med Biol Eng"
+    },
+    {
+      "issue": "3",
+      "key": "1246_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "433",
+      "DOI": "10.1016/j.cardiores.2005.06.023",
+      "volume": "68",
+      "author": "K Hong",
+      "year": "2005",
+      "unstructured": "Hong K, Piper D, Diazvaldecantos A, Brugada J, Oliva A, Burashnikov E, et al. De novo KCNQ1 mutation responsible for atrial fibrillation and short QT syndrome in utero. Cardiovasc Res. 2005;68(3):433–40. https://doi.org/10.1016/j.cardiores.2005.06.023.",
+      "journal-title": "Cardiovasc Res"
+    },
+    {
+      "issue": "18",
+      "key": "1246_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "1752",
+      "DOI": "10.1161/CIRCULATIONAHA.109.863076",
+      "volume": "120",
+      "author": "S Kapa",
+      "year": "2009",
+      "unstructured": "Kapa S, Tester DJ, Salisbury BA, Harris-Kerr C, Pungliya MS, Alders M, et al. Genetic testing for long QT syndrome - distinguishing pathogenic mutations from benign variants. Circulation. 2009;120(18):1752. https://doi.org/10.1161/CIRCULATIONAHA.109.863076.",
+      "journal-title": "Circulation"
+    },
+    {
+      "issue": "1",
+      "key": "1246_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "47",
+      "DOI": "10.1038/S41436-020-00946-5",
+      "volume": "23",
+      "author": "R Walsh",
+      "year": "2021",
+      "unstructured": "Walsh R, Lahrouchi N, Tadros R, Kyndt F, Glinge C, Postema PG, et al. Enhancing rare variant interpretation in inherited arrhythmias through quantitative analysis of consortium disease cohorts and population controls. Genet Med. 2021;23(1):47. https://doi.org/10.1038/S41436-020-00946-5.",
+      "journal-title": "Genet Med"
+    },
+    {
+      "issue": "20",
+      "key": "1246_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "1901",
+      "DOI": "10.1093/EURHEARTJ/EHAB895",
+      "volume": "43",
+      "author": "E Arbustini",
+      "year": "2022",
+      "unstructured": "Arbustini E, Behr ER, Carrier L, van Duijn C, Evans P, Favalli V, et al. Interpretation and actionability of genetic variants in cardiomyopathies: a position statement from the European Society of Cardiology Council on cardiovascular genomics. Eur Heart J. 2022;43(20):1901–16. https://doi.org/10.1093/EURHEARTJ/EHAB895.",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "550",
+      "DOI": "10.1016/J.JACC.2020.06.011",
+      "volume": "76",
+      "author": "M Lorenzini",
+      "year": "2020",
+      "unstructured": "Lorenzini M, Norrish G, Field E, Ochoa JP, Cicerchia M, Akhtar MM, et al. Penetrance of hypertrophic cardiomyopathy in sarcomere protein mutation carriers. J Am Coll Cardiol. 2020;76(5):550. https://doi.org/10.1016/J.JACC.2020.06.011.",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "issue": "11",
+      "key": "1246_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "1097",
+      "DOI": "10.1016/J.JACC.2021.07.017/SUPPL_FILE/MMC1.DOCX",
+      "volume": "78",
+      "author": "A de Marvao",
+      "year": "2021",
+      "unstructured": "de Marvao A, McGurk KA, Zheng SL, Thanaj M, Bai W, Duan J, et al. Phenotypic expression and outcomes in individuals with rare genetic variants of hypertrophic cardiomyopathy. J Am Coll Cardiol. 2021;78(11):1097–110. https://doi.org/10.1016/J.JACC.2021.07.017/SUPPL_FILE/MMC1.DOCX.",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "key": "1246_CR43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hrthm.2005.01.020",
+      "volume-title": "Compendium of cardiac channel mutations in 541 consecutive unrelated patients referred for long QT syndrome genetic testing",
+      "author": "DJ Tester",
+      "year": "2005",
+      "unstructured": "Tester DJ, Will ML, Haglund CM, Ackerman MJ. Compendium of cardiac channel mutations in 541 consecutive unrelated patients referred for long QT syndrome genetic testing. 2005. https://doi.org/10.1016/j.hrthm.2005.01.020."
+    },
+    {
+      "issue": "9",
+      "key": "1246_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "1297",
+      "DOI": "10.1016/J.HRTHM.2009.05.021",
+      "volume": "6",
+      "author": "JD Kapplinger",
+      "year": "2009",
+      "unstructured": "Kapplinger JD, Tester DJ, Salisbury BA, Carr JL, Harris-Kerr C, Pollevick GD, et al. Spectrum and prevalence of mutations from the first 2,500 consecutive unrelated patients referred for the FAMILION® long QT syndrome genetic test. Heart Rhythm. 2009;6(9):1297. https://doi.org/10.1016/J.HRTHM.2009.05.021.",
+      "journal-title": "Heart Rhythm"
+    },
+    {
+      "key": "1246_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "847",
+      "DOI": "10.1093/eurheartj/ehu509",
+      "volume": "36",
+      "author": "A Bhonsale",
+      "year": "2015",
+      "unstructured": "Bhonsale A, Groeneweg JA, James CA, Dooijes D, Tichnell C, Jongbloed JD H, et al. Impact of genotype on clinical course in arrhythmogenic right ventricular dysplasia/cardiomyopathy-associated mutation carriers. Euro Heart J. 2015;36:847–55. https://doi.org/10.1093/eurheartj/ehu509.",
+      "journal-title": "Euro Heart J"
+    },
+    {
+      "key": "1246_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "1101",
+      "DOI": "10.1002/humu.23757",
+      "volume": "40",
+      "author": "K Kolokotronis",
+      "year": "2019",
+      "unstructured": "Kolokotronis K, Kühnisch J, Klopocki E, Dartsch J, Rost Simone, Huculak C, et al. Biallelic mutation in MYH7 and MYBPC3 leads to severe cardiomyopathy with left ventricular noncompaction phenotype. Hum Mutat. 2019;40:1101–14. https://doi.org/10.1002/humu.23757.",
+      "journal-title": "Hum Mutat"
+    },
+    {
+      "key": "1246_CR47",
+      "volume-title": "Long QT syndrome",
+      "author": "M Alders",
+      "year": "2003",
+      "unstructured": "Alders M, Bikker H, Christiaans I. Long QT syndrome. 2003. https://www.ncbi.nlm.nih.gov/books/ ."
+    },
+    {
+      "issue": "14",
+      "key": "1246_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "1444",
+      "DOI": "10.1016/J.JACC.2009.11.062",
+      "volume": "55",
+      "author": "F Girolami",
+      "year": "2010",
+      "unstructured": "Girolami F, Ho CY, Semsarian C, Baldi M, Will ML, Baldini K, et al. Clinical features and outcome of hypertrophic cardiomyopathy associated with triple sarcomere protein gene mutations. J Am Coll Cardiol. 2010;55(14):1444–53. https://doi.org/10.1016/J.JACC.2009.11.062.",
+      "journal-title": "J Am Coll Cardiol"
+    },
+    {
+      "issue": "5",
+      "key": "1246_CR49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/J.XGEN.2022.100131",
+      "volume": "2",
+      "author": "C Thaxton",
+      "year": "2022",
+      "unstructured": "Thaxton C, Goldstein J, DiStefano M, Wallace K, Witmer PD, Haendel MA, et al. Lumping versus splitting: how to approach defining a disease to enable accurate genomic curation. Cell Genom. 2022;2(5): 100131. https://doi.org/10.1016/J.XGEN.2022.100131.",
+      "journal-title": "Cell Genom"
+    },
+    {
+      "issue": "23",
+      "key": "1246_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "9017",
+      "DOI": "10.1074/JBC.RA118.001938",
+      "volume": "293",
+      "author": "Z Ujfalusi",
+      "year": "2018",
+      "unstructured": "Ujfalusi Z, Vera CD, Mijailovich SM, Svicevic M, Yu EC, Kawana M, et al. Dilated cardiomyopathy myosin mutants have reduced force-generating capacity. J Biol Chem. 2018;293(23):9017. https://doi.org/10.1074/JBC.RA118.001938.",
+      "journal-title": "J Biol Chem"
+    },
+    {
+      "issue": "31",
+      "key": "1246_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "12607",
+      "DOI": "10.1073/PNAS.1309493110/-/DCSUPPLEMENTAL",
+      "volume": "110",
+      "author": "RF Sommese",
+      "year": "2013",
+      "unstructured": "Sommese RF, Sung J, Nag S, Sutton S, Deacon JC, Choe E, et al. Molecular consequences of the R453C hypertrophic cardiomyopathy mutation on human β-cardiac myosin motor function. Proc Natl Acad Sci USA. 2013;110(31):12607–12. https://doi.org/10.1073/PNAS.1309493110/-/DCSUPPLEMENTAL.",
+      "journal-title": "Proc Natl Acad Sci USA"
+    },
+    {
+      "issue": "35",
+      "key": "1246_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "2964",
+      "DOI": "10.1093/EURHEARTJ/EHZ311",
+      "volume": "40",
+      "author": "L Crotti",
+      "year": "2019",
+      "unstructured": "Crotti L, Spazzolini C, Tester DJ, Ghidoni A, Baruteau AE, Beckmann BM, et al. Calmodulin mutations and life-threatening cardiac arrhythmias: insights from the International Calmodulinopathy Registry. Eur Heart J. 2019;40(35):2964. https://doi.org/10.1093/EURHEARTJ/EHZ311.",
+      "journal-title": "Eur Heart J"
+    },
+    {
+      "issue": "3",
+      "key": "1246_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "535",
+      "DOI": "10.1016/J.CELL.2018.12.015",
+      "volume": "176",
+      "author": "K Jaganathan",
+      "year": "2019",
+      "unstructured": "Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, Darbandi SF, Knowles D, Li YI, et al. Predicting splicing from primary sequence with deep learning. Cell. 2019;176(3):535-548.e24. https://doi.org/10.1016/J.CELL.2018.12.015.",
+      "journal-title": "Cell"
+    }
+  ],
+  "container-title": "Genome Medicine",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s13073-023-01246-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/article/10.1186/s13073-023-01246-8/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s13073-023-01246-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        19
+      ]
+    ],
+    "date-time": "2023-11-19T05:31:11Z",
+    "timestamp": 1700371871000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-023-01246-8"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        10,
+        23
+      ]
+    ]
+  },
+  "references-count": 53,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "1246"
+  ],
+  "URL": "http://dx.doi.org/10.1186/s13073-023-01246-8",
+  "relation": {
+    "has-preprint": [
+      {
+        "id-type": "doi",
+        "id": "10.1101/2023.04.03.23287612",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1756-994X"
+  ],
+  "subject": [],
+  "container-title-short": "Genome Med",
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        10,
+        23
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "4 April 2023",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "12 October 2023",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "23 October 2023",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    },
+    {
+      "value": "No individual patient data is reported.Royal Brompton and Harefield Hospitals Cardiovascular Research Biobank participants provided written informed consent, HRA research ethics approval: South Central Hampshire B Research Ethics Committee 19/SC/0257. Healthy volunteers in the digital heart project provided written informed consent, HRA research ethics committee approval: London – West London and GTAC Research Ethics Committee 09/H0707/69. The research conformed to the principles of the Helsinki Declaration.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Ethics approval and consent to participate"
+      }
+    },
+    {
+      "value": "Not applicable.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Consent for publication"
+      }
+    },
+    {
+      "value": "EMM is a Consultant for Amgen, AstraZeneca, Avidity Biosciences, Cytokinetics, PepGen, Pfizer, Stealth Biotherapeutics, and Tenaya Therapeutics and founder of Ikaika Therapeutics. CJ is a Consultant for Pfizer Inc (paid), StrideBio Inc (unpaid), and Tenaya Inc (unpaid). TL has research grant support from Pfizer. DPJ is a Consultant for Alexion, Alleviant, Cytokinetics, Novo Nordisk, Pfizer, and Tenaya Therapeutics. JI has research grant support from Bristol Myers Squibb. JSW has received research support or consultancy fees from Myokardia, Bristol-Myers Squibb, Pfizer, and Foresite Labs. The other authors declare that they have no competing interests.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ],
+  "article-number": "86"
+}

@@ -1,0 +1,21 @@
+feature	category	catboost_importance	mean_abs_shap_log_odds	shap_share_pct
+vep_consequence	Variant consequence and transcript context	8.355819107618808	1.5423563055643008	13.529788101253649
+vep_impact	Variant consequence and transcript context	5.211497835489853	0.9575918677200929	8.400143994611131
+vep_all_impacts	Variant consequence and transcript context	1.529813268607387	0.4442773565907991	3.897269697781918
+phylop100way_vertebrate	Evolutionary conservation	1.7316639704911048	0.4009365269180847	3.5170772354508424
+vep_mane_select	Variant consequence and transcript context	6.7647167536369155	0.3744358223223413	3.284608955312976
+gnomad41_joint_popmax_af_dbnsfp	Population frequency	2.2882364926820697	0.3643282764637168	3.195943999493406
+vep_all_consequences	Variant consequence and transcript context	3.4850020853402106	0.3541262682031521	3.1064504048715214
+dbnsfp_phyloP100way_vertebrate	Evolutionary conservation	1.40692089023169	0.34287857628191315	3.0077839114202125
+gerp_rs	Evolutionary conservation	0.9934335469593502	0.3353147208373307	2.9414326013989704
+ag_expression_signed	AlphaGenome regulatory/splicing	4.5487173024134595	0.27675742334524867	2.4277589295037623
+dbnsfp_popmax_af	Population frequency	1.166022524542627	0.27138416687473643	2.3806238925493006
+primary_gene	Gene context and annotation availability	1.855196334390698	0.2652943222161864	2.3272028331595327
+vep_symbol	Variant consequence and transcript context	5.157724207902424	0.24432845090414596	2.143286966775937
+vep_amino_acids	Variant consequence and transcript context	2.219342966668962	0.20931126786379065	1.8361108202982392
+uniprot_domain_names	Protein sequence and functional context	0.9080184954260268	0.20699134022149554	1.8157600561477925
+gnomad41_joint_af_dbnsfp	Population frequency	0.3359152145492591	0.18482964973247304	1.6213542789610873
+gnomad_final_af	Population frequency	3.279728362581118	0.17685668058204096	1.5514141602258702
+vep_feature	Variant consequence and transcript context	3.31615591599375	0.1731017415071731	1.5184752538053516
+dbnsfp_phastCons100way_vertebrate	Evolutionary conservation	0.2596673927576103	0.1686362168313256	1.479302980571748
+vep_gene_id	Variant consequence and transcript context	3.3598537570930125	0.16518324080252503	1.4490129407023367

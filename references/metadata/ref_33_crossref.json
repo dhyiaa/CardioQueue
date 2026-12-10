@@ -1,0 +1,407 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        29
+      ]
+    ],
+    "date-time": "2026-10-29T18:27:58Z",
+    "timestamp": 1793298478878,
+    "version": "4.5.0"
+  },
+  "reference-count": 28,
+  "publisher": "BMJ",
+  "issue": "3",
+  "content-domain": {
+    "domain": [
+      "bmj.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        2
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        3
+      ]
+    ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>The utility of diagnostic genetic testing in cardiomyopathy has grown significantly, due to the discovery of novel genes and greater awareness among healthcare professionals. However, a substantial proportion of cases (around 50%) yield no causative genetic variants or have variants of unknown significance (VUS), limiting their use in clinical management and familial screening. The increase in data quantity and quality in reference databases, coupled with variant interpretation guidelines, allows for periodic reanalysis of VUS, potentially reducing diagnostic gaps.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>This study presents a review of VUS results identified in hypertrophic cardiomyopathy (HCM), dilated cardiomyopathy (DCM) and arrhythmogenic cardiomyopathy (ACM) probands over a 5-year period, using American College of Medical Genetics and Genomics criteria. A total of 248 VUS from 233 reports were reviewed, with the majority of patients with a diagnosis of HCM (n=112), followed by DCM (n=99) and ACM (n=22).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Four (1.6%) VUS showed sufficient evidence to upgrade to likely pathogenic/pathogenic status, while 8 (3.2%) were downgraded to benign. The majority 236 (95.2%) remained VUS after reanalysis, of which 12 (4.7%) had potential to reclassification to benign or likely pathogenic/pathogenic depending on further data.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>The study emphasises the importance of periodic re-evaluation of VUS results for clinical management of probands as well as cascade testing. We show feasibility of conducting reclassification analysis in a referral centre, but highlight the need for ongoing collaboration between clinical and laboratory experts. Our work supports the current recommendation of reclassification every 3–5 years to keep pace with evolving evidence.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1136/jmg-2024-110208",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        18
+      ]
+    ],
+    "date-time": "2024-12-18T11:31:54Z",
+    "timestamp": 1734521514000
+  },
+  "page": "185-190",
+  "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 15,
+  "title": "Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department",
+  "prefix": "10.1136",
+  "volume": "62",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0002-4127-7949",
+      "authenticated-orcid": false,
+      "given": "Sinead",
+      "family": "Horgan",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Huafrin",
+      "family": "Kotwal",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Antonetta",
+      "family": "Malan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Neha",
+      "family": "Sekhri",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        },
+        {
+          "name": "Queen Mary University of London, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6408-4667",
+      "authenticated-orcid": false,
+      "given": "Luis R",
+      "family": "Lopes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "ICVD, St Bartholomew's Hospital, London, UK"
+        },
+        {
+          "name": "University College London Institute of Cardiovascular Science, London, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "239",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        18
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2025101710194030000_62.3.185.1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ajhg.2021.03.010"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jamacardio.2022.2455"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.3",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1093/molbev/msad233",
+      "article-title": "Evolutionary Insights from a Large-Scale Survey of Population-Genomic Variation",
+      "volume": "40",
+      "author": "Ye",
+      "year": "2023",
+      "journal-title": "Mol Biol Evol"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.4",
+      "first-page": "467",
+      "article-title": "Uncovering Disease-Related Polymorphisms through Correlations between SNP Frequencies, Population and Epidemiological Data",
+      "volume": "3",
+      "author": "Reis",
+      "year": "2023",
+      "journal-title": "BioMed Inform"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.5",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1161/JAHA.120.016195",
+      "article-title": "Retrospective Analysis of Clinical Genetic Testing in Pediatric Primary Dilated Cardiomyopathy: Testing Outcomes and the Effects of Variant Reclassification",
+      "volume": "9",
+      "author": "Quiat",
+      "year": "2020",
+      "journal-title": "J Am Heart Assoc"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/eurheartj/ehad194"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2013.138"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/eurheartj/ehac544.2795"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3390/jpm11030162"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.10",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ebiom.2020.102732",
+      "article-title": "Reanalysis and reclassification of rare genetic variants associated with inherited arrhythmogenic syndromes",
+      "volume": "54",
+      "author": "Campuzano",
+      "year": "2020",
+      "journal-title": "EBioMedicine"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.120.053033"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.12",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1161/CIRCGEN.120.003273",
+      "article-title": "International Evidence Based Reappraisal of Genes Associated With Arrhythmogenic Right Ventricular Cardiomyopathy Using the Clinical Genome Resource Framework",
+      "volume": "14",
+      "author": "James",
+      "year": "2021",
+      "journal-title": "Circ Genom Precis Med"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ingles J , Goldstein J , Thaxton C , et al . Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes. Circ: Genomic and Precision Medicine 2019;12. doi:10.1161/CIRCGEN.119.002460",
+      "DOI": "10.1161/CIRCGEN.119.002460"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/gim.2015.30"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.15",
+      "unstructured": "Curation results for gene-disease validity. Clinicalgenome.org; 2023. Available: https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_31325c90-05cb-4db0-9372-e4f705cd5c82-2023-07-12T160000.000Z?page=1&size=25&search="
+    },
+    {
+      "key": "2025101710194030000_62.3.185.16",
+      "unstructured": "ClinVar . Nih. gov. 2019. Available: https://www.ncbi.nlm.nih.gov/clinvar/"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s12265-023-10403-8"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCULATIONAHA.119.042339"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.92.9.3864"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.20",
+      "unstructured": "Titin variation in dilated cardiomyopathy - cardiovascular genetics & genomics, imperial college london. Cardiodb.org; 2015."
+    },
+    {
+      "key": "2025101710194030000_62.3.185.21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41431-020-00725-5"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.15420/aer.2013.2.1.36"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.21037/cdt.2019.02.01"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1161/CIRCRESAHA.117.311059"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jacc.2016.09.927"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/ncomms6326"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s12687-023-00644-0"
+    },
+    {
+      "key": "2025101710194030000_62.3.185.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41431-019-0377-6"
+    }
+  ],
+  "container-title": "Journal of Medical Genetics",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/jmg-2024-110208",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        17
+      ]
+    ],
+    "date-time": "2025-10-17T17:19:50Z",
+    "timestamp": 1760721590000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://jmg.bmj.com/lookup/doi/10.1136/jmg-2024-110208"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        18
+      ]
+    ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+    "issue": "3",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          26
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "10.1136/jmg-2024-110208"
+  ],
+  "URL": "http://dx.doi.org/10.1136/jmg-2024-110208",
+  "relation": {},
+  "ISSN": [
+    "0022-2593",
+    "1468-6244"
+  ],
+  "subject": [],
+  "container-title-short": "J Med Genet",
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        18
+      ]
+    ]
+  }
+}

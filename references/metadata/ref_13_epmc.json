@@ -1,0 +1,263 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1002/humu.24339\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "35143088",
+        "source": "MED",
+        "pmid": "35143088",
+        "doi": "10.1002/humu.24339",
+        "title": "Machine learning models for accurate prioritization of variants of uncertain significance.",
+        "authorString": "Mahecha D, Nuñez H, Lattig MC, Duitama J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Mahecha D",
+              "lastName": "Mahecha",
+              "firstName": "Daniel",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-0770-3604"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "SIGEN, Alianza Universidad de los Andes-Fundación Santa Fe de Bogotá, Bogotá, Colombia."
+                  },
+                  {
+                    "affiliation": "Systems and Computing Engineering Department, Universidad de los Andes, Bogotá, Colombia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nuñez H",
+              "lastName": "Nuñez",
+              "firstName": "Haydemar",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Systems and Computing Engineering Department, Universidad de los Andes, Bogotá, Colombia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lattig MC",
+              "lastName": "Lattig",
+              "firstName": "Maria C",
+              "initials": "MC",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2113-9266"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "SIGEN, Alianza Universidad de los Andes-Fundación Santa Fe de Bogotá, Bogotá, Colombia."
+                  },
+                  {
+                    "affiliation": "Facultad de Ciencias, Universidad de los Andes, Bogotá, Colombia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Duitama J",
+              "lastName": "Duitama",
+              "firstName": "Jorge",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9105-6266"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Systems and Computing Engineering Department, Universidad de los Andes, Bogotá, Colombia."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9105-6266"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2113-9266"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-0770-3604"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "43",
+          "journalIssueId": 3333685,
+          "dateOfPublication": "2022 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2022,
+          "journal": {
+            "medlineAbbreviation": "Hum Mutat",
+            "title": "Human mutation",
+            "essn": "1098-1004",
+            "issn": "1059-7794",
+            "nlmid": "9215429",
+            "isoabbreviation": "Hum Mutat"
+          },
+          "printPublicationDate": "2022-04-01"
+        },
+        "pubYear": "2022",
+        "pageInfo": "449-460",
+        "abstractText": "The growing use of next-generation sequencing technologies on genetic diagnosis has produced an exponential increase in the number of variants of uncertain significance (VUS). In this manuscript, we compare three machine learning methods to classify VUS as Pathogenic or No pathogenic, implementing a Random Forest (RF), a Support Vector Machine (SVM), and a Multilayer Perceptron. To train the models, we extracted high-quality variants from ClinVar that were previously classified as VUS. For each variant, we retrieved nine conservation scores, the loss-of-function tool, and allele frequencies. For the RF and SVM models, hyperparameters were tuned using cross-validation with a grid search. The three models were tested on a nonoverlapping set of variants that had been classified as VUS over the last 3 years, but had been reclassified in August 2020. The three models yielded superior accuracy on this set compared to the benchmarked tools. The RF-based model yielded the best performance across different variant types and was used to create VusPrize, an open-source software tool for prioritization of VUS. We believe that our model can improve the process of genetic diagnosis in research and clinical settings.",
+        "affiliation": "SIGEN, Alianza Universidad de los Andes-Fundación Santa Fe de Bogotá, Bogotá, Colombia.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Universidad de los Andes",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Software"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "High-Throughput Nucleotide Sequencing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Machine Learning"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Support Vector Machine"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Neural Networks, Computer"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Machine Learning",
+            "Genetic Diagnosis",
+            "Pathogenicity Prediction",
+            "Variants Of Uncertain Significance",
+            "Variant Interpretation"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.1002/humu.24339"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/humu.24339"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "source": "PPR",
+              "id": "PPR244641",
+              "type": "Preprint in",
+              "note": "CrossRef Pre-print loader",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 9,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2022-04-29",
+        "dateOfCreation": "2022-02-10",
+        "dateOfRevision": "2022-04-29",
+        "electronicPublicationDate": "2022-02-19",
+        "firstPublicationDate": "2022-02-19",
+        "firstIndexDate": "2022-02-11",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

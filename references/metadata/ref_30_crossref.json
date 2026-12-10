@@ -1,0 +1,1003 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        15
+      ]
+    ],
+    "date-time": "2026-11-15T11:43:26Z",
+    "timestamp": 1794743006816,
+    "version": "4.9.1"
+  },
+  "reference-count": 63,
+  "publisher": "BMJ",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            24
+          ]
+        ],
+        "date-time": "2025-03-24T00:00:00Z",
+        "timestamp": 1742774400000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "bmj.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        16
+      ]
+    ]
+  },
+  "DOI": "10.1136/bmj-2024-082505",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        25
+      ]
+    ],
+    "date-time": "2025-03-25T04:06:24Z",
+    "timestamp": 1742875584000
+  },
+  "page": "e082505",
+  "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1320,
+  "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+  "prefix": "10.1136",
+  "volume": "388",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2118-004X",
+      "authenticated-orcid": false,
+      "given": "Karel G M",
+      "family": "Moons",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7401-4593",
+      "authenticated-orcid": false,
+      "given": "Johanna A A",
+      "family": "Damen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        },
+        {
+          "name": "Cochrane Netherlands, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4402-5379",
+      "authenticated-orcid": false,
+      "given": "Tabea",
+      "family": "Kaul",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7950-2980",
+      "authenticated-orcid": false,
+      "given": "Lotty",
+      "family": "Hooft",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        },
+        {
+          "name": "Cochrane Netherlands, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7745-2887",
+      "authenticated-orcid": false,
+      "given": "Constanza",
+      "family": "Andaur Navarro",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0989-0623",
+      "authenticated-orcid": false,
+      "given": "Paula",
+      "family": "Dhiman",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences, University of Oxford, Oxford, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6657-2787",
+      "authenticated-orcid": false,
+      "given": "Andrew L",
+      "family": "Beam",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1613-7450",
+      "authenticated-orcid": false,
+      "given": "Ben",
+      "family": "Van Calster",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Development and Regeneration, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "Leuven Unit for Health Technology Assessment Research (LUHTAR), KU Leuven, Leuven, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6712-6626",
+      "authenticated-orcid": false,
+      "given": "Leo Anthony",
+      "family": "Celi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Biostatistics, Harvard T H Chan School of Public Health, Boston, MA, USA"
+        },
+        {
+          "name": "Laboratory for Computational Physiology, Massachusetts Institute of Technology, Cambridge, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9612-7791",
+      "authenticated-orcid": false,
+      "given": "Spiros",
+      "family": "Denaxas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Health Informatics, University College London, London, UK"
+        },
+        {
+          "name": "British Heart Foundation Data Science Centre, Health Data Research Centre UK, London, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7849-0087",
+      "authenticated-orcid": false,
+      "given": "Alastair K",
+      "family": "Denniston",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6349-7251",
+      "authenticated-orcid": false,
+      "given": "Marzyeh",
+      "family": "Ghassemi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical Engineering and Computer Science, Institute for Medical Engineering and Science, Massachusetts Institute of Technology, Cambridge, MA, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1147-8491",
+      "authenticated-orcid": false,
+      "given": "Georg",
+      "family": "Heinze",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Clinical Biometrics, Centre for Medical Data Science, Medical University of Vienna, Vienna, Austria"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5183-131X",
+      "authenticated-orcid": false,
+      "given": "André Pascal",
+      "family": "Kengne",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Medicine, University of Cape Town, Cape Town, South Africa"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4910-9368",
+      "authenticated-orcid": false,
+      "given": "Lena",
+      "family": "Maier-Hein",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Intelligent Medical Systems, German Cancer Research Centre (DKFZ), Heidelberg, Germany"
+        },
+        {
+          "name": "National Centre for Tumour Diseases (NCT) Heidelberg, Heidelberg, Germany"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1286-0038",
+      "authenticated-orcid": false,
+      "given": "Xiaoxuan",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "University Hospitals Birmingham NHS Foundation Trust, Birmingham, UK"
+        },
+        {
+          "name": "School of Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "NIHR Birmingham Biomedical Research Centre, Birmingham, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8708-7003",
+      "authenticated-orcid": false,
+      "given": "Patricia",
+      "family": "Logullo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences, University of Oxford, Oxford, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6476-2165",
+      "authenticated-orcid": false,
+      "given": "Melissa D",
+      "family": "McCradden",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Bioethics, The Hospital for Sick Children, Toronto, ON, Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3610-4883",
+      "authenticated-orcid": false,
+      "given": "Nan",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5471-5202",
+      "authenticated-orcid": false,
+      "given": "Lauren",
+      "family": "Oakden-Rayner",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Australian Institute for Machine Learning, University of Adelaide, Adelaide, SA, Australia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8980-2330",
+      "authenticated-orcid": false,
+      "given": "Karandeep",
+      "family": "Singh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Learning Health Sciences, University of Michigan Medical School, Ann Arbor, MI, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2264-7174",
+      "authenticated-orcid": false,
+      "given": "Daniel S",
+      "family": "Ting",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore"
+        },
+        {
+          "name": "AI Office, Singapore Health Service, Duke-NUS Medical School, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3037-122X",
+      "authenticated-orcid": false,
+      "given": "Laure",
+      "family": "Wynants",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Development and Regeneration, KU Leuven, Leuven, Belgium"
+        },
+        {
+          "name": "Department of Epidemiology, CAPHRI Care and Public Health Research Institute, Maastricht University, Maastricht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9317-4995",
+      "authenticated-orcid": false,
+      "given": "Bada",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        },
+        {
+          "name": "Cochrane Netherlands, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4026-4345",
+      "authenticated-orcid": false,
+      "given": "Johannes B",
+      "family": "Reitsma",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8699-0735",
+      "authenticated-orcid": false,
+      "given": "Richard D",
+      "family": "Riley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, UK"
+        },
+        {
+          "name": "NIHR Birmingham Biomedical Research Centre, Birmingham, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2772-2316",
+      "authenticated-orcid": false,
+      "given": "Gary S",
+      "family": "Collins",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences, University of Oxford, Oxford, UK"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5529-1541",
+      "authenticated-orcid": false,
+      "given": "Maarten",
+      "family": "van Smeden",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, 3508 GA Utrecht, Netherlands"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "239",
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        24
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41591-024-02905-y"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.i2416"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.l5358"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.injury.2016.12.009"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.m1328"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2022.11.015"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pmed.1001221"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12916-023-03048-6"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41591-021-01595-0"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41591-024-03113-4"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2023.03.012"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2023.03.024"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.abc1731"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1183/13993003.00250-2022"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2021.05.018"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2007.02.004"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/14651858.ED000129"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cmi.2022.07.019"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7326/M18-1377"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7326/M18-1376"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2024.111609"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.i6460"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s41512-019-0059-4"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj-2023-074819"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj-2023-074820"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2025.111732"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/sim.7993"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/sim.7992"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.m441"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12874-016-0267-3."
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/962280218784726"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2019.02.004"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1471-2288-14-137"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12916-019-1466-7"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmjhci-2020-100289"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41591-022-01987-w"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/scitranslmed.abb1655"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj-2023-078378"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1001/jamapediatrics.2023.0034"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.40",
+      "unstructured": "Artificial Intelligence Act. (Regulation (EU) 2024/1689), Official Journal version of 13 June 2024. Interinstitutional File: 2021/0106(COD). https://eur-lex.europa.eu/eli/reg/2024/1689"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmjopen-2020-048008"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.42",
+      "unstructured": "Andaur Navarro CLD, Johanna AA, Hooft L, et al. Protocol for development of a risk of bias assessment tool for diagnostic and prognostic prediction studies based on artificial intelligence: PROBAST-AI 2022 [cited August 2024]. https://osf.io/w3cfe/"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2023.04.012"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3390/jcm12051976"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jclinepi.2021.06.024"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12874-021-01469-6"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3390/brainsci13030495"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.autrev.2023.103294"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s12933-023-01741-7"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3389/fcvm.2022.951881"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/aogs.14475"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/jor.25036"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/jep.13765"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41746-021-00552-y"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/17453674.2021.1910448"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmjopen-2019-034568"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.57",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.oraloncology.2023.106386"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.artmed.2023.102536"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0234722"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.60",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/s41512-020-00084-1"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.61",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pmed.1001744"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.62",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S2589-7500(20)30317-4"
+    },
+    {
+      "key": "2025110102555296000_388.mar24_1.e082505.63",
+      "unstructured": "Andaur Navarro CK, Tabea K. Data Management Plan: PROBAST+AI Delphi Survey. 2022. https://osf.io/w3cfe/"
+    }
+  ],
+  "container-title": "BMJ",
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://data.bmj.org/tdm/10.1136/bmj-2024-082505",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/bmj-2024-082505",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        1
+      ]
+    ],
+    "date-time": "2025-11-01T09:55:58Z",
+    "timestamp": 1761990958000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.bmj.com/lookup/doi/10.1136/bmj-2024-082505"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        24
+      ]
+    ]
+  },
+  "references-count": 63,
+  "alternative-id": [
+    "10.1136/bmj-2024-082505"
+  ],
+  "URL": "http://dx.doi.org/10.1136/bmj-2024-082505",
+  "relation": {},
+  "ISSN": [
+    "1756-1833"
+  ],
+  "subject": [],
+  "container-title-short": "BMJ",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        24
+      ]
+    ]
+  }
+}

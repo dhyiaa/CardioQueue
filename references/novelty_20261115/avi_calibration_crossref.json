@@ -1,0 +1,222 @@
+{
+  "institution": [
+    {
+      "name": "bioRxiv"
+    }
+  ],
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        3
+      ]
+    ],
+    "date-time": "2026-11-03T03:26:56Z",
+    "timestamp": 1793676416886,
+    "version": "4.5.1"
+  },
+  "posted": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "group-title": "Genetics",
+  "reference-count": 0,
+  "publisher": "openRxiv",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            2
+          ]
+        ],
+        "date-time": "2026-11-02T00:00:00Z",
+        "timestamp": 1793577600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "This work was funded by Bupa Chile through the 1000 Genomas Para Chile project."
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "accepted": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Clinical laboratories use computational predictors as supporting evidence for or against pathogenicity under the ACMG/AMP guidelines, but this evidence is reliable only when score thresholds are calibrated. Genome-wide predictors such as CADD are often applied using a single cutoff across all variant types and model versions, and the new AlphaGenome Variant Impact score (AVI) has not been calibrated. Following a prespecified plan and the ClinGen calibration method, we calibrated CADD v1.7 and AVI on rare ClinVar missense variants. Both predictors provided moderate evidence of pathogenicity and strong evidence of benignity, and their thresholds held for variants classified after calibration. AVI performed better than CADD in each comparison and approached the missense-specific predictors. Thresholds available in 2024 gave AVI evidence in the final direction for 72.5% of the variants of uncertain significance (VUS) resolved by 2026, compared with 60.5% for CADD. Applied to 1.2 million current missense VUS, the calibrated predictors agreed on pathogenic or benign evidence for four in ten, and on strong pathogenic evidence for 186 VUS reviewed by expert panels, which can be reassessed first. Outside missense variants, the same thresholds failed, producing false-benign evidence for pathogenic noncoding variants. A change in CADD version altered the evidence level for a third of variants without improving discrimination. Our results suggest that computational evidence is most reliable within the variant class and model version in which it was calibrated. In practice, laboratories may prioritize missense-specific predictors, use AVI when a genome-wide predictor is needed, and reassess thresholds after model updates.</jats:p>",
+  "DOI": "10.64898/2026.10.31.763309",
+  "type": "posted-content",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        3
+      ]
+    ],
+    "date-time": "2026-11-03T03:05:11Z",
+    "timestamp": 1793675111000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": "Beyond a single threshold: calibration of CADD v1.7 and AlphaGenome for ACMG/AMP computational evidence across variant classes, model versions, and reference data",
+  "prefix": "10.64898",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-8270-1112",
+      "authenticated-orcid": false,
+      "given": "José Patricio",
+      "family": "Miranda",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Bupa Chile"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lorena",
+      "family": "Carvajal",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Bupa Chile"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ignacio",
+      "family": "Aldana",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Bupa Chile"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pablo",
+      "family": "Alarcón",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Bupa Chile"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cristian",
+      "family": "Saavedra",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Bupa Chile"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "54368",
+  "container-title": [],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.10.31.763309",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        3
+      ]
+    ],
+    "date-time": "2026-11-03T03:05:11Z",
+    "timestamp": 1793675111000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.10.31.763309"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "references-count": 0,
+  "URL": "http://dx.doi.org/10.64898/2026.10.31.763309",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "subtype": "preprint"
+}

@@ -1,0 +1,310 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "DOI:\"10.1136/jmg-2024-110208\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 2,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "39694818",
+        "source": "MED",
+        "pmid": "39694818",
+        "doi": "10.1136/jmg-2024-110208",
+        "title": "Reassessment and reclassification of variants of unknown significance in patients with cardiomyopathy in a specialist department.",
+        "authorString": "Horgan S, Kotwal H, Malan A, Sekhri N, Lopes LR.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Horgan S",
+              "lastName": "Horgan",
+              "firstName": "Sinead",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0002-4127-7949"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICVD, St Bartholomew's Hospital, London, UK sinead.horgan1@nhs.net."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kotwal H",
+              "lastName": "Kotwal",
+              "firstName": "Huafrin",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICVD, St Bartholomew's Hospital, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Malan A",
+              "lastName": "Malan",
+              "firstName": "Antonetta",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICVD, St Bartholomew's Hospital, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sekhri N",
+              "lastName": "Sekhri",
+              "firstName": "Neha",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICVD, St Bartholomew's Hospital, London, UK."
+                  },
+                  {
+                    "affiliation": "Queen Mary University of London, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lopes LR",
+              "lastName": "Lopes",
+              "firstName": "Luis R",
+              "initials": "LR",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6408-4667"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "ICVD, St Bartholomew's Hospital, London, UK."
+                  },
+                  {
+                    "affiliation": "University College London Institute of Cardiovascular Science, London, UK."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6408-4667"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0002-4127-7949"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "62",
+          "journalIssueId": 3906230,
+          "dateOfPublication": "2025 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2025,
+          "journal": {
+            "medlineAbbreviation": "J Med Genet",
+            "title": "Journal of medical genetics",
+            "essn": "1468-6244",
+            "issn": "0022-2593",
+            "nlmid": "2985087R",
+            "isoabbreviation": "J Med Genet"
+          },
+          "printPublicationDate": "2025-02-01"
+        },
+        "pubYear": "2025",
+        "pageInfo": "185-190",
+        "abstractText": "<h4>Background</h4>The utility of diagnostic genetic testing in cardiomyopathy has grown significantly, due to the discovery of novel genes and greater awareness among healthcare professionals. However, a substantial proportion of cases (around 50%) yield no causative genetic variants or have variants of unknown significance (VUS), limiting their use in clinical management and familial screening. The increase in data quantity and quality in reference databases, coupled with variant interpretation guidelines, allows for periodic reanalysis of VUS, potentially reducing diagnostic gaps.<h4>Methods</h4>This study presents a review of VUS results identified in hypertrophic cardiomyopathy (HCM), dilated cardiomyopathy (DCM) and arrhythmogenic cardiomyopathy (ACM) probands over a 5-year period, using American College of Medical Genetics and Genomics criteria. A total of 248 VUS from 233 reports were reviewed, with the majority of patients with a diagnosis of HCM (n=112), followed by DCM (n=99) and ACM (n=22).<h4>Results</h4>Four (1.6%) VUS showed sufficient evidence to upgrade to likely pathogenic/pathogenic status, while 8 (3.2%) were downgraded to benign. The majority 236 (95.2%) remained VUS after reanalysis, of which 12 (4.7%) had potential to reclassification to benign or likely pathogenic/pathogenic depending on further data.<h4>Conclusion</h4>The study emphasises the importance of periodic re-evaluation of VUS results for clinical management of probands as well as cascade testing. We show feasibility of conducting reclassification analysis in a referral centre, but highlight the need for ongoing collaboration between clinical and laboratory experts. Our work supports the current recommendation of reclassification every 3-5 years to keep pace with evolving evidence.",
+        "affiliation": "ICVD, St Bartholomew's Hospital, London, UK sinead.horgan1@nhs.net.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "grantId": "MR/T005181/1",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiomyopathy, Dilated",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cardiomyopathies",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "CL",
+                    "qualifierName": "classification"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cardiomyopathy, Hypertrophic",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "DI",
+                    "qualifierName": "diagnosis"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Testing"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Genetics",
+            "Genetic variation",
+            "Genetic Counseling",
+            "Genetic Testing",
+            "Cardiomyopathies"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1136/jmg-2024-110208"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 9,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2025-04-28",
+        "dateOfCreation": "2024-12-18",
+        "dateOfRevision": "2026-08-27",
+        "electronicPublicationDate": "2025-02-26",
+        "firstPublicationDate": "2025-02-26",
+        "firstIndexDate": "2024-12-19",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}
